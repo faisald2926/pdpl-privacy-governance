@@ -1,0 +1,67 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.1,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-06"
+    ],
+    "en": "The data includes sensitive information, health data, and data of minors or people lacking legal capacity, which significantly increases the risk.",
+    "ar": "تشمل البيانات معلومات حساسة وبيانات صحية وبيانات أشخاص غير البالغين أو غير القادرين على التصرف، مما يزيد بشكل كبير من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-05",
+     "LIK-06",
+     "LIK-09"
+    ],
+    "en": "The data has no defined retention period, may be continuously monitored, and could be used for marketing or profiling, which increases the likelihood of risk.",
+    "ar": "لا توجد فترة احتفاظ محددة للبيانات، وقد يتم مراقبتها بشكل مستمر، وقد تُستخدم للتسويق أو التصنيف، مما يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, and possibly data of people lacking legal capacity, which are all triggers for a DPIA.",
+    "ar": "تتضمن المعالجة بيانات حساسة وربط قواعد بيانات، وربما بيانات أشخاص غير القادرين على التصرف، وهي جميعها محفزات لإجراء تقييم تأثير خاص."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-10"
+    ],
+    "en": "The use of new technology and broad internal access increases the likelihood of data breaches or misuse.",
+    "ar": "استخدام التكنولوجيا الجديدة والوصول الداخلي الواسع يزيد من احتمال اختراق البيانات أو الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-01",
+     "LIK-02"
+    ],
+    "en": "The data may be transferred outside the Kingdom, shared with other entities, or handled by processors, which increases the risk of exposure.",
+    "ar": "قد يتم نقل البيانات خارج المملكة أو مشاركتها مع جهات أخرى أو إدارتها بواسطة مُعالجين، مما يزيد من خطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "The use of new technologies, automated decisions, and the likelihood of serious harm are all factors that contribute to the high risk.",
+    "ar": "استخدام التكنولوجيا الجديدة والقرارات الآلية واحتمال حدوث ضرر جسيم هي عوامل تساهم جميعها في الخطر المرتفع."
+   }
+  ]
+ }
+}

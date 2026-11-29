@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "health", "category": "sensitive", "type_key": "health_condition"}}], "seconds": 1.303, "prompt_tokens": 2122, "output_tokens": 35}

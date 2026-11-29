@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.21,
+ "ok": true,
+ "output": {
+  "new_technology": {
+   "quote": "using a local device vendor's cloud",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Fingerprint time attendance for 1,200 employees",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.59,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "National IDs and family details",
+    "field": "data_types"
+   },
+   {
+    "quote": "three million citizens",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "shared with another public entity",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 3000000,
+  "large_scale": true,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "another public entity",
+    "role": "public_entity",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "national_id",
+   "family_member"
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.55,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and health information, which pose a high risk to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وبيانات صحية، مما يشكل خطرًا مرتفعًا على الخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data, such as health data, which is a key factor in the high risk.",
+    "ar": "معالجة بيانات حساسة، مثل بيانات الصحة، وهي عامل رئيسي في الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is being processed, which is considered a high severity factor under the law.",
+    "ar": "البيانات الصحية تُعالج، والتي تُعتبر عاملًا عدديًا مرتفعًا بموجب القانون."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means the residual risk remains very high.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن الخطر المتبقي لا يزال مرتفعًا جداً."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-04",
+     "LIK-05"
+    ],
+    "en": "Data is being shared with others, transferred outside the country, and may be kept indefinitely, increasing the risk.",
+    "ar": "البيانات تُشارَك مع أطراف أخرى، وتُنقل خارج الدولة، وقد تُحتفظ بها إلى الأبد، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06",
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Data from different sources may be linked, data is obtained from third parties, and data is used for marketing, which increases the risk.",
+    "ar": "قد تُربط البيانات من مصادر مختلفة، وتُحصل عليها من طرف ثالث، وتُستخدم للتسويق، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "collection_sources",
+     "data_subjects_count",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Some key facts are missing, such as data sources, number of individuals, and whether datasets are linked, which affects the assessment.",
+    "ar": "بعض الحقائق الأساسية مفقودة، مثل مصادر البيانات وعدد الأفراد وربط البيانات من مصادر مختلفة، مما يؤثر على التقييم."
+   }
+  ]
+ }
+}

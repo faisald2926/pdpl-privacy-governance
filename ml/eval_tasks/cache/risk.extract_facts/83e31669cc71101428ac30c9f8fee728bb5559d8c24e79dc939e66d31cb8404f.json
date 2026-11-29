@@ -1,0 +1,89 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 10.23,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "processes identity and immigration status data",
+    "field": "data_types"
+   },
+   {
+    "quote": "people who have been granted a visa or other form of leave to remain in the UK",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "retrieved by View and Prove from the Home Office Person Centric Data Platform (PCDP)",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "data is retrieved by View and Prove from the Home Office Person Centric Data Platform (PCDP)",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "Underlying data inclusive of audit insight, is retained only as long as it is required for operational purposes and in line with policy",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Personal data will be typically retained for 2,5 years after a decision to grant settlement or naturalisation and for 15 years after the last action in other cases",
+    "field": "retention_period"
+   },
+   {
+    "quote": "generate a “Share Code”",
+    "field": "recipients"
+   },
+   {
+    "quote": "can be entered into the online Check someone’s Immigration Status service",
+    "field": "recipients"
+   },
+   {
+    "quote": "data is retrieved by View and Prove from the Home Office Person Centric Data Platform (PCDP) and the Immigration and Asylum Biometric Store (IABS)",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "People who wish to share their digital immigration status or eVisa with a third party can use View and Prove to generate a “Share Code”",
+    "field": "recipients"
+   },
+   {
+    "quote": "Share Codes are nine-character alphanumeric codes which can be copied and passed on to any third party",
+    "field": "recipients"
+   },
+   {
+    "quote": "This service will then present the third party with a view of the status holder’s eVisa",
+    "field": "recipients"
+   },
+   {
+    "quote": "Underlying data inclusive of audit insight, is retained only as long as it is required for operational purposes and in line with policy",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Personal data will be typically retained for 25 years after a decision to grant settlement or naturalisation and for 15 years after the last action in other cases",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "other",
+  "data_types": [
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "biometric",
+   "geolocation",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "ip_address",
+   "device_id",
+   "username_or_account",
+   "company_identifier",
+   "product_catalog",
+   "internal_reference",
+   "timestamp"
+  ]
+ }
+}

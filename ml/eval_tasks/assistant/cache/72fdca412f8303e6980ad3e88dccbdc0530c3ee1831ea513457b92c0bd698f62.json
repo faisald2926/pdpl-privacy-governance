@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "mobile number"}}], "seconds": 0.836, "prompt_tokens": 3674, "output_tokens": 20}

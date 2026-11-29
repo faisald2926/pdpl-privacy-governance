@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.66,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "Continuous GPS tracking",
+   "value": true
+  },
+  "new_technology": {
+   "quote": "GPS",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "none",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "none",
+   "value": false
+  }
+ }
+}

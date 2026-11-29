@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.57,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "is not used to make automated decisions",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "Your data is not subject to profiling",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "artificial intelligence (AI) models and tools",
+   "value": true
+  }
+ }
+}

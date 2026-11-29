@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.02,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Discovery reclassifies the free-text field of support tickets",
+    "field": "data_processing_activity"
+   },
+   {
+    "quote": "customers describe their illnesses",
+    "field": "data_subjects_categories"
+   },
+   {
+    "quote": "data becomes sensitive",
+    "field": "data_classification"
+   },
+   {
+    "quote": "assessment is re-run",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "review priority must rise",
+    "field": "review_priority"
+   }
+  ],
+  "large_scale": false,
+  "recipients": [
+   {
+    "name": "internal_entity",
+    "role": "processor"
+   }
+  ],
+  "retention_period": "indefinite",
+  "automated_decisions": "none",
+  "profiling": true,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "health_condition"
+  ]
+ }
+}

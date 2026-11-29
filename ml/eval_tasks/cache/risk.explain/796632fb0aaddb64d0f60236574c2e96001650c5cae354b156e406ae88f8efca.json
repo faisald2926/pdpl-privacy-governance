@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.35,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is 'Very high' because the processing involves sensitive data and there is a high likelihood of privacy harm, even after safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي هو 'مرتفع جداً' لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لضرر الخصوصية، حتى بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing involves sensitive data, including health data, which increases the risk significantly.",
+    "ar": "المعالجة تشمل بيانات حساسة، بما في ذلك بيانات الصحة، مما يزيد المخاطر بشكل كبير."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the likelihood of privacy harm.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد احتمال ضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from third parties may not be known to the data subjects, increasing privacy risks.",
+    "ar": "البيانات المستمدة من طرف ثالث قد لا تكون معروفة للأشخاص المعنيين، مما يزيد مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of data increases the likelihood of privacy harm.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف يزيد احتمال ضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Broad internal access to data increases the likelihood of privacy harm.",
+    "ar": "الوصول الداخلي الواسع للبيانات يزيد احتمال ضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already 'Very high', which contributes to the residual risk level.",
+    "ar": "المخاطر المتأصلة هي بالفعل 'مرتفعة جداً'، مما يسهم في مستوى المخاطر المتبقي."
+   }
+  ]
+ }
+}

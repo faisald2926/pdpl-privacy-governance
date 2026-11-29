@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.56,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "household situation",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "experiences of discrimination",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "experiences of hate crime",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "rights awareness",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.85,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Your personal information will remain securely contained in our systems",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "understand how it is being used",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "My Health Account uses temporary session cookies",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "My Health Account uses temporary session cookies",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "interactions with integrating applications",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "preserve individual privacy for reporting purposes",
+   "value": false
+  }
+ }
+}

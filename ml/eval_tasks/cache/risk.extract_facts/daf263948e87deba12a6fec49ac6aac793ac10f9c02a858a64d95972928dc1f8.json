@@ -1,0 +1,66 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.01,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "To help us provide better service",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "record most calls to our contact centres",
+    "field": "data_types"
+   },
+   {
+    "quote": "store the recordings securely for a minimum of 10 years",
+    "field": "retention_period"
+   },
+   {
+    "quote": "destroy them after this time",
+    "field": "retention_period"
+   },
+   {
+    "quote": "We use call recordings to: train our staff and improve customer service",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "make sure the information we provide is accurate and consistent",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "understand the types of enquiries we receive",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "find ways to make our services easier to use",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "keep an accurate record of calls",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "support transactions made over the phone or help resolve disputes",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We understand your personal information is important",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We store the recordings securely for a minimum of 10 years after the date of the call",
+    "field": "retention_period"
+   },
+   {
+    "quote": "destroy them after this time",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "phone"
+  ]
+ }
+}

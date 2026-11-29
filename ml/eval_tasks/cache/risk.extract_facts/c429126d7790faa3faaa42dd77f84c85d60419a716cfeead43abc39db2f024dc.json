@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.92,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لا يتم مشاركة بيانات الموظفين مع أي جهة خارجية",
+    "field": "recipients"
+   },
+   {
+    "quote": "لا تُتخذ أي قرارات آلية بشأنهم",
+    "field": "automated_decisions"
+   }
+  ],
+  "recipients": [
+   {
+    "name": "none",
+    "role": "other"
+   }
+  ],
+  "automated_decisions": "none"
+ }
+}

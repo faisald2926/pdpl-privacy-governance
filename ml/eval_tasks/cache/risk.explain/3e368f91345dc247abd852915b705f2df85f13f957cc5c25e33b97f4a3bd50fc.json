@@ -1,0 +1,68 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.97,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-03"
+    ],
+    "en": "Sensitive data and data showing severe social harm increase severity to the highest level.",
+    "ar": "بيانات حساسة وبيانات تُظهر ضررًا اجتماعيًا خطيرًا تزيد من مستوى الخطورة إلى الأعلى."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-06"
+    ],
+    "en": "Data shared with others and linking datasets increases the likelihood of risk.",
+    "ar": "مشاركة البيانات مع الآخرين وربط مجموعات بيانات تزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "No retention period, data from third parties, marketing use, and broad access increase the likelihood.",
+    "ar": "عدم وجود فترة احتفاظ، وبيانات من طرف ثالث، واستخدام البيانات للتسويق، ووصول واسع داخل المنظمة يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Processing sensitive data, linking datasets, automated decisions, and likely serious harm trigger a DPIA.",
+    "ar": "معالجة بيانات حساسة، وربط مجموعات بيانات، واتخاذ قرارات تلقائية، واحتمال ضرر خطير يُثير تقييم DPIA."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-05",
+     "LIK-07",
+     "LIK-09"
+    ],
+    "en": "Assumed factors like data transfer outside the Kingdom, continuous monitoring, new technology, and marketing use are unknown and affect the risk.",
+    "ar": "عوامل مُفترضَة مثل نقل البيانات خارج المملكة، ومراقبة مستمرة، وتقنية جديدة، واستخدام البيانات للتسويق غير معروفة وتؤثر على الخطر."
+   },
+   {
+    "factor_ids": [
+     "data_subjects_count",
+     "transfers_outside_ksa",
+     "retention_period",
+     "continuous_monitoring"
+    ],
+    "en": "Missing facts like number of individuals, transfers outside the Kingdom, retention period, and continuous monitoring are needed to finalize the assessment.",
+    "ar": "العوامل المفقودة مثل عدد الأفراد، ونقل البيانات خارج المملكة، وفترة الاحتفاظ، ومراقبة مستمرة مطلوبة لتحديد التقييم النهائي."
+   }
+  ]
+ }
+}

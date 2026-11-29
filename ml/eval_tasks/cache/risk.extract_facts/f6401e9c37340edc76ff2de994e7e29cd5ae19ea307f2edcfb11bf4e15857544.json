@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.51,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا تُذكر",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "لا تُذكر",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "لا تُذكر",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "لا تُذكر",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "لا تُذكر",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "لا تُذكر",
+   "value": false
+  }
+ }
+}

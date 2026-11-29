@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Learning data",
+    "field": "education"
+   },
+   {
+    "quote": "250,000 pupils",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "pupils registered by their parents",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "registered by their parents",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "hosted by a learning platform",
+    "field": "recipients"
+   },
+   {
+    "quote": "250,000 pupils registered",
+    "field": "minor_indicator"
+   }
+  ],
+  "data_subject_categories": [
+   "students",
+   "minors"
+  ],
+  "data_subjects_count": 250000,
+  "collection_sources": [
+   "legal_guardian"
+  ],
+  "recipients": [
+   {
+    "name": "Learning platform (hosting)",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "data_types": [
+   "education",
+   "minor_indicator"
+  ]
+ },
+ "frontier_request": "r0049"
+}

@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.93,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "برموز البطاقات",
+    "value": "card_token_or_last4"
+   },
+   {
+    "quote": "الآيبان",
+    "value": "iban"
+   }
+  ]
+ }
+}

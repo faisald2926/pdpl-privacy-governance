@@ -1,0 +1,79 @@
+{
+  "id": "RK-027",
+  "title": "Religion recorded in HR files",
+  "description_en": "HR keeps employees' religion for leave planning; everyone in HR and management can see it.",
+  "description_ar": "تحفظ الموارد البشرية ديانة الموظفين لتخطيط الإجازات، ويراها كل موظفي الموارد البشرية والإدارة.",
+  "facts": {
+    "activity_id": "act-religion",
+    "activity_name": "HR religion field",
+    "purpose": "Plan religious leave",
+    "purpose_category": "employment_hr",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "religion_or_belief",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "belief"
+        ]
+      },
+      {
+        "type": "employee_id",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "employees"
+    ],
+    "data_subjects_count": 600,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "HR SaaS (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P5Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "organisation_wide",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01"
+  ],
+  "expected_severity": 3,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-ACCESS-CONTROL"
+  ],
+  "expected_priority": "P3",
+  "notes": "Belief (sensitive) 3. Processor 1 + organisation-wide 1 = 2 -> 2. 3x2 = medium. Access control -> 1 point -> 1; 3x1 = medium (points fall, level unchanged - explained as such)."
+}

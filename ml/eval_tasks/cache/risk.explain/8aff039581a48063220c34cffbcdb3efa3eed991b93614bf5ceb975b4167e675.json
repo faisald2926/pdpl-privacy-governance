@@ -1,0 +1,47 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.01,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the data is sensitive and may be processed by third parties or accessed outside the Kingdom.",
+  "summary_ar": "الخطر الخفي هو متوسط لأن البيانات حساسة وقد يتم معالجتها بواسطة طرف ثالث أو الوصول إليها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "Processing of sensitive data increases the risk because sensitive data is more likely to be misused or exposed.",
+    "ar": "معالجة البيانات الحساسة تزيد من الخطر لأن البيانات الحساسة أكثر عرضة للتلاعب أو التسريب."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handling data on the controller's behalf increases the risk because third parties may not follow the same security standards.",
+    "ar": "الطرف الثالث الذي يقوم بمعالجة البيانات على حساب المُسيطر يزيد من الخطر لأن الطرف الثالث قد لا يتبع نفس معايير الأمان."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data being transferred or accessed outside the Kingdom increases the risk because of potential legal and security differences.",
+    "ar": "البيانات التي تُنقل أو تُستخدَم خارج المملكة تزيد من الخطر بسبب الفروقات القانونية والأمنية المحتملة."
+   },
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data as defined in PDPL Art. 1(11) is a serious factor because it increases the potential impact of a data breach.",
+    "ar": "البيانات الحساسة كما تُعرَّف في المادة 1(11) من PDPL هي عامل جسيم لأنها تزيد من تأثير تسريب البيانات."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is a missing fact and needs to be clarified to fully assess the risk.",
+    "ar": "غرض معالجة البيانات هو معلوم غير متوفر ويحتاج إلى توضيح لتحديد الخطر بشكل كامل."
+   }
+  ]
+ }
+}

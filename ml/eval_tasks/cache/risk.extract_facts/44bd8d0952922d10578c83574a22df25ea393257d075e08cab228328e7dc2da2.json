@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.29,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "new_technology",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

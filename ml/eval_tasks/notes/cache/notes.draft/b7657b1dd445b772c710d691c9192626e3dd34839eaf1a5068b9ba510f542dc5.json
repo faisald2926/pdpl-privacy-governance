@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.48,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على معلومات عن مواقف العملاء في النظام Rawabi Retail، ويتعلق كل صف بموضوع بيانات شخصي.",
+  "about_en": "The table contains information about customer addresses in the Rawabi Retail system, and each row relates to a personal data subject.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل العنوان والمنطقة والرمز البريدي والهاتف والهوية غير المباشرة.",
+   "يوجد تعيينات معلقة لجميع الأعمدة، مما يستدعي مراجعة شاملة.",
+   "القيمة المكانية دقيقة وتتطلب موافقة، مع وجود 3.0% من الرموز البريدية فارغة.",
+   "الإحداثيات الجغرافية مُعلَّمة بمستوى NDMO 'سرية'، مما يستدعي مراجعة إضافية."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as address, district, postal code, and indirect identifiers.",
+   "All columns are pending review, requiring a comprehensive assessment.",
+   "Geographic data is precise and requires consent, with 3.0% of postal codes being empty.",
+   "Geolocation data is marked as NDMO 'secret', requiring additional review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين معلومات العنوان في هذا الجدول؟",
+   "هل يتم التحكم في الوصول إلى هذه البيانات بشكل مناسب؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing address information in this table?",
+   "Is access to this data properly controlled?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

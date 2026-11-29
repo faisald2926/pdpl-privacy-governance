@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.32,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "assessment and collection of taxes and duties",
+    "value": "salary_income"
+   },
+   {
+    "quote": "prevention or detection of crime",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "large amounts of data",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "service delivery",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "customer error and non-compliance",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "results are explainable",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "human involvement",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "results are contestable",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "data protection, security, and ethical standards",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "automated decision about you",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "request a human review",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

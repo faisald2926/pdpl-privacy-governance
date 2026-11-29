@@ -1,0 +1,1 @@
+{"content": "The local AI model can suggest a different classification, but it cannot downgrade a column's sensitivity unless a privacy officer or data steward confirms the suggestion. The final classification remains subject to review and approval by the privacy officer.", "tool_calls": [], "seconds": 1.236, "prompt_tokens": 2138, "output_tokens": 44}

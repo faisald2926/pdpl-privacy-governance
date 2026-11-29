@@ -1,0 +1,31 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.65,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يجمع Step Together فقط المعلومات التي يقدمها لنا الأفراد",
+    "field": "data_types"
+   },
+   {
+    "quote": "يقوم أيضًا بتسجيل رقم هاتف المتصل",
+    "field": "data_types"
+   },
+   {
+    "quote": "والولاية أو الإقليم الذي يتم إجراء المكالمة منه",
+    "field": "data_types"
+   },
+   {
+    "quote": "يتم تسجيل جميع المكالمات التي ترِد إلى خط المساعدة",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "phone",
+   "city_region"
+  ]
+ }
+}

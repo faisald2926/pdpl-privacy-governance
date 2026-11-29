@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.47,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the safeguards reduced the likelihood of data breaches, but the processing still involves continuous monitoring and data transfers outside the Kingdom.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن الإجراءات الأمنية خفّضت احتمال اختراق البيانات، ولكن المعالجة لا تزال تتضمن مراقبة مستمرة ونقل البيانات خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which increases the severity of the risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-05"
+    ],
+    "en": "The data is processed by third parties, transferred outside the Kingdom, and involves continuous monitoring, which increases the likelihood of risks.",
+    "ar": "البيانات معالجة بواسطة طرف ثالث، ونقلت خارج المملكة، وتتضمن مراقبة مستمرة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Safeguards like transfer agreements and processor contracts were applied to reduce the risk.",
+    "ar": "تم تطبيق إجراءات أمان مثل اتفاقيات النقل واتفاقيات المُعالِج لخفض المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "The processing involves continuous monitoring of individuals, which requires a DPIA.",
+    "ar": "المعالجة تتضمن مراقبة مستمرة للأفراد، مما يتطلب تقييمًا تفصيليًا للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "Written DPIA required"
+    ],
+    "en": "A written DPIA is required due to the nature of the processing.",
+    "ar": "يُطلب إعداد تقييم خصوصية تفصيلي كتابي بسبب طبيعة المعالجة."
+   },
+   {
+    "factor_ids": [
+     "Review priority"
+    ],
+    "en": "The risk is reviewed with priority level P3, indicating it requires regular monitoring.",
+    "ar": "المخاطر تُراجع بمستوى أولوية P3، مما يعني أنها تتطلب مراقبة دورية."
+   }
+  ]
+ }
+}

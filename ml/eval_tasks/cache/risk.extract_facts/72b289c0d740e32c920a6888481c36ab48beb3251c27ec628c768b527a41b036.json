@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.94,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "الاسم؛ رقم الجوال؛ البريد الإلكتروني؛ العمر؛ الجنس",
+    "field": "data_types"
+   },
+   {
+    "quote": "الاسم، البريد الالكتروني لغرض إتمام عملية التسجيل",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "رقم جوال لغرض ضمان وصول رسائل التبرع وتقارير أثر التبرع",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "العمر والجنس بيانات اختيارية حسب رغبة المتبرع بإضافتها لغرض تحسين تجربة المستخدم",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "full_name",
+   "phone",
+   "email",
+   "age",
+   "gender"
+  ]
+ }
+}

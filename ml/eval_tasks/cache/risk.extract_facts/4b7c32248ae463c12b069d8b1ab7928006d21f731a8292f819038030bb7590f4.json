@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.25,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Payroll with IBANs, salaries and national IDs",
+   "value": "employment_hr"
+  },
+  "controller_type": {
+   "quote": "Payroll with IBANs, salaries and national IDs",
+   "value": "private_entity"
+  }
+ }
+}

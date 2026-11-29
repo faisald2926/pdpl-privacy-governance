@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.1,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood of data exposure was reduced by safeguards, even though the data is still used for marketing purposes.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال تسرب البيانات تراجع بفضل الإجراءات الأمنية، رغم أن البيانات ما زالت تُستخدم لأغراض التسويق.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is shared with other entities, which increases the risk of exposure.",
+    "ar": "البيانات تُشارك مع جهات أخرى، مما يزيد من احتمال التسرب."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Datasets from different sources are linked, which increases the risk of exposure.",
+    "ar": "البيانات من مصادر مختلفة مُربوطة، مما يزيد من احتمال التسرب."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data is obtained from third parties, and people may not know they are being tracked.",
+    "ar": "البيانات تُحصل من جهات ثالثة، وقد لا يعلم الأشخاص أنهم مُراقبون."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Data is used for marketing or profiling, which increases the risk of exposure.",
+    "ar": "البيانات تُستخدم لأغراض التسويق أو التصنيف، مما يزيد من احتمال التسرب."
+   },
+   {
+    "factor_ids": [
+     "MIT-CONSENT-OPTOUT"
+    ],
+    "en": "Per-purpose consent and easy opt-out for marketing or profiling reduces the risk.",
+    "ar": "الموافقة بالغرض وسهولة الانسحاب من التسويق أو التصنيف تقلل المخاطر."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Assumed that the data is not retained longer than necessary, which is a common practice.",
+    "ar": "تم افتراض أن البيانات لا تُحتفظ بها لأكثر من اللازم، وهو ممارسة شائعة."
+   }
+  ]
+ }
+}

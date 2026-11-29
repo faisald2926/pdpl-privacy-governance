@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.97,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "العنوان",
+    "value": "national_address"
+   },
+   {
+    "quote": "معلومات عن تكاليف السكن",
+    "value": "salary_income"
+   },
+   {
+    "quote": "اسم الساكن",
+    "value": "full_name"
+   },
+   {
+    "quote": "تاريخ ميلاد الساكن",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "تفاصيل الاتصال الخاصة بالساكن",
+    "value": "phone"
+   },
+   {
+    "quote": "مبلغ مدفوعات السكن مع الغير",
+    "value": "salary_income"
+   },
+   {
+    "quote": "اسمه الأول",
+    "value": "name_part"
+   },
+   {
+    "quote": "الحرف الأول من اسم العائلة",
+    "value": "name_part"
+   },
+   {
+    "quote": "المبلغ الذي يدفعونه للسكن معك",
+    "value": "salary_income"
+   },
+   {
+    "quote": "مبلغ السكن الذي تصرح به",
+    "value": "salary_income"
+   },
+   {
+    "quote": "المبلغ الذي أخبرنا ساكنك بدفعه",
+    "value": "salary_income"
+   }
+  ]
+ }
+}

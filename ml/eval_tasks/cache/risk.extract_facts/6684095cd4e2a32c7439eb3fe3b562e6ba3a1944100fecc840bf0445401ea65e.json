@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.32,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "the combination of the data elements might allow",
+   "value": "not specified"
+  },
+  "access_scope": {
+   "quote": "the FBI compiles and publishes statistical data",
+   "value": "organisation_wide"
+  }
+ }
+}

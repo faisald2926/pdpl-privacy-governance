@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.5,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because of the potential for serious harm and continuous monitoring of individuals.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً بسبب احتمال حدوث ضرر جسيم ورصد الأفراد بشكل مستمر.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of people and processing that requires continuous monitoring increases the risk.",
+    "ar": "رصد الأفراد بشكل مستمر ومعالجة بيانات تتطلب مراقبة مستمرة تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which is a significant privacy risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، وهي خطر خصوصي كبير."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means serious harm to privacy is likely.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن الضرر الجسيم للخصوصية ممكن."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period means data could be kept indefinitely, increasing risk.",
+    "ar": "عدم وجود فترة احتفاظ محددة يعني أن البيانات قد تُحتفظ بها إلى الأبد، مما يزيد الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the risk of exposure and misuse.",
+    "ar": "ربط بيانات من مصادر مختلفة يزيد من خطر التعرض واستخدام البيانات بشكل غير صحيح."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "Internal access scope is missing, but broad access could increase the risk of data misuse.",
+    "ar": "الوصول الداخلي غير محدد، لكن الوصول الواسع قد يزيد من خطر الاستخدام غير المشروع للبيانات."
+   }
+  ]
+ }
+}

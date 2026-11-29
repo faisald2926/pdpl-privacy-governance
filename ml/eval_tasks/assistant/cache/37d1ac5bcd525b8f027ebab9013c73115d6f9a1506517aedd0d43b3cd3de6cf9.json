@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "passwords or other credentials"}}], "seconds": 0.935, "prompt_tokens": 3308, "output_tokens": 23}

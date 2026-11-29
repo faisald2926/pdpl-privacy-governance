@@ -1,0 +1,71 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 13.98,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed, which means the answer is unknown. These include processing sensitive data, linking datasets, and processing data of people lacking legal capacity.",
+    "ar": "المحفزات الخاصة بتحليل الخصوصية (DPIA) مُفترضات، مما يعني أن الإجابة غير معروفة. هذه المحفزات تشمل معالجة بيانات حساسة، وربط مجموعات بيانات من مصادر مختلفة، ومعالجة بيانات أشخاص لا يمتلكون قدرة قانونية كاملة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Other DPIA triggers are assumed, including using new technologies, making automated decisions, and likely serious harm to privacy.",
+    "ar": "أخرى من محفزات DPIA مُفترضات، بما في ذلك استخدام تقنيات جديدة، واتخاذ قرارات تلقائية، واحتمال حدوث ضرر خطير على الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors are assumed, which include sensitive data, biometric data, security/criminal data, and health data.",
+    "ar": "عوامل الخطورة (Severity) مُفترضات، بما في ذلك بيانات حساسة، وبيانات بصريّة أو جينية، وبيانات الأمن/الجرائم، وبيانات الصحة."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "Likelihood factors are assumed, which include data transfers outside the Kingdom, no defined retention period, continuous monitoring, and linking datasets from different sources.",
+    "ar": "عوامل الاحتمال (Likelihood) مُفترضات، بما في ذلك نقل البيانات خارج المملكة، وعدم وجود فترة احتفاظ محددة، ومراقبة مستمرة، وربط مجموعات بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Other likelihood factors are assumed, including new technology with unknown risks, data obtained from third parties, marketing use of data, and broad internal access.",
+    "ar": "أخرى من عوامل الاحتمال مُفترضات، بما في ذلك تقنيات جديدة ذات مخاطر غير معروفة، وبيانات تم الحصول عليها من طرف ثالث، واستخدام البيانات في التسويق، ووصول واسع داخل المنظمة."
+   },
+   {
+    "factor_ids": [
+     "legal_basis",
+     "data_categories",
+     "collection_sources",
+     "recipients"
+    ],
+    "en": "Missing facts include legal basis, data categories, data sources, and recipients. These are required to finalize the assessment.",
+    "ar": "الحقائق المفقودة تشمل الأساس القانوني، وفئات البيانات، ومصادر جمع البيانات، ومستلمي البيانات. هذه المعلومة ضرورية لتحديد التقييم النهائي."
+   }
+  ]
+ }
+}

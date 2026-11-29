@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.52,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "the FACE Operations Services uses automated FR software",
+   "value": "solely_automated"
+  },
+  "continuous_monitoring": {
+   "quote": "does not search probe photographs against any private, public, or nongovernmental photograph system",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "compare the probe photograph against photographs contained within government photograph systems",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "NARA has approved the destruction of FCMS data when queries, photographs, or log entries",
+   "value": false
+  }
+ }
+}

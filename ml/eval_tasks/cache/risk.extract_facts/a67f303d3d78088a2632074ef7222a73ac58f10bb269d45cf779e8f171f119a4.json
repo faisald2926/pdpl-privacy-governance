@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.12,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Event sign-ups through a local ticketing processor",
+    "field": "data_types"
+   },
+   {
+    "quote": "the team attaches transfer safeguards",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "no data leaves the Kingdom",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "email",
+   "phone",
+   "full_name",
+   "national_id",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "biometric",
+   "photo",
+   "health_condition",
+   "medical_record_number"
+  ]
+ }
+}

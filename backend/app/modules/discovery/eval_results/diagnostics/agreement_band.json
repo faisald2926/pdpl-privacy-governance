@@ -1,0 +1,630 @@
+{
+ "protocol": "agreement band chosen on dev only (largest high band whose dev precision is at least the rules-only high band's), applied once to the held-out sets; acceptance rule: test precision of the high band must be at least the rules-only high band's precision",
+ "generated_at": "2026-11-25T16:32:32",
+ "models": {
+  "mizan-allam-ft:7b-q4km": {
+   "band": {
+    "match": "category",
+    "min_certainty": 0.8
+   },
+   "dev": {
+    "criterion": "largest high band whose precision is at least the rules-only high band's on the same (dev) sets; ties to the stricter candidate",
+    "sets": [
+     "gold_dev",
+     "qafila_logistics"
+    ],
+    "rules": {
+     "high": 26,
+     "high_share": 0.1781,
+     "high_precision": 0.9231,
+     "high_correct": 24,
+     "review_share": 0.8219
+    }
+   },
+   "dev_chosen": {
+    "match": "category",
+    "min_certainty": 0.8,
+    "high": 109,
+    "high_share": 0.7466,
+    "high_precision": 0.9633,
+    "high_correct": 105,
+    "review_share": 0.2534
+   },
+   "test": {
+    "gold_test": {
+     "rules_only": {
+      "columns": 125,
+      "high": 0,
+      "high_share": 0.0,
+      "high_correct": 0,
+      "high_precision": null,
+      "review_share": 1.0,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 125,
+      "high": 83,
+      "high_share": 0.664,
+      "high_correct": 72,
+      "high_precision": 0.8675,
+      "review_share": 0.336,
+      "high_wrong": [
+       {
+        "key": "hr_1.jobs.MIN_SALARY",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "salary_income"
+       },
+       {
+        "key": "hr_1.locations.STREET_ADDRESS",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "street_address"
+       },
+       {
+        "key": "hr_1.locations.POSTAL_CODE",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "postal_code"
+       },
+       {
+        "key": "hr_1.locations.STATE_PROVINCE",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "city_region"
+       },
+       {
+        "key": "synthea.claims_transactions.Method",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "internal_reference"
+       },
+       {
+        "key": "synthea.devices.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.encounters.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.imaging_studies.Date",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.payers.City",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "city_region"
+       },
+       {
+        "key": "synthea.payers.Zip",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "postal_code"
+       },
+       {
+        "key": "synthea.procedures.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       }
+      ]
+     },
+     "meets_rule": true
+    },
+    "shifa_clinic": {
+     "rules_only": {
+      "columns": 138,
+      "high": 24,
+      "high_share": 0.1739,
+      "high_correct": 24,
+      "high_precision": 1.0,
+      "review_share": 0.8261,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 138,
+      "high": 87,
+      "high_share": 0.6304,
+      "high_correct": 83,
+      "high_precision": 0.954,
+      "review_share": 0.3696,
+      "high_wrong": [
+       {
+        "key": "emr.diagnoses.dx_id",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "emr.diagnoses.dx_type",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "emr.encounters.fu_weeks",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "emr.prescriptions.rx_id",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "medication"
+       }
+      ]
+     },
+     "meets_rule": false
+    },
+    "masar_fintech": {
+     "rules_only": {
+      "columns": 148,
+      "high": 30,
+      "high_share": 0.2027,
+      "high_correct": 30,
+      "high_precision": 1.0,
+      "review_share": 0.7973,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 148,
+      "high": 117,
+      "high_share": 0.7905,
+      "high_correct": 111,
+      "high_precision": 0.9487,
+      "review_share": 0.2095,
+      "high_wrong": [
+       {
+        "key": "lending.bnpl_plans.merchantName",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "product_catalog"
+       },
+       {
+        "key": "lending.bnpl_plans.installmentsCount",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "business_metric"
+       },
+       {
+        "key": "lending.bnpl_plans.status",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "internal_reference"
+       },
+       {
+        "key": "wallet.accounts.accountId",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "username_or_account"
+       },
+       {
+        "key": "wallet.cards.accountId",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "username_or_account"
+       },
+       {
+        "key": "wallet.transactions.accountId",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "username_or_account"
+       }
+      ]
+     },
+     "meets_rule": false
+    }
+   },
+   "accepted": false
+  },
+  "allam-base:7b-q4km": {
+   "band": {
+    "match": "category",
+    "min_certainty": 0.8
+   },
+   "dev": {
+    "criterion": "largest high band whose precision is at least the rules-only high band's on the same (dev) sets; ties to the stricter candidate",
+    "sets": [
+     "gold_dev",
+     "qafila_logistics"
+    ],
+    "rules": {
+     "high": 26,
+     "high_share": 0.1781,
+     "high_precision": 0.9231,
+     "high_correct": 24,
+     "review_share": 0.8219
+    }
+   },
+   "dev_chosen": {
+    "match": "category",
+    "min_certainty": 0.8,
+    "high": 94,
+    "high_share": 0.6438,
+    "high_precision": 0.9255,
+    "high_correct": 87,
+    "review_share": 0.3562
+   },
+   "test": {
+    "gold_test": {
+     "rules_only": {
+      "columns": 125,
+      "high": 0,
+      "high_share": 0.0,
+      "high_correct": 0,
+      "high_precision": null,
+      "review_share": 1.0,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 125,
+      "high": 49,
+      "high_share": 0.392,
+      "high_correct": 45,
+      "high_precision": 0.9184,
+      "review_share": 0.608,
+      "high_wrong": [
+       {
+        "key": "synthea.devices.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.encounters.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.procedures.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.providers.State",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "public_info"
+       }
+      ]
+     },
+     "meets_rule": true
+    },
+    "shifa_clinic": {
+     "rules_only": {
+      "columns": 138,
+      "high": 24,
+      "high_share": 0.1739,
+      "high_correct": 24,
+      "high_precision": 1.0,
+      "review_share": 0.8261,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 138,
+      "high": 76,
+      "high_share": 0.5507,
+      "high_correct": 71,
+      "high_precision": 0.9342,
+      "review_share": 0.4493,
+      "high_wrong": [
+       {
+        "key": "billing.invoices.vat",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "company_identifier"
+       },
+       {
+        "key": "emr.diagnoses.dx_id",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "emr.diagnoses.dx_type",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "lab.lis_result_feed.fld_6",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "staff.practitioners.clinic_id",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "internal_reference"
+       }
+      ]
+     },
+     "meets_rule": false
+    },
+    "masar_fintech": {
+     "rules_only": {
+      "columns": 148,
+      "high": 30,
+      "high_share": 0.2027,
+      "high_correct": 30,
+      "high_precision": 1.0,
+      "review_share": 0.7973,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 148,
+      "high": 86,
+      "high_share": 0.5811,
+      "high_correct": 84,
+      "high_precision": 0.9767,
+      "review_share": 0.4189,
+      "high_wrong": [
+       {
+        "key": "lending.bnpl_plans.merchantName",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "product_catalog"
+       },
+       {
+        "key": "lending.credit_checks.defaultsCount",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "business_metric"
+       }
+      ]
+     },
+     "meets_rule": false
+    }
+   },
+   "accepted": false
+  },
+  "mizan-qwen3-ft:4b-q4km": {
+   "band": {
+    "match": "category",
+    "min_certainty": 0.75
+   },
+   "dev": {
+    "rules": {
+     "high": 26,
+     "high_share": 0.1781,
+     "high_precision": 0.9231,
+     "high_correct": 24,
+     "review_share": 0.8219
+    },
+    "sets": [
+     "gold_dev",
+     "qafila_logistics"
+    ],
+    "criterion": "largest high band whose precision is at least the rules-only high band's on the same (dev) sets; ties to the stricter candidate"
+   },
+   "dev_chosen": {
+    "match": "category",
+    "min_certainty": 0.75,
+    "high": 114,
+    "high_share": 0.7808,
+    "high_precision": 0.9474,
+    "high_correct": 108,
+    "review_share": 0.2192
+   },
+   "test": {
+    "gold_test": {
+     "rules_only": {
+      "columns": 125,
+      "high": 0,
+      "high_share": 0.0,
+      "high_correct": 0,
+      "high_precision": null,
+      "review_share": 1.0,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 125,
+      "high": 77,
+      "high_share": 0.616,
+      "high_correct": 65,
+      "high_precision": 0.8442,
+      "review_share": 0.384,
+      "high_wrong": [
+       {
+        "key": "hr_1.jobs.MIN_SALARY",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "salary_income"
+       },
+       {
+        "key": "hr_1.locations.STREET_ADDRESS",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "street_address"
+       },
+       {
+        "key": "hr_1.locations.POSTAL_CODE",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "postal_code"
+       },
+       {
+        "key": "hr_1.locations.STATE_PROVINCE",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "city_region"
+       },
+       {
+        "key": "synthea.claims_transactions.Method",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "internal_reference"
+       },
+       {
+        "key": "synthea.devices.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.encounters.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.encounters.Payer_Coverage",
+        "gold": "personal",
+        "pred": "sensitive",
+        "type": "sick_leave"
+       },
+       {
+        "key": "synthea.imaging_studies.Date",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "synthea.payers.City",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "city_region"
+       },
+       {
+        "key": "synthea.payers.Zip",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "postal_code"
+       },
+       {
+        "key": "synthea.procedures.Start",
+        "gold": "sensitive",
+        "pred": "non_personal",
+        "type": "timestamp"
+       }
+      ]
+     },
+     "meets_rule": true
+    },
+    "shifa_clinic": {
+     "rules_only": {
+      "columns": 138,
+      "high": 24,
+      "high_share": 0.1739,
+      "high_correct": 24,
+      "high_precision": 1.0,
+      "review_share": 0.8261,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 138,
+      "high": 90,
+      "high_share": 0.6522,
+      "high_correct": 86,
+      "high_precision": 0.9556,
+      "review_share": 0.3478,
+      "high_wrong": [
+       {
+        "key": "emr.diagnoses.dx_id",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "emr.diagnoses.dx_type",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "emr.encounters.fu_weeks",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "health_condition"
+       },
+       {
+        "key": "lab.lis_result_feed.fld_6",
+        "gold": "non_personal",
+        "pred": "sensitive",
+        "type": "medication"
+       }
+      ]
+     },
+     "meets_rule": false
+    },
+    "masar_fintech": {
+     "rules_only": {
+      "columns": 148,
+      "high": 30,
+      "high_share": 0.2027,
+      "high_correct": 30,
+      "high_precision": 1.0,
+      "review_share": 0.7973,
+      "high_wrong": []
+     },
+     "with_band": {
+      "columns": 148,
+      "high": 123,
+      "high_share": 0.8311,
+      "high_correct": 116,
+      "high_precision": 0.9431,
+      "review_share": 0.1689,
+      "high_wrong": [
+       {
+        "key": "lending.bnpl_plans.merchantName",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "product_catalog"
+       },
+       {
+        "key": "lending.bnpl_plans.status",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "internal_reference"
+       },
+       {
+        "key": "wallet.accounts.accountId",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "username_or_account"
+       },
+       {
+        "key": "wallet.accounts.limitTier",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "loyalty_points"
+       },
+       {
+        "key": "wallet.cards.expiryMonth",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "wallet.cards.expiryYear",
+        "gold": "personal",
+        "pred": "non_personal",
+        "type": "timestamp"
+       },
+       {
+        "key": "wallet.transactions.accountId",
+        "gold": "non_personal",
+        "pred": "personal",
+        "type": "username_or_account"
+       }
+      ]
+     },
+     "meets_rule": false
+    }
+   },
+   "accepted": false
+  }
+ }
+}

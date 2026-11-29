@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.45,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بيانات المتبرع",
+    "value": "full_name"
+   },
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "البريد الإلكتروني",
+    "value": "email"
+   },
+   {
+    "quote": "الموافقة",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

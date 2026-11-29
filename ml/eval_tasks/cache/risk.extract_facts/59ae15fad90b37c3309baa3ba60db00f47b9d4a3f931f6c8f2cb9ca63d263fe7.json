@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.76,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "Customer analytics run in a data warehouse hosted in Ireland",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Customer analytics run in a data warehouse hosted in Ireland",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "the team now adds transfer safeguards, pseudonymisation and access control with evidence",
+   "value": false
+  }
+ }
+}

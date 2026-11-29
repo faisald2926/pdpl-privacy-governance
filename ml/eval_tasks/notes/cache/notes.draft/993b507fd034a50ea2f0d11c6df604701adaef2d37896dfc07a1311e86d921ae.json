@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.1,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains daily store sales data for 18,244 rows, categorized as non_personal and confidential. It includes columns for store_id, sales_date, orders_count, gross_sales, and avg_basket, with all columns pending review.",
+  "about_en": "This table contains daily store sales data for 18,244 rows, categorized as non_personal and confidential. It includes columns for store_id, sales_date, orders_count, gross_sales, and avg_basket, with all columns pending review.",
+  "privacy_points_ar": [
+   "1. جميع الأعمدة في الجدول قيد المراجعة حاليًا.",
+   "2. البيانات في هذا الجدول تصنف على أنها غير شخصية وسرية.",
+   "3. الجدول يحتوي على مفتاح خارجي يربط بجدول آخر.",
+   "4. لا توجد بيانات شخصية حساسة في هذا الجدول."
+  ],
+  "privacy_points_en": [
+   "1. All columns in the table are currently under review.",
+   "2. The data in this table is classified as non-personal and confidential.",
+   "3. The table contains an external key that links to another table.",
+   "4. No sensitive personal data is present in this table."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "3. ما هي البيانات المفقودة أو غير الواضحة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. What is the retention policy for this table?",
+   "3. What missing or unclear data is present in this table?"
+  ]
+ }
+}

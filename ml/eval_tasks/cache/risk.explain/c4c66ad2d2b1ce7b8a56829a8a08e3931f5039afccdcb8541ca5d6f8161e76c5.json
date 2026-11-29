@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.83,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the severity remains high due to the processing of sensitive financial data and automated decisions, but the likelihood is low.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن الخطورة ما تزال مرتفعة بسبب معالجة بيانات مالية حساسة واتخاذ قرارات تلقائية، ولكن احتمال حدوثها منخفض.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05"
+    ],
+    "en": "Credit data is processed, which is considered high severity because it can lead to direct financial loss and requires explicit consent.",
+    "ar": "تُعالج بيانات الائتمان، والتي تُعتبر خطورة عالية لأنها قد تؤدي إلى خسائر مالية مباشرة وتتطلب موافقة صريحة."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data is processed, which can lead to direct financial loss.",
+    "ar": "تُعالج بيانات الحسابات المالية أو البطاقات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing is involved, which increases the number of people affected.",
+    "ar": "تُعالج بيانات على نطاق واسع، مما يزيد من عدد الأشخاص المتأثرين."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Decisions are made solely by automated processing without human review, which is a high severity factor.",
+    "ar": "تُتخذ القرارات بشكل كامل بواسطة معالجة تلقائية دون مراجعة بشرية، والتي تُعتبر عامل خطورة عالي."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the likelihood of risk.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is required to finalize the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لتحديد المخاطر بشكل نهائي."
+   }
+  ]
+ }
+}

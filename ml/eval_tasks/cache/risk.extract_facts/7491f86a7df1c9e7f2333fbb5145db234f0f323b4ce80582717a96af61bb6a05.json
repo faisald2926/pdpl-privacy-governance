@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.46,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "بيانات تعلم 250,000 طالب",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يسجلهم أولياء أمورهم",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "مستضافة لدى منصة تعليمية",
+    "field": "controller_type"
+   }
+  ],
+  "data_subjects_count": 250000,
+  "data_types": [
+   "full_name",
+   "national_id",
+   "email",
+   "phone",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "education",
+   "minor_indicator",
+   "consent_or_preference",
+   "username_or_account",
+   "company_identifier"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.57,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains information about stores in the Rawabi Retail system, including their internal reference, code, name, city, district, latitude, longitude, phone number, and opening date. It also includes the manager's employee ID, which is considered personal information.",
+  "about_en": "This table contains information about stores in the Rawabi Retail system, including their internal reference, code, name, city, district, latitude, longitude, phone number, and opening date. It also includes the manager's employee ID, which is considered personal information.",
+  "privacy_points_ar": [
+   "1. The table contains personal information (manager_emp_id) which is considered sensitive.",
+   "2. There are 11 columns in total, but only 1 column is considered personal information.",
+   "3. There are 11 columns in total, but only 1 column is considered sensitive information."
+  ],
+  "privacy_points_en": [
+   "1. The table contains personal information (manager_emp_id) which is considered sensitive.",
+   "2. There are 11 columns in total, but only 1 column is considered personal information.",
+   "3. There are 11 columns in total, but only 1 column is considered sensitive information."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذه البيانات؟",
+   "2. من لديه حق الوصول إلى هذه البيانات؟",
+   "3. ما هي فترة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this data?",
+   "2. Who has access to this data?",
+   "3. What is the retention period for this data?"
+  ]
+ }
+}

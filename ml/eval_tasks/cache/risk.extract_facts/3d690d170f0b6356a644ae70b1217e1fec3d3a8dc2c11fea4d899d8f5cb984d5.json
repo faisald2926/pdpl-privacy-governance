@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.17,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "pre-selection (short-listing) for an interview",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "management of application(s) submitted in response to vacancy announcements",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "pre-recorded interviews with our current provider www.viasto.com",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "pre-recorded interviews with our current provider www.viasto.com",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "management of application(s) submitted in response to vacancy announcements",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "management of application(s) submitted in response to vacancy announcements",
+   "value": false
+  }
+ }
+}

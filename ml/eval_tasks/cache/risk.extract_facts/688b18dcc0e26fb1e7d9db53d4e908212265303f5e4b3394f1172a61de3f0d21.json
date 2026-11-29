@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.69,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "تقديم المعلومات التالية",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "وفقًا لقانون الاتحاد الأوروبي",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "سيُطلب منك تقديم المعلومات التالية",
+   "value": "public_entity"
+  }
+ }
+}

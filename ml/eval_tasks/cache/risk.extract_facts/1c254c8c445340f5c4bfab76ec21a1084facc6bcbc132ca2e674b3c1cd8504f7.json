@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.38,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "retention_period",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

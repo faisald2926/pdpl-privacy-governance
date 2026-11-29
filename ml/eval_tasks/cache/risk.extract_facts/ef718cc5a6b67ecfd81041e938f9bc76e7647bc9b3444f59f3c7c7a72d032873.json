@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.21,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "your voice recordings",
+    "value": "customers"
+   },
+   {
+    "quote": "the person they say they are",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "up to 7 years if we do not hear from you before",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "up to 7 years if we do not hear from you before",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "your voice recordings",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

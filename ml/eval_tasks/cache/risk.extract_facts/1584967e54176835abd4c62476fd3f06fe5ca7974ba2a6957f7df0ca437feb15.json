@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.77,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "National Institute for Standards and Technology (NIST) compliant facial matching algorithm",
+    "name": "National Institute for Standards and Technology",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "no_recipients": {
+   "quote": "TSA will only collect personally identifiable information (PII) from e-Passport holders who volunteer to help test the technology",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "All facial image data will reside only momentarily on the e-Gate non-networked computer",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "TSA will only maintain statistical data regarding the operation of the e-Gate and its components",
+   "value": "only statistical data"
+  },
+  "access_scope": {
+   "quote": "The e-Gates will be stand-alone devices and not connected to any TSA information technology system or airport network",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.88,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "your personal information",
+    "value": "customers"
+   },
+   {
+    "quote": "your medical conditions",
+    "value": "patients"
+   },
+   {
+    "quote": "your barriers to work",
+    "value": "job_applicants"
+   },
+   {
+    "quote": "your capacity to work due to disability",
+    "value": "patients"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "Department of Social Services",
+    "value": "third_party"
+   },
+   {
+    "quote": "Department of Employment and Workplace Relations",
+    "value": "third_party"
+   },
+   {
+    "quote": "National Indigenous Australians Agency",
+    "value": "third_party"
+   },
+   {
+    "quote": "talk to your treating healthcare professionals",
+    "value": "data_subject"
+   },
+   {
+    "quote": "refer you for a Specialist Assessment",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 5.77,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على معلومات مالية مرتبطة بالفواتير المقدمة من الموردين.",
+  "about_en": "The table contains financial information related to invoices issued to suppliers.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات تجارية غير شخصية، لكن بعض القيم غير موحدة أو فارغة.",
+   "يحتوي الجدول على مفاتيح رئيسيّة وثانوية، مما قد يؤدي إلى تجميع البيانات مع جداول أخرى.",
+   "بعض القيم مثل vat_amount قد تكون خارج النطاق المعقول.",
+   "جميع الأعمدة لم تُراجع بعد، مما قد يؤثر على التقييم الأمني."
+  ],
+  "privacy_points_en": [
+   "The table contains non-personal business data, but some values are not standardized or empty.",
+   "The table contains primary and foreign keys, which may lead to data aggregation with other tables.",
+   "Some values such as vat_amount may be out of the reasonable range.",
+   "All columns have not been reviewed yet, which may affect the security assessment."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول فواتير الموردين؟",
+   "من لديه الوصول إلى هذه البيانات؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the supplier invoices table?",
+   "Who has access to this data?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

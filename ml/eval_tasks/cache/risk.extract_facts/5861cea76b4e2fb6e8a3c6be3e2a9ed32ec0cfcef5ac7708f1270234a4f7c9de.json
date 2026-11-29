@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Payroll with IBANs, salaries",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Payroll with IBANs",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "with IBANs",
+    "field": "iban"
+   },
+   {
+    "quote": "salaries and national IDs",
+    "field": "salary_income"
+   },
+   {
+    "quote": "and national IDs",
+    "field": "national_id"
+   },
+   {
+    "quote": "paid through a bank and a payroll processor",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "recipients": [
+   {
+    "name": "bank",
+    "role": "independent_controller",
+    "country": null
+   },
+   {
+    "name": "payroll processor",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "data_types": [
+   "iban",
+   "salary_income",
+   "national_id"
+  ]
+ },
+ "frontier_request": "r0012"
+}

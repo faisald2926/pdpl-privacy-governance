@@ -1,0 +1,61 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.98,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of data being disclosed or transferred outside the Kingdom.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لتسريب البيانات أو نقلها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing involves sensitive data, including health data, which increases the risk significantly.",
+    "ar": "المعالجة تشمل بيانات حساسة، بما في ذلك بيانات الصحة، مما يزيد من المخاطر بشكل كبير."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03"
+    ],
+    "en": "Data may be disclosed to other entities or transferred outside the Kingdom, increasing the risk of exposure.",
+    "ar": "قد يتم تسريب البيانات إلى جهات أخرى أو نقلها خارج المملكة، مما يزيد من مخاطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which increases the risk of data being combined and used in ways that could harm privacy.",
+    "ar": "يُفترض أن يتم ربط قواعد بيانات من مصادر مختلفة، مما يزيد من مخاطر دمج البيانات واستخدامها بطريقة قد تؤذي الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the risk of ongoing surveillance and data misuse.",
+    "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد من مخاطر المراقبة المستمرة واستخدام البيانات بشكل غير قانوني."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "New technology is assumed, which may have unknown failure modes and increase the risk of data breaches or errors.",
+    "ar": "يُفترض استخدام تقنيات جديدة، والتي قد تحتوي على عيوب غير معروفة وتزيد من مخاطر اختراق البيانات أو الأخطاء."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-09"
+    ],
+    "en": "Likely serious harm to privacy is assumed, and marketing or profiling use of data is assumed, which increases the risk of privacy violations.",
+    "ar": "يُفترض أن هناك خطر كبير على الخصوصية، ويعتبر استخدام البيانات للتسويق أو التصنيف ضمن الافتراضات، مما يزيد من مخاطر انتهاك الخصوصية."
+   }
+  ]
+ }
+}

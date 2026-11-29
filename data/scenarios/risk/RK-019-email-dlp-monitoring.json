@@ -1,0 +1,84 @@
+{
+  "id": "RK-019",
+  "title": "Employee email monitoring with AI data-loss prevention",
+  "description_en": "AI-based DLP continuously scans 4,000 employees' emails and flags messages for review.",
+  "description_ar": "نظام ذكي لمنع تسرب البيانات يفحص بريد 4,000 موظف باستمرار ويُعلّم الرسائل للمراجعة.",
+  "facts": {
+    "activity_id": "act-dlp",
+    "activity_name": "Email DLP",
+    "purpose": "Prevent data leaks",
+    "purpose_category": "security_fraud_prevention",
+    "legal_basis": "legitimate_interest",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "email",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "free_text_personal",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "employee_id",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "employees"
+    ],
+    "data_subjects_count": 4000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "DLP vendor (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P6M",
+    "automated_decisions": "assistive",
+    "profiling": false,
+    "continuous_monitoring": true,
+    "new_technology": true,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "need_to_know",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-PROCESSOR-CONTRACT",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T04",
+    "DPIA-T05",
+    "DPIA-T06"
+  ],
+  "expected_severity": 1,
+  "expected_likelihood": 3,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-ACCESS-CONTROL",
+    "MIT-PROCESSOR-CONTRACT"
+  ],
+  "expected_priority": "P3",
+  "notes": "Severity 1. Processor 1 + monitoring 2 + new tech 1 = 4 -> 3. 1x3 = medium. Two safeguards -> 2 points -> 2; 1x2 = low."
+}

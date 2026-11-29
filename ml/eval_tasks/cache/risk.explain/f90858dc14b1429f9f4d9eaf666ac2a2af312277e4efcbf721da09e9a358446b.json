@@ -1,0 +1,70 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 12.72,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "المخاطر الخفية مرتفعة جداً لأن المخاطر الأصلية كانت مرتفعة جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05"
+    ],
+    "en": "The processing involves sensitive data, linking datasets from different sources, continuous monitoring, and using new technologies, all of which are factors that trigger a Data Protection Impact Assessment (DPIA).",
+    "ar": "المعالجة تشمل بيانات حساسة، وربط قواعد بيانات من مصادر مختلفة، ومراقبة مستمرة، واستخدام تقنيات جديدة، وهي عوامل تُثير تقييم تأثير على الخصوصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "Data may be transferred outside the Kingdom, retained indefinitely, continuously monitored, or datasets from different sources may be linked, increasing the risk.",
+    "ar": "قد يتم نقل البيانات خارج المملكة، أو حفظها إلى الأبد، أو مراقبة الأفراد بشكل مستمر، أو ربط قواعد بيانات من مصادر مختلفة، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The processing may involve sensitive data, biometric or genetic data, security/criminal data, or health data, all of which are severe privacy risks.",
+    "ar": "المعالجة قد تشمل بيانات حساسة، أو بيانات بصريّة أو جينيّة، أو بيانات أمنية/جنائية، أو بيانات صحية، وهي جميعها مخاطر خصوصية خطيرة."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-06",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Credit data, data of minors or people lacking legal capacity, official identity numbers, or financial account data may be involved, all of which are serious privacy risks.",
+    "ar": "قد تشمل البيانات بيانات الائتمان، أو بيانات أفراد غير كبار أو غير قادرين قانونيًا، أو أرقام الهوية الرسمية، أو بيانات الحسابات المالية، وهي جميعها مخاطر خصوصية خطيرة."
+   },
+   {
+    "factor_ids": [
+     "SEV-09",
+     "SEV-A1"
+    ],
+    "en": "Precise location data or large-scale processing may be involved, both of which are significant privacy risks.",
+    "ar": "قد تشمل البيانات بيانات الموقع الدقيقة أو معالجة بيانات على نطاق واسع، وهي كلاهما مخاطر خصوصية كبيرة."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "collection_sources",
+     "continuous_monitoring",
+     "data_categories"
+    ],
+    "en": "Some key facts are missing, such as the purpose, legal basis, data categories, and internal access scope, which are needed to fully assess the risk.",
+    "ar": "بعض الحقائق الأساسية مفقودة، مثل الغرض، والأساس القانوني، ونوع البيانات، ونطاق الوصول الداخلي، وهي ضرورية لتحليل المخاطر بشكل كامل."
+   }
+  ]
+ }
+}

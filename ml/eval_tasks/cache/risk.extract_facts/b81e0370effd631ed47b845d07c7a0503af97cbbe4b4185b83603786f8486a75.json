@@ -1,0 +1,47 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.34,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The Department for Work and Pensions (DWP) uses CCTV and body worn cameras (BWCs) for the security of staff, visitors, contractors, information and equipment.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Most CCTV footage is deleted 30 days after it’s recorded.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Footage is stored securely and protected against unauthorised access, alteration, or disclosure.",
+    "field": "security_fraud_prevention"
+   },
+   {
+    "quote": "Only authorised members of staff can access footage.",
+    "field": "access_scope"
+   },
+   {
+    "quote": "In certain circumstances, DWP may share footage with the police or other organisations where it is necessary, lawful and in the public interest, to do so.",
+    "field": "recipients"
+   },
+   {
+    "quote": "We may also use footage to help prevent and detect crime.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Footage is stored securely and protected against unauthorised access, alteration, or disclosure.",
+    "field": "security_fraud_prevention"
+   },
+   {
+    "quote": "When the information is no longer required it will be securely deleted.",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "retention_period": "P30D",
+  "data_types": [
+   "geolocation"
+  ]
+ }
+}

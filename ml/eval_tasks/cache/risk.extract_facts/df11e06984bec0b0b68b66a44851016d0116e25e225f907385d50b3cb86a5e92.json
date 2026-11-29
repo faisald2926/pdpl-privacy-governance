@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.17,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "التحليلات",
+    "value": "transaction_amount"
+   },
+   {
+    "quote": "مستودع بيانات",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "أيرلندا",
+    "value": "national_address"
+   }
+  ]
+ }
+}

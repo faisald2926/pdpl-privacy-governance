@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "AI symptom checker supports doctors",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "120,000 patients",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "120,000 patients",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "A new AI symptom checker",
+    "field": "new_technology"
+   },
+   {
+    "quote": "symptom checker supports doctors",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "symptom checker",
+    "field": "health_condition"
+   },
+   {
+    "quote": "the model runs at a US vendor",
+    "field": "recipients"
+   },
+   {
+    "quote": "runs at a US vendor",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "a US vendor",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_subjects_count": 120000,
+  "recipients": [
+   {
+    "name": "US vendor",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "automated_decisions": "assistive",
+  "new_technology": true,
+  "data_types": [
+   "health_condition"
+  ]
+ },
+ "frontier_request": "r0040"
+}

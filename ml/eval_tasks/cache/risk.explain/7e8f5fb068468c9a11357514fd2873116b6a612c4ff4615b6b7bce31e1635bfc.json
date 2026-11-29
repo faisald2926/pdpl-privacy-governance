@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.4,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "The DPIA triggers are assumed to be true because the answer is unknown. These include collecting and linking datasets, continuous monitoring, using new technologies, and making automated decisions.",
+    "ar": "المحفزات الخاصة بتحليل المخاطر (DPIA) مُفترض أنها صحيحة لأن الإجابة غير معروفة. هذه المحفزات تشمل جمع وربط البيانات، والرصد المستمر، واستخدام التكنولوجيا الجديدة، واتخاذ قرارات تلقائية."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "The likelihood is high because there is no defined retention period, or data is kept indefinitely.",
+    "ar": "المخاطر مرتفعة لأن لا يوجد فترة احتفاظ محددة، أو يتم الاحتفاظ بالبيانات إلى الأبد."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "The severity is high because decisions made solely by automated processing affect people without human review.",
+    "ar": "المخاطر مرتفعة لأن القرارات التي تُتخذ فقط عبر المعالجة التلقائية تؤثر على الأشخاص دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The DPIA trigger is assumed to be true because the answer is unknown. This includes likely serious harm to privacy.",
+    "ar": "المحفز الخاص بتحليل المخاطر (DPIA) مُفترض أنه صحيح لأن الإجابة غير معروفة. هذا يشمل احتمال حدوث ضرر جسيم للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "The likelihood is high because there is continuous monitoring of individuals.",
+    "ar": "المخاطر مرتفعة لأن هناك مراقبة مستمرة للأفراد."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "The likelihood is high because the technology used is new and has less-known failure modes.",
+    "ar": "المخاطر مرتفعة لأن التكنولوجيا المستخدمة جديدة ولها نماذج فشل غير معروفة."
+   }
+  ]
+ }
+}

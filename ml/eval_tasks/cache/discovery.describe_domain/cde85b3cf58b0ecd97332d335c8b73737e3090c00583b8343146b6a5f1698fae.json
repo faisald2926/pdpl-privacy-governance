@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 4.55,
+ "ok": true,
+ "output": {
+  "meaning_en": "System keys, codes, statuses and timestamps that hold records together.",
+  "meaning_ar": "المفاتيح والكودات والстатوسات والزمنيات التي تربط السجلات معًا.",
+  "contents_en": "4 elements in 1 table (support.ticket_messages): internal key / reference / status code (3), timestamp / audit date (1).",
+  "contents_ar": "4 عناصر في جدول واحد (support.ticket_messages): مفتاح داخلي / مرجع / كود حالة (3)، زمن / تاريخ مراجعة (1).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 0 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر ينتمي إلى هذا المجال؛ مفاتيح، كودات، وزمنيات الجداول التي تمتلك بيانات شخصية معظمها من هذا المجال. 0 عناصر شخصية، 0 عناصر حساسة.",
+  "relations_en": "Linked to Free text (in 1 shared tables).",
+  "relations_ar": "مرتبطة بالنص الحر (في جدول مشترك واحد)."
+ }
+}

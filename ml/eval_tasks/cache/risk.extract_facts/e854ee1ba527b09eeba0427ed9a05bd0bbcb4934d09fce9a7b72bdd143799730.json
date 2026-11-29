@@ -1,0 +1,52 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.11,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تتطلّب عملية NCCD من المدارس تحديد المعلومات المتوفرة مسبقاً لدى المدرسة عن أنواع الدعم التي يتم تقديمها للتلاميذ ذوي الإعاقة",
+    "field": "data_types"
+   },
+   {
+    "quote": "صف التلميذ؛ فئة الإعاقة: جسدية، إدراكية، حسّية أو اجتماعية/نفسانية؛ مستوى التعديلات التي يتم توفيرها",
+    "field": "data_types"
+   },
+   {
+    "quote": "توفير NCCD لحكومات الولايات والحكومة الفدرالية المعلومات التي تحتاجها للتخطيط على نطاق أوسع لدعم التلاميذ ذوي الإعاقة",
+    "field": "large_scale"
+   },
+   {
+    "quote": "سوف تقدِّم المدرسة البيانات إلى الحكومة الأسترالية بطريقة لا تكشف عن هوية أي تلميذ",
+    "field": "recipients"
+   },
+   {
+    "quote": "تحظى جميع المعلومات بحماية قوانين الخصوصية التي تنظّم جمع المعلومات الشخصية وحفظها والكشف عنها",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "data_types": [
+   "full_name",
+   "disability",
+   "health_condition",
+   "medical_record_number",
+   "national_id",
+   "national_address",
+   "email",
+   "phone",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "timestamp",
+   "public_info"
+  ]
+ }
+}

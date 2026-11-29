@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.21,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Continuous GPS tracking of 3,000 drivers",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "a telematics vendor",
+   "value": "private_entity"
+  }
+ }
+}

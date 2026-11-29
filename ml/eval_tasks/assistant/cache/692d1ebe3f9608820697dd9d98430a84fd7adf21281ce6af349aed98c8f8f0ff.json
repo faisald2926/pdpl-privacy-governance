@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "من يستطيع اعتماد تقييمات المخاطر في المنصة؟"}}], "seconds": 0.93, "prompt_tokens": 2248, "output_tokens": 36}

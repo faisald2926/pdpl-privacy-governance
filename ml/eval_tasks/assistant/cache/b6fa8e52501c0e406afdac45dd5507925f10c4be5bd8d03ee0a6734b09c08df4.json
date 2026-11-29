@@ -1,0 +1,1 @@
+{"content": "يضم مجال الصحة الجداول التالية:\n\n- hr.sick_leaves\n- hr.dependants\n- hr.employees\n\nوتحتوي هذه الجداول على 6 أعمدة شخصية و5 أعمدة حساسة.", "tool_calls": [], "seconds": 1.229, "prompt_tokens": 3710, "output_tokens": 50}

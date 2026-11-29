@@ -1,0 +1,19 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "وسيط بيانات لأغراض التسويق بالبريد",
+    "name": "وسيط بيانات",
+    "role": "processor"
+   }
+  ],
+  "access_scope": {
+   "quote": "لأغراض التسويق بالبريد",
+   "value": "need_to_know"
+  }
+ }
+}

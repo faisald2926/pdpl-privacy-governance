@@ -1,0 +1,47 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "قرارات ائتمانية آلية بالكامل",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "500,000 متقدم",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "متقدم باستخدام بيانات شركة المعلومات الائتمانية",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "باستخدام بيانات شركة المعلومات الائتمانية",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "بيانات شركة المعلومات الائتمانية",
+    "field": "credit_info"
+   },
+   {
+    "quote": "قرارات ائتمانية آلية",
+    "field": "profiling"
+   }
+  ],
+  "automated_decisions": "solely_automated",
+  "data_subjects_count": 500000,
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "profiling": true,
+  "data_types": [
+   "credit_info"
+  ]
+ },
+ "frontier_request": "r0041"
+}

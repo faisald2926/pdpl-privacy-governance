@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.59,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Sensitive data and health data are being processed, which increases the severity of the risk.",
+    "ar": "تُعالج بيانات حساسة وبيانات صحية، مما يزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "Data is shared with other entities, obtained from third parties, and used for marketing, which increases the likelihood of exposure.",
+    "ar": "تُشارك البيانات مع جهات أخرى، وتُحصل عليها من طرف ثالث، وتُستخدم لأغراض التسويق، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-06",
+     "LIK-05"
+    ],
+    "en": "Data is transferred outside the Kingdom, has no defined retention period, and may be linked to other datasets or continuously monitored, which increases the likelihood of risk.",
+    "ar": "تُنقل البيانات خارج المملكة، ولا يوجد فترة احتفاظ محددة، وقد تُربط مع بيانات أخرى أو تُراقب بشكل مستمر، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-10"
+    ],
+    "en": "New technology is used with unknown failure modes, and data is accessed by many people internally, which increases the likelihood of risk.",
+    "ar": "تُستخدم تقنيات جديدة مع عدم معرفة الوضعيات الفاشلة، وتُصلح البيانات من قبل عدد كبير من الأشخاص داخل المنظمة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, continuous monitoring, and new technologies, which are all triggers for a DPIA.",
+    "ar": "تتضمن المعالجة بيانات حساسة، وربط بيانات من مصادر مختلفة، ومراقبة مستمرة، وتقنيات جديدة، وهي جميعها محفزات لإجراء تقييم DPIA."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Some factors are assumed because the answers are unknown, such as data subject count, retention period, and automated decisions.",
+    "ar": "تم افتراض بعض العوامل لأن الإجابات غير معروفة، مثل عدد أصحاب البيانات، فترة الاحتفاظ بالبيانات، واتخاذ قرارات تلقائية."
+   }
+  ]
+ }
+}

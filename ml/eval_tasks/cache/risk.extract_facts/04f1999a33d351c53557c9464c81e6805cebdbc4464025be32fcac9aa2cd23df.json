@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.83,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "applicants may be further processed",
+    "value": "job_applicants"
+   },
+   {
+    "quote": "applicants under 18 years of age",
+    "value": "students"
+   },
+   {
+    "quote": "applicants under 18 years of age shall be explicitly identified as minors",
+    "value": "minors"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "applicants may be further processed",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "applicants may be further processed",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "Member State competent authority/ies",
+    "value": "third_party"
+   },
+   {
+    "quote": "the EUAA uses the case files",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

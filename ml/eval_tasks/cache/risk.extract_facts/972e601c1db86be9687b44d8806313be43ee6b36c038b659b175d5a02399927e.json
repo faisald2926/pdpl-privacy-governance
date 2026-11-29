@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.39,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Only the activity name and purpose are known",
+   "value": "other"
+  },
+  "legal_basis": {
+   "quote": "Every factor and every DPIA trigger is assumed present until answered",
+   "value": "undetermined"
+  },
+  "controller_type": {
+   "quote": "Only the activity name and purpose are known",
+   "value": "private_entity"
+  }
+ }
+}

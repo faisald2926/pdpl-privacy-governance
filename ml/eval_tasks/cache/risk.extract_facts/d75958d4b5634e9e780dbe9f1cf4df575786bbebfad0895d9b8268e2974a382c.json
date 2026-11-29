@@ -1,0 +1,60 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.77,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "contacts (customer interactions)",
+    "value": "customers"
+   },
+   {
+    "quote": "questions about DOL programs",
+    "value": "customers"
+   },
+   {
+    "quote": "requests for assistance",
+    "value": "customers"
+   },
+   {
+    "quote": "service requests",
+    "value": "customers"
+   },
+   {
+    "quote": "telephone calls answered by contact center agents",
+    "value": "customers"
+   },
+   {
+    "quote": "incoming and outgoing messages received by the contact center",
+    "value": "customers"
+   },
+   {
+    "quote": "information received from or transmitted to the programs and lines of business the contact center serves",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "information describing contacts (customer interactions)",
+    "value": "data_subject"
+   },
+   {
+    "quote": "questions about DOL programs",
+    "value": "data_subject"
+   },
+   {
+    "quote": "requests for assistance",
+    "value": "data_subject"
+   },
+   {
+    "quote": "service requests",
+    "value": "data_subject"
+   },
+   {
+    "quote": "telephone calls answered by contact center agents",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

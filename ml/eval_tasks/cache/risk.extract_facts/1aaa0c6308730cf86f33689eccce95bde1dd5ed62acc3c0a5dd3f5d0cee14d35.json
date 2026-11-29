@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.22,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "CRM archive of 120,000 former customers",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "CRM archive of 120,000 former customers",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "kept with no end date",
+    "field": "retention_period"
+   }
+  ],
+  "data_subjects_count": 120000,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "email",
+   "phone",
+   "national_address",
+   "postal_code",
+   "city_region",
+   "job_info",
+   "consent_or_preference"
+  ]
+ }
+}

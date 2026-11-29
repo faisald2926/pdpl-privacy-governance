@@ -1,0 +1,1 @@
+{"content": "<platform_help>\n{\"name\": \"platform_help\", \"arguments\": {\"question\": \"What does Mizan store about our data, and what does it never store?\"}}\n</platform_help>", "tool_calls": [], "seconds": 1.109, "prompt_tokens": 2131, "output_tokens": 40}

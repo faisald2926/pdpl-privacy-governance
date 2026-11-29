@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "نشاط معالجة سبق اعتماده"}}], "seconds": 0.827, "prompt_tokens": 2599, "output_tokens": 29}

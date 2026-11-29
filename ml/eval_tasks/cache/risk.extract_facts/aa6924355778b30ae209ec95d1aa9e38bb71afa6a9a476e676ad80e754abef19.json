@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.84,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "ندعو الأشخاص الذين تتراوح أعمارهم بين 50 و 74 عاما لفحص سرطان الأمعاء كل سنتين.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "نرسل مجموعة اختبار منزلي لفحص سرطان الأمعاء.",
+    "field": "data_types"
+   },
+   {
+    "quote": "يجب أن تكون مسجلاً لدى طبيب عام وتعيش في إنجلترا لتحصل على الدعوة.",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "يرجى التأكد من حصولهم على التفاصيل الصحيحة، بما في ذلك: الاسم؛ تاريخ الميلاد؛ العنوان؛ رقم الهاتف؛ عنوان البريد الإلكتروني.",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_address",
+   "phone",
+   "email"
+  ]
+ }
+}

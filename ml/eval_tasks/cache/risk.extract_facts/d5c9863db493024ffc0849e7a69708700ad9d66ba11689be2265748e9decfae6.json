@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.74,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "readings are linked with billing data",
+   "value": true
+  }
+ }
+}

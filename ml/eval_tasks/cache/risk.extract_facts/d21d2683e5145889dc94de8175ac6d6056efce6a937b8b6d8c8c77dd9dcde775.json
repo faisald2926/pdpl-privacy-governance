@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.05,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "full_name"
+   },
+   {
+    "quote": "المكان الذي كنت فيه",
+    "value": "national_address"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "family_member"
+   },
+   {
+    "quote": "الأشخاص الذين خالطتهم",
+    "value": "family_member"
+   },
+   {
+    "quote": "سيارة أو الأشخاص الذين جلسوا بالقرب منك في وسائل النقل العام",
+    "value": "full_name"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "name_part"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "phone"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "email"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "national_id"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "iqama_number"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "passport_number"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "geolocation"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "age"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "gender"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "nationality"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "marital_status"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "tribe_or_ethnicity"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "religion_or_belief"
+   },
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "political_opinion"
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Customer analytics",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Customer analytics run",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "a data warehouse hosted in Ireland",
+    "field": "recipients"
+   },
+   {
+    "quote": "hosted in Ireland",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "in Ireland",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "analytics",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "recipients": [
+   {
+    "name": "Data warehouse hosting provider",
+    "role": "processor",
+    "country": "IE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IE"
+  ]
+ },
+ "frontier_request": "r0050"
+}

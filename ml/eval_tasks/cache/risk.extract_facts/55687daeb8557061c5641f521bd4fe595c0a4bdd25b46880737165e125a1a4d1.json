@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.35,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "LSAS determines that the card PIN entered is correct for the card presented to the card reader",
+   "value": "solely_automated"
+  },
+  "continuous_monitoring": {
+   "quote": "The system records (or sounds an alarm in designated areas) when there is an unauthorized attempt to enter a protected zone",
+   "value": true
+  },
+  "new_technology": {
+   "quote": "implemented across many sites using the LENEL Security Access System (LSAS)",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "We collect the information shown in the table below for individuals with a legitimate need for entry to the secured Automated Data Processing (ADP) areas",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "We use LSAS to safeguard personal and sensitive records about individuals",
+   "value": false
+  }
+ }
+}

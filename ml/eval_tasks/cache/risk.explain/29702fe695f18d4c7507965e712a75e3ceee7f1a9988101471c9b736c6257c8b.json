@@ -1,0 +1,31 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.73,
+ "ok": true,
+ "output": {
+  "summary_en": "High inherent level (severity 4, likelihood 2) reduces to medium residual level (severity 3, likelihood 1) with review priority P2 and written DPIA required.",
+  "summary_ar": "مستوى الخطر الأساسي المرتفع (شدة 4، احتمال 2) ينخفض إلى مستوى الخطر المتبقي المتوسط (شدة 3، احتمال 1) مع أولوية المراجعة P2 وطلب إجراء تقييم تأثير حماية البيانات المكتوب.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-03",
+     "LIK-02"
+    ],
+    "en": "DPIA triggers: Processing of sensitive data. Severity factors: Sensitive data as defined in PDPL Art.1(11). Severity factors: Security/criminal data or data showing that parents are unknown: severe social harm. Likelihood factors: Processors handle the data on the controller's behalf. Likelihood factors: Data is transmitted or accessed outside the Kingdom.",
+    "ar": "تشغيل تقييم تأثير حماية البيانات: معالجة البيانات الحساسة. عوامل الخطورة: البيانات الحساسة كما هو معرف في المادة 1(11) من قانون حماية البيانات الشخصية. عوامل الخطورة: البيانات الأمنية أو الجنائية أو البيانات التي تظهر أن الوالدين غير معروفين: ضرر اجتماعي شديد. عوامل الاحتمالية: المعالجون يتعاملون مع البيانات نيابة عن المتحكم. عوامل الاحتمالية: البيانات يتم نقلها أو الوصول إليها خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-ENCRYPTION",
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Safeguards applied: Documented safeguards for data transmission approved by the specialist (MIT-TRANSFER-SAFEGUARDS), encryption at rest and in transit (MIT-ENCRYPTION), and pseudonymisation of direct identifiers (MIT-PSEUDONYMISATION).",
+    "ar": "التدابير الوقائية المطبقة: تدابير موثقة لنقل البيانات معتمدة من قبل المتخصص (MIT-TRANSFER-SAFEGUARDS)، التشفير في حالة الراحة وأثناء النقل (MIT-ENCRYPTION)، والتشفير غير المباشر (MIT-PSEUDONYMISATION)."
+   }
+  ]
+ }
+}

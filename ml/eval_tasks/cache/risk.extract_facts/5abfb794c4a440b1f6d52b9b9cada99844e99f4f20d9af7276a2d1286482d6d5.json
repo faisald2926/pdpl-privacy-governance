@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.84,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "البيانات المطلوبة لتقديم الخدمات",
+    "value": "full_name"
+   },
+   {
+    "quote": "خدمات الرخص التجارية",
+    "value": "full_name"
+   },
+   {
+    "quote": "خدمات إتمام",
+    "value": "full_name"
+   },
+   {
+    "quote": "الوصول إلى الخدمات الحكومية",
+    "value": "full_name"
+   },
+   {
+    "quote": "إجراء المعاملات",
+    "value": "full_name"
+   },
+   {
+    "quote": "فهم احتياجات المستفيد",
+    "value": "full_name"
+   },
+   {
+    "quote": "تحسين المنتجات والخدمات",
+    "value": "full_name"
+   },
+   {
+    "quote": "الاستفسارات أو الشكاوى",
+    "value": "full_name"
+   },
+   {
+    "quote": "تحسين تجربة المستفيد",
+    "value": "full_name"
+   },
+   {
+    "quote": "البيانات الشخصية",
+    "value": "full_name"
+   },
+   {
+    "quote": "تحليل البيانات",
+    "value": "full_name"
+   },
+   {
+    "quote": "التقارير الإحصائية",
+    "value": "full_name"
+   },
+   {
+    "quote": "تجربة المستفيد",
+    "value": "full_name"
+   },
+   {
+    "quote": "بياناته ومعلومات حسابه",
+    "value": "full_name"
+   },
+   {
+    "quote": "تفاعلاته مع خدمات المنصة",
+    "value": "full_name"
+   },
+   {
+    "quote": "البيانات الشخصية",
+    "value": "national_id"
+   },
+   {
+    "quote": "البيانات الشخصية",
+    "value": "passport_number"
+   },
+   {
+    "quote": "البيانات الشخصية",
+    "value": "email"
+   },
+   {
+    "quote": "البيانات الشخصية",
+    "value": "phone"
+   },
+   {
+    "quote": "البيانات الشخصية",
+    "value": "national_address"
+   }
+  ]
+ }
+}

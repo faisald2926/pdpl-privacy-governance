@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.21,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "قائمة النشرة البريدية (الأسماء والبريد الإلكتروني)",
+    "field": "data_types"
+   },
+   {
+    "quote": "تُرسل عبر مزود بريد محلي",
+    "field": "recipients"
+   },
+   {
+    "quote": "بناءً على الموافقة",
+    "field": "legal_basis"
+   }
+  ],
+  "purpose_category": "marketing",
+  "legal_basis": "consent",
+  "controller_type": "private_entity",
+  "data_types": [
+   "full_name",
+   "email",
+   "consent_or_preference"
+  ]
+ }
+}

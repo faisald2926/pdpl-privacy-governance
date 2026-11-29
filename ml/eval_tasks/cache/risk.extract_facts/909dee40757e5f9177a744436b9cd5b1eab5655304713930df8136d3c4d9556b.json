@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.39,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "نظام حضور بالبصمة",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "نظام حضور بالبصمة لـ1,200 موظف",
+   "value": "private_entity"
+  }
+ }
+}

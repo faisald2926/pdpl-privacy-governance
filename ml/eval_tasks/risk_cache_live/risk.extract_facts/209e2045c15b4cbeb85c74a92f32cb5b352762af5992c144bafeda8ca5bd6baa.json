@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.12,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "ربط ملفات العملاء",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "مجموعة بيانات من وسيط بيانات",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "لأغراض التسويق بالبريد",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "marketing",
+  "collection_sources": [
+   "third_party"
+  ],
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "full_name",
+   "email",
+   "phone",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "card_token_or_last4",
+   "salary_income"
+  ]
+ }
+}

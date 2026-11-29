@@ -1,0 +1,71 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 13.26,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي مرتفع جداً والخطر المتبقي مرتفع جداً لأن لا يوجد أي إجراءات وقائية تم تطبيقها.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The processing of sensitive data, collecting or linking datasets, and large-scale processing of data for people lacking legal capacity may all contribute to the high risk. These factors are assumed because the answer is unknown.",
+    "ar": "معالجة البيانات الحساسة، جمع أو مقارنة أو ربط مجموعات بيانات من مصادر مختلفة، ومعالجة بيانات على نطاق واسع لأشخاص يفتقدون القدرة القانونية قد تساهم جميعها في الخطر المرتفع. هذه العوامل مُفترض أن تكون صحيحة لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Using new technologies, making automated decisions, and likely serious harm to privacy are also factors that may increase the risk. These are assumed because the answer is unknown.",
+    "ar": "استخدام تقنيات جديدة، اتخاذ قرارات تلقائية، واحتمال حدوث ضرر جسيم للخصوصية هي عوامل قد تزيد من الخطر. هذه العوامل مُفترض أن تكون صحيحة لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-04",
+     "LIK-05"
+    ],
+    "en": "Data being handled by processors, transferred outside the Kingdom, kept indefinitely, and continuous monitoring of individuals are factors that increase the risk.",
+    "ar": "البيانات التي تُدار بواسطة مُعالجين، والنقل خارج المملكة، والاحتفاظ بها لفترة غير محددة، ومراقبة الأفراد بشكل مستمر هي عوامل تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06",
+     "LIK-07",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Linking datasets, using new technology, marketing or profiling data, and broad internal access are all factors that may increase the risk.",
+    "ar": "ربط مجموعات بيانات، استخدام تقنيات جديدة، استخدام البيانات للتسويق أو التصنيف، والوصول الداخلي الواسع هي عوامل قد تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "Sensitive data, biometric or genetic data, security/criminal data, and health data are all factors that contribute to the high risk.",
+    "ar": "البيانات الحساسة، البيانات البيومترية أو الجينية، البيانات الأمنية أو الجنائية، والبيانات الصحية هي عوامل تساهم جميعها في الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-06",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Credit data, data of minors or people lacking legal capacity, official identity numbers, and financial data are all factors that increase the risk.",
+    "ar": "بيانات الائتمان، بيانات الأطفال أو الأشخاص الذين يفتقدون القدرة القانونية، أرقام الهوية الرسمية، والبيانات المالية هي عوامل تزيد من الخطر."
+   }
+  ]
+ }
+}

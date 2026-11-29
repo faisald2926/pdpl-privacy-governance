@@ -1,0 +1,28 @@
+# Ollama model: mizan-qwen3-ft:4b-q4km (Phase 5b, discovery.classify_column)
+# Qwen3-4B-Instruct-2507 + a QLoRA adapter trained on the Phase-5 data, merged and quantised
+# to Q4_K_M. Build (Windows host, from the folder holding the GGUF):
+#   ollama create mizan-qwen3-ft:4b-q4km -f Modelfile
+# The weights are not in git; see docs/finetuning.md to rebuild them.
+FROM ./mizan-qwen3-ft-4b-q4_k_m.gguf
+
+# Qwen3-4B-Instruct-2507's own chat template (ChatML, tokenizer_config.json) without the tool
+# branch, which this task never uses:
+#   <|im_start|>system\n{system}<|im_end|>\n<|im_start|>user\n{user}<|im_end|>\n<|im_start|>assistant\n
+# No BOS token (add_bos_token false). The GGUF carries no embedded chat template (the export
+# removes it), so Ollama uses this TEMPLATE and keeps the schema's key order in /api/chat.
+# Verified token for token, and answer for answer, by ml/finetune/template_roundtrip.py.
+TEMPLATE """{{- range $i, $m := .Messages }}<|im_start|>{{ $m.Role }}
+{{ $m.Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER temperature 0
+PARAMETER num_ctx 4096
+PARAMETER num_predict 1536
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"
+
+LICENSE """Base model: Qwen3-4B-Instruct-2507 (Qwen team, Alibaba Cloud), Apache License 2.0.
+Fine-tuned for Mizan Privacy's column classifier on fictional synthetic databases and public
+schema metadata (BIRD dev and Spider: CC BY-SA 4.0; Synthea data dictionary: Apache-2.0).
+No real personal data."""

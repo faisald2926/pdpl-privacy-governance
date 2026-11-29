@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.36,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "data_subjects_count",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "People are not continuously monitored or tracked."
+   },
+   {
+    "key": "serious_harm_likely",
+    "stated": true,
+    "quote": "Serious harm is not likely."
+   }
+  ]
+ }
+}

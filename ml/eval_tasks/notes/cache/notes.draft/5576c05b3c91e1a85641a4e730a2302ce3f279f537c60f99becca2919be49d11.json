@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.13,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.performance_reviews\" في النظام \"Rawabi Retail\" يحتوي على تقييمات أداء الموظفين، ويُعتبر من قطاع التوظيف.",
+  "about_en": "The table \"hr.performance_reviews\" in the system \"Rawabi Retail\" contains employee performance reviews, and is categorized under the Employment domain.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية وبيانات مُصنفة كسرية، مما يتطلب إجراءات حماية إضافية.",
+   "يوجد تعلقات مع جدول \"hr.employees\"، مما قد يؤدي إلى تجميع بيانات شخصية.",
+   "جميع الأعمدة في حالة مراجعة، مما يشير إلى عدم الانتهاء من معالجة البيانات.",
+   "البيانات غير مُقدمة بشكل مُغلق، مما قد يعرضها للاستخدام غير المصرح به."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data and data classified as secret, requiring additional protection measures.",
+   "There are relationships with the \"hr.employees\" table, which may lead to personal data aggregation.",
+   "All columns are in a pending review state, indicating that data processing is not yet complete.",
+   "The data is not presented in a closed format, which may expose it to unauthorized use."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تقييم الأداء في هذا الجدول؟",
+   "من يمكنه الوصول إلى هذه البيانات وما هي الإجراءات المطلوبة للاطلاع عليها؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات وما هي سياسة التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the performance evaluation in this table?",
+   "Who can access this data and what are the required procedures to view it?",
+   "What is the retention period for this data and what is the policy for its disposal?"
+  ]
+ }
+}

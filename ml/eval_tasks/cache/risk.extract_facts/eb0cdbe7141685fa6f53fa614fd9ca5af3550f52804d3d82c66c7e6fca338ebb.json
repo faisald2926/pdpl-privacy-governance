@@ -1,0 +1,79 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.54,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "البيانات التي تزودنا بها والتي تكون مطلوبة عند التسجيل",
+    "field": "data_types"
+   },
+   {
+    "quote": "الأسماء، وأرقام الهويات الشخصية، والعناوين، وأرقام التواصل",
+    "field": "data_types"
+   },
+   {
+    "quote": "بيانات الممتلكات الشخصية وصور المستخدم",
+    "field": "data_types"
+   },
+   {
+    "quote": "البيانات المُتبادلة خلال تواصلنا معك",
+    "field": "data_types"
+   },
+   {
+    "quote": "طلبات خدمات دعم العملاء والبلاغات المُستلمة منك",
+    "field": "data_types"
+   },
+   {
+    "quote": "بيانات ملفات تعريف الارتباط",
+    "field": "data_types"
+   },
+   {
+    "quote": "البيانات التي يتم جمعها عن طريق سجلات مواقع الويب",
+    "field": "data_types"
+   },
+   {
+    "quote": "بيانات موقع العميل",
+    "field": "data_types"
+   },
+   {
+    "quote": "البيانات التي تساعدنا في حل الشكاوى المتعلقة بالخدمات المقدمة",
+    "field": "data_types"
+   },
+   {
+    "quote": "قد يتم الحصول على البيانات الشخصية من مصادر أخرى حكومية أو غير حكومية",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "خدمات أبشر أو يقين",
+    "field": "collection_sources"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "customers",
+   "public"
+  ],
+  "collection_sources": [
+   "third_party",
+   "publicly_available"
+  ],
+  "data_types": [
+   "full_name",
+   "national_id",
+   "national_address",
+   "phone",
+   "photo",
+   "online_behavior",
+   "geolocation",
+   "ip_address",
+   "email",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code"
+  ]
+ }
+}

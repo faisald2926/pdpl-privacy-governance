@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.92,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "candidates below a score",
+    "value": "job_applicants"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "An ATS automatically rejects",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

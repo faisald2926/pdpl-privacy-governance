@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.79,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "user’s state-issued ID portrait",
+    "value": "customers"
+   },
+   {
+    "quote": "applicant’s face",
+    "value": "customers"
+   },
+   {
+    "quote": "applicant is the person they are claiming to be",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "user is compared to the user’s state-issued ID portrait",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

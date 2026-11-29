@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.41,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "العملاء",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "العملاء",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "العملاء",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "العملاء",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

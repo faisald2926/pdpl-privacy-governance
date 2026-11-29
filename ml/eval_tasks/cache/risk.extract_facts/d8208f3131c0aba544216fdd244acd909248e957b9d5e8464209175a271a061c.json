@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.84,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Wallet card tokens",
+    "value": "card_token_or_last4"
+   },
+   {
+    "quote": "IBANs",
+    "value": "iban"
+   }
+  ]
+ }
+}

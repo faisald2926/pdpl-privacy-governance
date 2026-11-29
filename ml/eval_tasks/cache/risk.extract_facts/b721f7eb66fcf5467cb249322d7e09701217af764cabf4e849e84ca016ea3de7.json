@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.77,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "the ability to link the data and the decisions made to limit, to the extent possible, the ability to indirectly identify the officers and subjects involved in",
+   "value": false
+  }
+ }
+}

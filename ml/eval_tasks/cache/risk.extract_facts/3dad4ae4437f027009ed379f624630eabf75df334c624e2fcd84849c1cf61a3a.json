@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.8,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "assistive"
+  },
+  "continuous_monitoring": {
+   "quote": "The GMM SPARTA system will consolidate the functionalities of FEMA’s ten legacy IT systems",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "The GMM SPARTA system will consolidate the functionalities of FEMA’s ten legacy IT systems",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "GMM SPARTA collects, uses, maintains, retrieves, and disseminates personally identifiable information (PII) of applicants, recipients, and sub-recipients",
+   "value": false
+  }
+ }
+}

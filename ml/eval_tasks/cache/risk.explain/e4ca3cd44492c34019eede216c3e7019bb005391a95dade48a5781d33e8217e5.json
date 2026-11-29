@@ -1,0 +1,44 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.97,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the inherent risk was already Low and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن مستوى المخاطر الأصلية كان منخفضًا ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The severity factor SEV-07 (identity-fraud risk) is present because the data includes official identity numbers or documents, which could be used for identity fraud.",
+    "ar": "عوامل الخطورة في التصنيف (SEV-07) موجودة لأن البيانات تحتوي على أرقام الهويات الرسمية أو الوثائق، والتي يمكن استخدامها للاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [],
+    "en": "No likelihood factors were identified, meaning there are no specific factors that increase the likelihood of the risk occurring.",
+    "ar": "لم يتم تحديد أي عوامل لاحتمال، مما يعني أنه لا توجد عوامل محددة تزيد من احتمال حدوث المخاطر."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, so the residual risk level remains the same as the inherent risk level.",
+    "ar": "لم تُستخدم أي ضمانات، لذلك يبقى مستوى المخاطر المتبقي كما هو عليه مستوى المخاطر الأصلية."
+   },
+   {
+    "factor_ids": [],
+    "en": "The inherent risk level was Low because the severity was 2 out of 4 and the likelihood was 1 out of 4.",
+    "ar": "كان مستوى المخاطر الأصلية منخفضًا لأن الخطورة كانت 2 من 4 والاحتمال كان 1 من 4."
+   },
+   {
+    "factor_ids": [],
+    "en": "The residual risk level is also Low because no safeguards were applied to reduce the risk.",
+    "ar": "مستوى المخاطر المتبقي منخفض أيضًا لأن لم تُستخدم أي ضمانات لتقليل المخاطر."
+   },
+   {
+    "factor_ids": [],
+    "en": "A DPIA is not required because there are no triggers for a DPIA, and the risk level is Low.",
+    "ar": "لا يتطلب إجراء تقييم تأثير الخصوصية (DPIA) لأن لا توجد محفزات لإجراء DPIA، والمستوى منخفض."
+   }
+  ]
+ }
+}

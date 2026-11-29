@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "سجل ائتماني", "category": "personal_or_sensitive"}}, {"name": "search_columns", "arguments": {"query": "تقرير سمة", "category": "personal_or_sensitive"}}], "seconds": 1.513, "prompt_tokens": 2144, "output_tokens": 64}

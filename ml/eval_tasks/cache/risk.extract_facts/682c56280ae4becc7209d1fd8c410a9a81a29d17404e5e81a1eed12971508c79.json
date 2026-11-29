@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.13,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "NSWEduChat هي أداة ذكاء اصطناعي توليدية",
+    "field": "new_technology"
+   },
+   {
+    "quote": "تملكها وصممتها دائرة التربية والتعليم في NSW (NSW Department of Education)",
+    "field": "controller_type"
+   },
+   {
+    "quote": "سوف يتمكن تلاميذ المدارس من الصف 5 إلى الصف 12 من استخدام NSWEduChat في الفصل الدراسي 4 من عام 2025",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "بيانات NSWEduChat محميّة، وجميع البيانات تبقى داخل ’الدائرة‘",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يمكن للتلاميذ إدخال أعمالهم والمعلومات التي تُعرّف بهُويتهم بأمان في NSWEduChat",
+    "field": "data_types"
+   }
+  ],
+  "new_technology": true,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "email",
+   "phone",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "consent_or_preference"
+  ]
+ }
+}

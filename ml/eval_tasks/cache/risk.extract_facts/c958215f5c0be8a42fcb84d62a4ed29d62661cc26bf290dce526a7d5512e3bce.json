@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.09,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "sends reminders to patients' phones",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "The clinic's appointment app",
+   "value": "private_entity"
+  }
+ }
+}

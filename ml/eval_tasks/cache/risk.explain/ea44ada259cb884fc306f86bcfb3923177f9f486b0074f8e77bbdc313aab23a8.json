@@ -1,0 +1,35 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.26,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the data processed is sensitive and could cause serious harm if exposed, even though encryption is used.",
+  "summary_ar": "الخطر الخفي هو متوسط لأن البيانات المعالجة حساسة وقد تسبب ضررًا جسيمًا إذا تم تسريبها، حتى مع استخدام التشفير.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-02"
+    ],
+    "en": "The data processed is sensitive and includes biometric or genetic data, which could cause serious harm if exposed.",
+    "ar": "البيانات المعالجة حساسة وتتضمن بيانات بصريّة أو جينيّة، والتي قد تسبب ضررًا جسيمًا إذا تم تسريبها."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The data is handled by processors on behalf of the controller, which increases the likelihood of a privacy risk.",
+    "ar": "البيانات تُعالج من قبل المُعالجين على حساب المُسيطر، مما يزيد من احتمال خطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption is applied to protect data at rest and in transit, which reduces the risk but does not eliminate it.",
+    "ar": "تم تطبيق التشفير لحماية البيانات في الراحة والنقل، مما يقلل من الخطر لكنه لا يزيله تمامًا."
+   }
+  ]
+ }
+}

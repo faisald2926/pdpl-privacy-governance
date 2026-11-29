@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 5.59,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على بيانات العملاء من عام 2015، ويشمل بيانات شخصية وحساسة.",
+  "about_en": "The table contains customer data from 2015, including personal and sensitive information.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية مباشرة وحساسة، مثل رقم الهوية واسم الشخص.",
+   "30% من بيانات تاريخ الميلاد بصيغة غير موحدة.",
+   "البيانات تجاوزت مدة الاحتفاظ المسموح بها (5 سنوات).",
+   "لا يوجد غرض موثق لاستخدام البيانات."
+  ],
+  "privacy_points_en": [
+   "Contains direct and sensitive personal data such as national ID and name.",
+   "30% of date of birth data is in non-standard format.",
+   "The data has exceeded the allowed retention period (5 years).",
+   "No documented purpose for using the data."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من استخدام بيانات العملاء من عام 2015؟",
+   "هل تمت الموافقة على استخدام هذه البيانات من قبل أصحاب البيانات؟",
+   "هل تم توثيق مدة الاحتفاظ بالبيانات بشكل صحيح؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using customer data from 2015?",
+   "Was consent obtained from data subjects for using this data?",
+   "Was the data retention period properly documented?"
+  ]
+ }
+}

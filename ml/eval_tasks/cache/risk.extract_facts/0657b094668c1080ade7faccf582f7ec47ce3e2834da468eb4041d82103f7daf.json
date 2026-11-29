@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.54,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "Records for individuals who are potential or confirmed matches would be retained for no less than seven years",
+   "value": "seven years"
+  },
+  "access_scope": {
+   "quote": "TSA would instruct an aircraft operator to process the individual in the normal manner",
+   "value": "organisation_wide"
+  }
+ }
+}

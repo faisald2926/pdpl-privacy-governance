@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.24,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is High because the processing involves sensitive data and there is a likelihood of data being disclosed or transferred outside the Kingdom.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع لأن المعالجة تشمل بيانات حساسة وهناك احتمال لتسريب البيانات أو نقلها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing involves sensitive data as defined in PDPL Art. 1(11).",
+    "ar": "المعالجة تشمل بيانات حساسة وفقًا لنص PDPL المادة 1(11)."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is processed, which requires extra controls under PDPL Art. 23.",
+    "ar": "البيانات الصحية تُعالج، والتي تتطلب إجراءات إضافية وفقًا لنص PDPL المادة 23."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities.",
+    "ar": "البيانات تُ Disclosed إلى مُعالجين آخرين أو جهات أخرى."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom. [assumed: the answer is unknown]",
+    "ar": "البيانات تُنقل أو تُوصَّل خارج المملكة. [مُفترض: الإجابة غير معروفة]"
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data is obtained from someone other than the data subject (people may not know).",
+    "ar": "البيانات تُحصل عليها من شخص آخر غير مُستفيد البيانات (قد لا يعرف الأشخاص ذلك)."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing. This is a required fact for the assessment.",
+    "ar": "غائب هدف المعالجة. هذا هو حقائق ضرورية للتحقيق."
+   }
+  ]
+ }
+}

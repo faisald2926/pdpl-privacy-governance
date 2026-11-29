@@ -1,0 +1,69 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.74,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed to be true, which means the processing may involve sensitive data, linking datasets, or processing people with limited legal capacity.",
+    "ar": "تم افتراض أن المحفزات الخاصة بتحليل المخاطر (DPIA) صحيحة، مما يعني أن المعالجة قد تشمل بيانات حساسة أو ربط قواعد بيانات أو معالجة أشخاص يفتقر بعضهم إلى القدرة القانونية الكاملة."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors are assumed to be true, which means the data may include sensitive, biometric, or health information that could cause serious harm.",
+    "ar": "تم افتراض أن عوامل الخطورة (الخطورة) صحيحة، مما يعني أن البيانات قد تشمل بيانات حساسة أو بيانات بصريّة أو بيانات صحية قد تؤدي إلى ضرر كبير."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The likelihood factors are assumed to be true, which means the data may be transferred outside the Kingdom, kept indefinitely, or continuously monitored.",
+    "ar": "تم افتراض أن عوامل الاحتمال صحيحة، مما يعني أن البيانات قد تُنقل خارج المملكة أو تُحتفظ بها إلى الأبد أو تُراقب بشكل مستمر."
+   },
+   {
+    "factor_ids": [
+     "legal_basis",
+     "data_categories",
+     "collection_sources",
+     "recipients"
+    ],
+    "en": "Missing facts include the legal basis, data categories, data sources, and recipients, which are needed to finalize the assessment.",
+    "ar": "الحقائق المفقودة تشمل الأساس القانوني، ونوع البيانات، ومصادر جمع البيانات، ومستلمي البيانات، وهي ضرورية لتحديد المخاطر بشكل نهائي."
+   },
+   {
+    "factor_ids": [
+     "retention_period",
+     "automated_decisions",
+     "continuous_monitoring",
+     "new_technology"
+    ],
+    "en": "Missing facts include the retention period, automated decisions, continuous monitoring, and use of new technology, which are important for assessing the risk.",
+    "ar": "الحقائق المفقودة تشمل فترة الاحتفاظ بالبيانات، والقرارات الآلية، والرصد المستمر، واستخدام التكنولوجيا الجديدة، وهي مهمة لتحليل المخاطر."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "Missing fact includes the internal access scope, which affects how many people can access the data.",
+    "ar": "الحقائق المفقودة تشمل نطاق الوصول الداخلي، وهو ما يؤثر على عدد الأشخاص الذين يمكنهم الوصول إلى البيانات."
+   }
+  ]
+ }
+}

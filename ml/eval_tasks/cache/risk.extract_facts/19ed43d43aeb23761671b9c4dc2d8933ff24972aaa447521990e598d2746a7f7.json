@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.08,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "licence plate number",
+    "value": "national_id"
+   },
+   {
+    "quote": "make, model and colour of the car",
+    "value": "national_id"
+   }
+  ]
+ }
+}

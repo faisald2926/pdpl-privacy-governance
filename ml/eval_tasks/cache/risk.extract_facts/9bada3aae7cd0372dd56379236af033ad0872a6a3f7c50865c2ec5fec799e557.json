@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.21,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "first name",
+    "value": "name_part"
+   },
+   {
+    "quote": "last name",
+    "value": "name_part"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   }
+  ]
+ }
+}

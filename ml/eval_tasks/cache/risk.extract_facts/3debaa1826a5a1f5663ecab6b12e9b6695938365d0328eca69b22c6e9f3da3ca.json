@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.49,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "offenders housed in federal custody",
+    "value": "other"
+   },
+   {
+    "quote": "pretrial offenders",
+    "value": "other"
+   },
+   {
+    "quote": "convicted inmates",
+    "value": "other"
+   },
+   {
+    "quote": "former inmates",
+    "value": "other"
+   },
+   {
+    "quote": "inmate visitors",
+    "value": "other"
+   }
+  ],
+  "large_scale": {
+   "quote": "housed in federal custody",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "BOP staff",
+    "value": "other_internal_system"
+   },
+   {
+    "quote": "SENTRY system",
+    "value": "third_party"
+   }
+  ]
+ }
+}

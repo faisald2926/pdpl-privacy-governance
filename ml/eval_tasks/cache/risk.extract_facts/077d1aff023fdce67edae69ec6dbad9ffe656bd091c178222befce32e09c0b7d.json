@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.02,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "loan applicants'",
+    "value": "job_applicants"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "data_subject",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.74,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "identity and immigration status data",
+    "value": "full_name"
+   },
+   {
+    "quote": "eVisa",
+    "value": "passport_number"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "Share Code",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "audit insight",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

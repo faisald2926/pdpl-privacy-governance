@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.64,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the likelihood of a data breach has been reduced, but the potential impact remains significant.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن احتمال اختراق البيانات تمت تقليله، ولكن تأثيره المحتمل لا يزال كبيرًا.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents pose a risk of identity fraud, which increases severity.",
+    "ar": "الأرقام أو الوثائق الرسمية تشكل خطرًا على سرقة الهوية، مما يزيد من مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects more people, increasing the severity of the risk.",
+    "ar": "المعالجة الضخمة تؤثر على عدد أكبر من الأشخاص، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is shared with other controllers or entities, increasing the likelihood of a breach.",
+    "ar": "البيانات مشاركة مع مسؤولين آخرين أو جهات أخرى، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle data on the controller's behalf, which increases the likelihood of a breach.",
+    "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المسؤول، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit reduces the likelihood of data being accessed by unauthorized parties.",
+    "ar": "التشفير أثناء الراحة وخلال النقل يقلل من احتمال الوصول غير المصرح به إلى البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and periodic review helps control who can access the data.",
+    "ar": "الوصول المُستندة إلى الأدوار مع تسجيل الأنشطة وفحص دوري يساعد على التحكم في من يمكنه الوصول إلى البيانات."
+   }
+  ]
+ }
+}

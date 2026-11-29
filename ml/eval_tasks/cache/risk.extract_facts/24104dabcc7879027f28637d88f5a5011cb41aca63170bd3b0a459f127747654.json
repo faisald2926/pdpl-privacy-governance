@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.97,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "تحليلات العملاء",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "مستودع بيانات مستضاف",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

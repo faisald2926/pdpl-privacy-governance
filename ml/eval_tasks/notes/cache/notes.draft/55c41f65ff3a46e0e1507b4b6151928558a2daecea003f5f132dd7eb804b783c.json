@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.07,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.performance_reviews\" في النظام \"Rawabi Retail\" يحتوي على تقييمات الأداء للموظفين، ويُعتبر من البيانات الشخصية والسرية.",
+  "about_en": "The table \"hr.performance_reviews\" in the system \"Rawabi Retail\" contains performance evaluations of employees, and is considered personal and secret data.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية وسرية، بما في ذلك تقييمات الأداء ونتائج التحقيق.",
+   "يحتوي الجدول على مفاتيح رئيسية وثانوية تُعتبر مُعرّفة مباشرة، مما قد يزيد من مخاطر التعرّف على الأفراد.",
+   "جميع الأعمدة مُعلنة كـ \"pending review\"، مما يشير إلى أن البيانات لم تُراجع بعد.",
+   "الجدول مرتبط بجدول \"employees\"، مما قد يُستخدم لربط بيانات الموظفين مع تقييماتهم."
+  ],
+  "privacy_points_en": [
+   "The table contains personal and secret data, including performance evaluations and disciplinary actions.",
+   "The table contains primary and foreign keys that are considered direct identifiers, which may increase the risk of individual identification.",
+   "All columns are marked as \"pending review\", indicating that the data has not been reviewed yet.",
+   "The table is linked to the \"employees\" table, which may be used to link employee data with their performance evaluations."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول \"hr.performance_reviews\"؟",
+   "من لديه الوصول إلى البيانات في الجدول \"hr.performance_reviews\"؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table \"hr.performance_reviews\"?",
+   "Who has access to the data in the table \"hr.performance_reviews\"?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

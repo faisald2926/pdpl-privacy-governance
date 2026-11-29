@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.36,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 11,857 rows of support ticket messages in the Rawabi Retail system. The highest PDPL category is sensitive, and the highest NDMO level is secret.",
+  "about_en": "This table contains 11,857 rows of support ticket messages in the Rawabi Retail system. The highest PDPL category is sensitive, and the highest NDMO level is secret.",
+  "privacy_points_ar": [
+   "بيانات حساسة: بيانات الرسالة النصية الحرة تحتوي بيانات شخصية",
+   "عمود الرسالة_النص: يحتوي بيانات شخصية",
+   "عمود المرسل_النوع: يحتوي بيانات شخصية",
+   "عمود sent_at: يحتوي بيانات شخصية"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: The text column contains personal data",
+   "Column message_text: Contains personal data",
+   "Column sender_type: Contains personal data",
+   "Column sent_at: Contains personal data"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذه الرسائل؟",
+   "ما هي سياسة الاحتفاظ بهذه البيانات؟",
+   "ما هي القيود المفروضة على الوصول إلى هذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of these messages?",
+   "What is the retention policy for these data?",
+   "What are the access restrictions for these data?"
+  ]
+ }
+}

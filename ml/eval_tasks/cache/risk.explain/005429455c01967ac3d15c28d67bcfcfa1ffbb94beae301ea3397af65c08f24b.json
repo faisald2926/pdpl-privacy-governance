@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.31,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity is low and the likelihood is moderate, but the risk is still considered low after considering the safeguards applied.",
+  "summary_ar": "مستوى المخاطر الخطرة هو منخفض لأن مستوى الخطورة منخفض واحتمال حدوثها متوسط، ولكن المخاطر ما زالت مرتبطة بمستوى منخفض بعد مراعاة الإجراءات المتخذة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "The processing involves continuous monitoring of people, which is a known trigger for a Data Protection Impact Assessment (DPIA).",
+    "ar": "المعالجة تشمل مراقبة الأفراد بشكل مستمر، وهي إحدى المحفزات المعروفة لإجراء تقييم تأثير المعالجة (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood of privacy risks, but the likelihood is still considered moderate.",
+    "ar": "مراقبة الأفراد بشكل مستمر تزيد من احتمال مخاطر الخصوصية، ولكن الاحتمال ما زال متوسط."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is a required fact to fully assess the risk. This is an assumed factor.",
+    "ar": "غائب هدف المعالجة، وهو معلومة ضرورية لتحديد المخاطر بشكل كامل. هذا عامل مفترض."
+   }
+  ]
+ }
+}

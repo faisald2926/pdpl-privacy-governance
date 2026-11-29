@@ -1,0 +1,10 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 3.54,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level of privacy risk is very high, and the residual level after applying safeguards remains very high. The review priority is P1 and a written DPIA is required. DPIA triggers include processing of sensitive data, continuous monitoring of people, use of new technologies, and likely serious harm to privacy. Severity factors include sensitive data, biometric or genetic data, and large-scale processing. Likelihood factors include processors handling data on behalf of the controller, un",
+  "summary_ar": "مستوى المخاطر الخصوصية الجوهري عالي جدًا، والمستوى المتبقي بعد تطبيق الإجراءات الوقائية لا يزال عاليًا جدًا. أولوية المراجعة هي P1 ويتطلب إجراء تقييم تأثير حماية البيانات كتابيًا. عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة، المراقبة المستمرة للأشخاص، استخدام التقنيات الجديدة، والأذى المحتمل الخطير للخصوصية. عوامل الخطورة تشمل البيانات الحساسة، البيانات البيومترية أو الجينية، والمعالجة واسعة النطاق. عوامل الاحتمالية تشمل المعالجين الذين يتعاملون مع البيانات نيابة عن المتخ"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.88,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "security of staff, visitors, contractors",
+    "value": "employees"
+   },
+   {
+    "quote": "security of staff, visitors, contractors",
+    "value": "business_contacts"
+   },
+   {
+    "quote": "security of staff, visitors, contractors",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "External cameras are used to improve the protection and security of buildings, staff, and public 24 hours a day",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "Internal cameras are used to provide security in DWP buildings",
+    "value": "other_internal_system"
+   },
+   {
+    "quote": "External cameras are used to improve the protection and security of buildings, staff, and public 24 hours a day",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

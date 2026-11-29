@@ -1,0 +1,84 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.91,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "HMRC uses Artificial Intelligence (AI) and machine learning techniques",
+    "field": "new_technology"
+   },
+   {
+    "quote": "the law allows us to support the department’s strategic objectives",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "assessment and collection of taxes and duties",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "prevention or detection of crime",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "AI helps us: learn more about large amounts of data",
+    "field": "large_scale"
+   },
+   {
+    "quote": "Where the use of AI could impact customer outcomes",
+    "field": "serious_harm_likely"
+   },
+   {
+    "quote": "the results are explainable",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "there is an option for human involvement",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "the results are contestable",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "We are also exploring new possibilities to test fast-evolving technologies",
+    "field": "new_technology"
+   },
+   {
+    "quote": "Your individual rights also apply to HMRCs use of AI",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "You will be provided context specific information if we use AI to make an automated decision about you",
+    "field": "automated_decclusions"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "another_law",
+  "new_technology": true,
+  "serious_harm_likely": true,
+  "data_types": [
+   "email",
+   "phone",
+   "national_address",
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "gender",
+   "marital_status",
+   "job_info",
+   "salary_income",
+   "credit_info",
+   "transaction_amount",
+   "purchase_history",
+   "loyalty_points",
+   "employee_id",
+   "performance_or_discipline",
+   "education",
+   "consent_or_preference",
+   "company_identifier",
+   "product_catalog"
+  ]
+ }
+}

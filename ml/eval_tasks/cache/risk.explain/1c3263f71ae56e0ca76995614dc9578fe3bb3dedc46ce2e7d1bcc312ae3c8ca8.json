@@ -1,0 +1,40 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.19,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing involves sensitive data, including health data and data of minors, and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن المعالجة تشمل بيانات حساسة، بما في ذلك بيانات الصحة وبيانات الأحداث، ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing involves sensitive data as defined in PDPL Art. 1(11).",
+    "ar": "المعالجة تشمل بيانات حساسة وفقًا لنص PDPL المادة 1(11)."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is being processed, which requires extra controls under PDPL Art. 23.",
+    "ar": "البيانات الصحية تُعالج، والتي تتطلب إجراءات إضافية وفقًا لنص PDPL المادة 23."
+   },
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "Data of minors or people lacking legal capacity is being processed, requiring guardian rules under IR Art. 13.",
+    "ar": "البيانات الخاصة بالأحداث أو الأشخاص الذين لا يمتلكون قدرة قانونية تُعالج، والتي تتطلب قواعد الرعاية وفقًا لنص IR المادة 13."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is required for the final assessment.",
+    "ar": "غرض المعالجة غير متوفر، وهو ضروري لإجراء التقييم النهائي."
+   }
+  ]
+ }
+}

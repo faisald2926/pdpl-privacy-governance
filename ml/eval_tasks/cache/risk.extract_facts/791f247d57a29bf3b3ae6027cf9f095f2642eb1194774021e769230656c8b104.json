@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "بيانات تعلم",
+    "field": "education"
+   },
+   {
+    "quote": "250,000 طالب يسجلهم أولياء أمورهم",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "250,000 طالب",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يسجلهم أولياء أمورهم",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "مستضافة لدى منصة تعليمية",
+    "field": "recipients"
+   }
+  ],
+  "data_subject_categories": [
+   "students",
+   "minors"
+  ],
+  "data_subjects_count": 250000,
+  "collection_sources": [
+   "legal_guardian"
+  ],
+  "recipients": [
+   {
+    "name": "منصة تعليمية (استضافة)",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "data_types": [
+   "education"
+  ]
+ },
+ "frontier_request": "r0051"
+}

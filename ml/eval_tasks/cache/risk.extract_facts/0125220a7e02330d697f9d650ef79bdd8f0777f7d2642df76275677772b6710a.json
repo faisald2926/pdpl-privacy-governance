@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.47,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "جهة إدارة مطالبات في الإمارات",
+    "name": "جهة إدارة مطالبات",
+    "role": "processor",
+    "country": "الإمارات"
+   },
+   {
+    "quote": "المستشفيات",
+    "name": "المستشفيات",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "في الإمارات",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "في الإمارات",
+    "value": "الإمارات"
+   }
+  ]
+ }
+}

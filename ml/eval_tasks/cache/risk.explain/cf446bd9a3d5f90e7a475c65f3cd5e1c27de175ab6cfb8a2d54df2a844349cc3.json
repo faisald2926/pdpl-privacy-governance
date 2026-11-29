@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 3.66,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is low and the residual level remains low after applying safeguards.",
+  "summary_ar": "مستوى الخطورة منخفض قبل تطبيق الإجراءات الأمنية ويبقى منخفضًا بعد تطبيق الإجراءات الأمنية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents (PDPL Art. 28) - identity-fraud risk",
+    "ar": "الأرقام أو الوثائق الرسمية - خطر سرقة الهوية"
+   },
+   {
+    "factor_ids": [
+     "none"
+    ],
+    "en": "None",
+    "ar": "لا شيء"
+   },
+   {
+    "factor_ids": [
+     "none"
+    ],
+    "en": "None",
+    "ar": "لا شيء"
+   },
+   {
+    "factor_ids": [
+     "none"
+    ],
+    "en": "None",
+    "ar": "لا شيء"
+   },
+   {
+    "factor_ids": [
+     "none"
+    ],
+    "en": "None",
+    "ar": "لا شيء"
+   },
+   {
+    "factor_ids": [
+     "none"
+    ],
+    "en": "None",
+    "ar": "لا شيء"
+   }
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.19,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "the applicant",
+    "value": "job_applicants"
+   },
+   {
+    "quote": "the sending institution",
+    "value": "business_contacts"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "normally last 3-4 years",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "normally last 3-4 years",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "your organisation",
+    "value": "data_subject"
+   },
+   {
+    "quote": "the sending institution",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

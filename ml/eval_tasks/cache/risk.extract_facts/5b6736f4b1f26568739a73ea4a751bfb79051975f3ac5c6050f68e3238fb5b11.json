@@ -1,0 +1,33 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.51,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Our newsletter goes to 12,000 subscribers",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "email addresses are stored by Mailchimp in the United States",
+    "field": "recipients"
+   }
+  ],
+  "data_subjects_count": 12000,
+  "recipients": [
+   {
+    "name": "Mailchimp",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "data_types": [
+   "email"
+  ]
+ }
+}

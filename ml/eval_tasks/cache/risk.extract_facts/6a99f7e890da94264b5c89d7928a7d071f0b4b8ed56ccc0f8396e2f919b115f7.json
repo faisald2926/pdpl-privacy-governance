@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.69,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "prevention and detection of fraud",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "under section 5 of the Act",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "The Department for Work and Pensions",
+   "value": "public_entity"
+  }
+ }
+}

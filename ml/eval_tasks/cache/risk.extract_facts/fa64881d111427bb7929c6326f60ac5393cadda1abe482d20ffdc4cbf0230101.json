@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "An ATS automatically rejects candidates",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "rejects candidates below a score",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "automatically rejects candidates below a score",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "candidates below a score",
+    "field": "profiling"
+   },
+   {
+    "quote": "a new machine-learning model",
+    "field": "new_technology"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "job_applicants"
+  ],
+  "automated_decisions": "solely_automated",
+  "profiling": true,
+  "new_technology": true
+ },
+ "frontier_request": "r0010"
+}

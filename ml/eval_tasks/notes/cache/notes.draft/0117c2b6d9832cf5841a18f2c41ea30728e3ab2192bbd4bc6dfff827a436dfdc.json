@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.14,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 650 rows of employee data in the Rawabi Retail system. The data subject is a person, and the highest PDPL category is sensitive, while the highest NDMO level is secret. The table has 27 personal data columns and 30 pending review columns.",
+  "about_en": "This table contains 650 rows of employee data in the Rawabi Retail system. The data subject is a person, and the highest PDPL category is sensitive, while the highest NDMO level is secret. The table has 27 personal data columns and 30 pending review columns.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على بيانات حساسة مثل فصيلة الدم والمعتقدات الدينية التي تتطلب استخدامًا مقيدًا بالغرض.",
+   "2. يحتوي الجدول على 5.4% من القيم بصيغة غير موحدة في عمود mobile.",
+   "3. يحتوي الجدول على 1.8% من قيم manager_emp_id فارغة.",
+   "4. يحتوي الجدول على 2.6% من قيم رقم الهوية الوطنية لا تجتاز رقم التحقق."
+  ],
+  "privacy_points_en": [
+   "1. The table contains sensitive data such as blood type and religious beliefs that require purpose-limited use.",
+   "2. The table has 5.4% of mobile values in a non-standard format.",
+   "3. The table has 1.8% of manager_emp_id values empty.",
+   "4. The table has 2.6% of national ID values that do not pass the checksum."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من البيانات المخزنة في هذا الجدول؟",
+   "2. من لديه حق الوصول إلى البيانات المخزنة في هذا الجدول؟",
+   "3. ما هو مدة احتفاظ البيانات المخزنة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of the data stored in this table?",
+   "2. Who has access to the data stored in this table?",
+   "3. What is the retention period for the data stored in this table?"
+  ]
+ }
+}

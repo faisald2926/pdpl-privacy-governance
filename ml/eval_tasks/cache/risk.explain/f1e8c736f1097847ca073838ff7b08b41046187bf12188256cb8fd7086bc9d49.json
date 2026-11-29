@@ -1,0 +1,61 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.17,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may be collecting, comparing, or linking datasets from different sources, and datasets from different sources may be linked.",
+    "ar": "قد يكون النظام يقوم بجمع أو مقارنة أو ربط بيانات من مصادر مختلفة، وقد يكون بيانات من مصادر مختلفة مُربوطة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "The system may involve processing that requires continuous monitoring of people, and there may be continuous monitoring of individuals.",
+    "ar": "قد يكون النظام يتضمن معالجة تتطلب مراقبة مستمرة للأفراد، وقد يكون هناك مراقبة مستمرة للأفراد."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "The system may be using new technologies, and there may be new technology with less-known failure modes.",
+    "ar": "قد يكون النظام يستخدم تقنيات جديدة، وقد يكون هناك تقنيات جديدة ذات عيوب غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "The system may be making decisions based on automated processing, and decisions made solely by automated processing may affect people without human review.",
+    "ar": "قد يكون النظام يقوم باتخاذ قرارات بناءً على معالجة تلقائية، وقد تكون القرارات التي تُتخذ فقط بواسطة معالجة تلقائية تؤثر على الأفراد دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-04"
+    ],
+    "en": "The system may involve likely serious harm to privacy, and there may be no defined retention period or data kept indefinitely.",
+    "ar": "قد يكون النظام يتضمن خطرًا محتملًا جدًا على الخصوصية، وقد لا يكون هناك فترة احتفاظ محددة أو يتم الاحتفاظ بالبيانات إلى الأبد."
+   },
+   {
+    "factor_ids": [
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The data may be obtained from someone other than the data subject, may be used for marketing or profiling, and may have broad internal access.",
+    "ar": "قد تكون البيانات تم الحصول عليها من شخص غير مُستفيد البيانات، وقد تُستخدم لتسويق أو تحليل سلوكيات الأفراد، وقد تكون هناك مشاركة واسعة داخل المنظمة."
+   }
+  ]
+ }
+}

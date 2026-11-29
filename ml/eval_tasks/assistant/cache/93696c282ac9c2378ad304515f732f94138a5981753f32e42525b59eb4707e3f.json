@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_activity", "arguments": {"activity": "توصيل منزلي مع تتبع مباشر"}}], "seconds": 1.114, "prompt_tokens": 2142, "output_tokens": 29}

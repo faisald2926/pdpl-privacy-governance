@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.12,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is low because the likelihood of a privacy incident is low and the severity is low.",
+  "summary_ar": "مستوى المخاطر الخفية منخفض لأن احتمال وقوع حادث خصوصية منخفض و mức خطورتها منخفض.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The data is processed by third parties on the controller's behalf, which slightly increases the risk.",
+    "ar": "يتم معالجة البيانات من قبل طرف ثالث نيابة عن المُسيطر، مما يزيد المخاطر قليلاً."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the risk slightly.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد المخاطر قليلاً."
+   },
+   {
+    "factor_ids": [
+     "MIT-CONSENT-OPTOUT"
+    ],
+    "en": "Consent is given per purpose and users can easily opt-out of marketing or profiling, which reduces the risk.",
+    "ar": "يتم منح الإذن لكل غرض على حدة ويمكن للمستخدمين التخلي عن التسويق أو التصنيف بسهولة، مما يقلل المخاطر."
+   }
+  ]
+ }
+}

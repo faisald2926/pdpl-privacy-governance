@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.81,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Payroll with IBANs, salaries and national IDs, paid through a bank and a payroll processor.",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "Payroll with IBANs, salaries and national IDs, paid through a bank and a payroll processor.",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "Payroll with IBANs, salaries and national IDs, paid through a bank and a payroll processor.",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "Payroll with IBANs, salaries and national IDs, paid through a bank and a payroll processor.",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Payroll with IBANs, salaries and national IDs, paid through a bank and a payroll processor.",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "Payroll with IBANs, salaries and national IDs, paid through a bank and a payroll processor.",
+   "value": false
+  }
+ }
+}

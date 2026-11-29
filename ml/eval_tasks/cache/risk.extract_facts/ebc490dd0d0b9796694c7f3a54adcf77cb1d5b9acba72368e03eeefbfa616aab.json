@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.96,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "authorized credential",
+    "value": "credential_secret"
+   },
+   {
+    "quote": "card PIN",
+    "value": "credential_secret"
+   },
+   {
+    "quote": "individuals’ access",
+    "value": "employee_id"
+   },
+   {
+    "quote": "individuals authorized to access",
+    "value": "employee_id"
+   },
+   {
+    "quote": "time and attendance",
+    "value": "employee_id"
+   },
+   {
+    "quote": "sensitive records about individuals",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

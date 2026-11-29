@@ -1,0 +1,79 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.83,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "You need to review relevant information from those other services before you sign up to them",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "grant permissions to sharing your information with those other services at the time you first access the services",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "We disclose to those participating apps and services your documented identity attributes",
+    "field": "data_types"
+   },
+   {
+    "quote": "such as your first name, middle name, preferred name (if one is provided), last name, date of birth, email address, mobile phone number, NHI number, HPI number (CPN), related family member NHI numbers",
+    "field": "data_types"
+   },
+   {
+    "quote": "Attributes will only be shared with digital health services as necessary for that service",
+    "field": "recipients"
+   },
+   {
+    "quote": "If the details are not necessary for operation of the application, they will not be supplied",
+    "field": "data_types"
+   },
+   {
+    "quote": "The list of which attributes digital health services can receive is agreed upon and configured during the application onboarding process",
+    "field": "data_types"
+   },
+   {
+    "quote": "My Health Account will ask you to grant permissions when first accessing the service and those permissions will be displayed to you as part of the Account services",
+    "field": "collection_sources"
+   }
+  ],
+  "purpose_category": "health_care",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "digital health services",
+    "role": "independent_controller",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "email",
+   "phone",
+   "national_id",
+   "medical_record_number",
+   "family_member"
+  ]
+ }
+}

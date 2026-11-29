@@ -1,0 +1,37 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Event sign-ups",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "through a local ticketing processor",
+    "field": "recipients"
+   },
+   {
+    "quote": "no data leaves the Kingdom",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "although no data leaves the Kingdom",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "recipients": [
+   {
+    "name": "Local ticketing processor",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "transfer_countries": []
+ },
+ "frontier_request": "r0025"
+}

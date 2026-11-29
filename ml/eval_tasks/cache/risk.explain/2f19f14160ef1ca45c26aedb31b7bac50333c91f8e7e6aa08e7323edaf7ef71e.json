@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.19,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the data processing involves automated decisions without human review and linking datasets from different sources.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات تشمل اتخاذ قرارات تلقائية دون مراجعة بشرية وربط مجموعات بيانات من مصادر مختلفة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review increase the severity of the risk.",
+    "ar": "القرارات التلقائية دون مراجعة بشرية تزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the likelihood of privacy risks.",
+    "ar": "ربط مجموعات بيانات من مصادر مختلفة يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from third parties may not be known to the data subject, increasing the likelihood of risks.",
+    "ar": "البيانات المستمدة من طرف ثالث قد لا تكون معروفة للشخص المعني، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of data processing is missing, which is required to finalize the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لتحديد المخاطر بشكل نهائي."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "Collecting and linking datasets from different sources is a trigger for a DPIA.",
+    "ar": "جمع وربط مجموعات بيانات من مصادر مختلفة هو محفز لإجراء تقييم DPIA."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "Automated decision-making is a trigger for a DPIA.",
+    "ar": "اتخاذ قرارات تلقائية هو محفز لإجراء تقييم DPIA."
+   }
+  ]
+ }
+}

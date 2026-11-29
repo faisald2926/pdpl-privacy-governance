@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.52,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level after safeguards is low due to the application of human review for automated decisions.",
+  "summary_ar": "مستوى المخاطر المتبقي بعد تطبيق الإجراءات الأمنية هو منخفض بسبب مراجعة القرارات الآلية بواسطة البشر.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "DPIA triggers due to new technologies and automated processing.",
+    "ar": "تفعيل تقييم تأثير حماية البيانات بسبب استخدام تقنيات جديدة واتخاذ قرارات آلية."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Decisions made solely by automated processing affect people without human review.",
+    "ar": "اتخاذ قرارات بواسطة المعالجة الآلية فقط يؤثر على الناس دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "LIKE-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf.",
+    "ar": "معالجة البيانات تتم نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "LIKE-07"
+    ],
+    "en": "New technology with less-known failure modes.",
+    "ar": "تقنيات جديدة ذات أنماط فشل غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "MIT-HUMAN-REVIEW"
+    ],
+    "en": "Human review of automated decisions with a route to contest.",
+    "ar": "مراجعة بشرية للقرارات الآلية مع مسار للاعتراض."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Unknown retention period.",
+    "ar": "مدة الاحتفاظ غير معروفة."
+   }
+  ]
+ }
+}

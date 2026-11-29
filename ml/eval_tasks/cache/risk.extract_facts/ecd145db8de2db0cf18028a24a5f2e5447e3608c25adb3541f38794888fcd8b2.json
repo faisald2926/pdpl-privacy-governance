@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.2,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "أخصائيي الرعاية الصحية في NHS المشاركين في الفحص",
+    "name": "NHS Healthcare Professionals",
+    "role": "independent_controller",
+    "country": "المملكة العربية السعودية"
+   },
+   {
+    "quote": "جراح أوعية دموية من خلال السجل الوطني للأوعية الدموية (NVR)",
+    "name": "NVR Vascular Surgeons",
+    "role": "independent_controller",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "النظام الوطني لفحص تمدد الأوعية الدموية الأبهري (AAA)",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "حتفظ بسجل لإثبات تواصلنا معك",
+   "value": "حتفظ بسجل لإثبات تواصلنا معك"
+  },
+  "access_scope": {
+   "quote": "النظام الوطني لفحص تمدد الأوعية الدموية الأبهري (AAA)",
+   "value": "organisation_wide"
+  }
+ }
+}

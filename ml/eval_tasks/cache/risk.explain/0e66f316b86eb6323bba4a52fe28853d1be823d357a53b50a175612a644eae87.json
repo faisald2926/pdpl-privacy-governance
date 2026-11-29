@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.36,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood of data exposure is low and the severity is minimal, even though the data is linked from different sources.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال تسرب البيانات منخفض والتأثير بسيط، حتى مع ربط البيانات من مصادر مختلفة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "The data is linked from different sources, which increases the likelihood of exposure.",
+    "ar": "البيانات مرتبطة من مصادر مختلفة، مما يزيد من احتمال التسرب."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the severity of the risk.",
+    "ar": "البيانات تُستخدم في التسويق أو التصنيف، مما يزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is required to finalize the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لتحديد المخاطر بشكل نهائي."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "A DPIA is required because the data is linked from different sources.",
+    "ar": "يجب إجراء تقييم تأثير خصوصية (DPIA) لأن البيانات مرتبطة من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "safeguards_applied"
+    ],
+    "en": "No safeguards are applied, which means the risk is not reduced.",
+    "ar": "لا توجد إجراءات وقائية، مما يعني أن المخاطر لم تُقلل."
+   },
+   {
+    "factor_ids": [
+     "Written DPIA required"
+    ],
+    "en": "A written DPIA is required to document the assessment and ensure compliance.",
+    "ar": "يجب إعداد تقييم تأثير خصوصية مكتوب لتوثيق التقييم وضمان الامتثال."
+   }
+  ]
+ }
+}

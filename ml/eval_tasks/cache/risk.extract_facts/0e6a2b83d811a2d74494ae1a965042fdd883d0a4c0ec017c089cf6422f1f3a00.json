@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.55,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا تُشارَك مع أي جهة أو طرف ثالث",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "تلتزم بعدم الإفصاح عن أي بيانات شخصية",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "لا يمكن للتطبيق تتبع مكانك أو مراقبتك",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "نظام حماية البيانات الشخصية",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "البيانات الشخصية اللاحقة التي لا تؤدي إلى تحديد هوية صاحب البيانات الشخصية",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "الإفصاح ضروريًّا لحماية الصحة العامة والسلامة العامة",
+   "value": false
+  }
+ }
+}

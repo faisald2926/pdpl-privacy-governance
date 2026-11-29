@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.25,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any personal data detected as a part of this process will be deleted",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "the personal data of respondents collected in the three accession countries",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "collect comparable data in 13 survey countries",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "to support the EU in protecting the fundamental rights",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.42,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "اسمك",
+    "value": "full_name"
+   },
+   {
+    "quote": "تاريخ ومكان ميلادك",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "جنسياتك",
+    "value": "nationality"
+   },
+   {
+    "quote": "عنوان المنزل",
+    "value": "national_address"
+   },
+   {
+    "quote": "عنوان البريد الإلكتروني",
+    "value": "email"
+   },
+   {
+    "quote": "رقم الهاتف",
+    "value": "phone"
+   },
+   {
+    "quote": "الاسم الأول لوالديك",
+    "value": "name_part"
+   },
+   {
+    "quote": "بيانات وثيقة السفر",
+    "value": "passport_number"
+   },
+   {
+    "quote": "مستوى تعليمك",
+    "value": "education"
+   },
+   {
+    "quote": "مهنتك الحالية",
+    "value": "job_info"
+   },
+   {
+    "quote": "بلد الإقامة الأولى المقررة",
+    "value": "nationality"
+   },
+   {
+    "quote": "عنوان وجهتك",
+    "value": "national_address"
+   },
+   {
+    "quote": "تفاصيل عن أي إدانات جنائية سابقة",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "رحلات سابقة إلى مناطق الحرب أو النزاع",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "ما إذا كان قد صدر بحقك مؤخرًا قرار بالعودة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "المعلومات الشخصية لفرد الأسرة",
+    "value": "full_name"
+   },
+   {
+    "quote": "تحديد روابطهم الأسرية مع ذلك العضو في الأسرة",
+    "value": "family_member"
+   },
+   {
+    "quote": "اسم عائلته واسمه الأول",
+    "value": "full_name"
+   },
+   {
+    "quote": "اسم المنظمة أو الشركة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "تفاصيل الاتصال بها",
+    "value": "email"
+   }
+  ]
+ }
+}

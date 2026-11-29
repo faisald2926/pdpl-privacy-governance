@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.19,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"loyalty.points_ledger\" في النظام \"Rawabi Retail\" يحتوي على سجلات تتعلق بنقاط الولاء، ويحتوي على 6 أعمدة، منها 2 شخصية، وجميعها تنتظر المراجعة.",
+  "about_en": "The table \"loyalty.points_ledger\" in the system \"Rawabi Retail\" contains records related to loyalty points, and has 6 columns, 2 of which are personal, and all are pending review.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية مثل member_id، والتي تُعتبر مُعرِّفة للشخص.",
+   "يوجد رابط مع جدول loyalty.members عبر member_id، مما قد يُستخدم لتحديد هوية الأفراد.",
+   "يحتوي على بيانات تُشير إلى سجلات غير موجودة في order_id، مما قد يؤثر على دقة البيانات.",
+   "جميع الأعمدة تنتظر المراجعة، مما يشير إلى عدم وضوح التصنيف أو الحماية."
+  ],
+  "privacy_points_en": [
+   "Contains personal data such as member_id, which is an identifier for the individual.",
+   "There is a link to the loyalty.members table via member_id, which could be used to identify individuals.",
+   "Contains data pointing to missing records in order_id, which may affect data accuracy.",
+   "All columns are pending review, indicating unclear classification or protection."
+  ],
+  "open_questions_ar": [
+   "ما هو الهدف من جدول loyalty.points_ledger؟",
+   "من لديه الوصول إلى هذه البيانات وما هي سياسات الوصول الخاصة بها؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات وما هي سياسات التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the loyalty.points_ledger table?",
+   "Who has access to this data and what are the access policies?",
+   "What is the retention period for this data and what are the deletion policies?"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.98,
+ "ok": true,
+ "output": {
+  "about_ar": "نشاط معالجة تخصيص تجربة التطبيق",
+  "about_en": "Processing activity App personalisation / تخصيص تجربة التطبيق",
+  "privacy_points_ar": [
+   "تحليل أحداث التطبيق والطلبات في منصة تحليلات سحابية مستضافة في أيرلندا",
+   "جمع البيانات من موضوع البيانات",
+   "عدم وجود قرارات آلية",
+   "عدم وجود مراقبة مستمرة"
+  ],
+  "privacy_points_en": [
+   "Analyzing app events and orders in a cloud analytics platform hosted in Ireland",
+   "Collecting data from data subjects",
+   "No automated decisions",
+   "No continuous monitoring"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من نشاط معالجة تخصيص تجربة التطبيق؟",
+   "من لديه حق الوصول إلى البيانات المعالجة؟",
+   "ما هي فترة الاحتفاظ بالبيانات المعالجة؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the App personalisation processing activity?",
+   "Who has access to the processed data?",
+   "What is the retention period for the processed data?"
+  ]
+ }
+}

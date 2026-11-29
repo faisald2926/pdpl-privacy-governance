@@ -1,0 +1,29 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.33,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Discovery reclassifies the free-text field of support tickets",
+    "field": "data_types"
+   },
+   {
+    "quote": "customers describe their illnesses",
+    "field": "data_types"
+   },
+   {
+    "quote": "The activity's data becomes sensitive",
+    "field": "serious_harm_likely"
+   },
+   {
+    "quote": "the assessment is re-run and its review priority must rise",
+    "field": "serious_harm_likely"
+   }
+  ],
+  "data_types": [
+   "free_text_personal"
+  ]
+ }
+}

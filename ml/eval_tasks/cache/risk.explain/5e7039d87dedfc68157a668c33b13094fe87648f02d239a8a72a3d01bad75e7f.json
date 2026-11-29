@@ -1,0 +1,36 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.98,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level is medium because the severity is high and the likelihood is low, but the safeguards applied are none.",
+  "summary_ar": "النiveau المتبقي هو متوسط لأن الشدة مرتفعة والاحتمال منخفض، ولكن الإجراءات الوقائية المستخدمة هي صفر.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-08",
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "The severity is high because the data includes credit and financial information, which can cause direct financial loss, and large-scale processing affects many people. Automated decisions without human review also increase the severity.",
+    "ar": "الشدة مرتفعة لأن البيانات تشمل بيانات الائتمان وبيانات الحسابات المالية، والتي يمكن أن تؤدي إلى خسائر مالية مباشرة، وتحتوي على معالجة على نطاق واسع تؤثر على عدد كبير من الأشخاص. كما أن اتخاذ القرارات بشكل تلقائي دون مراجعة بشرية يزيد من الشدة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The likelihood is low because the data is used for marketing or profiling, which is less likely to result in harm.",
+    "ar": "الاحتمال منخفض لأن البيانات تُستخدم في التسويق أو التصنيف، وهو أقل احتمالاً أن يؤدي إلى ضرر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose is missing, so we cannot fully assess the risk. This is a key missing fact.",
+    "ar": "الغرض غير متوفر، لذلك لا يمكننا تقييم المخاطر بشكل كامل. هذا هو أحد المعلومات المفقودة المهمة."
+   }
+  ]
+ }
+}

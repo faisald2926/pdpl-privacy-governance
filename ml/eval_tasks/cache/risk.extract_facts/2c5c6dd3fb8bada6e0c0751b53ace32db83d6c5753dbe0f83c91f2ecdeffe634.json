@@ -1,0 +1,37 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تسجيل في فعالية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "عبر جهة تذاكر محلية",
+    "field": "recipients"
+   },
+   {
+    "quote": "البيانات لا تخرج من المملكة",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "رغم أن البيانات لا تخرج من المملكة",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "recipients": [
+   {
+    "name": "جهة تذاكر محلية",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "transfer_countries": []
+ },
+ "frontier_request": "r0029"
+}

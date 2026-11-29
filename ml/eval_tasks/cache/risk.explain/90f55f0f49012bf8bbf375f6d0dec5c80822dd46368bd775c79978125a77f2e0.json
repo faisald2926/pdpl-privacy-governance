@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.69,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which is a severe factor because it's defined in the PDPL.",
+    "ar": "البيانات الحساسة تُعالج، وهي عامل خطير لأنها مُعرفة في PDPL."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "Data showing that parents are unknown is being processed, which can cause severe social harm.",
+    "ar": "البيانات التي تُظهر أن الأباء غير معروفين تُعالج، والتي يمكن أن تسبب ضرراً اجتماعياً خطيراً."
+   },
+   {
+    "factor_ids": [
+     "SEV-05"
+    ],
+    "en": "Credit data is being processed, which requires explicit consent and is a severe factor.",
+    "ar": "البيانات المالية (مثل بيانات الائتمان) تُعالج، والتي تتطلب موافقة صريحة وهي عامل خطير."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data is being processed, which could lead to direct financial loss.",
+    "ar": "بيانات الحسابات أو البطاقات المالية تُعالج، والتي قد تؤدي إلى خسارة مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities, increasing the likelihood of a privacy breach.",
+    "ar": "البيانات تُ Disclosed إلى مُعالجين آخرين أو جهات أخرى، مما يزيد من احتمال انتهاك الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom. [assumed: the answer is unknown]",
+    "ar": "البيانات تُنقل أو تُوصَّل خارج المملكة. [مُفترض: الإجابة غير معروفة]"
+   }
+  ]
+ }
+}

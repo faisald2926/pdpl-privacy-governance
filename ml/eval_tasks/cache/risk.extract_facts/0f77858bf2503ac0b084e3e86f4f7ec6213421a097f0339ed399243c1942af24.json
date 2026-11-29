@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.86,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "stored by Mailchimp in the United States",
+    "name": "Mailchimp",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "stored by Mailchimp in the United States",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "United States",
+    "value": "United States"
+   }
+  ]
+ }
+}

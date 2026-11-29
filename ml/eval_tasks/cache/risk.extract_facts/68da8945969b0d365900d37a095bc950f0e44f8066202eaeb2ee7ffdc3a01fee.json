@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.74,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "people and vehicles near or inside EP premises",
+    "value": "business_contacts"
+   },
+   {
+    "quote": "people and vehicles near or inside EP premises",
+    "value": "website_visitors"
+   }
+  ],
+  "large_scale": {
+   "quote": "European Parliament premises",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "video protection system",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

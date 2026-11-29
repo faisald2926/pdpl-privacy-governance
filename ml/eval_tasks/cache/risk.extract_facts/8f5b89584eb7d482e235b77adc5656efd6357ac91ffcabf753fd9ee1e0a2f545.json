@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.04,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Safeguarding Children and Young Adults",
+    "value": "minors"
+   },
+   {
+    "quote": "illegal and otherwise harmful content online",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "Safeguarding Children and Young Adults",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "the participant’s voice will be processed",
+    "value": "data_subject"
+   },
+   {
+    "quote": "audio-recorded",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

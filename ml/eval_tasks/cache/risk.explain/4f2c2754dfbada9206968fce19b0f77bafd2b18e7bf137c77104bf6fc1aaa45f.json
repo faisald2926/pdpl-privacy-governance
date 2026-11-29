@@ -1,0 +1,42 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.8,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the data is linked from different sources and decisions are made by automated processing without human review.",
+  "summary_ar": "الخطر الخفي للخصوصية هو متوسط لأن البيانات مرتبطة من مصادر مختلفة واتخاذ القرارات بواسطة المعالجة الآلية دون مراجعة بشرية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Data from different sources is linked, which increases the risk of combining datasets and exposing more personal information.",
+    "ar": "البيانات من مصادر مختلفة مرتبطة، مما يزيد من خطر دمج المجموعات البياناتية ويعرض المزيد من المعلومات الشخصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions are made without human review, which can have serious consequences for individuals.",
+    "ar": "القرارات الآلية تُتخذ دون مراجعة بشرية، والتي يمكن أن تؤدي إلى عواقب جسيمة على الأفراد."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data is obtained from third parties, and people may not be aware they are being processed.",
+    "ar": "البيانات تُحصل من طرف ثالث، وقد لا يكون الأفراد على علم بأنهم يتم معالجتهم."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is needed to fully assess the risk.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لتحديد الخطر بشكل كامل."
+   }
+  ]
+ }
+}

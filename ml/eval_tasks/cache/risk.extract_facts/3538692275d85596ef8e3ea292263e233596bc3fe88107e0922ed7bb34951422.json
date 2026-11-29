@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 1.62,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+    "field": "recipients"
+   },
+   {
+    "quote": "لم يحدد مالك المنتج عدد العملاء",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "لم يحدد مالك المنتج هل تخرج البيانات من المملكة",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "الأساس النظامي غير محدد",
+    "field": "legal_basis"
+   }
+  ]
+ }
+}

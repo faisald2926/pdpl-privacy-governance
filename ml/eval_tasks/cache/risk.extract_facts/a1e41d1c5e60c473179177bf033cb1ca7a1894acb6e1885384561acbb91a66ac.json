@@ -1,0 +1,47 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.28,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The clinic's appointment app sends reminders to patients' phones",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "The clinic's appointment app sends reminders to patients' phones",
+    "field": "data_types"
+   },
+   {
+    "quote": "The app is hosted by a cloud provider in Bahrain",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_types": [
+   "phone",
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "national_address",
+   "email",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "timestamp",
+   "unknown",
+   "public_info",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "consent_or_preference",
+   "free_text_personal",
+   "minor_indicator",
+   "health_condition"
+  ]
+ }
+}

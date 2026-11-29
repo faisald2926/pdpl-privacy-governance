@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.95,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "واجهة خرائط أمريكية",
+    "name": "واجهة خرائط أمريكية",
+    "role": "processor",
+    "country": "america"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "مواقع التسليم الدقيقة لـ150,000 عميل تُرسل إلى واجهة خرائط أمريكية",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "أمريكية",
+    "value": "america"
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.42,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Low because the likelihood and severity are both low after applying safeguards.",
+  "summary_ar": "مستوى المخاطر الخفية منخفض لأن الاحتمال والخطورة منخفضة بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is part of the processing and increases the likelihood of risk.",
+    "ar": "يتم مراقبة الأفراد بشكل مستمر كجزء من المعالجة مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technologies with less-known failure modes increases the likelihood of risk.",
+    "ar": "استخدام تقنيات جديدة ذات عيوب غير معروفة يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handling data on the controller's behalf increases the likelihood of risk.",
+    "ar": "القيام بمعالجة البيانات من قبل المُعالجين يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and periodic review reduces the risk severity.",
+    "ar": "الوصول المُستندة إلى الأدوار مع تسجيل الأنشطة وفحص دوري يقلل من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Processor agreements with compliance checks reduce the risk severity.",
+    "ar": "اتفاقيات مع المُعالجين مع فحوصات الامتثال تقلل من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "Automated decision-making is assumed to have no impact on the residual risk level.",
+    "ar": "اتخاذ القرارات تلقائيًا مُفترض أنه لا يؤثر على مستوى المخاطر الخفية."
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.26,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "بلاغات عن مخالفات مزعومة",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "مزود خط ساخن في المملكة المتحدة",
+   "value": "private_entity"
+  }
+ }
+}

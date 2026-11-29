@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.48,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the safeguards reduced the likelihood of data exposure, even though sensitive data is being processed.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية خفّضت احتمال تسرب البيانات، رغم معالجة البيانات الحساسة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-07",
+     "SEV-A1"
+    ],
+    "en": "High severity due to processing sensitive data (including health data and official identity information), which increases the risk of identity fraud and broader impact.",
+    "ar": "مستوى عالٍ من الخطورة بسبب معالجة البيانات الحساسة (بما فيها بيانات الصحة والهويات الرسمية)، مما يزيد من خطر الاحتيال الهويدي وتأثيرها الأوسع."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "High likelihood due to data being shared with other entities, processors handling the data, and broad internal access across the organization.",
+    "ar": "احتمال عالٍ بسبب مشاركة البيانات مع جهات أخرى، وتشغيل المُعالجين للبيانات نيابة عن المُسيطر، ووصول واسع داخل المنظمة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Access is restricted to roles that need it, with logging and regular reviews to limit exposure.",
+    "ar": "الوصول محدود إلى الأدوار التي تحتاجه، مع تسجيل الأنشطة وتحليلها بشكل دوري لتقليل التعرض."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Data is encrypted both when stored and when transmitted, reducing the risk of unauthorized access.",
+    "ar": "البيانات مشفرة أثناء التخزين والنقل، مما يقلل من خطر الوصول غير المصرح به."
+   },
+   {
+    "factor_ids": [],
+    "en": "Assumed that the platform parameter for large-scale processing is met, which increases the severity.",
+    "ar": "تم افتراض أن معايير معالجة البيانات على نطاق واسع تُحقق، مما يزيد من الخطورة."
+   },
+   {
+    "factor_ids": [],
+    "en": "A Data Protection Impact Assessment (DPIA) is required due to the processing of sensitive data.",
+    "ar": "يُحتاج إلى تقييم تأثير الخصوصية (DPIA) بسبب معالجة البيانات الحساسة."
+   }
+  ]
+ }
+}

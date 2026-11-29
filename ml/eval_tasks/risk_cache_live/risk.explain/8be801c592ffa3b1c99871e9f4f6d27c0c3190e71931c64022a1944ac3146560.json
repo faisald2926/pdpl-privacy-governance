@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.32,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the safeguards reduce the likelihood and severity of the risks associated with processing sensitive data.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية تقلل من احتمال وشدة المخاطر المرتبطة بمعالجة البيانات الحساسة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing sensitive data as defined in PDPL Art. 1(11) increases severity to 3.",
+    "ar": "معالجة البيانات الحساسة كما هو محدد في المادة 1(11) من PDPL يزيد من شدة المخاطر إلى 3."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "Data showing that parents are unknown is considered to cause severe social harm, increasing severity.",
+    "ar": "البيانات التي تظهر أن الأباء غير معروفين تُعتبر تُسبب ضررًا اجتماعيًا خطيرًا، مما يزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf increases the likelihood of risk.",
+    "ar": "المنشئون يتعاملون مع البيانات نيابة عن المُسيطر يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom increases the likelihood of risk.",
+    "ar": "البيانات تُنقل أو تُستخدَم خارج المملكة تزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards (e.g. standard contractual clauses) approved by the specialist reduce likelihood.",
+    "ar": "الإجراءات الأمنية الموثقة (مثل بنود العقود القياسية) المعتمدة من المتخصص تقلل من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Encryption at rest and in transit, and pseudonymisation of direct identifiers reduce severity.",
+    "ar": "الإغلاق والتشفير أثناء النقل، والتعريب المزيف للبيانات المباشرة يقلل من شدة المخاطر."
+   }
+  ]
+ }
+}

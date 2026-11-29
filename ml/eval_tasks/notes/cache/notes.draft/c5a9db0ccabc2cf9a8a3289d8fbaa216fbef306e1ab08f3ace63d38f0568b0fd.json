@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.43,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على 40 صفًا من الحملات التسويقية في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains 40 rows of marketing campaigns in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "بيانات حساسة: لا توجد بيانات حساسة في هذا الجدول.",
+   "عمود 'created_by' يحتوي على بيانات شخصية.",
+   "عمود 'legal_basis' يحتوي على بيانات غير شخصية لكنها مصنفة على أنها سرية.",
+   "عمود 'audience_members' يحتوي على مفتاح خارجي يحتاج إلى مراجعة."
+  ],
+  "privacy_points_en": [
+   "No sensitive data in this table.",
+   "The 'created_by' column contains personal data.",
+   "The 'legal_basis' column contains non-personal data but is classified as confidential.",
+   "The 'audience_members' column contains a foreign key that needs review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات التي لا تزال قيد المراجعة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the retention policy for this table?",
+   "What data is still pending review in this table?"
+  ]
+ }
+}

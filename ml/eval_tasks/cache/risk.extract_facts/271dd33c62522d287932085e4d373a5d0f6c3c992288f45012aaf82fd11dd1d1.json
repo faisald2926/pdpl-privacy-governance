@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.94,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الأشخاص البالغين الموجودين في آلية الإحالة الوطنية",
+    "value": "students"
+   },
+   {
+    "quote": "الأشخاص البالغين",
+    "value": "employees"
+   },
+   {
+    "quote": "الأشخاص البالغين الموجودين في آلية الإحالة الوطنية",
+    "value": "minors"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "يشرح لك ماهية نظام MSVCC وكيف يستطيع هذا النظام مساعدتك",
+    "value": "data_subject"
+   },
+   {
+    "quote": "يستطيع هذا النظام مساعدتك عندما يصبح عمرك 18 سنة",
+    "value": "data_subject"
+   },
+   {
+    "quote": "يتم مشاركة تفاصيل الاتصال بك",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

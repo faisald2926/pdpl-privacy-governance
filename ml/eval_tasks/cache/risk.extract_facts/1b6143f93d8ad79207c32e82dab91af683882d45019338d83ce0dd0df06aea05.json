@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "new_technology": {
+   "quote": "نظام حضور بالبصمة",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "استخدام سحابة مورد أجهزة محلي",
+   "value": false
+  }
+ }
+}

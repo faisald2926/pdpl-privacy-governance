@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.81,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "تتبع مواقع 450 مندوب توصيل بشكل مستمر",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "تُخزن البيانات على خوادم داخل المملكة",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "تُخزن البيانات على خوادم داخل المملكة",
+   "value": false
+  }
+ }
+}

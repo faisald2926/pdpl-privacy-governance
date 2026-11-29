@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.71,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "This will involve processing information on individuals",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "assess the risk of fraud",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "Your personal data will be shared by us with other government bodies",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "none",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "process the following personal data",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "none",
+   "value": false
+  }
+ }
+}

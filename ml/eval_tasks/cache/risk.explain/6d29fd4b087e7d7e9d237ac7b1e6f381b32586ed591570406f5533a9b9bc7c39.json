@@ -1,0 +1,67 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.87,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Sensitive data and health data are being processed, which increases the severity of the risk.",
+    "ar": "تُعالج بيانات حساسة وبيانات صحية، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-04",
+     "LIK-06"
+    ],
+    "en": "Data is shared with other entities, transferred outside the Kingdom, and may be kept indefinitely, increasing the likelihood of exposure.",
+    "ar": "تُشارك البيانات مع جهات أخرى، وتُنقل خارج المملكة، وقد تُحتفظ بها إلى الأبد، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Continuous monitoring, linking datasets, marketing, and broad internal access increase the likelihood of privacy risks.",
+    "ar": "المراقبة المستمرة، وربط قواعد البيانات، واستخدام البيانات للتسويق، والوصول الداخلي الواسع نطاقه يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "New technology, marketing, and broad internal access are assumed to increase the likelihood of privacy risks.",
+    "ar": "التقنيات الجديدة، واستخدام البيانات للتسويق، والوصول الداخلي الواسع نطاقه مُفترض أن يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-05",
+     "LIK-06",
+     "LIK-08"
+    ],
+    "en": "Some factors like data sharing, linking datasets, and continuous monitoring are assumed because their answers are unknown.",
+    "ar": "بعض العوامل مثل مشاركة البيانات وربط قواعد البيانات والمراقبة المستمرة مُفترض لأن إجاباتها غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Marketing and broad internal access are assumed to increase the likelihood of privacy risks.",
+    "ar": "التسويق والوصول الداخلي الواسع نطاقه مُفترض أن يزيد من احتمال مخاطر الخصوصية."
+   }
+  ]
+ }
+}

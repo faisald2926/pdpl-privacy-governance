@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 23.41,
+ "ok": true,
+ "output": {
+  "about_ar": "نشاط معالجة التوصيل المنزلي مع التتبع المباشر يهدف إلى توصيل الطلبات وعرض موقع السائق للعميل.",
+  "about_en": "The processing activity for home delivery with live tracking aims to deliver orders and show the driver's live location to the customer.",
+  "privacy_points_ar": [
+   "بيانات حساسة: لا توجد بيانات حساسة.",
+   "انضمام إلى جداول أخرى: لا توجد جداول أخرى مرتبطة.",
+   "ضوابط أمان مفقودة: لا توجد ضوابط أمان مفقودة."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: No sensitive data.",
+   "Joins to other tables: No other tables are joined.",
+   "Missing security measures: No security measures are missing."
+  ],
+  "open_questions_ar": [
+   "الغرض: ما هو الغرض من نشاط معالجة التوصيل المنزلي مع التتبع المباشر؟",
+   "الوصول: من لديه حق الوصول إلى نشاط معالجة التوصيل المنزلي مع التتبع المباشر؟",
+   "الاحتفاظ: ما هو جدول الاحتفاظ بالبيانات المتعلقة بنشاط معالجة التوصيل المنزلي مع التتبع المباشر؟"
+  ],
+  "open_questions_en": [
+   "Purpose: What is the purpose of the home delivery processing activity with live tracking?",
+   "Access: Who has access to the home delivery processing activity with live tracking?",
+   "Retention: What is the retention schedule for data related to the home delivery processing activity with live tracking?"
+  ]
+ }
+}

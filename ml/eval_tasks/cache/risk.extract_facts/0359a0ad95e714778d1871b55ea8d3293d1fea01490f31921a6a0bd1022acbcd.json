@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.4,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Department for Education (DfE)",
+    "name": "Department for Education",
+    "role": "independent_controller",
+    "country": "United Kingdom"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "inside the UK",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "hold it for 3 years",
+   "value": "3 years"
+  },
+  "access_scope": {
+   "quote": "inspectors use the data to help them decide",
+   "value": "need_to_know"
+  }
+ }
+}

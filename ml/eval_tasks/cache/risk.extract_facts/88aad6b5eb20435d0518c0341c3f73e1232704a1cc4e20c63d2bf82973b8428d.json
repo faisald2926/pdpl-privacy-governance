@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.27,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "only authorised staff who need it",
+   "value": "need_to_know"
+  }
+ }
+}

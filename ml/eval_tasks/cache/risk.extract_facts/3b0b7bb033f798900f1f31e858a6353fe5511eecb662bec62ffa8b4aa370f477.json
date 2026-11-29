@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Analytics on 1.5 million visitors",
+   "value": "analytics"
+  },
+  "controller_type": {
+   "quote": "Analytics on 1.5 million visitors",
+   "value": "private_entity"
+  }
+ }
+}

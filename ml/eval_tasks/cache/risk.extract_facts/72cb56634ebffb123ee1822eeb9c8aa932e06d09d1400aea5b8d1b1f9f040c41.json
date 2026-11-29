@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "aviation passengers",
+    "value": "customers"
+   },
+   {
+    "quote": "certain non-travelers",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "the vast majority of travel records",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "the Federal Government",
+    "value": "third_party"
+   }
+  ]
+ }
+}

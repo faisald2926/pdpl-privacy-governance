@@ -1,0 +1,59 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.3,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the safeguards significantly reduced the inherent very high risk.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية خفضت المخاطر الأصلية التي كانت عالية جداً.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Sensitive data (including health data) is processed, which increases severity.",
+    "ar": "تُعالج بيانات حساسة (بما فيها بيانات الصحة)، مما يزيد من مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-07"
+    ],
+    "en": "Data is handled by processors, transferred outside the Kingdom, and uses new technology, increasing likelihood.",
+    "ar": "تُعالج البيانات بواسطة مُعالجين، وتُنقل خارج المملكة، وتُستخدم تقنيات جديدة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Data is encrypted and access is controlled with logging and reviews, reducing risk.",
+    "ar": "تُشفَّر البيانات، وتُسيطر عليها بتحكم في الوصول مع تسجيلات وتحديثات، مما يقلل المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Transfers are protected with documented safeguards and processor agreements, reducing risk.",
+    "ar": "تُحمى النقلات بإجراءات موثقة واتفاقيات مع المُعالجين، مما يقلل المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Direct identifiers are pseudonymised, reducing exposure of personal data.",
+    "ar": "تم تشفير الهويات المباشرة، مما يقلل من التعرض للبيانات الشخصية."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Some factors were assumed due to lack of information.",
+    "ar": "تم افتراض بعض العوامل بسبب عدم توفر المعلومات."
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.03,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "current provider www.viasto.com",
+    "name": "viasto.com",
+    "role": "processor",
+    "country": "Germany"
+   },
+   {
+    "quote": "external consultant based in Germany",
+    "name": "external consultant",
+    "role": "processor",
+    "country": "Germany"
+   }
+  ],
+  "access_scope": {
+   "quote": "non-interviewed, interviewed and selected individual",
+   "value": "need_to_know"
+  }
+ }
+}

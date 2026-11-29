@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.73,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a telematics vendor in the UAE",
+    "name": "telematics vendor",
+    "role": "processor",
+    "country": "UAE"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "in the UAE",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "in the UAE",
+    "value": "UAE"
+   }
+  ],
+  "access_scope": {
+   "quote": "Continuous GPS tracking",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.25,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level after safeguards is Medium due to the inherent level of Medium and the application of safeguards.",
+  "summary_ar": "مستوى المخاطر المتبقي بعد تطبيق الإجراءات الأمنية هو متوسط بسبب المستوى المتأصل المتوسط وتطبيق الإجراءات الأمنية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "LIKE-02",
+     "LIKE-10"
+    ],
+    "en": "The data is sensitive as defined in the PDPL and processors handle it on behalf of the controller. Broad internal access (organisation-wide) instead of need-to-know.",
+    "ar": "البيانات حساسة كما هو معرف في المادة 1 (11) من قانون حماية البيانات الشخصية والمعالجون يتعاملون معها نيابة عن المتحكم. الوصول الداخلي الواسع بدلاً من الحاجة إلى المعرفة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based, need-to-know access with logging and periodic review is applied.",
+    "ar": "يتم تطبيق الوصول بناءً على الأدوار والحاجة إلى المعرفة مع تسجيل دوري ومراجعة دورية."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "LIKE-02",
+     "LIKE-10"
+    ],
+    "en": "The residual level is medium due to the inherent level of medium and the application of safeguards.",
+    "ar": "مستوى المخاطر المتبقي متوسط بسبب المستوى المتأصل المتوسط وتطبيق الإجراءات الأمنية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "DPIA is required for processing of sensitive data.",
+    "ar": "يتطلب إجراء تقييم تأثير حماية البيانات لمعالجة البيانات الحساسة."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "LIKE-02",
+     "LIKE-10"
+    ],
+    "en": "The residual level is medium due to the inherent level of medium and the application of safeguards.",
+    "ar": "مستوى المخاطر المتبقي متوسط بسبب المستوى المتأصل المتوسط وتطبيق الإجراءات الأمنية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "DPIA triggers for processing of sensitive data.",
+    "ar": "تشغيل تقييم تأثير حماية البيانات لمعالجة البيانات الحساسة."
+   }
+  ]
+ }
+}

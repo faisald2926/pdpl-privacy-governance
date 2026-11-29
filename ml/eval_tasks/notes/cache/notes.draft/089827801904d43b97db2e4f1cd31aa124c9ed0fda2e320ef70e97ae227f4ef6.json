@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.84,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"finance.suppliers\" في النظام \"Rawabi Retail\" يحتوي على معلومات متعلقة بالشركات الموردة، بما في ذلك أسماء الموردين، أرقام الهواتف، البريد الإلكتروني، وتفاصيل الدفع.",
+  "about_en": "The table \"finance.suppliers\" in the system \"Rawabi Retail\" contains information related to supplier companies, including supplier names, phone numbers, email addresses, and payment details.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل أسماء الأشخاص المسؤولين، أرقام الهواتف، والبريد الإلكتروني.",
+   "يحتوي الجدول على بيانات مُعلنة كـ \"NDMO confidential\"، مما يتطلب مراجعة إضافية لضمان الامتثال.",
+   "يوجد 11 عمودًا في حالة مراجعة، مما يشير إلى الحاجة إلى تقييم شامل.",
+   "يحتوي الجدول على أرقام القيمة المضافة (vat_number) ورقم المنشأة (cr_number) مع فراغات بنسبة 2.7% و2.0% على التوالي."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal data such as contact persons' names, phone numbers, and email addresses.",
+   "The table contains data marked as \"NDMO confidential\", requiring further review to ensure compliance.",
+   "There are 11 columns in pending review, indicating the need for a comprehensive assessment.",
+   "The table contains VAT numbers (vat_number) and company registration numbers (cr_number) with 2.7% and 2.0% empty values, respectively."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول \"finance.suppliers\"؟",
+   "من لديه الوصول إلى بيانات الموردين في الجدول؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table \"finance.suppliers\"?",
+   "Who has access to the supplier data in the table?",
+   "What is the retention period for the data in the table?"
+  ]
+ }
+}

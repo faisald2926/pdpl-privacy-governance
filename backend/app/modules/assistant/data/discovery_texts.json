@@ -1,0 +1,97 @@
+{
+ "_comment": "Copy of the Discovery UI's templates (frontend/src/modules/discovery/i18n, keys restrictions, quality and value_reasons), kept equal by a test.",
+ "restrictions": {
+  "en": {
+   "special_category": "Special-category data ({{types}}): purpose-limited, never for analytics or profiling.",
+   "consent_unknown": "{{rate}} of records have no recorded consent ({{column}}).",
+   "marketing_without_consent": "Contact data used for marketing with no consent basis in this table: it must not be used for campaigns.",
+   "retention_exceeded": "{{rate}} of records are past the retention period and should be deleted or anonymised.",
+   "prohibited_storage": "Full card numbers or security codes are stored in clear: prohibited (PCI DSS); purge them.",
+   "unknown_purpose": "No documented owner or purpose: the personal data cannot be used until one is recorded.",
+   "unstructured_personal_data": "Free text contains identifiers or health remarks: mask it before analytics or AI use.",
+   "employee_monitoring": "Continuous location of employees: for operations only, not for performance scoring without notice.",
+   "minors_data": "Data about minors: extra safeguards and guardian consent apply.",
+   "precise_location": "Precise location: needs a recorded consent purpose."
+  },
+  "ar": {
+   "special_category": "بيانات من فئة خاصة ({{types}}): مقيدة بالغرض، ولا تُستخدم للتحليلات أو التنميط.",
+   "consent_unknown": "{{rate}} من السجلات بلا موافقة مسجلة ({{column}}).",
+   "marketing_without_consent": "بيانات اتصال تُستخدم للتسويق دون أساس موافقة في هذا الجدول: لا يجوز استخدامها في الحملات.",
+   "retention_exceeded": "{{rate}} من السجلات تجاوزت مدة الاحتفاظ ويجب حذفها أو إخفاء هويتها.",
+   "prohibited_storage": "تُخزَّن أرقام بطاقات كاملة أو رموز تحقق بنص واضح: محظور وفق معيار PCI DSS ويجب حذفها.",
+   "unknown_purpose": "لا يوجد مالك أو غرض موثق: لا يجوز استخدام البيانات الشخصية حتى يُوثَّق ذلك.",
+   "unstructured_personal_data": "يتضمن النص الحر معرّفات أو ملاحظات صحية: يجب إخفاؤها قبل التحليل أو استخدام الذكاء الاصطناعي.",
+   "employee_monitoring": "تتبع مستمر لموقع الموظفين: للعمليات فقط، ولا يُستخدم لتقييم الأداء دون إشعار.",
+   "minors_data": "بيانات عن قاصرين: تلزم ضمانات إضافية وموافقة ولي الأمر.",
+   "precise_location": "موقع دقيق: يحتاج إلى غرض موافقة مسجل."
+  }
+ },
+ "quality": {
+  "en": {
+   "not_assessed": "Not assessed",
+   "no_issues": "No quality defects found in the sample.",
+   "completeness_nulls": "{{rate}} of values are missing ({{count}} rows).",
+   "validity_checksum": "{{rate}} of sampled identifiers fail their check digit.",
+   "validity_format": "{{rate}} of sampled values are not in a valid format.",
+   "validity_range": "{{rate}} of sampled values are outside the plausible range.",
+   "uniqueness_duplicates": "{{rate}} of values in an identifying column are duplicates.",
+   "consistency_format": "{{rate}} of sampled values use a non-standard format.",
+   "consistency_orphans": "{{rate}} of sampled references point to rows that do not exist.",
+   "timeliness_stale": "{{rate}} of records have not been updated for years."
+  },
+  "ar": {
+   "not_assessed": "لم يُقيَّم",
+   "no_issues": "لم تُكتشف عيوب جودة في العينة.",
+   "completeness_nulls": "{{rate}} من القيم مفقودة ({{count}} صفًا).",
+   "validity_checksum": "{{rate}} من المعرّفات في العينة لا تجتاز رقم التحقق.",
+   "validity_format": "{{rate}} من القيم في العينة بصيغة غير صحيحة.",
+   "validity_range": "{{rate}} من القيم في العينة خارج النطاق المعقول.",
+   "uniqueness_duplicates": "{{rate}} من القيم في عمود معرِّف مكررة.",
+   "consistency_format": "{{rate}} من القيم في العينة بصيغة غير موحدة.",
+   "consistency_orphans": "{{rate}} من المراجع في العينة تشير إلى سجلات غير موجودة.",
+   "timeliness_stale": "{{rate}} من السجلات لم تُحدَّث منذ سنوات."
+  }
+ },
+ "value_reasons": {
+  "en": {
+   "completeness_nulls": "{{rate}} of values are missing.",
+   "validity_checksum": "{{rate}} of identifiers fail their check digit.",
+   "validity_format": "{{rate}} of values are invalid.",
+   "validity_range": "{{rate}} of values are out of range.",
+   "uniqueness_duplicates": "{{rate}} duplicate identifiers.",
+   "consistency_format": "{{rate}} of values use inconsistent formats.",
+   "consistency_orphans": "{{rate}} broken references.",
+   "timeliness_stale": "{{rate}} of records are stale.",
+   "special_category": "Special-category data limits its use.",
+   "consent_unknown": "{{rate}} of records have no consent.",
+   "marketing_without_consent": "Marketing use has no consent basis.",
+   "retention_exceeded": "{{rate}} of records are past retention.",
+   "prohibited_storage": "It stores data that must not be kept.",
+   "unknown_purpose": "No documented purpose or owner.",
+   "unstructured_personal_data": "Free text must be masked before use.",
+   "employee_monitoring": "Employee location may only be used for operations.",
+   "minors_data": "Minors' data needs extra safeguards.",
+   "precise_location": "Precise location needs consent."
+  },
+  "ar": {
+   "completeness_nulls": "{{rate}} من القيم مفقودة.",
+   "validity_checksum": "{{rate}} من المعرّفات لا تجتاز رقم التحقق.",
+   "validity_format": "{{rate}} من القيم غير صحيحة.",
+   "validity_range": "{{rate}} من القيم خارج النطاق.",
+   "uniqueness_duplicates": "{{rate}} معرّفات مكررة.",
+   "consistency_format": "{{rate}} من القيم بصيغ غير متسقة.",
+   "consistency_orphans": "{{rate}} مراجع مكسورة.",
+   "timeliness_stale": "{{rate}} من السجلات قديمة.",
+   "special_category": "البيانات من فئة خاصة تقيّد استخدامها.",
+   "consent_unknown": "{{rate}} من السجلات بلا موافقة.",
+   "marketing_without_consent": "لا يوجد أساس موافقة للاستخدام التسويقي.",
+   "retention_exceeded": "{{rate}} من السجلات تجاوزت مدة الاحتفاظ.",
+   "prohibited_storage": "تُخزَّن بيانات يجب ألا تُحفظ.",
+   "unknown_purpose": "لا يوجد غرض أو مالك موثق.",
+   "unstructured_personal_data": "يجب إخفاء النص الحر قبل الاستخدام.",
+   "employee_monitoring": "موقع الموظفين للاستخدام التشغيلي فقط.",
+   "minors_data": "بيانات القاصرين تحتاج إلى ضمانات إضافية.",
+   "precise_location": "الموقع الدقيق يحتاج إلى موافقة."
+  }
+ }
+}

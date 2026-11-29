@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.43,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "حتى تحسين تجربة المستخدم",
+   "value": "حتى تحسين تجربة المستخدم"
+  },
+  "access_scope": {
+   "quote": "لغرض إتمام عملية التسجيل",
+   "value": "team"
+  }
+ }
+}

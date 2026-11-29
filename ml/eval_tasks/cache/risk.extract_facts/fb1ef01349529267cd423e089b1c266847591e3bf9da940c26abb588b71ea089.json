@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.79,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "reports to a ministry",
+    "name": "ministry",
+    "role": "independent_controller",
+    "country": "Saudi Arabia"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "inside the country",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "the period necessary to achieve the purposes",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "only authorised staff",
+   "value": "need_to_know"
+  }
+ }
+}

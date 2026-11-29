@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.37,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "People are not continuously monitored or tracked."
+   },
+   {
+    "key": "access_scope",
+    "stated": true,
+    "quote": "Access is limited to authorised staff who need it."
+   },
+   {
+    "key": "serious_harm_likely",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 9.06,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.employees\" في النظام \"Rawabi Retail\" يحتوي على بيانات موظفي الشركة، بما في ذلك معلومات شخصية وحساسة مثل الهويات، والهاتف، والبريد الإلكتروني، والراتب، وبيانات الصحة.",
+  "about_en": "The table \"hr.employees\" in the system \"Rawabi Retail\" contains employee data of the company, including personal and sensitive information such as identities, phone numbers, email addresses, salary, and health data.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات حساسة مثل رقم الهوية الوطنية، ورقم الإقامة، ورقم الجواز، ورقم الiban، وبيانات الصحة.",
+   "يوجد تواصل مع جداول أخرى مثل \"departments\" و\"payroll\" و\"performance_reviews\"، مما قد يزيد من مساحة البيانات الشخصية.",
+   "يوجد 1.8% من قيم \"manager_emp_id\" فارغة، مما قد يؤثر على دقة البيانات.",
+   "يوجد 5.4% من قيم \"mobile\" بصيغة غير موحدة، و2.6% من قيم \"national_id\" لا تجتاز رقم التحقق."
+  ],
+  "privacy_points_en": [
+   "The table contains sensitive data such as national ID, iqama number, passport number, iban, and health data.",
+   "There are relationships with other tables such as \"departments\" and \"payroll\", which may increase the scope of personal data.",
+   "1.8% of \"manager_emp_id\" values are empty, which may affect data accuracy.",
+   "5.4% of \"mobile\" values are in non-standard format, and 2.6% of \"national_id\" values fail the checksum."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الموظفين في الجدول \"hr.employees\"؟",
+   "من لديه الوصول إلى بيانات الموظفين في الجدول \"hr.employees\"؟",
+   "ما هي مدة الاحتفاظ ببيانات الموظفين في الجدول \"hr.employees\"؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing employee data in the table \"hr.employees\"?",
+   "Who has access to employee data in the table \"hr.employees\"?",
+   "What is the retention period for employee data in the table \"hr.employees\"?"
+  ]
+ }
+}

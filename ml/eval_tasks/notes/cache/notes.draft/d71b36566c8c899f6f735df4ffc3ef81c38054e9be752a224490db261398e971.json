@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.52,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'app.devices' في النظام 'Rawabi Retail' يحتوي على معلومات مرتبطة بالأجهزة والمستخدمين، بما في ذلك معرفات المستخدمين، أجهزة الأجهزة، وتواريخ الظهور.",
+  "about_en": "The table 'app.devices' in the system 'Rawabi Retail' contains information related to devices and users, including user identifiers, device identifiers, and timestamps of appearance.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل 'user_id' و'push_token'، والتي تُصنف كـ 'top_secret' حسب NDMO.",
+   "يوجد تعلّق مباشر مع جدول 'app_users' عبر 'user_id'، مما قد يزيد من مسؤولية الخصوصية.",
+   "نسبة 25% من السجلات لم تُحدّث منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات.",
+   "جميع الأعمدة مُعلّقة للتدقيق، مما يتطلب مراجعة شاملة قبل التأكد من التصنيفات."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as 'user_id' and 'push_token', which are classified as 'top_secret' according to NDMO.",
+   "There is a direct link to the 'app_users' table via 'user_id', which may increase privacy responsibility.",
+   "25% of the records have not been updated for over 3 years, which may affect data accuracy.",
+   "All columns are pending review, requiring a comprehensive check before confirming classifications."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'app.devices' وما مدى أهميته للعمليات الحالية؟",
+   "هل يتم الوصول إلى البيانات في الجدول بشكل مناسب، وما هي الأدوار المُخولة؟",
+   "ما هي سياسة الاحتفاظ بالبيانات في الجدول، وما هي المعايير المستخدمة لتحديد فترة الاحتفاظ؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'app.devices' table and how critical is it to current operations?",
+   "Is access to the data in the table appropriately managed, and what roles are authorized?",
+   "What is the data retention policy for the table, and what criteria are used to determine retention periods?"
+  ]
+ }
+}

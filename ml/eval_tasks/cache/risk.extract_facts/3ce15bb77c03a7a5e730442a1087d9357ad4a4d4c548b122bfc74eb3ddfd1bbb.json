@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.41,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "تلاميذ المدارس من الصف 5 إلى الصف 12 من استخدام NSWEduChat",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "دائرة التربية والتعليم في NSW",
+   "value": "public_entity"
+  }
+ }
+}

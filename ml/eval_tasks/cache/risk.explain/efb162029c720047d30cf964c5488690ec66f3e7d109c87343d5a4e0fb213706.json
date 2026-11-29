@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.57,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the data could reveal movements and habits, and large-scale processing is involved, but safeguards reduce the risk.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن البيانات قد تكشف عن الحركات والعادات، وتم تضمين معالجة نطاق واسع، ولكن هناك إجراءات وقائية تقلل من هذا الخطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which is a serious privacy issue.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركات والعادات، وهي تشكل خطر خصوصي جسيم."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects more people, increasing the severity of the risk.",
+    "ar": "معالجة نطاق واسع تؤثر على عدد أكبر من الأشخاص، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of a breach.",
+    "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المُسيطر، مما يزيد من احتمال حدوث تسرب."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, increasing the likelihood of exposure.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "MIT-RETENTION-AUTOMATION"
+    ],
+    "en": "Automatic deletion enforces the retention schedule, reducing the risk.",
+    "ar": "الحذف التلقائي يُطبق جدول الاحتفاظ، مما يقلل من الخطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Transfer safeguards are not applied, which is an assumed risk factor.",
+    "ar": "لا توجد إجراءات وقائية للنقل، وهي عامل خطر مُفترض."
+   }
+  ]
+ }
+}

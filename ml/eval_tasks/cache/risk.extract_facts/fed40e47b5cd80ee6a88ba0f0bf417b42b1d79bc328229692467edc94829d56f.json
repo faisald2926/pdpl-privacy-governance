@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.09,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "معلومات عن صحتك",
+    "value": "health_condition"
+   },
+   {
+    "quote": "نتائج الفحوصات المخبرية والتشخيصية",
+    "value": "health_condition"
+   },
+   {
+    "quote": "صور أشعة وغيرها من فحوصات التصوير",
+    "value": "health_condition"
+   },
+   {
+    "quote": "معلومات عن أدويتك",
+    "value": "medication"
+   },
+   {
+    "quote": "سجلاتك الصحية السابقة",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "My Health Record (سجلّي الصحي)",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "فرد من العائلة أو صديق أو مقدم رعاية",
+    "value": "family_member"
+   },
+   {
+    "quote": "مترجم يساعدنا على تقديم الرعاية الصحية",
+    "value": "family_member"
+   }
+  ]
+ }
+}

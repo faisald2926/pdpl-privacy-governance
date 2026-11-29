@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.84,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "individuals who live in England or Wales",
+    "value": "patients"
+   },
+   {
+    "quote": "individuals who live in Scotland",
+    "value": "patients"
+   }
+  ],
+  "large_scale": {
+   "quote": "has the possibility of collecting useful data for another 40 years",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "data concerning health",
+    "value": "data_subject"
+   },
+   {
+    "quote": "information about incidences of cancer",
+    "value": "data_subject"
+   },
+   {
+    "quote": "mortality information",
+    "value": "data_subject"
+   },
+   {
+    "quote": "NHS Digital national cancer registration service",
+    "value": "third_party"
+   },
+   {
+    "quote": "Office for National Statistics",
+    "value": "third_party"
+   }
+  ]
+ }
+}

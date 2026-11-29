@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.56,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "purpose_category",
+    "stated": true,
+    "quote": "systemically direct unfiled tax return and/or unpaid tax assessment cases"
+   },
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

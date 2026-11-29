@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.21,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "إتمام عملية التسجيل",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "البيانات التي سيتم جمعها",
+   "value": "private_entity"
+  }
+ }
+}

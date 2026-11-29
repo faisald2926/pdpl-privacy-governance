@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.98,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "IBANs",
+    "value": "iban"
+   },
+   {
+    "quote": "salaries",
+    "value": "salary_income"
+   },
+   {
+    "quote": "national IDs",
+    "value": "national_id"
+   }
+  ]
+ }
+}

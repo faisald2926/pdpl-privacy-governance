@@ -1,0 +1,43 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.64,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium with 2 severity and 2 likelihood points, and the residual level remains Medium with 2 severity points after safeguards. Review priority is P3 and a DPIA is not required. The main risk is financial account or card data with direct financial loss possible. The likelihood is high due to processors handling data on behalf of the controller and broad internal access. Safeguards not applied include encryption and access control.",
+  "summary_ar": "المستوى الجوهري متوسط مع 2 شدة و2 احتمال، والمستوى المتبقي متوسط مع 2 شدة بعد الإجراءات الوقائية. أولوية المراجعة هي P3 ولا يتطلب الأمر إجراء تقييم تأثير حماية البيانات. المخاطر الرئيسية هي بيانات الحسابات أو البطاقات المالية مع احتمال مباشر للخسارة المالية. احتمالية المخاطر عالية بسبب أن المعالجات تتعامل مع البيانات نيابة عن المتحكم والوصول الداخلي واسع بدلاً من الحاجة إلى المعرفة. الإجراءات الوقائية غير مطبقة تشمل التشفير والتحكم في الوصول.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-08",
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "Financial account or card data: direct financial loss possible (platform factor). Processors handle the data on the controller's behalf. Broad internal access (organisation-wide) instead of need-to-know.",
+    "ar": "بيانات الحسابات أو البطاقات المالية: احتمال مباشر للخسارة المالية (عامل المنصة). المعالجات تتعامل مع البيانات نيابة عن المتحكم. الوصول الداخلي واسع بدلاً من الحاجة إلى المعرفة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Encryption at rest and in transit (no evidence attached). Role-based, need-to-know access with logging and periodic review (no evidence attached).",
+    "ar": "التشفير في حالة الراحة وأثناء النقل (لا يوجد دليل مرفق). الوصول بناءً على الدور والحاجة إلى المعرفة مع تسجيل ومراجعة دورية (لا يوجد دليل مرفق)."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Safeguards not applied: Encryption at rest and in transit (no evidence attached). Role-based, need-to-know access with logging and periodic review (no evidence attached).",
+    "ar": "الإجراءات الوقائية غير مطبقة: التشفير في حالة الراحة وأثناء النقل (لا يوجد دليل مرفق). الوصول بناءً على الدور والحاجة إلى المعرفة مع تسجيل ومراجعة دورية (لا يوجد دليل مرفق)."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "DPIA triggers: none",
+    "ar": "تشغيل تقييم تأثير حماية البيانات: لا يوجد"
+   }
+  ]
+ }
+}

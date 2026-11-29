@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.5,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the data is encrypted and handled by processors on the controller's behalf, reducing the likelihood and severity of risks.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن البيانات مشفرة وتُدار بواسطة مُعالجين على حساب المُسيطر، مما يقلل من احتمال وخطورة المخاطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which reduces the likelihood of data breaches.",
+    "ar": "يُعالج المُعالجين البيانات على حساب المُسيطر، مما يقلل من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit is applied, which reduces the severity of potential data breaches.",
+    "ar": "تم تطبيق التشفير أثناء الراحة وخلال النقل، مما يقلل من خطورة اختراق البيانات المحتملة."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards (e.g. standard contractual clauses) are not applied, which is assumed to be a missing safeguard.",
+    "ar": "لم تُستخدم ضمانات نقل موثقة (مثل بنود العقود القياسية)، وهذا يُعتبر غياب حماية مُفترضة."
+   }
+  ]
+ }
+}

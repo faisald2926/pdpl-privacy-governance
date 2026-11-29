@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.1,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة تُعالج، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, increasing the likelihood of risk.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, or data is kept indefinitely, which increases the likelihood of risk.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو يتم الاحتفاظ بالبيانات إلى الأبد، مما يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-07",
+     "LIK-09"
+    ],
+    "en": "Assumed factors like continuous monitoring, linking datasets, new technology, and marketing use increase the likelihood of risk.",
+    "ar": "عوامل مُفترضَة مثل مراقبة المستخدمين بشكل مستمر، وربط قواعد البيانات، وتقنية جديدة، واستخدام البيانات للتسويق تزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Broad internal access means more people can access the data, increasing the likelihood of risk.",
+    "ar": "الوصول الداخلي الواسع يعني أن المزيد من الأشخاص يمكنهم الوصول إلى البيانات، مما يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05"
+    ],
+    "en": "Assumed DPIA triggers like processing sensitive data, linking datasets, continuous monitoring, and using new technologies are all factors that increase the risk.",
+    "ar": "عوامل مُفترضَة مثل معالجة البيانات الحساسة، وربط قواعد البيانات، ومراقبة المستخدمين بشكل مستمر، واستخدام تقنيات جديدة جميعها عوامل تزيد من الخطر."
+   }
+  ]
+ }
+}

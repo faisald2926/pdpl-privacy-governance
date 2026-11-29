@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.87,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 1471 rows of customer contacts data, with the highest PDPL category being personal and the highest NDMO level being confidential. The table has 4 personal data columns and 7 pending review columns.",
+  "about_en": "This table contains 1471 rows of customer contacts data, with the highest PDPL category being personal and the highest NDMO level being confidential. The table has 4 personal data columns and 7 pending review columns.",
+  "privacy_points_ar": [
+   "1. 11% of notes in a non-standard format.",
+   "2. 4 personal data columns.",
+   "3. 7 pending review columns.",
+   "4. 1 foreign key relationship to the 'customers' table."
+  ],
+  "privacy_points_en": [
+   "1. 11% of notes in a non-standard format.",
+   "2. 4 personal data columns.",
+   "3. 7 pending review columns.",
+   "4. 1 foreign key relationship to the 'customers' table."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذه البيانات؟",
+   "2. من لديه حق الوصول إلى هذه البيانات؟",
+   "3. ما هي فترة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this data?",
+   "2. Who has access to this data?",
+   "3. What is the retention period for this data?"
+  ]
+ }
+}

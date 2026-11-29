@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.91,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "data_subject_categories",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "data_subjects_count",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "collection_sources",
+    "stated": true,
+    "quote": "Your personal data, which for these purposes constitutes names and email addresses, is being collected"
+   },
+   {
+    "key": "automated_decisions",
+    "stated": true,
+    "quote": "No automated decisions are made about people."
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "People are not continuously monitored or tracked."
+   },
+   {
+    "key": "links_datasets_from_different_sources",
+    "stated": true,
+    "quote": "Datasets from different sources are not linked."
+   },
+   {
+    "key": "serious_harm_likely",
+    "stated": true,
+    "quote": "Serious harm is not likely."
+   }
+  ]
+ }
+}

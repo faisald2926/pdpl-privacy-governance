@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Precise delivery locations",
+    "field": "geolocation"
+   },
+   {
+    "quote": "delivery locations of 150,000 customers",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "150,000 customers",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "150,000 customers",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "sent to a US maps API",
+    "field": "recipients"
+   },
+   {
+    "quote": "sent to a US maps API",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "a US maps API",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 150000,
+  "recipients": [
+   {
+    "name": "US maps API provider",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "data_types": [
+   "geolocation"
+  ]
+ },
+ "frontier_request": "r0037"
+}

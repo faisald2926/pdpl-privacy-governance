@@ -1,0 +1,55 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.96,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+    "field": "recipients"
+   },
+   {
+    "quote": "لم يحدد مالك المنتج عدد العملاء",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "لا تخرج البيانات من المملكة",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "الأساس النظامي غير محدد",
+    "field": "legal_basis"
+   }
+  ],
+  "recipients": [
+   {
+    "name": "none",
+    "role": "other",
+    "country": "SA"
+   }
+  ],
+  "data_types": [
+   "unknown",
+   "free_text_personal",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "full_name",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic"
+  ]
+ }
+}

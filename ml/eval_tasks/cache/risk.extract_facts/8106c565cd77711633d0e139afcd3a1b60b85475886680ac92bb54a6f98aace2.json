@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.48,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Learning data of 250,000 pupils",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "registered by their parents",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "hosted by a learning platform",
+    "field": "controller_type"
+   }
+  ],
+  "data_subjects_count": 250000,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "email",
+   "phone",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "consent_or_preference"
+  ]
+ }
+}

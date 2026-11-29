@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 11.37,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"legacy.pos_card_log\" في النظام \"Rawabi Retail\" يحتوي على سجلات متعلقة بالمعاملات المالية، ويحتوي على بيانات شخصية ومستوى حماية عالٍ.",
+  "about_en": "The table \"legacy.pos_card_log\" in the system \"Rawabi Retail\" contains records related to financial transactions, and includes personal data with a high level of protection.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية وبيانات مالية، مع وجود بيانات تُعتبر محظورة مثل أرقام بطاقات الائتمان الكاملة.",
+   "يحتوي الجدول على بيانات غير مُقيَّمة، مما يستدعي مراجعة شاملة.",
+   "يوجد 2.2% من قيم أرقام بطاقات الائتمان التي لا تجتاز رقم التحقق، مما يشير إلى مشكلة في البيانات.",
+   "يحتوي الجدول على بيانات تُعتبر من مستوى \"top_secret\"، مما يتطلب إجراءات حماية إضافية."
+  ],
+  "privacy_points_en": [
+   "The table contains personal and financial data, including prohibited data such as full credit card numbers.",
+   "The table contains unreviewed data, requiring a comprehensive review.",
+   "2.2% of credit card number values fail the checksum, indicating a data issue.",
+   "The table contains data classified as \"top_secret\", requiring additional protective measures."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين أرقام بطاقات الائتمان الكاملة في هذا الجدول؟",
+   "من هو المالك المسؤول عن هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing full credit card numbers in this table?",
+   "Who is the owner responsible for this table?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

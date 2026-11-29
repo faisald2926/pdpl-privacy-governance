@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "alleged offences",
+    "field": "criminal_record"
+   },
+   {
+    "quote": "Reports of alleged offences",
+    "field": "free_text_personal"
+   },
+   {
+    "quote": "by 5,000 employees",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "5,000 employees",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "run by a hotline provider in the UK",
+    "field": "recipients"
+   },
+   {
+    "quote": "hotline provider in the UK",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "in the UK",
+    "field": "transfer_countries"
+   }
+  ],
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_subjects_count": 5000,
+  "recipients": [
+   {
+    "name": "Hotline provider",
+    "role": "processor",
+    "country": "GB"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB"
+  ],
+  "data_types": [
+   "criminal_record",
+   "free_text_personal"
+  ]
+ },
+ "frontier_request": "r0053"
+}

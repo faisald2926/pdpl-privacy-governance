@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 5.98,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.payroll\" في النظام \"Rawabi Retail\" يحتوي على بيانات مرتبطة بالرواتب والخصومات المتعلقة بالموظفين.",
+  "about_en": "The table \"hr.payroll\" in the system \"Rawabi Retail\" contains data related to salaries and deductions related to employees.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية ومالية مرتبطة بالموظفين.",
+   "يوجد تعلقات مع جدول \"hr.employees\" قد تؤدي إلى تجميع بيانات الموظفين.",
+   "جميع الأعمدة معلقة للتدقيق، ولا توجد إجراءات حماية واضحة.",
+   "يوجد بيانات مالية مباشرة مثل IBAN وخصومات الرواتب."
+  ],
+  "privacy_points_en": [
+   "The table contains personal and financial data related to employees.",
+   "There are relationships with the \"hr.employees\" table that could lead to employee data aggregation.",
+   "All columns are pending review, and there are no clear protection measures.",
+   "There are direct financial data such as IBAN and salary deductions."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول \"hr.payroll\"؟",
+   "من لديه الوصول إلى بيانات الرواتب والخصومات؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the \"hr.payroll\" table?",
+   "Who has access to salary and deduction data?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

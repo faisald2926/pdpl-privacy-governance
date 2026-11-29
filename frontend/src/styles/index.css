@@ -1,0 +1,290 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/* Dark mode is class-driven (html.dark) so the user's choice can override the OS. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Tailwind theme: every colour utility points at a CSS variable from tokens.css,
+ * so light/dark switch in one place. The default Tailwind palette is removed on purpose:
+ * components may only use design tokens.
+ */
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-canvas: var(--c-canvas);
+  --color-surface: var(--c-surface);
+  --color-surface-2: var(--c-surface-2);
+  --color-surface-3: var(--c-surface-3);
+  --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
+  --color-fg: var(--c-fg);
+  --color-fg-muted: var(--c-fg-muted);
+  --color-fg-subtle: var(--c-fg-subtle);
+  --color-scrim: var(--c-scrim);
+  --color-focus: var(--c-focus);
+
+  --color-primary: var(--c-primary);
+  --color-primary-hover: var(--c-primary-hover);
+  --color-primary-active: var(--c-primary-active);
+  --color-primary-soft: var(--c-primary-soft);
+  --color-primary-strong: var(--c-primary-strong);
+  --color-primary-line: var(--c-primary-line);
+  --color-on-primary: var(--c-on-primary);
+
+  --color-accent: var(--c-accent);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-accent-strong: var(--c-accent-strong);
+  --color-accent-line: var(--c-accent-line);
+
+  --color-ai: var(--c-ai);
+  --color-ai-soft: var(--c-ai-soft);
+  --color-ai-strong: var(--c-ai-strong);
+  --color-ai-line: var(--c-ai-line);
+
+  --color-success: var(--c-success);
+  --color-success-soft: var(--c-success-soft);
+  --color-success-strong: var(--c-success-strong);
+  --color-success-line: var(--c-success-line);
+  --color-warning: var(--c-warning);
+  --color-warning-soft: var(--c-warning-soft);
+  --color-warning-strong: var(--c-warning-strong);
+  --color-warning-line: var(--c-warning-line);
+  --color-danger: var(--c-danger);
+  --color-danger-hover: var(--c-danger-hover);
+  --color-danger-soft: var(--c-danger-soft);
+  --color-danger-strong: var(--c-danger-strong);
+  --color-danger-line: var(--c-danger-line);
+  --color-info: var(--c-info);
+  --color-info-soft: var(--c-info-soft);
+  --color-info-strong: var(--c-info-strong);
+  --color-info-line: var(--c-info-line);
+
+  --color-neutral: var(--c-sev0-dot);
+  --color-neutral-soft: var(--c-sev0-soft);
+  --color-neutral-strong: var(--c-sev0-strong);
+  --color-neutral-line: var(--c-sev0-line);
+  --color-sev1: var(--c-sev1-dot);
+  --color-sev1-soft: var(--c-sev1-soft);
+  --color-sev1-strong: var(--c-sev1-strong);
+  --color-sev1-line: var(--c-sev1-line);
+  --color-sev2: var(--c-sev2-dot);
+  --color-sev2-soft: var(--c-sev2-soft);
+  --color-sev2-strong: var(--c-sev2-strong);
+  --color-sev2-line: var(--c-sev2-line);
+  --color-sev3: var(--c-sev3-dot);
+  --color-sev3-soft: var(--c-sev3-soft);
+  --color-sev3-strong: var(--c-sev3-strong);
+  --color-sev3-line: var(--c-sev3-line);
+
+  --color-brand: var(--c-brand);
+  --color-brand-fg: var(--c-brand-fg);
+  --color-brand-muted: var(--c-brand-muted);
+  --color-brand-line: var(--c-brand-line);
+  --color-brand-accent: var(--c-brand-accent);
+  --color-brand-accent-fg: var(--c-brand-accent-fg);
+
+  --color-chart-1: var(--c-chart-1);
+  --color-chart-2: var(--c-chart-2);
+  --color-chart-3: var(--c-chart-3);
+  --color-chart-4: var(--c-chart-4);
+  --color-chart-5: var(--c-chart-5);
+  --color-chart-6: var(--c-chart-6);
+  --color-chart-7: var(--c-chart-7);
+  --color-chart-8: var(--c-chart-8);
+
+  --font-sans: 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, 'Segoe UI', Tahoma, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, monospace;
+
+  /* Type scale (~1.125 steps, generous leading for Arabic). */
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.125rem;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 0.875rem;
+  --text-base--line-height: 1.375rem;
+  --text-md: 0.9375rem;
+  --text-md--line-height: 1.5rem;
+  --text-lg: 1.0625rem;
+  --text-lg--line-height: 1.625rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 2rem;
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: 2.375rem;
+
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 14px;
+
+  --shadow-xs: 0 1px 0 0 var(--c-shadow-xs);
+  --shadow-sm: 0 1px 2px 0 var(--c-shadow-xs);
+  --shadow-pop: 0 12px 32px -12px var(--c-shadow-pop), 0 2px 6px -2px var(--c-shadow-xs);
+
+  --animate-fade-in: fade-in 160ms ease-out;
+  --animate-fade-out: fade-out 120ms ease-in;
+  --animate-pop-in: pop-in 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-pop-out: pop-out 120ms ease-in;
+  --animate-drawer-in-start: drawer-in-start 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-drawer-out-start: drawer-out-start 160ms ease-in;
+  --animate-drawer-in-end: drawer-in-end 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-drawer-out-end: drawer-out-end 160ms ease-in;
+  --animate-toast-in: toast-in 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-shimmer: shimmer 1.6s ease-in-out infinite;
+  --animate-indeterminate: indeterminate 1.4s ease-in-out infinite;
+  --animate-trace: trace 1.2s cubic-bezier(0.3, 0.6, 0.2, 1) 0.15s both;
+  --animate-node-in: node-in 480ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes fade-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
+  }
+  @keyframes pop-in {
+    from { opacity: 0; transform: translateY(4px) scale(0.98); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes pop-out {
+    from { opacity: 1; transform: none; }
+    to { opacity: 0; transform: scale(0.98); }
+  }
+  /* --dir is 1 in LTR and -1 in RTL, so "start" always slides in from the reading start. */
+  @keyframes drawer-in-start {
+    from { transform: translateX(calc(-100% * var(--dir))); }
+    to { transform: none; }
+  }
+  @keyframes drawer-out-start {
+    from { transform: none; }
+    to { transform: translateX(calc(-100% * var(--dir))); }
+  }
+  @keyframes drawer-in-end {
+    from { transform: translateX(calc(100% * var(--dir))); }
+    to { transform: none; }
+  }
+  @keyframes drawer-out-end {
+    from { transform: none; }
+    to { transform: translateX(calc(100% * var(--dir))); }
+  }
+  @keyframes toast-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes shimmer {
+    0% { opacity: 1; }
+    50% { opacity: 0.55; }
+    100% { opacity: 1; }
+  }
+  /* The sign-in trace draws itself once, on load (pathLength="1" on the path). */
+  @keyframes trace {
+    from { stroke-dashoffset: 1; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes node-in {
+    from { opacity: 0; transform: scale(0.4); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes indeterminate {
+    0% { transform: translateX(calc(-100% * var(--dir))); }
+    100% { transform: translateX(calc(250% * var(--dir))); }
+  }
+}
+
+@layer base {
+  :root {
+    --dir: 1;
+  }
+  [dir='rtl'] {
+    --dir: -1;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--c-canvas);
+    color: var(--c-fg);
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+    min-height: 100dvh;
+  }
+
+  /* Latin headings get a hair of negative tracking; Arabic never gets letter-spacing (it breaks joining). */
+  :lang(en) h1,
+  :lang(en) h2 {
+    letter-spacing: -0.01em;
+  }
+
+  /* Selection is the signature teal. */
+  ::selection {
+    background-color: var(--c-accent-soft);
+    color: var(--c-accent-strong);
+  }
+
+  /* One focus treatment for everything keyboard-reachable. */
+  :focus-visible {
+    outline: 2px solid var(--c-focus);
+    outline-offset: 2px;
+  }
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']) {
+    cursor: pointer;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--c-line-strong) transparent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Mirrors direction-implying icons (chevrons, arrows) in RTL. */
+  .flip-rtl:where([dir='rtl'] *) {
+    transform: scaleX(-1);
+  }
+
+  /* Diagonal hatch: the platform's visual sign for "provisional" (uncalibrated, AI-suggested). */
+  .hatch {
+    background-image: repeating-linear-gradient(
+      135deg,
+      color-mix(in oklab, currentColor 45%, transparent) 0 2px,
+      transparent 2px 6px
+    );
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+}

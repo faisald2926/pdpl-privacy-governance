@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.08,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "children (name, date of birth",
+    "value": "students"
+   },
+   {
+    "quote": "parents (names, home address",
+    "value": "business_contacts"
+   },
+   {
+    "quote": "employees (home information",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "required State of Maryland child registration requirements",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "required State of Maryland child registration requirements",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "Data within the Procare system contain information about children",
+    "value": "other_internal_system"
+   },
+   {
+    "quote": "Data within the Procare system contain information about parents",
+    "value": "other_internal_system"
+   },
+   {
+    "quote": "Data within the Procare system contain information about employees",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

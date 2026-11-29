@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.12,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves credit and financial data, which can lead to serious harm, and there are no safeguards in place.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات الائتمان والمالية التي قد تؤدي إلى ضرر جسيم، ولا توجد أي ضمانات أمان.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-08"
+    ],
+    "en": "Credit and financial data are processed, which can lead to direct financial loss and serious harm.",
+    "ar": "تُعالج بيانات الائتمان والمالية، والتي قد تؤدي إلى خسائر مالية مباشرة وضرر جسيم."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions are made without human review, which increases the risk of harm.",
+    "ar": "تُتخذ قرارات تلقائية دون مراجعة بشرية، مما يزيد من خطر الضرر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means serious harm to privacy is likely.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن الضرر الجسيم للخصوصية ممكن."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the risk of misuse.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من خطر الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "Internal access is broad, which means more people can access the data than necessary.",
+    "ar": "الوصول الداخلي واسع، مما يعني أن أكثر أشخاص يمكنهم الوصول إلى البيانات من اللازم."
+   },
+   {
+    "factor_ids": [
+     "collection_sources"
+    ],
+    "en": "The data sources are unknown, which makes it harder to assess the full risk.",
+    "ar": "مصادر البيانات غير معروفة، مما يجعل من الصعب تقييم الخطر بشكل كامل."
+   }
+  ]
+ }
+}

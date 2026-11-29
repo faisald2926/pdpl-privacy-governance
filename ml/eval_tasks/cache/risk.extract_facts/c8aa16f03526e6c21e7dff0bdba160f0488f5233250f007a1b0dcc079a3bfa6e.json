@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "ربط ملفات العملاء بمجموعة بيانات",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "من وسيط بيانات",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "لأغراض التسويق بالبريد",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ملفات العملاء",
+    "field": "data_subject_categories"
+   }
+  ],
+  "purpose_category": "marketing",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "links_datasets_from_different_sources": true
+ },
+ "frontier_request": "r0048"
+}

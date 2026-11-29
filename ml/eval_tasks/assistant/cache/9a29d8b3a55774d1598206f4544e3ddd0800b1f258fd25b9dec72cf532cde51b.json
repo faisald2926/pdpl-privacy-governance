@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "crm.customers"}}], "seconds": 0.766, "prompt_tokens": 4487, "output_tokens": 22}

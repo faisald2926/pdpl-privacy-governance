@@ -1,0 +1,51 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.01,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood of a data breach was reduced to 1 out of 4 after applying safeguards like encryption.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو منخفض لأن احتمال اختراق البيانات تراجع إلى 1 من 4 بعد تطبيق إجراءات مثل التشفير.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects many people, which contributes to the inherent risk being Medium.",
+    "ar": "المعالجة الضخمة تؤثر على عدد كبير من الأشخاص، مما يسهم في أن مستوى المخاطر الأصلية هو متوسط."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-04"
+    ],
+    "en": "The likelihood was Medium because the data is processed by third parties and there is no defined retention period.",
+    "ar": "كان احتمال المخاطر متوسطًا لأن البيانات تُعالج بواسطة طرف ثالث ولا يوجد فترة احتفاظ محددة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit reduces the likelihood of a breach, leading to the residual risk being Low.",
+    "ar": "تشفير البيانات أثناء الراحة وخلال النقل يقلل من احتمال اختراق البيانات، مما يؤدي إلى مستوى المخاطر بعد تطبيق الإجراءات منخفض."
+   },
+   {
+    "factor_ids": [
+     "MIT-RETENTION-AUTOMATION"
+    ],
+    "en": "Automatic deletion of data was not applied, but it does not address any of the existing factors.",
+    "ar": "لم يتم تطبيق حذف البيانات تلقائيًا، ولكن هذا لا يعالج أي من العوامل الموجودة."
+   },
+   {
+    "factor_ids": [],
+    "en": "No written DPIA is required because the residual risk is Low and there are no DPIA triggers.",
+    "ar": "لا يوجد حاجة لإجراء تقييم تأثير خاص (DPIA) كتابيًا لأن مستوى المخاطر بعد تطبيق الإجراءات منخفض ولا يوجد محفزات لإجراء DPIA."
+   },
+   {
+    "factor_ids": [],
+    "en": "Review priority is P3, meaning it is not urgent but should be reviewed periodically.",
+    "ar": "مستوى الأولوية هو P3، مما يعني أنه غير عاجل ولكن يجب مراجعته بشكل دوري."
+   }
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.22,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the severity was reduced from High to Medium by the applied safeguards, mainly due to encryption, pseudonymisation, and documented transfer safeguards.",
+  "summary_ar": "مستوى المخاطر الخطرة هو متوسط لأن المخاطر كانت مرتفعة في البداية ولكنها تراجعت إلى متوسط بفضل الإجراءات المتخذة مثل التشفير والتحويف والإجراءات الموثقة لنقل البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "Processing of sensitive data (DPIA-T01) contributed to the inherent High risk due to the nature of the data being processed.",
+    "ar": "معالجة البيانات الحساسة (DPIA-T01) ساهمت في مستوى المخاطر المرتفع الأصلي بسبب طبيعة البيانات المعالجة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "The likelihood was high because processors handle the data on the controller's behalf (LIK-02) and data is transferred or accessed outside the Kingdom (LIK-03).",
+    "ar": "كان الاحتمال مرتفع لأن المُعالجين يتعاملون مع البيانات نيابة عن المُسيطر (LIK-02) والبيانات تُنقل أو تُصلح خارج المملكة (LIK-03)."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-03"
+    ],
+    "en": "The severity was high due to sensitive data (SEV-01) and data showing that parents are unknown (SEV-03), which can cause serious social harm.",
+    "ar": "كانت المخاطر مرتفعة بسبب البيانات الحساسة (SEV-01) والبيانات التي تُظهر أن الأباء غير معروفين (SEV-03)، والتي يمكن أن تسبب ضررًا اجتماعيًا جسيمًا."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit (MIT-ENCRYPTION) reduced the severity of the risk.",
+    "ar": "التشفير في الراحة والنقل (MIT-ENCRYPTION) خفّض من مستوى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers (MIT-PSEUDONYMISATION) reduced the severity of the risk.",
+    "ar": "التحويف المباشر للمُعرفين (MIT-PSEUDONYMISATION) خفّض من مستوى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards (MIT-TRANSFER-SAFEGUARDS) reduced the likelihood of the risk.",
+    "ar": "الإجراءات الموثقة لنقل البيانات (MIT-TRANSFER-SAFEGUARDS) خفّضت من احتمال المخاطر."
+   }
+  ]
+ }
+}

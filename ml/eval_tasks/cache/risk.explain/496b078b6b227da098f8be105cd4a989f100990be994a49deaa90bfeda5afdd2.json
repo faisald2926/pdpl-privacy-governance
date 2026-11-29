@@ -1,0 +1,65 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.43,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the severity remains high but the likelihood has been reduced by safeguards.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن الخطورة تبقى مرتفعة لكن الاحتمال تمت تقليله بفضل الإجراءات الأمنية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04",
+     "SEV-07"
+    ],
+    "en": "The inherent risk was high due to processing sensitive data, including health data and official identity information, which are considered serious risks under the law.",
+    "ar": "كانت الخطورة الأصلية مرتفعة بسبب معالجة بيانات حساسة، بما في ذلك بيانات الصحة ووثائق الهوية الرسمية، والتي تُعتبر خطراً جسيماً وفقاً للقانون."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "The likelihood of data being disclosed or accessed widely was high due to sharing with other entities, processors handling the data, and broad internal access.",
+    "ar": "كان احتمال تسريب البيانات أو الوصول إليها بشكل واسع النطاق مرتفع بسبب مشاركة البيانات مع جهات أخرى، وتشغيل المُعالجين للبيانات، والوصول الداخلي الواسع."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Safeguards like access control and encryption reduced the likelihood to medium, but the severity remained high due to the nature of the data.",
+    "ar": "الإجراءات الأمنية مثل التحكم في الوصول والشفير خفضت الاحتمال إلى مستوى متوسط، لكن الخطورة تبقى مرتفعة بسبب طبيعة البيانات."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing increases the impact of a breach, making the risk more serious.",
+    "ar": "المعالجة على نطاق واسع تزيد من تأثير اختراق البيانات، مما يجعل الخطر أكثر جسامة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "Assumed factors that contributed to the high likelihood include data sharing, third-party handling, and broad internal access.",
+    "ar": "عوامل مُفترضَة ساهمت في الاحتمال المرتفع تشمل مشاركة البيانات، وتشغيل المُعالجين، والوصول الداخلي الواسع."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04",
+     "SEV-07"
+    ],
+    "en": "Assumed factors that contributed to the high severity include processing sensitive data, health data, and official identity information.",
+    "ar": "عوامل مُفترضَة ساهمت في الخطورة المرتفعة تشمل معالجة بيانات حساسة، بيانات الصحة، ووثائق الهوية الرسمية."
+   }
+  ]
+ }
+}

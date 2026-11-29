@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.22,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "provide direct evidence about the risks to health",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "All personal identifiable information is planned to be retained until the end of the study",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "data concerning health; information about incidences of cancer; mortality information",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "no plans to end recruitment for the foreseeable future",
+   "value": false
+  }
+ }
+}

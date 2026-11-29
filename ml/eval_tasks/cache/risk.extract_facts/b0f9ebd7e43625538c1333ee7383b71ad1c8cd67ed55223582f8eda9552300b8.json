@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.68,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "سحابة مورد أجهزة محلي",
+    "name": "سحابة مورد أجهزة محلي",
+    "role": "processor",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "محلي",
+   "value": false
+  },
+  "access_scope": {
+   "quote": "نظام حضور بالبصمة",
+   "value": "organisation_wide"
+  }
+ }
+}

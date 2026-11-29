@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.49,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "يتخذ النظام القرار تلقائياً دون تدخل بشري",
+   "value": "solely_automated"
+  },
+  "profiling": {
+   "quote": "تقوم الجهة بمطابقة بيانات المستفيدين مع سجلات وزارة الموارد البشرية",
+   "value": true
+  }
+ }
+}

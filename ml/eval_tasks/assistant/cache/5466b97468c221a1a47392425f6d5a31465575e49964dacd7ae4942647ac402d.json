@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "How do certainty and the referee work?"}}], "seconds": 0.943, "prompt_tokens": 2123, "output_tokens": 27}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.82,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "نظام توظيف يرفض المرشحين آلياً",
+   "value": "employment_hr"
+  },
+  "legal_basis": {
+   "quote": "باستخدام نموذج تعلم آلي جديد",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "نظام توظيف يرفض المرشحين آلياً",
+   "value": "private_entity"
+  }
+ }
+}

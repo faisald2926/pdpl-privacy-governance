@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.99,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الأشخاص ذوي الإعاقة",
+    "value": "patients"
+   },
+   {
+    "quote": "الأشخاص ذوي الإعاقة",
+    "value": "public"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "وكالات حكومية مختلفة",
+    "value": "third_party"
+   },
+   {
+    "quote": "الولايات والأقاليم",
+    "value": "third_party"
+   },
+   {
+    "quote": "مجتمع الإعاقة",
+    "value": "third_party"
+   }
+  ]
+ }
+}

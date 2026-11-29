@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.68,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "last four digits of the card",
+    "value": "card_token_or_last4"
+   }
+  ]
+ }
+}

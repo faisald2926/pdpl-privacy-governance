@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.22,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "your documented identity attributes",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "You need to review relevant information from those other services",
+    "value": "third_party"
+   }
+  ]
+ }
+}

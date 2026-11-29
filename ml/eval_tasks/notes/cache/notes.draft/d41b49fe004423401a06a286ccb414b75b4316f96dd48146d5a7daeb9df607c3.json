@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.68,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول 'app.app_users' في نظام 'Rawabi Retail' يحتوي على 3575 صفًا من بيانات الأشخاص. البيانات حساسة وتشمل معلومات شخصية ومعلومات سرية للغاية. هناك 9 أعمدة في المجموع، 6 منها تحتوي على بيانات شخصية و0 بيانات حساسة. الجدول لا يزال قيد المراجعة.",
+  "about_en": "This 'app.app_users' table in the 'Rawabi Retail' system contains 3575 rows of person data. The data is sensitive and includes personal and top-secret information. There are 9 columns in total, 6 of which contain personal data and 0 sensitive data. The table is still under review.",
+  "privacy_points_ar": [
+   "البيانات الشخصية الحساسة",
+   "عمود 'last_login_ip' يحتوي على بيانات غير مباشرة",
+   "عمود 'password_hash' يحتوي على بيانات سرية للغاية"
+  ],
+  "privacy_points_en": [
+   "Sensitive personal data",
+   "Column 'last_login_ip' contains indirect identifier data",
+   "Column 'password_hash' contains top-secret data"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات؟",
+   "ما هي البيانات المفقودة أو غير المكتملة في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy?",
+   "What data is missing or incomplete in the table?"
+  ]
+ }
+}

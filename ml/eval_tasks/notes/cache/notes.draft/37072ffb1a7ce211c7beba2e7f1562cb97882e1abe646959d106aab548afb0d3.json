@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 9.17,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'crm.customers' في نظام 'Rawabi Retail' يحتوي على 5100 صف من بيانات الأشخاص. البيانات الشخصية تشمل معلومات حساسة مثل الاسم الكامل، تاريخ الميلاد، الجنسية، ورقم الهوية الوطنية. نسبة القيمة المنخفضة هي 2.8% تجاوزت مدة الاحتفاظ (5 سنوات) و40% بلا موافقة مسجلة.",
+  "about_en": "The 'crm.customers' table in the 'Rawabi Retail' system contains 5100 rows of personal data. The personal data includes sensitive information such as full name, date of birth, nationality, and national ID. The low value score is 2.8% exceeded the retention period of 5 years and 40% have no recorded consent.",
+  "privacy_points_ar": [
+   "بيانات حساسة: معلومات حساسة مثل الاسم الكامل، تاريخ الميلاد، الجنسية، ورقم الهوية الوطنية.",
+   "عمليات الربط: يحتوي الجدول على 9 علاقات مع جداول أخرى.",
+   "موافقة غير معروفة: 40% من الصفوف ليس لديهم موافقة مسجلة."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: The table contains sensitive personal data such as full name, date of birth, nationality, and national ID.",
+   "Joins: The table has 9 relationships with other tables.",
+   "Consent unknown: 40% of rows have no recorded consent."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'crm.customers'؟",
+   "ما هي سياسة الاحتفاظ بالبيانات؟",
+   "ما هي الإجراءات المتبعة لضمان الامتثال لمتطلبات حماية البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'crm.customers' table?",
+   "What is the data retention policy?",
+   "What measures are in place to ensure compliance with data protection requirements?"
+  ]
+ }
+}

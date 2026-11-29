@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 18.61,
+ "ok": true,
+ "output": {
+  "about_ar": "نشاط معالجة كاميرات المراقبة في المتاجر",
+  "about_en": "Processing activity of CCTV in stores",
+  "privacy_points_ar": [
+   "بيانات حساسة: لقطات كاميرات المراقبة (الوجوه والحركات)",
+   "بيانات شخصية: تقارير الحوادث (النص الحر)",
+   "التحكم في الوصول: صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: CCTV footage (faces, movements)",
+   "Personal data: Incident reports (free text)",
+   "Access control: Role-based, need-to-know access with logging and periodic review"
+  ],
+  "open_questions_ar": [
+   "الغرض: ما هو الهدف من نشاط معالجة كاميرات المراقبة في المتاجر؟",
+   "الوصول: من لديه حق الوصول إلى لقطات كاميرات المراقبة وتقارير الحوادث؟",
+   "التخزين: ما هو فترة الاحتفاظ بلقطات كاميرات المراقبة وتقارير الحوادث؟ (غير مؤكد)"
+  ],
+  "open_questions_en": [
+   "Purpose: What is the purpose of the CCTV processing activity in stores?",
+   "Access: Who has access to CCTV footage and incident reports?",
+   "Retention: What is the retention period for CCTV footage and incident reports? (Unconfirmed)"
+  ]
+ }
+}

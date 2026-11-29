@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.71,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "prevent lost revenues associated with fraudulent tax returns",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "to detect current fraudulent activity thus preventing future recurrences",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "Internal Revenue Service (IRS)",
+   "value": "public_entity"
+  }
+ }
+}

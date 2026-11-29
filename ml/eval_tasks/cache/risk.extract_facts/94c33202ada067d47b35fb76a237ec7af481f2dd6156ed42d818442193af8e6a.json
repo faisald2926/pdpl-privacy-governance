@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.87,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "business address",
+    "value": "street_address"
+   },
+   {
+    "quote": "business postcode",
+    "value": "postal_code"
+   },
+   {
+    "quote": "County Court Judgements",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "disqualified directorships",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "convictions against directors",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "failed directorships",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "bankruptcies",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "credit limit",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "business failure/business default probability",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "amount/value of accounts in collection",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "payment to terms and payment pattern",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "unpaid/late accounts",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "nature of grants and contracts applied for",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

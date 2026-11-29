@@ -1,0 +1,1073 @@
+{
+  "nav": {
+    "label": "Risk assessment"
+  },
+  "crumbs": {
+    "activities": "Processing activities",
+    "new": "New activity",
+    "activity": "Activity",
+    "edit": "Edit",
+    "assessment": "Assessment",
+    "report": "DPIA report",
+    "actions": "Action board"
+  },
+  "overview": {
+    "purpose": "Assess the privacy risk of each use of personal data. The module collects how data is used and who is affected, scores likelihood and severity with explained rules, and proposes mitigations for a specialist to approve.",
+    "does": [
+      "Collects purpose, legal basis, data types, data subjects, recipients, transfers and retention for each processing activity.",
+      "Flags missing information and never treats it as a sign of low risk.",
+      "Scores risk before and after protections and explains the difference.",
+      "Gives each risk an owner and an action, and re-assesses when the inputs change."
+    ],
+    "needs": [
+      "A description of the processing activity",
+      "The data catalog from Discovery (optional; pre-fills sensitive fields)"
+    ],
+    "outputs": [
+      "A risk register with versions and approvals",
+      "An impact assessment (DPIA) report when one is required"
+    ]
+  },
+  "status": {
+    "catalog_missing": "Discovery is not connected, so data categories are entered by hand and marked as declared.",
+    "not_configured": "Risk assessment is not configured yet.",
+    "rules_invalid": "The risk rules file is invalid, so no assessment is produced until it is fixed."
+  },
+  "common": {
+    "none": "—",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "remove": "Remove",
+    "actions": "Actions"
+  },
+  "home": {
+    "title": "Privacy risk assessment",
+    "description": "How each use of personal data is scored, why, and what reduces the risk. Rules first; the privacy officer approves.",
+    "new_activity": "New processing activity",
+    "register": "Activities register",
+    "kpis": "Key figures",
+    "kpi": {
+      "activities": "Processing activities",
+      "approved_one": "{{formatted}} approved and current",
+      "approved_other": "{{formatted}} approved and current",
+      "high_residual": "High / very high residual",
+      "dpia_required": "DPIAs required",
+      "pending_approval": "Pending approval",
+      "stale": "Stale approvals",
+      "re_review_one": "{{formatted}} in the re-review queue",
+      "re_review_other": "{{formatted}} in the re-review queue",
+      "blocked": "Blocked by missing facts"
+    },
+    "heatmap": {
+      "title": "Risk heat map",
+      "description": "Activities placed by severity and likelihood. Select a cell to list them.",
+      "switch": "Levels shown",
+      "residual": "Residual",
+      "inherent": "Inherent"
+    },
+    "queue": {
+      "title": "Re-review queue",
+      "description": "Assessments whose inputs changed after approval or whose data became more sensitive, most urgent first.",
+      "empty": "Nothing to re-review. Approvals match their inputs.",
+      "due": "Review by {{date}}"
+    },
+    "pending": {
+      "title": "Waiting for the privacy officer",
+      "description": "Submitted assessments awaiting approval or return.",
+      "empty": "No assessment is waiting for approval.",
+      "by_owner": "Owner: {{owner}}"
+    },
+    "blocked": {
+      "title": "Missing information",
+      "description": "A final assessment is not possible until these facts are answered.",
+      "empty": "Every activity has its required facts.",
+      "missing_one": "{{formatted}} required fact missing",
+      "missing_other": "{{formatted}} required facts missing"
+    },
+    "empty": {
+      "title": "No processing activities yet",
+      "body": "Register the first use of personal data: its purpose, data, people affected and recipients. It is assessed as soon as it is saved."
+    },
+    "rules_footer": "Rules {{version}} · last verified {{date}} · {{approval}}. Weights and thresholds are platform proposals, not law.",
+    "actions": "Action board",
+    "flow_hint": "Each activity has a data-flow map: open an activity and choose the Data-flow map tab."
+  },
+  "rules_approval": {
+    "pending_specialist_approval": "weights awaiting the specialist's sign-off",
+    "approved": "approved by the specialist"
+  },
+  "heatmap": {
+    "aria": "Risk heat map: severity by likelihood",
+    "severity": "Severity",
+    "likelihood": "Likelihood",
+    "cell_label_one": "{{count}} activity, {{level}}, severity {{severity}}, likelihood {{likelihood}}",
+    "cell_label_other": "{{count}} activities, {{level}}, severity {{severity}}, likelihood {{likelihood}}",
+    "selected": "{{level}} · severity {{severity}} × likelihood {{likelihood}}",
+    "how_residual": "Residual: after evidenced safeguards only.",
+    "how_inherent": "Inherent: before any safeguard.",
+    "clear": "Close the list",
+    "owner": "Owner: {{owner}}",
+    "missing_one": "{{count}} fact missing",
+    "missing_other": "{{count}} facts missing",
+    "open_flow": "Data-flow map"
+  },
+  "level": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "very_high": "Very high"
+  },
+  "priority": {
+    "P1": "P1 · review before any processing starts",
+    "P2": "P2 · review before launch",
+    "P3": "P3 · review within 30 days",
+    "P4": "P4 · annual review"
+  },
+  "workflow": {
+    "draft": "Draft",
+    "submitted": "Submitted",
+    "approved": "Approved",
+    "returned": "Returned",
+    "approved_stale": "Approval stale"
+  },
+  "contract": {
+    "draft": "Draft",
+    "incomplete": "Incomplete",
+    "in_review": "In review",
+    "approved": "Approved",
+    "stale": "Stale"
+  },
+  "activities": {
+    "title": "Processing activities",
+    "description": "The record of processing: each use of personal data with its assessment, status and review priority.",
+    "search": "Search by name, owner or key",
+    "count_one": "{{formatted}} activity",
+    "count_other": "{{formatted}} activities",
+    "filter": {
+      "status": "Filter by status",
+      "level": "Filter by residual level",
+      "any_status": "Any status",
+      "any_level": "Any residual level",
+      "draft": "Draft",
+      "incomplete": "Missing information",
+      "submitted": "Submitted",
+      "returned": "Returned",
+      "approved": "Approved",
+      "stale": "Stale approval",
+      "needs_re_review": "Needs re-review"
+    },
+    "col": {
+      "name": "Activity",
+      "purpose": "Purpose",
+      "dpia": "DPIA",
+      "inherent": "Inherent",
+      "residual": "Residual",
+      "status": "Status",
+      "priority": "Priority",
+      "updated": "Updated"
+    },
+    "dpia_required": "Required",
+    "dpia_not_required": "Not required",
+    "missing_one": "{{formatted}} missing",
+    "missing_other": "{{formatted}} missing",
+    "empty": {
+      "title": "No activities match",
+      "body": "Change the filters, or register a new processing activity."
+    }
+  },
+  "form": {
+    "create_title": "New processing activity",
+    "edit_title": "Edit processing activity",
+    "description": "Describe one use of personal data. Leave an answer as \"Not answered\" when you do not know: unknown answers count as risk factors until answered.",
+    "unknown_note": "Missing information never lowers the risk. Every unanswered fact is assumed to be present and is listed as an assumption until someone answers it.",
+    "sections": {
+      "general": "The activity",
+      "purpose": "Purpose and legal basis",
+      "purpose_hint": "Choose the closest category; the legal basis is reviewed by the privacy officer.",
+      "subjects": "People affected and sources",
+      "data": "Data used",
+      "recipients": "Recipients and transfers",
+      "processing": "Retention and how the data is processed"
+    },
+    "name_ar": "Name (Arabic)",
+    "name_en": "Name (English)",
+    "name_required": "Enter a name in at least one language.",
+    "purpose_ar": "Purpose (Arabic)",
+    "purpose_en": "Purpose (English)",
+    "purpose_help": "Why the data is processed, in one sentence.",
+    "description_ar": "Description (Arabic)",
+    "description_en": "Description (English)",
+    "owner": "Owner",
+    "owner_help": "The person accountable; evidence requests are addressed to them.",
+    "department": "Department",
+    "systems": "Systems",
+    "internal": "Internal recipients",
+    "list_help": "Separate entries with commas.",
+    "purpose_category": "Purpose category",
+    "legal_basis": "Legal basis",
+    "legal_basis_help": "\"Undetermined\" counts as missing.",
+    "controller_type": "Controller type",
+    "subjects": "Categories of data subjects",
+    "count": "Number of individuals (approx.)",
+    "count_help": "{{threshold}} or more counts as large scale (platform parameter).",
+    "large_scale": "Declared large scale",
+    "sources": "Where the data comes from",
+    "data_catalog_hint": "Pick fields from the Discovery catalog: their classification is carried in as observed.",
+    "data_manual_hint": "Discovery is not connected: add data categories by hand. They are marked as declared.",
+    "recipients": "Recipients",
+    "recipients_unknown": "Not answered",
+    "recipients_none": "No recipients",
+    "recipients_list": "List recipients",
+    "recipient_name": "Recipient",
+    "recipient_role": "Role",
+    "country": "Country",
+    "add_recipient": "Add recipient",
+    "recipients_invalid": "Every recipient needs a name; countries are two-letter codes.",
+    "transfers": "Transferred or accessed outside the Kingdom",
+    "countries": "Destination countries",
+    "countries_help": "Two-letter ISO codes, e.g. IE, US.",
+    "countries_invalid": "Use two-letter country codes.",
+    "retention": "Retention period",
+    "retention_custom": "Custom period",
+    "retention_help": "ISO-8601 duration, e.g. P18M or P7Y.",
+    "retention_invalid": "Use an ISO-8601 duration such as P2Y, or choose a preset.",
+    "automated": "Automated decisions",
+    "access_scope": "Who inside the organisation can access it",
+    "profiling": "Profiling",
+    "monitoring": "Continuous monitoring of people",
+    "new_technology": "New technology",
+    "linking": "Links datasets from different sources",
+    "serious_harm": "Serious harm to privacy is likely",
+    "measures": "Security measures in place",
+    "measures_help": "One per line. Safeguards that lower risk are recorded as mitigations, with evidence.",
+    "required": "Required.",
+    "create": "Register and assess",
+    "save": "Save and re-assess",
+    "created": "Activity registered and assessed.",
+    "saved": "Saved. The assessment was re-run.",
+    "ai_suggested": "AI suggested",
+    "ai": {
+      "title": "Describe it in your own words",
+      "description": "Suggests answers from a free-text description. Suggestions are marked and must be confirmed.",
+      "placeholder": "e.g. We send SMS offers to 400,000 customers using a gateway provider and keep the lists for 2 years.",
+      "run": "Suggest answers",
+      "apply": "Apply selected suggestions",
+      "applied": "Suggestions applied and marked as AI suggested.",
+      "nothing": "No answer could be suggested from this text.",
+      "evidence": "From: \"{{evidence}}\"",
+      "data_type": "Data category: {{type}}",
+      "missing": "Still to answer: {{fields}}",
+      "confirm_note": "A suggested answer blocks the final assessment until a person confirms it.",
+      "engine": {
+        "heuristic": "Keyword heuristic (no AI model)",
+        "model": "Local AI model"
+      }
+    }
+  },
+  "tri": {
+    "unknown": "Not answered",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "retention": {
+    "indefinite": "Kept indefinitely",
+    "until_purpose_ends": "Until the purpose ends",
+    "years_one": "{{count}} year",
+    "years_other": "{{count}} years",
+    "months_one": "{{count}} month",
+    "months_other": "{{count}} months",
+    "weeks_one": "{{count}} week",
+    "weeks_other": "{{count}} weeks",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days"
+  },
+  "retention_preset": {
+    "P30D": "30 days",
+    "P6M": "6 months",
+    "P1Y": "1 year",
+    "P2Y": "2 years",
+    "P3Y": "3 years",
+    "P5Y": "5 years",
+    "P10Y": "10 years",
+    "until_purpose_ends": "Until the purpose ends",
+    "indefinite": "Indefinitely",
+    "custom": "Other period…"
+  },
+  "enum": {
+    "purpose_category": {
+      "service_delivery": "Service delivery",
+      "account_management": "Account management",
+      "marketing": "Marketing",
+      "advertising_awareness": "Advertising / awareness",
+      "analytics": "Analytics",
+      "profiling_personalisation": "Profiling / personalisation",
+      "research_statistics": "Research / statistics",
+      "security_fraud_prevention": "Security / fraud prevention",
+      "legal_compliance": "Legal compliance",
+      "employment_hr": "Employment / HR",
+      "health_care": "Health care",
+      "other": "Other"
+    },
+    "legal_basis": {
+      "consent": "Consent",
+      "previous_agreement": "Prior agreement (contract)",
+      "another_law": "Required by another law",
+      "actual_interest": "Actual interest of the data subject",
+      "vital_interest": "Vital interest",
+      "public_entity_security_judicial": "Public entity: security or judicial",
+      "public_interest": "Public interest",
+      "legitimate_interest": "Legitimate interest",
+      "undetermined": "Undetermined"
+    },
+    "controller_type": {
+      "private_entity": "Private entity",
+      "public_entity": "Public entity",
+      "natural_person": "Natural person"
+    },
+    "subject": {
+      "customers": "Customers",
+      "employees": "Employees",
+      "job_applicants": "Job applicants",
+      "patients": "Patients",
+      "students": "Students",
+      "minors": "Minors",
+      "website_visitors": "Website visitors",
+      "business_contacts": "Business contacts",
+      "public": "General public",
+      "other": "Other"
+    },
+    "source": {
+      "data_subject": "The person themselves",
+      "legal_guardian": "A legal guardian",
+      "third_party": "A third party",
+      "publicly_available": "Publicly available",
+      "other_internal_system": "Another internal system"
+    },
+    "recipient_role": {
+      "processor": "Processor",
+      "sub_processor": "Sub-processor",
+      "independent_controller": "Independent controller",
+      "public_entity": "Public entity",
+      "other": "Other"
+    },
+    "automated": {
+      "none": "None",
+      "assistive": "Assist a person's decision",
+      "solely_automated": "Solely automated"
+    },
+    "access_scope": {
+      "need_to_know": "Need-to-know only",
+      "team": "The owning team",
+      "organisation_wide": "Organisation-wide"
+    }
+  },
+  "facts": {
+    "title": "Facts",
+    "description": "Every answer shows where it comes from. Unanswered facts count as risk factors until answered.",
+    "col": {
+      "fact": "Fact",
+      "value": "Answer",
+      "basis": "Basis"
+    },
+    "unknown": "Not answered",
+    "no_recipients": "No recipients",
+    "empty_list": "None",
+    "elements_one": "{{formatted}} data element",
+    "elements_other": "{{formatted}} data elements",
+    "required_mark": "(required)",
+    "assumed_note": "Assumed present until answered: {{factors}}",
+    "by": "{{who}} · {{when}}",
+    "confirm": "Confirm",
+    "confirm_specialist": "Confirm as specialist",
+    "confirm_all_one": "Confirm {{formatted}} answer as specialist",
+    "confirm_all_other": "Confirm {{formatted}} answers as specialist",
+    "confirmed": "Confirmed.",
+    "confirmed_title": "Confirmed facts",
+    "confirmed_description": "Answers the assessment rests on, with their basis.",
+    "assumptions_title": "Assumptions",
+    "assumptions_description": "Factors counted as present only because the facts are unknown.",
+    "no_assumptions": "No assumptions: every factor rests on an answered fact.",
+    "unknown_facts": "unknown: {{facts}}",
+    "assumptions_rule": "RISK-P-001: missing information never lowers risk."
+  },
+  "elements": {
+    "title": "Data elements",
+    "description": "Fields picked from the Discovery catalog carry their classification (observed); others are declared.",
+    "description_degraded": "Discovery is not connected: data categories are entered by hand and marked as declared.",
+    "pick": "Pick from catalog",
+    "add_manual": "Add data category",
+    "sync": "Refresh from catalog",
+    "synced": "Classifications refreshed from the catalog.",
+    "added": "Data added; the assessment was re-run.",
+    "catalog_unavailable": "The data catalog (Discovery) is not connected.",
+    "via_catalog": "via the catalog",
+    "remove_title": "Remove this data element?",
+    "remove_body": "\"{{label}}\" will no longer count in the assessment, which is re-run.",
+    "empty": {
+      "title": "No data elements yet",
+      "body": "Until data is added, the data categories count as unknown and sensitive data is assumed."
+    },
+    "col": {
+      "element": "Element",
+      "classification": "Classification",
+      "basis": "Basis"
+    },
+    "picker": {
+      "title": "Pick fields from the catalog",
+      "description": "Their category, special flags and NDMO level come from Discovery.",
+      "search": "Search table, column or type",
+      "empty": "No catalog field matches.",
+      "add_one": "Add {{formatted}} field",
+      "add_other": "Add {{formatted}} fields"
+    },
+    "manual": {
+      "title": "Add a data category",
+      "description": "Declared by hand. The category is raised to at least the defaults of its type.",
+      "type": "Data type",
+      "choose": "Choose a type",
+      "defaults": "Type defaults:",
+      "label": "Label",
+      "label_help": "Where the data lives or what it is called, if useful.",
+      "add": "Add"
+    }
+  },
+  "evidence": {
+    "title": "Evidence requests",
+    "description": "Requests to the owner ({{owner}}) to answer missing facts.",
+    "empty": "No requests yet.",
+    "request": "Request",
+    "request_all": "Request all missing facts",
+    "requested": "Requested",
+    "sent": "Request sent to the owner.",
+    "cancel": "Cancel request",
+    "meta": "{{who}} · {{when}} · to {{owner}}",
+    "status": {
+      "open": "Open",
+      "answered": "Answered",
+      "cancelled": "Cancelled"
+    }
+  },
+  "activity": {
+    "edit": "Edit",
+    "report": "DPIA report",
+    "open_assessment": "Open assessment",
+    "stale_title": "The approval is stale",
+    "re_review_title": "Needs re-review",
+    "re_review_body": "An input changed after the last review. Open the assessment to see the reason and the new priority.",
+    "missing_title_one": "{{formatted}} required fact is missing",
+    "missing_title_other": "{{formatted}} required facts are missing",
+    "missing_body": "The assessment shows a worst-case provisional level and cannot be finalised until they are answered.",
+    "assessment_card": "Assessment",
+    "status": "Status",
+    "inherent": "Inherent risk",
+    "residual": "Residual risk",
+    "dpia": "DPIA",
+    "priority": "Review priority",
+    "version": "Version",
+    "register_card": "Record of processing",
+    "description_label": "Description",
+    "key": "Key",
+    "created": "Registered",
+    "tabs_label": "Activity views",
+    "tabs": {
+      "details": "Register entry",
+      "flow": "Data-flow map",
+      "notes": "Notes"
+    }
+  },
+  "assessment": {
+    "title": "Assessment · {{name}}",
+    "activity": "Activity",
+    "report": "DPIA report",
+    "inherent": "Inherent risk",
+    "residual": "Residual risk",
+    "projected": "If all safeguards are evidenced",
+    "dpia": "Impact assessment (DPIA)",
+    "dpia_required": "DPIA required",
+    "dpia_not_required": "Not required",
+    "priority": "Review priority",
+    "completeness": "Completeness",
+    "stale_title": "Approval stale: re-review needed",
+    "re_review_title": "Re-review needed",
+    "priority_moved": "priority {{from}} → {{to}}",
+    "blocked_title": "Final assessment blocked",
+    "blocked_body": "Levels are provisional worst-case estimates until then.",
+    "tabs_label": "Assessment sections",
+    "tabs": {
+      "risks": "Risks",
+      "mitigations": "Mitigations",
+      "compare": "Before / after",
+      "completeness": "Completeness",
+      "screening": "DPIA screening",
+      "facts": "Facts & assumptions",
+      "history": "History",
+      "notes": "Notes"
+    },
+    "explain_title": "Why this level",
+    "rules": "Rules",
+    "rules_meta": "Rules {{version}}; {{approval}}."
+  },
+  "score": {
+    "formula": "S{{severity}} × L{{likelihood}}",
+    "formula_points": "S{{severity}} × L{{likelihood}} ({{points}} pts)",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points"
+  },
+  "risk": {
+    "inherent": "Inherent",
+    "residual": "Residual",
+    "factors": "Factors:",
+    "mitigations": "Mitigations",
+    "suggested": "Suggested safeguards:"
+  },
+  "factors": {
+    "title": "All factors",
+    "description": "Each factor from the rules with its citation and basis. Dashed: assumed because the facts are unknown.",
+    "absent_one": "{{count}} factor not present",
+    "absent_other": "{{count}} factors not present"
+  },
+  "factor": {
+    "present": "Present",
+    "absent": "Not present",
+    "assumed": "Assumed",
+    "points_one": "+{{count}} point",
+    "points_other": "+{{count}} points",
+    "add_one": "+{{count}} severity level",
+    "add_other": "+{{count}} severity levels",
+    "floor": "severity floor {{level}}",
+    "from": "from {{sources}}"
+  },
+  "factor_kind": {
+    "severity_floor": "Severity",
+    "aggravating": "Aggravating",
+    "likelihood": "Likelihood",
+    "dpia_trigger": "DPIA trigger"
+  },
+  "basis_label": {
+    "observed": "Observed",
+    "declared": "Declared",
+    "rule": "Rule",
+    "ai_suggested": "AI suggested",
+    "specialist_confirmed": "Specialist confirmed"
+  },
+  "citation": {
+    "platform": "Platform proposal",
+    "platform_hint": "Proposed by the platform; not imposed by law. The specialist may change it."
+  },
+  "explain": {
+    "engine": {
+      "heuristic": "Rule templates (no AI model)",
+      "model": "Local AI model"
+    }
+  },
+  "mitigations": {
+    "title": "Mitigations",
+    "description": "Each safeguard has an owner, a due date and a status. It lowers risk only when implemented with evidence attached.",
+    "add": "Add mitigation",
+    "add_title": "Add a mitigation",
+    "edit_title": "Edit mitigation",
+    "dialog_description": "Adding or changing a safeguard re-runs the assessment and stores a before/after comparison.",
+    "safeguard": "Safeguard",
+    "choose": "Choose a safeguard",
+    "not_relevant": "does not apply here",
+    "custom": "Other safeguard (does not change the score)",
+    "custom_short": "Other safeguard",
+    "custom_note": "Safeguards outside the rules catalogue are tracked but do not change the score.",
+    "title_ar": "Title (Arabic)",
+    "title_en": "Title (English)",
+    "owner": "Owner",
+    "due": "Due date",
+    "status": "Status",
+    "evidence": "Evidence reference",
+    "evidence_help": "Document, ticket or test that proves the safeguard is in place.",
+    "notes": "Notes",
+    "will_apply": "Implemented with evidence: this safeguard will lower the risk.",
+    "will_not_apply": "Not applied until it is implemented and its evidence is attached (RISK-P-003).",
+    "added": "Mitigation added; the assessment was re-run.",
+    "saved": "Mitigation saved; the assessment was re-run.",
+    "applied": "Applied",
+    "overdue": "overdue",
+    "no_evidence_hint": "No evidence attached yet.",
+    "remove_title": "Remove this mitigation?",
+    "remove_body": "The assessment is re-run without it and the difference is recorded.",
+    "col": {
+      "safeguard": "Safeguard",
+      "owner": "Owner",
+      "due": "Due",
+      "status": "Status",
+      "effect": "Effect"
+    },
+    "empty": {
+      "title": "No mitigations yet",
+      "body": "Add safeguards from the rules catalogue; each one shows how it changes the risk."
+    }
+  },
+  "mitigation_status": {
+    "planned": "Planned",
+    "in_progress": "In progress",
+    "implemented": "Implemented"
+  },
+  "reduces": {
+    "likelihood_points_one": "−{{count}} likelihood point",
+    "likelihood_points_other": "−{{count}} likelihood points",
+    "severity_levels_one": "−{{count}} severity level",
+    "severity_levels_other": "−{{count}} severity levels"
+  },
+  "ignored": {
+    "no_evidence": "Not applied: no evidence",
+    "not_relevant": "Does not apply",
+    "unknown_mitigation": "Not in the catalogue",
+    "custom": "Tracked only"
+  },
+  "change": {
+    "raised": "Raised",
+    "lowered": "Lowered",
+    "unchanged": "Unchanged"
+  },
+  "compare": {
+    "description": "Every re-assessment after a safeguard or an input changed, with the before and after levels and why.",
+    "inherent": "Inherent",
+    "residual": "Residual",
+    "scores": "Residual score",
+    "meta": "v{{from}} → v{{to}} · {{when}} · {{who}}",
+    "empty": {
+      "title": "No comparisons yet",
+      "body": "Add or change a safeguard to see the before/after difference explained."
+    }
+  },
+  "trigger": {
+    "created": "Registered",
+    "facts_changed": "Facts changed",
+    "elements_changed": "Data elements changed",
+    "mitigation_added": "Mitigation added",
+    "mitigation_changed": "Mitigation changed",
+    "mitigation_removed": "Mitigation removed",
+    "catalog_reclassified": "Catalog reclassification",
+    "catalog_synced": "Refreshed from the catalog",
+    "facts_confirmed": "Facts confirmed",
+    "rules_updated": "Rules updated"
+  },
+  "reasons": {
+    "inputs_changed": "An input changed after approval.",
+    "catalog_sensitivity_raised": "The catalog raised the sensitivity of a linked field ({{element}})."
+  },
+  "completeness": {
+    "title": "Completeness checklist",
+    "description": "Required facts (IR Art. 25(2), PDPL Art. 31). A final assessment is blocked until all are answered and confirmed.",
+    "state": {
+      "answered": "Answered",
+      "missing": "Missing",
+      "unconfirmed": "To confirm"
+    }
+  },
+  "screening": {
+    "title": "DPIA screening",
+    "description": "Cases in which a written impact assessment is required ({{article}}). Unknown answers count as present.",
+    "applies": "Applies",
+    "assumed": "Assumed (unknown)",
+    "not_applicable": "Does not apply"
+  },
+  "history": {
+    "versions": "Versions",
+    "versions_description": "A snapshot of the inputs and the result each time the assessment was re-run.",
+    "trail": "Approval trail",
+    "meta": "{{who}} · {{when}} · v{{version}}",
+    "col": {
+      "version": "Version",
+      "when": "When",
+      "trigger": "Why",
+      "levels": "Inherent → residual",
+      "priority": "Priority",
+      "actor": "By",
+      "hash": "Input hash"
+    },
+    "action": {
+      "created": "Registered",
+      "submitted": "Submitted for approval (v{{version}})",
+      "approved": "Approved (v{{version}})",
+      "returned": "Returned for changes",
+      "marked_stale": "Approval became stale",
+      "re_review_flagged": "Added to the re-review queue",
+      "mitigation_updated": "Mitigation details updated"
+    }
+  },
+  "approval": {
+    "title": "Approval",
+    "status": "Status",
+    "version": "Version",
+    "input_hash": "Input hash",
+    "approved_hash": "Approved inputs",
+    "approved_meta": "{{who}} · {{when}} · v{{version}}",
+    "stale_note": "Inputs changed after approval, so the approval no longer covers them. Re-submit for approval.",
+    "returned_title": "Returned by the privacy officer",
+    "blocked": "Cannot be finalised: {{missing}} missing and {{unconfirmed}} unconfirmed facts.",
+    "submit": "Submit for approval",
+    "resubmit": "Re-submit for approval",
+    "approve": "Approve",
+    "return": "Return for changes",
+    "submitted": "Submitted to the privacy officer.",
+    "approved": "Approved. The approval is tied to the current inputs.",
+    "returned": "Returned to the owner.",
+    "comment": "Comment",
+    "note": "The approval stores a hash of the inputs; any later change makes it stale.",
+    "waiting": {
+      "draft": "Being prepared by the owner.",
+      "submitted": "Waiting for the privacy officer.",
+      "approved": "Approved and current.",
+      "returned": "Returned to the owner for changes."
+    },
+    "dialog": {
+      "submit": {
+        "title": "Submit for approval",
+        "body": "Version {{version}} goes to the privacy officer.",
+        "confirm": "Submit"
+      },
+      "approve": {
+        "title": "Approve this assessment",
+        "body": "You approve version {{version}}. Any later change to its inputs will make this approval stale.",
+        "confirm": "Approve"
+      },
+      "return": {
+        "title": "Return for changes",
+        "body": "Tell the owner what to change. A comment is required.",
+        "confirm": "Return"
+      }
+    }
+  },
+  "report": {
+    "back": "Back to the assessment",
+    "print": "Print or save as PDF",
+    "kind": "Data protection impact assessment",
+    "generated": "Generated {{date}}",
+    "version": "Assessment v{{version}} · rules {{rules}}",
+    "s": {
+      "summary": "Summary",
+      "description": "Description of the processing",
+      "facts": "Facts and their basis",
+      "assumptions": "Assumptions and open items",
+      "screening": "DPIA screening",
+      "risks": "Risks",
+      "mitigations": "Mitigations, owners and status",
+      "changes": "Re-assessments (before / after)",
+      "trail": "Approval trail"
+    },
+    "open_items": "Open items: {{items}}.",
+    "trigger": "Case",
+    "reference": "Reference",
+    "result": "Result",
+    "risk": "Risk",
+    "explanation": "Explanation",
+    "evidence": "Evidence: {{ref}}",
+    "action": "Action",
+    "hash": "Approved inputs hash {{hash}}… (v{{version}}).",
+    "rules": "Rules {{version}} · {{approval}}",
+    "disclaimer": "Produced by deterministic rules from the facts recorded above. Unknown facts were treated as present. Weights and thresholds are platform proposals; the regulatory decision rests with the privacy officer."
+  },
+  "errors": {
+    "risk_assessment_incomplete": "A final assessment needs every required fact: {{missing}} missing, {{unconfirmed}} unconfirmed.",
+    "risk_version_conflict": "The assessment changed while you were reviewing it (now version {{current}}). Review the new version first.",
+    "risk_catalog_unavailable": "The data catalog (Discovery) is not connected. Add the data categories by hand.",
+    "risk_already_submitted": "This assessment is already waiting for approval.",
+    "risk_already_approved": "This assessment is approved and its inputs have not changed.",
+    "risk_not_submitted": "Only a submitted assessment can be approved or returned.",
+    "risk_activity_key_taken": "Another activity already uses this key.",
+    "risk_unknown_data_type": "Unknown data type.",
+    "risk_unknown_mitigation": "This safeguard is not in the rules catalogue.",
+    "risk_mitigation_title_required": "Give the safeguard a title.",
+    "risk_rules_invalid": "The risk rules are invalid; the specialist must fix them before assessments can run.",
+    "risk_nothing_to_confirm": "There is nothing to confirm.",
+    "risk_unknown_fact": "Unknown fact."
+  },
+  "audit_actions": {
+    "activity_created": "Registered a processing activity",
+    "activity_updated": "Updated a processing activity",
+    "elements_changed": "Changed the data of an activity",
+    "elements_synced": "Refreshed data classifications from the catalog",
+    "facts_confirmed": "Confirmed activity facts",
+    "evidence_requested": "Requested evidence from an owner",
+    "evidence_updated": "Updated an evidence request",
+    "mitigation_added": "Added a mitigation",
+    "mitigation_updated": "Updated a mitigation",
+    "mitigation_removed": "Removed a mitigation",
+    "assessment_submitted": "Submitted a risk assessment",
+    "assessment_approved": "Approved a risk assessment",
+    "assessment_returned": "Returned a risk assessment",
+    "assessment_reassessed": "Re-assessed after a catalog change"
+  },
+  "ai": {
+    "by_model": "AI suggestion · {{model}}",
+    "fallback": "The AI model did not answer ({{reason}}), so the built-in rules answered.",
+    "no_quote": "No exact words quoted from the description.",
+    "dropped_one": "1 model answer was withheld: invalid, or not supported by words in your text.",
+    "dropped_other": "{{count}} model answers were withheld: invalid, or not supported by words in your text.",
+    "discard": "Discard",
+    "confirm": "Confirm",
+    "reasons": {
+      "ai_disabled": "AI is switched off",
+      "ai_timeout": "the model took too long",
+      "ai_unreachable": "the model server is not reachable",
+      "ai_model_not_found": "the selected model is not installed",
+      "ai_request_rejected": "the model server refused the request",
+      "ai_server_error": "the model server failed",
+      "ai_invalid_output": "the model's answer did not fit the expected format",
+      "ai_ungrounded": "nothing in the model's answer could be checked against the facts"
+    },
+    "list_complete": "A suggested list is read as complete: add anything missing before you confirm it."
+  },
+  "catalog_link": {
+    "open": "Open in the data catalog",
+    "not_installed": "Discovery is not installed: the catalog cannot be opened.",
+    "disabled": "Discovery is switched off: the catalog cannot be opened.",
+    "no_access": "You do not have access to the data catalog.",
+    "show_on_map": "Show on the data map"
+  },
+  "lineage": {
+    "title": "Catalog fields and the activities that use them",
+    "description": "When the catalog raises a field's classification, every activity listed next to it is re-assessed and queued for review.",
+    "shared_one": "{{count}} field shared by several activities",
+    "shared_other": "{{count}} fields shared by several activities",
+    "search": "Search fields or activities",
+    "no_match": "No field or activity matches the search.",
+    "empty": "No activity uses a catalog field yet.",
+    "degraded": "Discovery is not connected: activities list their data by hand, so there is no lineage to show.",
+    "not_linked": "not yet linked to the catalog",
+    "re_review": "needs re-review",
+    "legend_dot": "Dot: the activity's residual level",
+    "legend_review": "Amber: in the re-review queue",
+    "show_all_one": "Show all {{count}} field",
+    "show_all_other": "Show all {{count}} fields",
+    "show_less": "Show fewer"
+  },
+  "flow": {
+    "title": "Data-flow map",
+    "description": "How personal data moves through this activity, from the people it is about to how long it is kept, with the risk factors on the parts they come from.",
+    "fit": "Fit to view",
+    "export_failed": "The image could not be created.",
+    "canvas_label": "Data-flow map of {{name}}",
+    "layout_failed": "The map could not be drawn",
+    "layout_failed_body": "Reload the page. The register entry and the assessment are not affected.",
+    "unavailable": "No data-flow map",
+    "unavailable_body": "The activity could not be loaded.",
+    "stage": {
+      "subjects": "Data subjects",
+      "sources": "Collection",
+      "data": "Data elements",
+      "systems": "Systems",
+      "purpose": "Purpose and legal basis",
+      "recipients": "Recipients",
+      "countries": "Destinations",
+      "retention": "Retention"
+    },
+    "kind": {
+      "purpose": "Purpose not described"
+    },
+    "kicker": {
+      "subject": "Data subjects",
+      "volume": "Number of people",
+      "source": "Collected from",
+      "data_group": "Data elements",
+      "system": "System",
+      "catalog_source": "Catalog source",
+      "purpose": "Purpose and legal basis",
+      "processing": "How it is processed",
+      "recipient_internal": "Internal recipient",
+      "recipient_processor": "Processor",
+      "recipient_third_party": "Third party",
+      "country": "Destination",
+      "retention": "Kept for",
+      "none": "Not recorded",
+      "unknown": "Unknown, counted as present",
+      "suggested": "AI suggestion, not confirmed"
+    },
+    "volume": {
+      "count": "{{formatted}} people",
+      "large": "Large scale (declared)",
+      "large_badge": "Large scale",
+      "below": "Below the large-scale threshold ({{threshold}})"
+    },
+    "processing": {
+      "title": "Processing characteristics",
+      "profiling": "Profiling",
+      "automated_assistive": "Automated decisions, reviewed by a person",
+      "automated_solely_automated": "Decisions made solely by a system",
+      "monitoring": "Continuous monitoring",
+      "access_need_to_know": "Access on a need-to-know basis",
+      "access_team": "Access by the team",
+      "access_organisation_wide": "Organisation-wide access",
+      "serious_harm": "Serious harm declared likely",
+      "none": "No special characteristics declared"
+    },
+    "country": {
+      "abroad": "Outside the Kingdom (country not named)"
+    },
+    "none": {
+      "systems": "No systems recorded",
+      "recipients": "No external recipients",
+      "systems_note": "Add the systems on the register entry.",
+      "recipients_note": "Declared: the data is not shared outside the organisation."
+    },
+    "weight": {
+      "dpia": "triggers a DPIA"
+    },
+    "mitigation": {
+      "applied": "evidenced, lowers the risk",
+      "planned": "not evidenced yet, does not count",
+      "not_relevant": "does not apply here"
+    },
+    "pdpl": {
+      "non_personal": "Non-personal",
+      "personal": "Personal",
+      "sensitive": "Sensitive"
+    },
+    "sensitive": "Sensitive",
+    "more_elements_one": "+{{count}} more element",
+    "more_elements_other": "+{{count}} more elements",
+    "ai_suggestion": "AI suggestion",
+    "suggested_note": "Not used in the score until a person confirms it.",
+    "unknown_note": "Not answered yet.",
+    "unknown_detail": "Missing information never lowers risk: until this is answered, the factors listed are counted as present and the levels are worst-case estimates.",
+    "counted_as_present": "Counted as present:",
+    "blocks_final": "Blocks the final assessment",
+    "indirect": "Indirect collection",
+    "new_technology": "New technology",
+    "catalog_source_note": "Database scanned by Discovery",
+    "legal_basis": "Basis: {{basis}}",
+    "internal_note": "Inside the organisation",
+    "cross_border": "Cross-border transfer",
+    "in_kingdom": "In the Kingdom",
+    "indefinite": "Indefinite retention",
+    "legend": {
+      "title": "Legend",
+      "known": "Answered or observed",
+      "unknown": "Unknown: counted as present",
+      "suggested": "AI suggestion awaiting confirmation",
+      "sensitive": "Sensitive data",
+      "cross_border": "Transfer outside the Kingdom",
+      "unknown_flow": "Flow into an unknown",
+      "factor": "Risk factor (likelihood, severity)",
+      "assumed": "Factor assumed because a fact is unknown",
+      "safeguards": "Safeguard: evidenced, or planned"
+    },
+    "how": {
+      "title": "How to read this map",
+      "columns": "Read from left to right: who the data is about, where it is collected, which data, the systems that hold it, why it is used and on what legal basis, who receives it, where it goes, and how long it is kept.",
+      "factors": "Coloured chips are the rule engine's factors on the part they come from (for example LIK-03 on a foreign destination). Hover a chip for its explanation and weight.",
+      "unknown": "Dashed amber nodes are facts nobody has answered. They count as present, so the risk can only go down once they are answered. Request the evidence from the owner straight from the node.",
+      "safeguards": "Shield chips are safeguards attached to the factors they address. Only evidenced ones lower the risk; planned ones are shown but do not count yet.",
+      "interact": "Hover a node to see its details and connections; click it to keep the details open and share the link. Drag to pan; zoom with Ctrl + scroll, a pinch or the + and - buttons. Export the whole map as PNG or SVG."
+    },
+    "panel_label": "Map details",
+    "levels": "Risk",
+    "dpia_required": "A DPIA is required ({{triggers}}).",
+    "dpia_not_required": "No DPIA trigger applies.",
+    "open_steps": "Before and after",
+    "details": "Details",
+    "details_pinned": "Selected node",
+    "clear_selection": "Clear the selection",
+    "details_hint": "Hover or select a node on the map to see what it holds, its factors and its safeguards.",
+    "missing_title_one": "{{count}} fact to complete",
+    "missing_title_other": "{{count}} facts to complete",
+    "missing_description": "Each one is counted as present until the owner answers it.",
+    "unconfirmed": "Answered by an AI suggestion that nobody has confirmed yet.",
+    "counted_as": "Counted as present: {{factors}}",
+    "request_short": "Request",
+    "factors_title": "Risk factors on this map",
+    "factors_description": "Hover a factor to see where it comes from.",
+    "no_factors": "No risk factor applies.",
+    "safeguards_title": "Safeguards",
+    "safeguards_description": "Attached to the factors they address.",
+    "no_safeguards": "No safeguard is recorded yet.",
+    "addresses": "addresses {{factors}}",
+    "assumed_short": "assumed until answered",
+    "facts_behind": "Facts behind this node: {{facts}}",
+    "elements_title_one": "{{count}} element",
+    "elements_title_other": "{{count}} elements",
+    "factors_here": "Risk factors here",
+    "mitigations_here": "Safeguards here",
+    "minimap": "Overview of the whole map"
+  },
+  "steps": {
+    "title": "From inherent to residual risk",
+    "description": "Each evidenced safeguard, in the order it was evidenced, and what it changed. Planned safeguards follow as a projection.",
+    "kind": {
+      "inherent": "Inherent risk",
+      "residual": "Residual risk",
+      "projected": "Projected residual risk"
+    },
+    "chart_label": "Step chart of the risk level: {{summary}}",
+    "capped": "No further reduction (RISK-P-005)",
+    "delta_severity_one": "-{{count}} severity level",
+    "delta_severity_other": "-{{count}} severity levels",
+    "delta_points_one": "-{{count}} likelihood point",
+    "delta_points_other": "-{{count}} likelihood points",
+    "no_change": "No change",
+    "owner": "Owner: {{owner}}",
+    "due": "due {{date}}",
+    "history_label": "Inherent and residual level of every version",
+    "history_residual": "Residual level",
+    "history_inherent": "Inherent level",
+    "projected_short": "projected {{level}}",
+    "inconsistent": "The steps do not end at the stored residual level. Re-open the assessment; if this persists, report it.",
+    "legend_evidenced": "Evidenced: counts",
+    "legend_planned": "Planned: a projection only",
+    "legend_axis": "S = severity, L = likelihood (1 to 4)",
+    "how": {
+      "title": "How to read this chart",
+      "body": "Each point is the risk after one more safeguard. The line falls only when a safeguard is implemented and its evidence is attached (RISK-P-003). Severity can fall by one level at most, and never below level 2 while sensitive data is processed (RISK-P-005). Dashed steps show what the planned safeguards would achieve once evidenced."
+    },
+    "not_counted": "Recorded but not counted",
+    "history_title": "History of comparisons",
+    "history_description": "Every re-assessment that changed the risk, newest first, with the before and after levels and why."
+  },
+  "actions": {
+    "title": "Mitigation action board",
+    "description": "An action and an owner for each risk: every safeguard by status, overdue ones highlighted, and the risks that still have no action.",
+    "saved": "Saved and re-assessed.",
+    "edit_owner": "Change the owner ({{owner}})",
+    "no_due": "No due date",
+    "effect": {
+      "applied": "Lowers the risk",
+      "no_evidence": "Implemented, no evidence",
+      "no_evidence_hint": "Attach the evidence on the assessment: until then the safeguard does not lower the risk."
+    },
+    "risk_level": "Residual level of this risk: {{level}}",
+    "accountable": "Accountable until an action is assigned: {{owner}}",
+    "add_action": "Add an action",
+    "col": {
+      "uncovered": "Risks without an action",
+      "uncovered_hint": "Medium or higher residual risks that no safeguard addresses yet.",
+      "uncovered_empty": "Every risk has an action.",
+      "empty": "Nothing here.",
+      "action": "Action",
+      "level": "Risk level"
+    },
+    "empty": {
+      "title": "No actions match",
+      "body": "Change the filters, or add safeguards on an assessment."
+    },
+    "view": "View",
+    "board": "Board",
+    "list": "List",
+    "kpis": "Action figures",
+    "kpi": {
+      "overdue": "Overdue",
+      "unevidenced": "Implemented without evidence",
+      "unevidenced_hint": "Not yet lowering the risk",
+      "uncovered": "Risks without an action"
+    },
+    "filter": {
+      "activity": "Activity",
+      "any_activity": "All activities",
+      "owner": "Owner",
+      "any_owner": "All owners",
+      "level": "Risk level",
+      "any_level": "All levels",
+      "status": "Status",
+      "any_status": "All statuses"
+    },
+    "edit_hint": "Change the owner, due date or status in place, or drag a card to another column. Every change is re-assessed and audited.",
+    "read_only": "Read only: preparing assessments needs the edit permission.",
+    "footer": "The risk level of an action is the highest residual level among the risks it addresses. Overdue: past its due date and not implemented."
+  }
+}

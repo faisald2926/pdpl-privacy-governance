@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"open_only": true, "query": "home delivery with live tracking"}}], "seconds": 1.002, "prompt_tokens": 3443, "output_tokens": 30}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.16,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Solely automated credit decisions",
+   "value": "solely_automated"
+  },
+  "new_technology": {
+   "quote": "using credit-bureau data",
+   "value": false
+  }
+ }
+}

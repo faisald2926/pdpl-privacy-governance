@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.04,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "عقد رعاية ضحايا العبودية الحديثة MSVCC",
+    "name": "MSVCC",
+    "role": "independent_controller",
+    "country": "المملكة المتحدة"
+   },
+   {
+    "quote": "موظف مهني، كعاملك الاجتماعي مثلاً",
+    "name": "الموظف المهني",
+    "role": "other",
+    "country": "المملكة العربية السعودية"
+   },
+   {
+    "quote": "الوصي على الطفل الذي تعرض لتجارة البشر ICTG",
+    "name": "الوصي على الطفل",
+    "role": "other",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "من «رقم مجهول»",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "المملكة المتحدة",
+    "value": "المملكة المتحدة"
+   }
+  ],
+  "access_scope": {
+   "quote": "الموظف المهني",
+   "value": "need_to_know"
+  }
+ }
+}

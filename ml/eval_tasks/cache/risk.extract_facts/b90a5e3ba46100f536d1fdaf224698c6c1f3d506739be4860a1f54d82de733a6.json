@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.85,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "personal information",
+    "value": "full_name"
+   },
+   {
+    "quote": "personal information",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "personal information",
+    "value": "gender"
+   },
+   {
+    "quote": "personal information",
+    "value": "nationality"
+   },
+   {
+    "quote": "personal information",
+    "value": "marital_status"
+   },
+   {
+    "quote": "personal information",
+    "value": "job_info"
+   },
+   {
+    "quote": "personal information",
+    "value": "salary_income"
+   },
+   {
+    "quote": "personal information",
+    "value": "email"
+   },
+   {
+    "quote": "personal information",
+    "value": "phone"
+   },
+   {
+    "quote": "personal information",
+    "value": "national_address"
+   },
+   {
+    "quote": "personal information",
+    "value": "street_address"
+   },
+   {
+    "quote": "personal information",
+    "value": "postal_code"
+   },
+   {
+    "quote": "personal, information",
+    "value": "geolocation"
+   },
+   {
+    "quote": "personal information",
+    "value": "ip_address"
+   },
+   {
+    "quote": "personal information",
+    "value": "device_id"
+   },
+   {
+    "quote": "personal information",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "personal information",
+    "value": "credential_secret"
+   },
+   {
+    "quote": "personal information",
+    "value": "iban"
+   },
+   {
+    "quote": "personal information",
+    "value": "card_number"
+   },
+   {
+    "quote": "personal information",
+    "value": "transaction_amount"
+   }
+  ]
+ }
+}

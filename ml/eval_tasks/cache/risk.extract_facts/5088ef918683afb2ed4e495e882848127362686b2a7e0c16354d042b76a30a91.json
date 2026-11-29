@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.76,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "3,000 سائق",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "3,000 سائق",
+   "value": 3000
+  },
+  "large_scale": {
+   "quote": "3,000 سائق",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "مزود تتبع",
+    "value": "third_party"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.86,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "is an automated system",
+   "value": "solely_automated"
+  },
+  "profiling": {
+   "quote": "detecting current fraudulent activity",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "in-line batch anomaly detection functionality",
+   "value": true
+  },
+  "new_technology": {
+   "quote": "in-line batch anomaly detection functionality",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "All data items compiled by the RRP are used to verify information",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "prevent lost revenues associated with fraudulent tax returns",
+   "value": false
+  }
+ }
+}

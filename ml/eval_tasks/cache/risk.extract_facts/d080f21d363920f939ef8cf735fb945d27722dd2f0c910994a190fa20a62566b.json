@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.25,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "personal data",
+    "value": "full_name"
+   },
+   {
+    "quote": "data transfer",
+    "value": "national_address"
+   },
+   {
+    "quote": "Support for special needs",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

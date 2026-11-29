@@ -1,0 +1,1 @@
+{"content": "يُرتبط جدول المرتجعات sales.returns بالطلبات sales.orders عبر مفتاح أجنبي معرّف في قاعدة البيانات. \n\n- **الرابط:** sales.returns.order_id = sales.orders.order_id\n- **نوع الرابط:** مفتاح أجنبي معرّف في قاعدة البيانات\n- **الدليل:** مفتاح خارجي معرَّف في قاعدة البيانات المصدر.", "tool_calls": [], "seconds": 2.533, "prompt_tokens": 2274, "output_tokens": 95}

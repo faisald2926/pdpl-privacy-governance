@@ -1,0 +1,52 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.95,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "المعلومات الشخصية بما فيها اسمك",
+    "value": "customers"
+   },
+   {
+    "quote": "بيانات وثيقة السفر",
+    "value": "customers"
+   },
+   {
+    "quote": "مستوى تعليمك ومهنتك الحالية",
+    "value": "customers"
+   },
+   {
+    "quote": "تفاصيل عن أي إدانات جنائية سابقة",
+    "value": "customers"
+   },
+   {
+    "quote": "المعلومات الشخصية لفرد الأسرة",
+    "value": "customers"
+   },
+   {
+    "quote": "تحديد روابطهم الأسرية مع ذلك العضو في الأسرة",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "سيُطلب منك تقديم المعلومات",
+   "value": 1
+  },
+  "large_scale": {
+   "quote": "سيُطلب منك تقديم المعلومات",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "سيُطلب منك تقديم المعلومات",
+    "value": "data_subject"
+   },
+   {
+    "quote": "في حالة قيام شخص ما بتقديم الطلب نيابة عنك",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.9,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بيانات شخصية",
+    "value": "full_name"
+   },
+   {
+    "quote": "الصحة العامة",
+    "value": "health_condition"
+   },
+   {
+    "quote": "السلامة العامة",
+    "value": "health_condition"
+   },
+   {
+    "quote": "حياة أو صحة أفراد محددين",
+    "value": "health_condition"
+   },
+   {
+    "quote": "الإفصاح",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "الإبلاغ",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "التبادل مع جهات أخرى",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "الإفصاح عن البيانات الشخصية",
+    "value": "consent_or_preference"
+   },
+   {
+    "quote": "الاستثناءات المحددة",
+    "value": "consent_or_preference"
+   },
+   {
+    "quote": "الإفصاح ضروريًّا لحماية الصحة العامة",
+    "value": "health_condition"
+   },
+   {
+    "quote": "الإفصاح ضروريًّا لتحقيق المصالح المشروعة",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

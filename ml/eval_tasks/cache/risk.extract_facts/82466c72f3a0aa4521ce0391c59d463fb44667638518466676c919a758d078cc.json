@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.4,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "تفاصيل الاتصال بك",
+    "value": "phone"
+   },
+   {
+    "quote": "رقم الاتصال العائد إلى الموظف المهني",
+    "value": "phone"
+   },
+   {
+    "quote": "رقم مجهول",
+    "value": "phone"
+   }
+  ]
+ }
+}

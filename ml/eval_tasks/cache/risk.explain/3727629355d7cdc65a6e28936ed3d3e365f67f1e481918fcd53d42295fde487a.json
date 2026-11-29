@@ -1,0 +1,58 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.52,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of data being shared or accessed outside the Kingdom.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لمشاركة البيانات أو الوصول إليها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing involves sensitive data like health information, which increases the risk significantly.",
+    "ar": "المعالجة تشمل بيانات حساسة مثل بيانات الصحة، مما يزيد من مستوى الخطر بشكل كبير."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03"
+    ],
+    "en": "Data may be shared with other organizations or accessed outside the Kingdom, increasing the risk of exposure.",
+    "ar": "قد يتم مشاركة البيانات مع جهات أخرى أو الوصول إليها خارج المملكة، مما يزيد من خطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means serious harm to privacy is likely.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن هناك احتمال كبير لضرر جسيم للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data may be used for marketing or profiling, which increases the risk of misuse.",
+    "ar": "قد تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من خطر الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "The internal access scope is unknown, which could mean more people have access than necessary.",
+    "ar": "مدى الوصول الداخلي غير معروف، مما قد يعني أن أكثر أشخاص يمتلكون الوصول مما هو ضروري."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which increases the risk of data being combined in ways that could harm privacy.",
+    "ar": "الربط بين مصادر بيانات مختلفة مُفترض، مما يزيد من خطر دمج البيانات بطريقة قد تؤدي إلى ضرر للخصوصية."
+   }
+  ]
+ }
+}

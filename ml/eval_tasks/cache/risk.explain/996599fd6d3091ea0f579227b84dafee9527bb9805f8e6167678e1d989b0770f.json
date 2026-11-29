@@ -1,0 +1,35 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.23,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the processing involves sensitive data and data obtained from third parties, but safeguards are not applied.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن المعالجة تشمل بيانات حساسة وبيانات تم الحصول عليها من طرف ثالث، ولكن لم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, which is considered serious because it involves specific legal protections and extra controls.",
+    "ar": "معالجة بيانات حساسة، بما في ذلك بيانات الصحة، والتي تُعتبر جسيمة لأنها تتضمن حماية قانونية محددة وضوابط إضافية."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject, which may lead to people not knowing they are being processed.",
+    "ar": "بيانات تم الحصول عليها من طرف غير مُستفيد البيانات، والتي قد تؤدي إلى عدم علم الأشخاص بأنهم يتم معالجتهم."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing, which is an assumed fact that could affect the risk level.",
+    "ar": "الغرض من المعالجة غير محدد، وهو حقيقة مُفترض أن تؤثر على مستوى الخطر."
+   }
+  ]
+ }
+}

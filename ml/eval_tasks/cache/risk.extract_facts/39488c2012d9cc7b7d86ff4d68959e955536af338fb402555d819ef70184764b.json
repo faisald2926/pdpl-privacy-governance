@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.42,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "مليوني زائر",
+    "value": "website_visitors"
+   }
+  ],
+  "large_scale": {
+   "quote": "مليوني زائر",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "تحليل مورد أمريكي",
+    "value": "third_party"
+   }
+  ]
+ }
+}

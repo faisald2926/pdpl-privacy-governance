@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.75,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات تتعلق بالموافقة في نظام 'Rawabi Retail' ويقدر أن يحتوي على 6993 صفًا.",
+  "about_en": "This table contains data on consents in the 'Rawabi Retail' system and is estimated to contain 6993 rows.",
+  "privacy_points_ar": [
+   "1. 15% من البيانات ليس لها موافقة مسجلة.",
+   "2. 8% من قيم captured_at فارغة.",
+   "3. 8 أعمدة من أصل 8 قيد المراجعة.",
+   "4. العمود ip_address يحتوي على بيانات حساسة."
+  ],
+  "privacy_points_en": [
+   "1. 15% of the data has no recorded consent.",
+   "2. 8% of captured_at values are empty.",
+   "3. 8 columns out of 8 are under review.",
+   "4. The ip_address column contains sensitive data."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "3. ما هي البيانات المفقودة من هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. What is the retention policy for this table?",
+   "3. What data is missing from this table?"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.08,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "المرشحين آلياً تحت درجة معينة",
+    "value": "job_applicants"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "نظام توظيف",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

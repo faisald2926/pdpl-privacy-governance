@@ -1,0 +1,1 @@
+{"content": "The columns in `hr.employees` that are classified as **sensitive** are:\n\n- `hr.employees.blood_group` (category: sensitive, NDMO: secret, flag: health)\n- `hr.employees.religion` (category: sensitive, NDMO: secret, flag: belief)", "tool_calls": [], "seconds": 2.307, "prompt_tokens": 5214, "output_tokens": 65}

@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.91,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "المتبرع",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "خمس سنوات",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "خمس سنوات",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "تعبئة الاسم، البريد الالكتروني ورقم الجوال",
+    "value": "data_subject"
+   },
+   {
+    "quote": "صفحة تسجيل الدخول إلى المنصة بتعبئة خانة رقم الجوال",
+    "value": "data_subject"
+   },
+   {
+    "quote": "خانة أبقني على إطلاع بعد إتمام عملية التبرع بتعبئة خانة رقم الجوال",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

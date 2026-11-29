@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "قائمة النشرة البريدية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "بناءً على الموافقة",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "الأسماء والبريد الإلكتروني",
+    "field": "full_name"
+   },
+   {
+    "quote": "والبريد الإلكتروني",
+    "field": "email"
+   },
+   {
+    "quote": "تُرسل عبر مزود بريد محلي",
+    "field": "recipients"
+   },
+   {
+    "quote": "مزود بريد محلي",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "marketing",
+  "legal_basis": "consent",
+  "data_types": [
+   "full_name",
+   "email"
+  ],
+  "recipients": [
+   {
+    "name": "مزود بريد محلي",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false
+ },
+ "frontier_request": "r0001"
+}

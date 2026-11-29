@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.08,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity and likelihood are both low, and no significant risks remain after safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخطرة هو منخفض لأن مستوى الخطورة واحتمال حدوثها منخفضان، ولم تبقَ مخاطر كبيرة بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "Automated processing decisions are a factor in the risk assessment, but they are not considered a significant risk.",
+    "ar": "الاتخاذ قرارات بناءً على المعالجة الآلية هو عامل في تقييم المخاطر، لكنه لا يُعتبر مخاطرة كبيرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of data is a factor that increases the likelihood of risk, but it is not considered a serious risk.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف هو عامل يزيد من احتمال المخاطر، لكنه لا يُعتبر مخاطرة جسيمة."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is a required fact to finalize the risk assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو حقيقة ضرورية لتحديد المخاطر بشكل نهائي."
+   }
+  ]
+ }
+}

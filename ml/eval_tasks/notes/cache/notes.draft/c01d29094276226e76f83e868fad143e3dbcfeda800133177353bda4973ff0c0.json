@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.75,
+ "ok": true,
+ "output": {
+  "about_ar": "يحتوي هذا الكائن على معلومات مرتبطة بمسير الرواتب الشهري، بما في ذلك الرواتب والبدلات والاشتراكات المخصصة للتأمينات الاجتماعية.",
+  "about_en": "This object contains information related to the monthly payroll, including salaries, allowances, and contributions for social insurance.",
+  "privacy_points_ar": [
+   "يحتوي الملف على بيانات شخصية مثل الاسم الكامل والهوية الوطنية والiban، لكن لا توجد بيانات حساسة.",
+   "يتم تبادل الملف مع البنك المركزي والتأمينات الاجتماعية، مما يتطلب مراجعة إضافية للاتصالات.",
+   "الوصول محدود بالدور والاحتياج، لكن لا توجد إجراءات مراقبة مستمرة.",
+   "لا توجد روابط بين بيانات من مصادر مختلفة."
+  ],
+  "privacy_points_en": [
+   "The file contains personal data such as full name, national ID, and IBAN, but no sensitive data.",
+   "The file is exchanged with the salary bank and social insurance, requiring additional review of communications.",
+   "Access is limited by role and need-to-know, but there is no ongoing monitoring.",
+   "There are no links between data from different sources."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض الدقيق من مشاركة بيانات الرواتب مع البنك المركزي؟",
+   "هل يتم تقييم مدة الاحتفاظ بالبيانات بشكل دوري؟",
+   "هل تم توثيق جميع المراجعات المتعلقة بالوصول إلى البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of sharing payroll data with the salary bank?",
+   "Is the retention period of the data reviewed periodically?",
+   "Has all the review related to access to the data been documented?"
+  ]
+ }
+}

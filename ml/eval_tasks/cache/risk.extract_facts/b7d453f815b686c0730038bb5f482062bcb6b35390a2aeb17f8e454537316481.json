@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.79,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تسجيل في فعالية عبر جهة تذاكر محلية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "البيانات لا تخرج من المملكة",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "transfers_outside_ksa": false
+ }
+}

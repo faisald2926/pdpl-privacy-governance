@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.78,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains high because the data is being processed without defined retention periods and there is a risk of serious harm to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع لأن البيانات يتم معالجتها دون وجود فترة احتفاظ محددة ووجود خطر على الخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, increasing the risk of exposure.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من خطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, meaning data may be kept indefinitely.",
+    "ar": "لا يوجد فترة احتفاظ محددة، مما يعني أن البيانات قد تُحتفظ بها إلى الأبد."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the risk of misuse.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من خطر الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data is obtained from third parties, which may not be known to the data subject.",
+    "ar": "البيانات تُحصل عليها من طرف ثالث، وقد لا يكون المُستفيد على علم بها."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-07"
+    ],
+    "en": "Continuous monitoring, linking datasets, and potential serious harm to privacy are assumed, which contribute to the high risk.",
+    "ar": "الرصد المستمر، ربط البيانات، واحتمال حدوث ضرر جسيم على الخصوصية مُفترض، مما يسهم في الارتفاع في مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Internal access is broad, meaning more people have access than necessary.",
+    "ar": "الوصول الداخلي واسع، مما يعني أن أكثر من اللازم من الأشخاص يمتلكون الوصول."
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.03,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات تتعلق بالموافقة في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains data on consents in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "1. 15% من البيانات لا تحتوي على موافقة مسجلة.",
+   "2. 8% من قيم captured_at فارغة.",
+   "3. 8 أعمدة لا تزال قيد المراجعة.",
+   "4. لا توجد قيود على الوصول أو الاستخدام."
+  ],
+  "privacy_points_en": [
+   "1. 15% of the data does not have recorded consent.",
+   "2. 8% of captured_at values are empty.",
+   "3. 8 columns are still under review.",
+   "4. No restrictions on access or usage are in place."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. ما هي سياسة الاحتفاظ بالبيانات؟",
+   "3. ما هي البيانات المفقودة أو غير المكتملة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. What is the retention policy for this data?",
+   "3. What data is missing or incomplete in this table?"
+  ]
+ }
+}

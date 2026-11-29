@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.26,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity is low and the likelihood is low.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن مستوى الخطورة منخفض واحتمال حدوثه منخفض.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "The system uses automated processing for decisions, which is a known privacy risk factor.",
+    "ar": "يستخدم النظام معالجة تلقائية لاتخاذ القرارات، وهي عامل معروف في مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Decisions made solely by automated processing without human review can have serious consequences for individuals.",
+    "ar": "اتخاذ القرارات بالكامل بواسطة المعالجة التلقائية دون مراجعة بشرية يمكن أن يؤدي إلى عواقب جسيمة على الأفراد."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is needed to fully assess the risk.",
+    "ar": "غائب الهدف من المعالجة، وهو ضروري لتحليل المخاطر بشكل كامل."
+   }
+  ]
+ }
+}

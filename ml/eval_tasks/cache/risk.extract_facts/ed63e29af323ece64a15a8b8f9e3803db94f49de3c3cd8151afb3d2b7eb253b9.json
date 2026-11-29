@@ -1,0 +1,100 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 10.25,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Case files are transmitted by the Member State competent authority/ies to the EUAA",
+    "field": "recipients"
+   },
+   {
+    "quote": "the EUAA uses the case files only in order to carry out analysis for the purposes of monitoring",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the following categories of pseudonymised personal data relating to applicants may be further processed",
+    "field": "data_types"
+   },
+   {
+    "quote": "Personal data identified in point 4 may be kept until the adoption of the recommendations under Article 15 of the EUAA Regulation",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Once the data has been deleted, the Member State is notified",
+    "field": "retention_period"
+   },
+   {
+    "quote": "all efforts will be made to ensure that the case files are fully anonymised",
+    "field": "profiling"
+   },
+   {
+    "quote": "Nationality or statelessness status",
+    "field": "data_types"
+   },
+   {
+    "quote": "Region of residence in the country of origin",
+    "field": "data_types"
+   },
+   {
+    "quote": "Sex",
+    "field": "data_types"
+   },
+   {
+    "quote": "Age group, indicated by decade with the second digit removed",
+    "field": "data_types"
+   },
+   {
+    "quote": "applicants under 18 years of age shall be explicitly identified as minors",
+    "field": "data_types"
+   },
+   {
+    "quote": "Family status, including unaccompanied child, family with children, etc.",
+    "field": "data_types"
+   },
+   {
+    "quote": "Language(s)",
+    "field": "data_types"
+   },
+   {
+    "quote": "Assessment on vulnerabilities, including medical status, age assessment, etc.",
+    "field": "data_types"
+   },
+   {
+    "quote": "Personal data identified in point 4 may be kept until the adoption of the recommendations under Article 15 of the EUAA Regulation",
+    "field": "retention_period"
+   },
+   {
+    "quote": "After the adoption of the recommendations, the files are securely deleted from any media and data carrier used",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "recipients": [
+   {
+    "name": "EUAA",
+    "role": "independent_controller",
+    "country": "EU"
+   }
+  ],
+  "data_types": [
+   "nationality",
+   "national_id",
+   "national_address",
+   "age",
+   "gender",
+   "marital_status",
+   "family_member",
+   "minor_indicator",
+   "religion_or_belief",
+   "health_condition",
+   "medical_record_number",
+   "blood_type",
+   "disability",
+   "minor_indicator",
+   "consent_or_preference",
+   "public_info"
+  ]
+ }
+}

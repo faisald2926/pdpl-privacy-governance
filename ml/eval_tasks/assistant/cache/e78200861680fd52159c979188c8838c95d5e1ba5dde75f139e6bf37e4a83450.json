@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "الموقع الجغرافي الدقيق", "type_key": "geolocation"}}], "seconds": 1.103, "prompt_tokens": 3454, "output_tokens": 34}

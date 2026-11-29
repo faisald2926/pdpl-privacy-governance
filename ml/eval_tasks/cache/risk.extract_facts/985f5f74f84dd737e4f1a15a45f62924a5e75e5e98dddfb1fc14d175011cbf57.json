@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "sign in at reception with their name",
+    "field": "full_name"
+   },
+   {
+    "quote": "national ID number",
+    "field": "national_id"
+   },
+   {
+    "quote": "kept for one year",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "full_name",
+   "national_id",
+   "timestamp"
+  ]
+ }
+}

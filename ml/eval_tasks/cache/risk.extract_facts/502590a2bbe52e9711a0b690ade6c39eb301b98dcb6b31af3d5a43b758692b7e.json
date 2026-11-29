@@ -1,0 +1,86 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.39,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "full_name"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "nationality"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "email"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "phone"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "national_address"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "street_address"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "city_region"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "postal_code"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "ip_address"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "device_id"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "credential_secret"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "salary_income"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "job_info"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "education"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "minor_indicator"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "consent_or_preference"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

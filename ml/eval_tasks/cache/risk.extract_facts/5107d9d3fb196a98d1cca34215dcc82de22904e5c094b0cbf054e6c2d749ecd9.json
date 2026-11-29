@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.49,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مختبر في الولايات المتحدة",
+    "name": "مختبر",
+    "role": "processor",
+    "country": "الولايات المتحدة"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "في الولايات المتحدة",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "في الولايات المتحدة",
+    "value": "الولايات المتحدة"
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.43,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا يطلع عليها إلا الموظفون المخولون",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "نحتفظ ببيانات العملاء ما دامت الحاجة قائمة لتقديم الخدمة",
+   "value": false
+  }
+ }
+}

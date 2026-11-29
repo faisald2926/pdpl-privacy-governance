@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.97,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Learning data",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "pupils",
+    "value": "minor_indicator"
+   },
+   {
+    "quote": "parents",
+    "value": "family_member"
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "التعرف على الوجه",
+    "field": "biometric"
+   },
+   {
+    "quote": "التعرف على الوجه عند مداخل",
+    "field": "new_technology"
+   },
+   {
+    "quote": "التعرف على الوجه عند مداخل مجمعات تجارية",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "لمليوني زائر",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "مجمعات تجارية لمليوني زائر",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "بتحليل مورد أمريكي",
+    "field": "recipients"
+   },
+   {
+    "quote": "مورد أمريكي",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "بتحليل مورد أمريكي",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "وأُعلن احتمال ضرر جسيم",
+    "field": "serious_harm_likely"
+   }
+  ],
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 2000000,
+  "recipients": [
+   {
+    "name": "مورد أمريكي",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "continuous_monitoring": true,
+  "new_technology": true,
+  "serious_harm_likely": true,
+  "data_types": [
+   "biometric"
+  ]
+ },
+ "frontier_request": "r0015"
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.19,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "A new AI symptom checker supports doctors",
+   "value": "solely_automated"
+  },
+  "new_technology": {
+   "quote": "A new AI symptom checker",
+   "value": true
+  }
+ }
+}

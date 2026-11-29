@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.3,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "مطالبات 600,000 مؤمَّن",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "جهة إدارة مطالبات في الإمارات",
+   "value": "public_entity"
+  }
+ }
+}

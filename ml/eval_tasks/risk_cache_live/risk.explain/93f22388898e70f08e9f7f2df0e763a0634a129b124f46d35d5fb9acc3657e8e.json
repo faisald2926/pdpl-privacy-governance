@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.72,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood of a data breach was reduced to 1 out of 4 after applying safeguards like encryption.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو منخفض لأن احتمال اختراق البيانات تراجع إلى 1 من 4 بعد تطبيق إجراءات مثل التشفير.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects many people, which contributes to the inherent risk being Medium.",
+    "ar": "المعالجة الضخمة تؤثر على عدد كبير من الأشخاص، مما يسهم في أن مستوى المخاطر الأصلية هو متوسط."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-04"
+    ],
+    "en": "The likelihood was Medium because the data is processed by third parties and there is no defined retention period.",
+    "ar": "كان احتمال المخاطر متوسطًا لأن البيانات تُعالج بواسطة طرف ثالث ولا يوجد فترة احتفاظ محددة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit reduces the likelihood of a breach, leading to the residual risk being Low.",
+    "ar": "تشفير البيانات أثناء الراحة وخلال النقل يقلل من احتمال اختراق البيانات، مما يؤدي إلى مستوى المخاطر بعد تطبيق الإجراءات منخفض."
+   },
+   {
+    "factor_ids": [
+     "MIT-RETENTION-AUTOMATION"
+    ],
+    "en": "Automatic deletion of data was not applied, which could have further reduced the risk but is not required for the current assessment.",
+    "ar": "لم يتم تطبيق حذف البيانات تلقائيًا، والذي قد يقلل المخاطر بشكل أكبر لكنه غير مطلوب في التقييم الحالي."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period means data could be kept indefinitely, increasing the risk.",
+    "ar": "عدم وجود فترة احتفاظ محددة يعني أن البيانات قد تُحتفظ بها إلى الأبد، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Data being processed by third parties increases the likelihood of a breach because they may not follow the same security standards.",
+    "ar": "البيانات التي تُعالج بواسطة طرف ثالث تزيد من احتمال اختراق البيانات لأنهم قد لا يتبعون نفس معايير الأمان."
+   }
+  ]
+ }
+}

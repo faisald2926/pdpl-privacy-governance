@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.77,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'delivery.shipments' في نظام 'Rawabi Retail' يحتوي على 25643 صفًا من البيانات المتعلقة بالشحنات.",
+  "about_en": "The 'delivery.shipments' table in the 'Rawabi Retail' system contains 25643 rows of shipment data.",
+  "privacy_points_ar": [
+   "بيانات حساسة: بيانات شخصية حساسة",
+   "بيانات شخصية: بيانات شخصية غير مكتملة أو غير دقيقة",
+   "بيانات شخصية: بيانات شخصية غير مشفرة قبل التحليل"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: sensitive personal data",
+   "Personal data: incomplete or inaccurate personal data",
+   "Personal data: unencrypted personal data before analysis"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من البيانات المخزنة في جدول 'delivery.shipments'؟",
+   "ما هي الإجراءات المتبعة للوصول إلى البيانات في جدول 'delivery.shipments'؟",
+   "ما هي سياسة الاحتفاظ بالبيانات في جدول 'delivery.shipments'؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the data stored in the 'delivery.shipments' table?",
+   "What access procedures are in place for the data in the 'delivery.shipments' table?",
+   "What is the retention policy for the data in the 'delivery.shipments' table?"
+  ]
+ }
+}

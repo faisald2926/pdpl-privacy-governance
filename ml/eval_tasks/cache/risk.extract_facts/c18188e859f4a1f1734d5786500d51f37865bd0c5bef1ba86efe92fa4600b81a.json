@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.98,
+ "ok": true,
+ "output": {
+  "new_technology": {
+   "quote": "التعرف على الوجه",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "احتمال ضرر جسيم",
+   "value": true
+  }
+ }
+}

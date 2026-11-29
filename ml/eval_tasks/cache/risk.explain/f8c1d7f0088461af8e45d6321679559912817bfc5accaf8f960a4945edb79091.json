@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.4,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي كان مرتفعًا جدًا ولم تُستخدم أي ضمانات، لذا يبقى الخطر الخفي مرتفعًا جدًا.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة تُعالج، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is being processed, which requires extra controls and increases the severity.",
+    "ar": "البيانات الصحية تُعالج، مما يتطلب ضوابط إضافية ويزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities, increasing the likelihood of a breach.",
+    "ar": "البيانات تُ Disclosed إلى مُعالجين آخرين أو جهات أخرى، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which increases the likelihood of a breach.",
+    "ar": "البيانات تُنقل أو تُوصَّل خارج المملكة، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the likelihood of a breach.",
+    "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which increases the likelihood of a breach.",
+    "ar": "يُفترض أن يتم ربط قواعد البيانات من مصادر مختلفة، مما يزيد من احتمال اختراق البيانات."
+   }
+  ]
+ }
+}

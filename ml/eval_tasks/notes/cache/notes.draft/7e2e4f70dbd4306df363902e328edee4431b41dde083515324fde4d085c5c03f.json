@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 18.81,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على معلومات تتعلق ببيع المتاجر اليومي، بما في ذلك معرف المتجر، وتاريخ البيع، وعدد الطلبات، والgross_sales، وقيمة السلة المتوسطة.",
+  "about_en": "The table contains information related to daily store sales, including store ID, sales date, number of orders, gross sales, and average basket value.",
+  "privacy_points_ar": [
+   "جميع الأعمدة تُصنف كـ non_personal و NDMP confidential، لكنها لم تُراجع بعد.",
+   "الجدول يحتوي على مفاتيح أولية وخارجية، مما قد يُستخدم لربط البيانات مع جداول أخرى.",
+   "لا توجد بيانات شخصية أو حساسة في الأعمدة المُعلنة.",
+   "الجدول يحتوي على بيانات تجارية قد تُعتبر مُهملة من منظور الخصوصية."
+  ],
+  "privacy_points_en": [
+   "All columns are classified as non_personal and NDMO confidential, but they have not been reviewed yet.",
+   "The table contains primary and foreign keys, which may be used to link data with other tables.",
+   "There are no personal or sensitive data in the declared columns.",
+   "The table contains business data that may be considered irrelevant from a privacy perspective."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول daily_store_sales؟",
+   "من لديه الوصول إلى هذه البيانات؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the daily_store_sales table?",
+   "Who has access to this data?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.41,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي مرتفع جداً والخطر المتبقي مرتفع جداً لأن لا يوجد أي إجراءات وقائية تم تطبيقها.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "DPIA triggers are assumed: the answer is unknown.",
+    "ar": "مُفترض أن محفزات DPIA: الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "Severity factors are assumed: the answer is unknown.",
+    "ar": "عوامل الخطورة هي مُفترض: الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-04"
+    ],
+    "en": "Likelihood factors are assumed: the answer is unknown.",
+    "ar": "عوامل الاحتمال هي مُفترض: الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "data_categories",
+     "collection_sources"
+    ],
+    "en": "Missing facts: purpose, legal basis, data categories, and data sources are unknown.",
+    "ar": "الحقائق المفقودة: الغرض، والأساس القانوني، ونوع البيانات، ومصادر جمع البيانات غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "recipients",
+     "data_subjects_count",
+     "transfers_outside_ksa",
+     "retention_period"
+    ],
+    "en": "Missing facts: recipients, number of individuals, transfers outside the Kingdom, and retention period are unknown.",
+    "ar": "الحقائق المفقودة: المُستلمين، عدد الأفراد، نقل البيانات خارج المملكة، وفترة الاحتفاظ بالبيانات غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "automated_decisions",
+     "continuous_monitoring",
+     "new_technology",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Missing facts: automated decisions, continuous monitoring, new technology, and linking datasets from different sources are unknown.",
+    "ar": "الحقائق المفقودة: القرارات الآلية، مراقبة المستخدمين المستمرة، التكنولوجيا الجديدة، وربط البيانات من مصادر مختلفة غير معروفة."
+   }
+  ]
+ }
+}

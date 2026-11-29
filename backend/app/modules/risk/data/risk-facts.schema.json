@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mizan.local/schemas/legal/risk-facts.schema.json",
+  "title": "Risk module: facts of one processing activity",
+  "description": "Structured facts the Risk module collects for one processing activity (purpose, legal basis, data, data subjects, recipients, destination, retention - IR Art. 25(2) and PDPL Art. 31). Conditions in risk-rules.yaml may reference only properties defined here, including the read-only `derived` and `computed` blocks. Absent or null = not answered = unknown: unknown factors count as present until answered, and missing required facts block the final assessment.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["activity_id"],
+  "properties": {
+    "activity_id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
+    "activity_name": {"type": ["string", "null"], "x-label": {"en": "Processing activity", "ar": "نشاط المعالجة"}},
+    "purpose": {"type": ["string", "null"], "x-label": {"en": "Purpose", "ar": "الغرض"}, "x-legal-ref": "IR Art. 25(2)(a)"},
+    "purpose_category": {
+      "type": ["string", "null"],
+      "enum": ["service_delivery", "account_management", "marketing", "advertising_awareness", "analytics", "profiling_personalisation", "research_statistics", "security_fraud_prevention", "legal_compliance", "employment_hr", "health_care", "other", null],
+      "x-label": {"en": "Purpose category", "ar": "فئة الغرض"}
+    },
+    "legal_basis": {
+      "type": ["string", "null"],
+      "enum": ["consent", "previous_agreement", "another_law", "actual_interest", "vital_interest", "public_entity_security_judicial", "public_interest", "legitimate_interest", "undetermined", null],
+      "x-label": {"en": "Legal basis (same values as the product form)", "ar": "الأساس النظامي (نفس قيم نموذج المنتج)"},
+      "x-legal-ref": "IR Art. 25(2)(a)"
+    },
+    "controller_type": {"type": ["string", "null"], "enum": ["private_entity", "public_entity", "natural_person", null]},
+    "data_categories": {
+      "type": ["array", "null"],
+      "x-label": {"en": "Data categories (from the Discovery catalog when connected)", "ar": "فئات البيانات (من فهرس الاستكشاف عند الربط)"},
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type"],
+        "properties": {
+          "type": {"type": "string"},
+          "pdpl_category": {"type": ["string", "null"], "enum": ["non_personal", "personal", "sensitive", null]},
+          "flags": {"type": ["array", "null"], "items": {"type": "string", "enum": ["health", "genetic", "biometric", "credit", "criminal", "belief", "ethnic", "parent_unknown", "children", "location", "financial", "official_id"]}, "uniqueItems": true}
+        }
+      }
+    },
+    "data_subject_categories": {
+      "type": ["array", "null"],
+      "items": {"type": "string", "enum": ["customers", "employees", "job_applicants", "patients", "students", "minors", "website_visitors", "business_contacts", "public", "other"]},
+      "uniqueItems": true,
+      "x-label": {"en": "Categories of data subjects", "ar": "فئات أصحاب البيانات"},
+      "x-legal-ref": "PDPL Art. 31(3)"
+    },
+    "data_subjects_count": {"type": ["integer", "null"], "minimum": 0, "x-label": {"en": "Number of individuals (approx.)", "ar": "عدد الأفراد (تقريبي)"}},
+    "large_scale": {"type": ["boolean", "null"], "x-label": {"en": "Declared large-scale", "ar": "واسع النطاق (إقرار)"}},
+    "collection_sources": {
+      "type": ["array", "null"],
+      "items": {"type": "string", "enum": ["data_subject", "legal_guardian", "third_party", "publicly_available", "other_internal_system"]},
+      "uniqueItems": true,
+      "x-label": {"en": "Sources", "ar": "المصادر"}
+    },
+    "recipients": {
+      "type": ["array", "null"],
+      "x-label": {"en": "Recipients (empty list = none)", "ar": "الجهات المستلمة (قائمة فارغة = لا يوجد)"},
+      "x-legal-ref": "IR Art. 25(2)(b); PDPL Art. 31(4)",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "role"],
+        "properties": {
+          "name": {"type": "string"},
+          "role": {"type": "string", "enum": ["processor", "sub_processor", "independent_controller", "public_entity", "other"]},
+          "country": {"type": ["string", "null"], "pattern": "^[A-Z]{2}$"}
+        }
+      }
+    },
+    "transfers_outside_ksa": {"type": ["boolean", "null"], "x-label": {"en": "Transferred outside the Kingdom?", "ar": "هل تُنقل خارج المملكة؟"}, "x-legal-ref": "PDPL Art. 31(5)"},
+    "transfer_countries": {"type": ["array", "null"], "items": {"type": "string", "pattern": "^[A-Z]{2}$"}, "uniqueItems": true},
+    "retention_period": {
+      "type": ["string", "null"],
+      "pattern": "^(P(?=\\d)(\\d+Y)?(\\d+M)?(\\d+W)?(\\d+D)?|indefinite|until_purpose_ends)$",
+      "x-label": {"en": "Retention period", "ar": "مدة الاحتفاظ"},
+      "x-legal-ref": "PDPL Art. 31(6)"
+    },
+    "automated_decisions": {"type": ["string", "null"], "enum": ["none", "assistive", "solely_automated", null]},
+    "profiling": {"type": ["boolean", "null"]},
+    "continuous_monitoring": {"type": ["boolean", "null"]},
+    "new_technology": {"type": ["boolean", "null"]},
+    "links_datasets_from_different_sources": {"type": ["boolean", "null"]},
+    "access_scope": {
+      "type": ["string", "null"],
+      "enum": ["need_to_know", "team", "organisation_wide", null],
+      "x-label": {"en": "Who inside the organisation can access the data", "ar": "من يمكنه الوصول إلى البيانات داخل الجهة"}
+    },
+    "serious_harm_likely": {"type": ["boolean", "null"], "x-legal-ref": "IR Art. 25(1)(d)"},
+    "derived": {
+      "type": "object",
+      "readOnly": true,
+      "additionalProperties": false,
+      "description": "Computed by the engine (reference: data/legal/tools/risk_engine.py::derive_facts). null = unknown.",
+      "properties": {
+        "sensitive_data": {"type": ["boolean", "null"]},
+        "data_flags": {"type": ["array", "null"], "items": {"type": "string"}},
+        "has_recipients": {"type": ["boolean", "null"]},
+        "has_processors": {"type": ["boolean", "null"]},
+        "has_disclosure_recipients": {"type": ["boolean", "null"]},
+        "cross_border": {"type": ["boolean", "null"]},
+        "minors_involved": {"type": ["boolean", "null"]},
+        "large_volume": {"type": ["boolean", "null"], "x-derivation": "large_scale is true or data_subjects_count >= large_volume_threshold (risk-rules.yaml)."},
+        "indirect_collection": {"type": ["boolean", "null"]},
+        "retention_missing_or_indefinite": {"type": ["boolean", "null"]},
+        "marketing_or_profiling": {"type": ["boolean", "null"]}
+      }
+    },
+    "computed": {
+      "type": "object",
+      "readOnly": true,
+      "additionalProperties": false,
+      "description": "Engine outputs available to second-phase rules (e.g. DPIA trigger IR Art. 25(1)(d)).",
+      "properties": {
+        "inherent_level": {"type": ["string", "null"], "enum": ["low", "medium", "high", "very_high", null]}
+      }
+    }
+  }
+}

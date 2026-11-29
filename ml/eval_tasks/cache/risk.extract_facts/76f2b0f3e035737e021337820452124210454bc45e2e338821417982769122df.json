@@ -1,0 +1,33 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.28,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "telephony service provider as our data processor",
+    "name": "telephony service provider",
+    "role": "processor",
+    "country": "UK"
+   }
+  ],
+  "no_recipients": {
+   "quote": "We will never share this information with anyone else outside of HMRC",
+   "value": true
+  },
+  "transfers_outside_ksa": {
+   "quote": "We store your data in a UK data centre",
+   "value": false
+  },
+  "transfer_countries": [],
+  "retention_period": {
+   "quote": "We’ll use and store your biometric data for up to 7 years",
+   "value": "7 years"
+  },
+  "access_scope": {
+   "quote": "We store your data in a UK data centre, where we are the data controllers",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.6,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "control the access of vehicles to the premises",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "as part of the security and safety concept",
+   "value": "public_interest"
+  },
+  "controller_type": {
+   "quote": "ECB",
+   "value": "public_entity"
+  }
+ }
+}

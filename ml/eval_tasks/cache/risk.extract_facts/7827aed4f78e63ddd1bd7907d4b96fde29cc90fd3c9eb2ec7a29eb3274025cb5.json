@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.63,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "combine purchase history",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "build customer segments",
+    "field": "profiling"
+   },
+   {
+    "quote": "personalised offers",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "purchase history from our stores",
+    "field": "data_types"
+   },
+   {
+    "quote": "browsing data from the app",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "profiling_personalisation",
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "purchase_history",
+   "online_behavior"
+  ]
+ }
+}

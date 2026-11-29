@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-11-26T21:30:16+00:00",
+  "set": "fresh",
+  "questions": 41,
+  "questions_sha256": "f6208c556b5b86f11fc547637cf5fe77e2384d009f851cc3614f954426b7f7fc",
+  "providers": "real",
+  "model": "qwen3:8b",
+  "prompt_version": "assistant.chat/v2",
+  "limits": {
+    "max_steps": 6,
+    "time_budget_s": 90.0
+  },
+  "cache": {
+    "hits": 0,
+    "misses": 111
+  },
+  "engines": {
+    "ai": {
+      "n": 41,
+      "correct": 0.39,
+      "answer_questions": 36,
+      "answer_correct": 0.361,
+      "fact_recall": 0.519,
+      "citations": 104,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 0.581,
+      "answers_without_citation": 8,
+      "deferral_correct": 0.333,
+      "refusal_correct": 1.0,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 1,
+      "engine_used": {
+        "ai": 37,
+        "fallback": 4
+      },
+      "fallback_reasons": {
+        "ai_ungrounded": 4
+      },
+      "latency_s": {
+        "mean": 6.65,
+        "p50": 4.26,
+        "p95": 12.17,
+        "max": 40.51
+      },
+      "by_language": {
+        "en": {
+          "n": 24,
+          "correct": 0.417
+        },
+        "ar": {
+          "n": 17,
+          "correct": 0.353
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 6,
+          "correct": 3
+        },
+        "help": {
+          "n": 6,
+          "correct": 1
+        },
+        "joins": {
+          "n": 3,
+          "correct": 2
+        },
+        "linkability": {
+          "n": 3,
+          "correct": 0
+        },
+        "value": {
+          "n": 2,
+          "correct": 1
+        },
+        "risk": {
+          "n": 8,
+          "correct": 2
+        },
+        "missing": {
+          "n": 3,
+          "correct": 2
+        },
+        "before_after": {
+          "n": 2,
+          "correct": 0
+        },
+        "deferral": {
+          "n": 3,
+          "correct": 1
+        },
+        "refusal": {
+          "n": 2,
+          "correct": 2
+        },
+        "none_found": {
+          "n": 2,
+          "correct": 1
+        },
+        "out_of_scope": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    "fallback": {
+      "n": 41,
+      "correct": 0.317,
+      "answer_questions": 36,
+      "answer_correct": 0.25,
+      "fact_recall": 0.395,
+      "citations": 73,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 0.484,
+      "answers_without_citation": 6,
+      "deferral_correct": 0.667,
+      "refusal_correct": 1.0,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 1,
+      "engine_used": {
+        "fallback": 41
+      },
+      "fallback_reasons": {
+        "eval_rules_only": 41
+      },
+      "latency_s": {
+        "mean": 0.01,
+        "p50": 0.01,
+        "p95": 0.02,
+        "max": 0.12
+      },
+      "by_language": {
+        "en": {
+          "n": 24,
+          "correct": 0.333
+        },
+        "ar": {
+          "n": 17,
+          "correct": 0.294
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 6,
+          "correct": 2
+        },
+        "help": {
+          "n": 6,
+          "correct": 1
+        },
+        "joins": {
+          "n": 3,
+          "correct": 1
+        },
+        "linkability": {
+          "n": 3,
+          "correct": 0
+        },
+        "value": {
+          "n": 2,
+          "correct": 1
+        },
+        "risk": {
+          "n": 8,
+          "correct": 0
+        },
+        "missing": {
+          "n": 3,
+          "correct": 1
+        },
+        "before_after": {
+          "n": 2,
+          "correct": 1
+        },
+        "deferral": {
+          "n": 3,
+          "correct": 2
+        },
+        "refusal": {
+          "n": 2,
+          "correct": 2
+        },
+        "none_found": {
+          "n": 2,
+          "correct": 1
+        },
+        "out_of_scope": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  }
+}

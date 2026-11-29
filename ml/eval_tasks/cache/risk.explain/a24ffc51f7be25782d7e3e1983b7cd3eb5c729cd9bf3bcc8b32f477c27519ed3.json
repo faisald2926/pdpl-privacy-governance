@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 10.6,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level is Low (severity 1, likelihood 1) with 2 likelihood points. The review priority is P4. No DPIA is required and no DPIA triggers are present. The inherent level is Low (severity 1 of 4, likelihood 2 of 4, 2 likelihood points).",
+  "summary_ar": "المستوى المتبقي منخفض (شدة 1، احتمال 1) مع نقطتين احتماليتين. مستوى الخطورة الأساسي منخفض (شدة 1 من 4، احتمال 2 من 4، نقطتي احتمال).",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-09"
+    ],
+    "en": "Processors handle the data on the controller's behalf. Marketing or profiling use of the data.",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم. استخدام البيانات للتسويق أو التنميط."
+   },
+   {
+    "factor_ids": [
+     "MIT-CONSENT-OPTOUT"
+    ],
+    "en": "Per-purpose consent and easy opt-out for marketing or profiling.",
+    "ar": "الرضا لكل غرض وسهولة الانسحاب للتسويق أو التنميط."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "None of the severity factors are present.",
+    "ar": "لا توجد عوامل خطورة."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "None of the likelihood factors are present.",
+    "ar": "لا توجد عوامل احتمال."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "DPIA triggers are not present.",
+    "ar": "لا توجد محفزات DPIA."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "DPIA is not required.",
+    "ar": "لا يتطلب إجراء DPIA."
+   }
+  ]
+ }
+}

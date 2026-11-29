@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.54,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "individuals with a legitimate need for entry",
+    "value": "employees"
+   },
+   {
+    "quote": "individuals authorized to access various areas",
+    "value": "employees"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "We collect the information shown in the table below",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 11.65,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "assists the BOP in meeting statutory responsibilities",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the safekeeping, care and custody of offenders",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the BOP has prepared a Privacy Impact Assessment",
+    "field": "controller_type"
+   },
+   {
+    "quote": "the eICF datastore is a centralized role-based system",
+    "field": "access_scope"
+   },
+   {
+    "quote": "Each facility has access to data that pertains to the offenders housed at their location",
+    "field": "access_scope"
+   },
+   {
+    "quote": "the eICF receives real time data updates from the SENTRY system",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "the offender’s profile, housing assignments, medical care level, work detail, case management information, and education information",
+    "field": "data_types"
+   },
+   {
+    "quote": "pretrial offenders, convicted inmates, former inmates, and inmate visitors",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "the information is used by BOP staff to carry out mission critical functions",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "sentence computations, designation decisions, and documentation of inmate progress reports",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the eICF datastore serves as a repository for storing and managing collections of data on pretrial offenders",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "the eICF receives real time data updates from the SENTRY system",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "the eICF datastore is a centralized role-based system",
+    "field": "access_scope"
+   },
+   {
+    "quote": "Each facility has access to data that pertains to the offenders housed at their location",
+    "field": "access_scope"
+   },
+   {
+    "quote": "the eICF receives real time data updates from the SENTRY system",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "the offender’s profile, housing assignments, medical care level, work detail, case management information, and education information",
+    "field": "data_types"
+   },
+   {
+    "quote": "pretrial offenders, convicted inmates, former inmates, and inmate visitors",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "the information is used by BOP staff to carry out mission critical functions",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "sentence computations, designation decisions, and documentation of inmate progress reports",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "employees",
+   "customers",
+   "other"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation"
+  ]
+ }
+}

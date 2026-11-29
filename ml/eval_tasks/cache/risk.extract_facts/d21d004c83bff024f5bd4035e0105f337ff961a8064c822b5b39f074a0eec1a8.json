@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.19,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "safekeeping, care and custody of offenders",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "BOP",
+   "value": "public_entity"
+  }
+ }
+}

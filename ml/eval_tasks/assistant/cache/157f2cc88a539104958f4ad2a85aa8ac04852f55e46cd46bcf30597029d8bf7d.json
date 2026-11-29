@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "genetic data"}}], "seconds": 0.683, "prompt_tokens": 3305, "output_tokens": 21}

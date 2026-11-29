@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_tables", "arguments": {"query": "الموقع الجغرافي"}}], "seconds": 0.977, "prompt_tokens": 3318, "output_tokens": 24}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.64,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما زال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom. This is assumed because the answer is unknown.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة. هذا مفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely. This is assumed because the answer is unknown.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو يتم الاحتفاظ بالبيانات إلى الأبد. هذا مفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals. This is assumed because the answer is unknown.",
+    "ar": "مراقبة مستمرة للأفراد. هذا مفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Datasets from different sources are linked. This is assumed because the answer is unknown.",
+    "ar": "تم ربط مجموعات بيانات من مصادر مختلفة. هذا مفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with less-known failure modes. This is assumed because the answer is unknown.",
+    "ar": "تقنية جديدة مع نماذج فشل غير معروفة. هذا مفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data. This is assumed because the answer is unknown.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف. هذا مفترض لأن الإجابة غير معروفة."
+   }
+  ]
+ }
+}

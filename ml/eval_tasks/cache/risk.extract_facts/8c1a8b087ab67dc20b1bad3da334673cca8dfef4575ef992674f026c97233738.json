@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.7,
+ "ok": true,
+ "output": {
+  "transfers_outside_ksa": {
+   "quote": "لا تُنقل البيانات خارج المملكة",
+   "value": false
+  }
+ }
+}

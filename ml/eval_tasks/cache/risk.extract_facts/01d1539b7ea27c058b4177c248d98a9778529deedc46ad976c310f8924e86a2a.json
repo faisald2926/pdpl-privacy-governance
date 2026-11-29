@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.87,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "ثلاثة ملايين مواطن",
+    "value": "public"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "ثلاثة ملايين",
+   "value": 3000000
+  },
+  "large_scale": {
+   "quote": "ثلاثة ملايين",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "أرقام الهويات وبيانات الأسرة",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "المعالجة المناسبة لك",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "إننا يمكن أن نجمع",
+   "value": "private_entity"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.33,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "جمعية تحفظ سجلات 900 طفل",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "تدل على مجهولية الأبوين",
+    "field": "parent_unknown_indicator"
+   },
+   {
+    "quote": "ترفع تقارير لوزارة",
+    "field": "recipients"
+   }
+  ],
+  "data_subjects_count": 900,
+  "data_types": [
+   "parent_unknown_indicator"
+  ]
+ }
+}

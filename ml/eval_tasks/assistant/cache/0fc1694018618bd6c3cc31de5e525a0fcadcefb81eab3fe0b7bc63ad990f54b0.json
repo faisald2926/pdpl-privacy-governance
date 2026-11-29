@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "finance.supplier_invoices", "to_table": "sales.payments"}}], "seconds": 0.987, "prompt_tokens": 2491, "output_tokens": 32}

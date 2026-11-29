@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.67,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "موظفين شركة لتقديم الخدمات بالتعاقد",
+    "name": "شركة لتقديم الخدمات بالتعاقد",
+    "role": "processor",
+    "country": "Australia"
+   },
+   {
+    "quote": "أجهزة أخرى تابعة لـ“الدائرة”",
+    "name": "أجهزة أخرى تابعة لـالدائرة",
+    "role": "processor",
+    "country": "Australia"
+   }
+  ],
+  "no_recipients": {
+   "quote": "لا تُجمع معلومات شخصية عنك",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "القانون الأسترالي يجيز ذلك",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "القانون الأسترالي يجيز ذلك",
+    "value": "Australia"
+   }
+  ],
+  "retention_period": {
+   "quote": "لن تُستخدم أو يُفصح عنها إلا للأغراض المذكورة أعلاه",
+   "value": "حتى تنتهي الأغراض المذكورة"
+  },
+  "access_scope": {
+   "quote": "لأغراض تتعلق بالقيام بوظائف أو نشاطات “الدائرة”",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,112 @@
+custid	username_or_account	h	-	Customer identifier of a bank account holder.
+name	full_name	h	-	Account holder name.
+balance	transaction_amount	m	flags+=financial	Balance of a customer's checking account; personal financial position.
+custid	username_or_account	h	-	Customer identifier on a checking account.
+balance	transaction_amount	m	flags+=financial	Balance of a customer's savings account.
+custid	username_or_account	h	-	Customer identifier on a savings account.
+first_name	name_part	h	-	First name of an employee.
+last_name	name_part	h	-	Last name of an employee.
+postal_code	postal_code	h	-	Postal code of an employee address.
+billing_postal_code	postal_code	h	-	Billing postal code of a customer invoice.
+id	internal_reference	h	-	Media type key.
+name	product_catalog	h	-	Media format name; catalogue data.
+milliseconds	product_catalog	h	-	Duration of a music track.
+Classroom	education	l	-	Classroom number of a student; weak school attribute linked to a child.
+FirstName	name_part	h	-	First name of a student.
+Grade	education	h	-	School grade of a student.
+LastName	name_part	h	-	Last name of a student.
+Classroom	job_info	l	-	Classroom assigned to a teacher, a work attribute.
+FirstName	name_part	h	-	First name of a teacher.
+LastName	name_part	h	-	Last name of a teacher.
+asessment_outcome_code	education	m	-	Misspelled column; assessment outcome of a candidate, an education result.
+email_address	email	h	-	Email address of a person.
+last_name	name_part	h	-	Last name of a person.
+middle_name	name_part	h	-	Middle name of a person.
+password	credential_secret	h	-	Login password of a person.
+person_id	username_or_account	m	-	Identifier of a person in a people table.
+course_id	internal_reference	h	-	Course key.
+document_type_code	internal_reference	h	-	Document type code.
+grant_end_date	timestamp	h	-	End date of a research grant.
+organisation_type_description	public_info	h	-	Description of an organisation type.
+outcome_code	internal_reference	h	-	Project outcome code.
+project_id	internal_reference	h	-	Project key on staff assignment.
+outcome_code	internal_reference	h	-	Research outcome code.
+role_description	public_info	h	-	Description of a staff role in a catalogue.
+f1	username_or_account	m	-	Cryptic name; user id of the follower in a follows relation, a social-graph link.
+id	internal_reference	h	-	Tweet key.
+text	free_text_personal	h	-	Tweet text; free text written by a user.
+email	email	h	-	Email address of a user profile.
+followers	online_behavior	m	-	Follower count of a user profile; per-account behavioural counter.
+name	full_name	h	-	Name of a user profile.
+uid	username_or_account	h	-	User id of a profile.
+area_code	public_info	h	-	Phone area code to state reference; public numbering data.
+state	public_info	h	-	State name in an area-code lookup.
+contestant_name	full_name	h	-	Name of a contestant.
+contestant_number	internal_reference	h	-	Contestant number in a vote.
+created	timestamp	h	-	Time a vote was cast.
+phone_number	phone	h	-	Phone number stored as a number for a voter (identifies the voter).
+vote_id	internal_reference	h	-	Vote row key.
+Fname	name_part	h	-	First name of a student.
+LName	name_part	h	-	Last name of a student.
+StuID	username_or_account	m	-	Student identifier.
+President_Vote	political_opinion	m	-	Ballot choice of an identified voter reveals opinion.
+Secretary_Vote	political_opinion	m	-	Ballot choice of an identified voter.
+StuID	username_or_account	m	-	Student identifier of the voter.
+Vice_President_Vote	political_opinion	m	-	Ballot choice of an identified voter.
+Continuation_of	public_info	m	-	Church organisation lineage; an institution, not data about a person's belief.
+Name	public_info	m	-	Name of a church (institution) where a wedding takes place.
+Age	age	h	-	Age of a person.
+Is_Male	gender	h	-	Boolean gender flag of a person.
+Name	full_name	h	-	Name of a person.
+People_ID	username_or_account	m	-	Identifier of a private individual.
+Female_ID	family_member	m	-	Reference to the female spouse of a wedding record, a family relation.
+Patient	medical_record_number	m	-	Patient reference on an allergy record; identifies the patient in clinical data.
+Reaction2	health_condition	h	-	Second allergic reaction code of a patient.
+Encounter	internal_reference	h	-	Encounter key reference.
+Patient	medical_record_number	m	-	Patient reference on a care plan.
+Diagnosis2	health_condition	h	-	Diagnosis code related to a claim.
+HealthcareClaimTypeID1	internal_reference	h	-	Cryptic name; claim type code (professional or institutional).
+LastBilledDate1	timestamp	h	-	Billing date of a claim to primary insurance.
+Appointment ID	internal_reference	h	-	Reference to the encounter.
+Claim ID	internal_reference	h	-	Claim key.
+Department ID	internal_reference	h	-	Placeholder department key.
+DiagnosisRef2	internal_reference	m	-	Cryptic name; index (1-8) pointing to a diagnosis on the claim, itself not a diagnosis.
+Fee Schedule ID	internal_reference	h	-	Fixed key.
+From Date	timestamp	h	-	Transaction start date.
+Method	purchase_history	l	-	Payment method of a billing transaction.
+Modifier2	internal_reference	h	-	Unused procedure modifier code.
+To Date	timestamp	h	-	Transaction end date.
+Type	internal_reference	m	-	Billing line type (charge/payment/adjustment); workflow code.
+Units	business_metric	h	-	Number of units of service on a billing line.
+Description	health_condition	h	-	Description of a patient's condition.
+Patient	medical_record_number	m	-	Patient reference on a condition record.
+Start	health_condition	m	-	Date a device was associated with a patient; reveals implanted or worn medical device.
+Organization	internal_reference	h	-	Organisation key.
+Payer_Coverage	transaction_amount	m	-	Amount of an encounter covered by the payer.
+Provider	internal_reference	h	-	Provider key.
+Start	health_condition	m	-	Start of a healthcare encounter; evidences use of a health service.
+Body Site Description	health_condition	h	-	Body site examined in an imaging study.
+Date	health_condition	m	-	Date of a patient's imaging study.
+Procedure Code	health_condition	h	-	SNOMED procedure code of an imaging study on a patient.
+SOP Code	internal_reference	l	-	Cryptic name; DICOM storage class code describing the imaging object type.
+Description	health_condition	h	-	Immunization given to a patient.
+Encounter	internal_reference	h	-	Encounter reference.
+Patient	medical_record_number	m	-	Patient reference on an immunization.
+ReasonDescription	health_condition	h	-	Reason for a medication prescribed to a patient.
+Code	health_condition	m	-	LOINC code of a lab or observation for a patient.
+Utilization	business_metric	h	-	Number of encounters of a provider organisation; aggregate.
+Lat	geolocation	h	-	Latitude of the patient's address.
+Maiden	name_part	h	-	Maiden name of a patient; name part also used in identity verification.
+Race	tribe_or_ethnicity	h	-	Patient race; racial origin is a sensitive category.
+End_Year	timestamp	m	-	Year insurance coverage ended.
+Member ID	insurance_policy	h	-	Member id of an insurance plan for a patient.
+Secondary Payer	internal_reference	h	-	Key of the payer organisation.
+Start_Year	timestamp	m	-	Year insurance coverage began.
+City	public_info	h	-	City of a payer organisation.
+Ownership	public_info	h	-	Government or private ownership of a payer.
+Uncovered_Immunizations	business_metric	h	-	Aggregate count of immunisations not paid by a payer.
+Zip	public_info	h	-	Postal code of a payer organisation.
+ReasonDescription	health_condition	h	-	Reason for a procedure on a patient.
+Start	health_condition	m	-	Date and time a procedure was performed on a patient.
+Gender	gender	h	-	Gender of a clinician.
+State	city_region	m	-	State of a provider's address.

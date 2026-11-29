@@ -1,0 +1,23 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.97,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يستخدم المتجر الإلكتروني ملفات تعريف الارتباط لتحليل سلوك الزوار على الموقع",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "لا تُنقل البيانات خارج المملكة",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "analytics",
+  "collection_sources": [
+   "data_subject"
+  ],
+  "transfers_outside_ksa": false
+ }
+}

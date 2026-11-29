@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.63,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "name",
+    "value": "full_name"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "medical records",
+    "value": "health_condition"
+   },
+   {
+    "quote": "disabilities",
+    "value": "disability"
+   },
+   {
+    "quote": "home address",
+    "value": "national_address"
+   },
+   {
+    "quote": "payment information",
+    "value": "salary_income"
+   },
+   {
+    "quote": "educational records",
+    "value": "education"
+   },
+   {
+    "quote": "payroll information",
+    "value": "salary_income"
+   },
+   {
+    "quote": "names",
+    "value": "full_name"
+   },
+   {
+    "quote": "home information",
+    "value": "national_address"
+   }
+  ]
+ }
+}

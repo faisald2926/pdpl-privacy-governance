@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.17,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the likelihood and severity are both high, and there are no safeguards in place.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الاحتمال والشدة مرتفعة، ولا توجد أي ضمانات أمان.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may collect, compare, or link datasets from different sources, and datasets from different sources may be linked.",
+    "ar": "قد يتم جمع أو مقارنة أو ربط بيانات من مصادر مختلفة، وقد يتم ربط بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data may be transferred or accessed outside the Kingdom, increasing the risk of exposure.",
+    "ar": "قد يتم نقل البيانات أو الوصول إليها خارج المملكة، مما يزيد من خطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, and data may be kept indefinitely, increasing the risk of long-term exposure.",
+    "ar": "لا يوجد فترة احتفاظ محددة، وقد يتم الاحتفاظ بالبيانات إلى الأبد، مما يزيد من خطر التعرض على المدى الطويل."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals may be happening, which increases the risk of privacy violations.",
+    "ar": "قد يتم مراقبة الأفراد بشكل مستمر، مما يزيد من خطر انتهاك الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with less-known failure modes may be used, increasing the risk of unexpected issues.",
+    "ar": "قد يتم استخدام تقنيات جديدة ذات عيوب غير معروفة، مما يزيد من خطر حدوث مشاكل غير متوقعة."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data may be obtained from someone other than the data subject, which could lead to unintended exposure.",
+    "ar": "قد يتم الحصول على البيانات من شخص غير مُستفيد البيانات، مما قد يؤدي إلى إمكانية التعرض غير المتوقع."
+   }
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Visitors' ID numbers",
+    "field": "national_id"
+   },
+   {
+    "quote": "ID numbers, names and photos",
+    "field": "full_name"
+   },
+   {
+    "quote": "names and photos",
+    "field": "photo"
+   },
+   {
+    "quote": "kept for 90 days",
+    "field": "retention_period"
+   },
+   {
+    "quote": "no recipients",
+    "field": "recipients"
+   },
+   {
+    "quote": "Visitors' ID numbers, names",
+    "field": "data_subject_categories"
+   }
+  ],
+  "data_subject_categories": [
+   "other"
+  ],
+  "recipients": [],
+  "retention_period": "P90D",
+  "data_types": [
+   "national_id",
+   "full_name",
+   "photo"
+  ]
+ },
+ "frontier_request": "r0028"
+}

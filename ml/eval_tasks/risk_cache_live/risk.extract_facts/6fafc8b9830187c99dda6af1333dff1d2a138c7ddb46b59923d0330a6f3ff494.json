@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.2,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The product owner did not say who receives the data",
+    "field": "recipients"
+   },
+   {
+    "quote": "how many customers are involved",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "whether data leaves the Kingdom",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "how long it is kept",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the legal basis is undetermined",
+    "field": "legal_basis"
+   }
+  ],
+  "legal_basis": "undetermined",
+  "recipients": [
+   {
+    "name": "none",
+    "role": "other"
+   }
+  ],
+  "data_types": [
+   "unknown"
+  ]
+ }
+}

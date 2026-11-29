@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "delivery.drivers.iqama_no", "max_hops": 3}}], "seconds": 0.953, "prompt_tokens": 2147, "output_tokens": 34}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.4,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Permit Job Corps staff to review the risk assessment and make an admission decision",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "add a color-code signifying the risk of accepting a student",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "Permit DPSS staff to upload documents, record relevant data",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "Job Corps Applicant Check System (JACS) is an application",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "provides that data to the Defense Counterintelligence and Security Agency (DCSA) for the background check",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "PII is collected from members of the public (U.S citizens)",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.6,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "personalised offers",
+   "value": "organisation_wide"
+  }
+ }
+}

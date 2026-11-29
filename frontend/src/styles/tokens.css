@@ -1,0 +1,186 @@
+/*
+ * Athar design tokens. Light is the default; html.dark switches to the dark set (derived from the navy).
+ * Brand: navy #0C1D46 (brand surfaces, strong text), blue #0070C7 (primary actions, links, focus),
+ * teal #0FA38B (the signature accent: logo, active navigation, selection, and the specialist's decision),
+ * purple #6E43B5 (the one colour for anything AI-suggested), sky #2E9FDA (information), mist #F7F8FC (page).
+ * Semantic colours stay apart from the brand: success is a leaf green (not teal), warning amber, danger red,
+ * and sev0..sev3 is the ordered severity ramp (grey, amber, orange, red) for classification and risk levels.
+ */
+:root {
+  color-scheme: light;
+
+  --c-canvas: #f7f8fc;
+  --c-surface: #ffffff;
+  --c-surface-2: #f4f6fb;
+  --c-surface-3: #f0f2f8;
+  --c-line: #e1e5ef;
+  --c-line-strong: #c5ccdc;
+  --c-fg: #0c1d46;
+  --c-fg-muted: #46516f;
+  --c-fg-subtle: #5b6684;
+  --c-scrim: rgb(12 29 70 / 0.45);
+  --c-focus: #0070c7;
+  --c-shadow-xs: rgb(12 29 70 / 0.06);
+  --c-shadow-pop: rgb(12 29 70 / 0.22);
+
+  --c-primary: #0070c7;
+  --c-primary-hover: #005fa9;
+  --c-primary-active: #004f8d;
+  --c-primary-soft: #e8f2fb;
+  --c-primary-strong: #00538f;
+  --c-primary-line: #b2d3ee;
+  --c-on-primary: #ffffff;
+
+  /* Teal: the signature accent. accent-strong is the text-safe shade. */
+  --c-accent: #0fa38b;
+  --c-accent-soft: #e2f5f1;
+  --c-accent-strong: #0a6a5a;
+  --c-accent-line: #9cd8cb;
+
+  /* Purple: AI-suggested, until a person confirms it. */
+  --c-ai: #6e43b5;
+  --c-ai-soft: #f2edfa;
+  --c-ai-strong: #5a339b;
+  --c-ai-line: #cdbdea;
+
+  --c-success: #2f7d32;
+  --c-success-soft: #ebf5ea;
+  --c-success-strong: #24612a;
+  --c-success-line: #bcdcbc;
+  --c-warning: #b06a00;
+  --c-warning-soft: #fdf4e3;
+  --c-warning-strong: #84500a;
+  --c-warning-line: #efd39b;
+  --c-danger: #b42318;
+  --c-danger-hover: #981d14;
+  --c-danger-soft: #fdeceb;
+  --c-danger-strong: #911f17;
+  --c-danger-line: #f2c3be;
+  --c-info: #2393d0;
+  --c-info-soft: #e7f4fb;
+  --c-info-strong: #0b5c8a;
+  --c-info-line: #a9d6ef;
+
+  --c-sev0-dot: #8590a8;
+  --c-sev0-soft: #eef0f6;
+  --c-sev0-strong: #3c4763;
+  --c-sev0-line: #d3d8e4;
+  --c-sev1-dot: #c49112;
+  --c-sev1-soft: #fbf4e0;
+  --c-sev1-strong: #765406;
+  --c-sev1-line: #ead49a;
+  --c-sev2-dot: #d9662a;
+  --c-sev2-soft: #fdede3;
+  --c-sev2-strong: #93390c;
+  --c-sev2-line: #f1c4a8;
+  --c-sev3-dot: #c42a40;
+  --c-sev3-soft: #fbe8eb;
+  --c-sev3-strong: #961b2f;
+  --c-sev3-line: #efbec7;
+
+  /* Brand surfaces (sign-in panel, sidebar brand area): navy in both themes, teal mark. */
+  --c-brand: #0c1d46;
+  --c-brand-fg: #eef2fa;
+  --c-brand-muted: rgb(238 242 250 / 0.74);
+  --c-brand-line: rgb(238 242 250 / 0.14);
+  --c-brand-accent: #0fa38b;
+  --c-brand-accent-fg: #46c9b1;
+
+  /* Categorical chart slots for brand (non-semantic) series, in fixed order, never cycled.
+     No red, orange, amber or green (they mean risk or status here); purple is kept for AI. */
+  --c-chart-1: #0070c7;
+  --c-chart-2: #0d9a83;
+  --c-chart-3: #b03a85;
+  --c-chart-4: #0c1d46;
+  --c-chart-5: #2393d0;
+  --c-chart-6: #7d879e;
+  --c-chart-7: #6e43b5;
+  --c-chart-8: #8a6d1e;
+}
+
+html.dark {
+  color-scheme: dark;
+
+  --c-canvas: #070f26;
+  --c-surface: #0d1833;
+  --c-surface-2: #111e3c;
+  --c-surface-3: #172647;
+  --c-line: #22325a;
+  --c-line-strong: #34466f;
+  --c-fg: #e8edf7;
+  --c-fg-muted: #aab5cd;
+  --c-fg-subtle: #8f9bb8;
+  --c-scrim: rgb(2 6 18 / 0.66);
+  --c-focus: #5cb0f2;
+  --c-shadow-xs: rgb(0 0 0 / 0.3);
+  --c-shadow-pop: rgb(0 0 0 / 0.6);
+
+  --c-primary: #4ea6f0;
+  --c-primary-hover: #6db7f4;
+  --c-primary-active: #3a93e0;
+  --c-primary-soft: #0f2a4f;
+  --c-primary-strong: #a6d0f7;
+  --c-primary-line: #22497a;
+  --c-on-primary: #06152e;
+
+  --c-accent: #2fc4aa;
+  --c-accent-soft: #0b2c35;
+  --c-accent-strong: #7fdccb;
+  --c-accent-line: #1a5a60;
+
+  --c-ai: #a98be6;
+  --c-ai-soft: #1d1a46;
+  --c-ai-strong: #cbb8f3;
+  --c-ai-line: #433780;
+
+  --c-success: #5cc169;
+  --c-success-soft: #0f2a1c;
+  --c-success-strong: #9bdca3;
+  --c-success-line: #24502f;
+  --c-warning: #e5a640;
+  --c-warning-soft: #2b2112;
+  --c-warning-strong: #f2c57a;
+  --c-warning-line: #4f3c18;
+  --c-danger: #ef7a71;
+  --c-danger-hover: #f4958e;
+  --c-danger-soft: #321716;
+  --c-danger-strong: #f7aba5;
+  --c-danger-line: #5b2623;
+  --c-info: #5cb8ea;
+  --c-info-soft: #0c2a44;
+  --c-info-strong: #a2d6f4;
+  --c-info-line: #1d4d70;
+
+  --c-sev0-dot: #8390ac;
+  --c-sev0-soft: #172647;
+  --c-sev0-strong: #bdc6da;
+  --c-sev0-line: #2d3d62;
+  --c-sev1-dot: #d4a52c;
+  --c-sev1-soft: #29220f;
+  --c-sev1-strong: #ecca78;
+  --c-sev1-line: #4c3f1c;
+  --c-sev2-dot: #e07a3e;
+  --c-sev2-soft: #2e1b11;
+  --c-sev2-strong: #f4a87b;
+  --c-sev2-line: #57311c;
+  --c-sev3-dot: #e0546c;
+  --c-sev3-soft: #32151e;
+  --c-sev3-strong: #f49cad;
+  --c-sev3-line: #5c2434;
+
+  --c-brand: #0f2252;
+  --c-brand-fg: #eef2fa;
+  --c-brand-muted: rgb(238 242 250 / 0.72);
+  --c-brand-line: rgb(238 242 250 / 0.13);
+  --c-brand-accent: #2fc4aa;
+  --c-brand-accent-fg: #5fd3be;
+
+  --c-chart-1: #4ea6f0;
+  --c-chart-2: #2fc4aa;
+  --c-chart-3: #e07ab8;
+  --c-chart-4: #b4c2e8;
+  --c-chart-5: #8fd0f3;
+  --c-chart-6: #8f9bb8;
+  --c-chart-7: #a98be6;
+  --c-chart-8: #d1b052;
+}

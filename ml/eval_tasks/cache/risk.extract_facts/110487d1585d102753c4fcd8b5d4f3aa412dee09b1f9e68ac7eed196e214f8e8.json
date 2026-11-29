@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.7,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "provide you with direct, personalised answers",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "recordings of phone conversations made for operational purposes",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "none",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "facts related to your question",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "none",
+   "value": false
+  }
+ }
+}

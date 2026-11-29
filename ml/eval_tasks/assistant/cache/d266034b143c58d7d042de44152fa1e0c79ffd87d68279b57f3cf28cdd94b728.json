@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "موقع جغرافي", "type_key": "geolocation"}}], "seconds": 1.305, "prompt_tokens": 2134, "output_tokens": 31}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.92,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"catalog.categories\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتعلق بتصنيفات المنتجات، ويُستخدم كمرجع تجاري.",
+  "about_en": "The table \"catalog.categories\" in the system \"Rawabi Retail\" contains information related to product categories and is used as a business reference.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على معلومات مرتبطة بتصنيفات المنتجات، وقد تُستخدم لربط البيانات مع مصادر أخرى.",
+   "جميع الأعمدة مُعلنة كـ \"pending review\"، مما يستدعي مراجعة شاملة لتحديد مستوى الحماية المناسب.",
+   "العلاقة مع جدول \"products\" قد تُستخدم لتحديد معلومات مُحددة عن المنتجات، مما يستدعي مراجعة الحماية.",
+   "البيانات لا تحتوي على بيانات شخصية أو حساسة، لكنها قد تُستخدم لتحديد هوية المستخدم عبر مراجع داخلية."
+  ],
+  "privacy_points_en": [
+   "The table contains information related to product categories, which may be used to link data with other sources.",
+   "All columns are marked as \"pending review\", requiring a comprehensive review to determine the appropriate level of protection.",
+   "The relationship with the \"products\" table may be used to identify specific product information, requiring a review of protection.",
+   "The data does not contain personal or sensitive information, but it may be used to identify users through internal references."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من استخدام مراجع داخلية مثل category_id و parent_id في هذا الجدول؟",
+   "هل توجد سياسات واضحة لتحديد مدة الاحتفاظ بهذه البيانات؟",
+   "هل تم تقييم المخاطر المرتبطة بربط البيانات مع جدول \"products\"؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using internal references such as category_id and parent_id in this table?",
+   "Are there clear policies in place to determine the retention period for this data?",
+   "Has the risk associated with linking data to the \"products\" table been assessed?"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.91,
+ "ok": true,
+ "output": {
+  "new_technology": {
+   "quote": "تحليلات لـ1.5 مليون زائر عبر مزود تحليلات أمريكي",
+   "value": true
+  }
+ }
+}

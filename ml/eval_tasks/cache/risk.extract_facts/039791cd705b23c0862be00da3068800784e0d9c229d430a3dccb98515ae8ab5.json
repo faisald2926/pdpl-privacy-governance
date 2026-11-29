@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تُجرى تحليلات العملاء",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تحليلات العملاء",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "مستودع بيانات مستضاف في أيرلندا",
+    "field": "recipients"
+   },
+   {
+    "quote": "مستضاف في أيرلندا",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "في أيرلندا",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "analytics",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "recipients": [
+   {
+    "name": "مزود استضافة مستودع البيانات",
+    "role": "processor",
+    "country": "IE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IE"
+  ]
+ },
+ "frontier_request": "r0054"
+}

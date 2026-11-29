@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.37,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level after safeguards is low due to encryption.",
+  "summary_ar": "مستوى المخاطر المتبقي بعد تطبيق الإجراءات الأمنية منخفض بسبب التشفير.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "LIK-02",
+     "LIK-04"
+    ],
+    "en": "Large-scale processing and processors handling data on behalf of the controller, along with no defined retention period or indefinite data retention, contribute to the medium level of inherent risk.",
+    "ar": "العمليات واسعة النطاق والمعالجات التي تتعامل مع البيانات نيابة عن المتحكم، بالإضافة إلى عدم وجود فترة احتفاظ محددة أو احتفاظ البيانات بشكل غير محدد، تساهم في مستوى المخاطر المتوسط."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit is applied.",
+    "ar": "يتم تطبيق التشفير أثناء الراحة وأثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "MIT-RETENTION-AUTOMATION"
+    ],
+    "en": "Automatic deletion enforcing a retention schedule (including backups) is not applied.",
+    "ar": "لا يتم تطبيق الحذف التلقائي الذي يفرض جدول الاحتفاظ (بما في ذلك النسخ الاحتياطية)."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on behalf of the controller.",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو احتفاظ البيانات بشكل غير محدد."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing: more people affected.",
+    "ar": "العمليات واسعة النطاق: عدد أكبر من الأشخاص يتأثرون."
+   }
+  ]
+ }
+}

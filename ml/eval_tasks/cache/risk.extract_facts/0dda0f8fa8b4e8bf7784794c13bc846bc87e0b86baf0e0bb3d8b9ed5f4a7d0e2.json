@@ -1,0 +1,70 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.64,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "personal information we collect and use on children with hepatitis B and C includes",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "demographic information, such as name, date of birth, sex, ethnic group and postcode",
+    "field": "data_types"
+   },
+   {
+    "quote": "we also collect information on the household contacts of infected children",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "health information, such as results of diagnostic tests for hepatitis B and C",
+    "field": "data_types"
+   },
+   {
+    "quote": "treatment information, for example, anti-viral medication prescriptions and vaccination history",
+    "field": "data_types"
+   },
+   {
+    "quote": "Personal information on childhood hepatitis B and C is collected by us from the providers of health and care services",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "information on the diagnosis and treatment of cases of childhood hepatitis is obtained from GPs and specialist care units managing hepatitis infections",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "we also collect information from laboratories that process hepatitis test results",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "The information we collect on childhood hepatitis B and C is held by us and linked to data on the treatment and health outcomes of infected children as they progress into adulthood",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "For example, we monitor over the long term for health conditions that are related to childhood hepatitis, such as cirrhosis or liver cancer diagnoses, that may occur later in life",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subject_categories": [
+   "patients",
+   "minors"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "tribe_or_ethnicity",
+   "national_address",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "timestamp"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.59,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "you give your permission for MHCLG to pass the relevant data",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "you give your permission for MHCLG to pass the relevant data",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "you give your permission for MHCLG to pass the relevant data",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "By applying for funding as part of the Windrush Day Grant Scheme 2026",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

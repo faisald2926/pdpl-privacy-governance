@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.14,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "providers of health and care services",
+    "name": "health and care services providers",
+    "role": "independent_controller",
+    "country": "Saudi Arabia"
+   },
+   {
+    "quote": "GPs and specialist care units managing hepatitis infections",
+    "name": "GPs and specialist care units",
+    "role": "independent_controller",
+    "country": "Saudi Arabia"
+   },
+   {
+    "quote": "laboratories that process hepatitis test results",
+    "name": "laboratories",
+    "role": "independent_controller",
+    "country": "Saudi Arabia"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "held by us and linked to data on the treatment and health outcomes of infected children as they progress into adulthood",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "monitor over the long term for health conditions",
+   "value": "long term"
+  },
+  "access_scope": {
+   "quote": "held by us and linked to data on the treatment and health outcomes of infected children as they progress into adulthood",
+   "value": "organisation_wide"
+  }
+ }
+}

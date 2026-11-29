@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.23,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "supports doctors for 120,000 patients",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "A new AI symptom checker supports doctors",
+   "value": "private_entity"
+  }
+ }
+}

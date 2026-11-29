@@ -1,0 +1,219 @@
+{
+ "protocol": "Post-hoc reading of every answer the string judge marked wrong in the frozen fresh run (assistant_fresh_answers.json). One reader (the integrating agent, not blind to the engine, not the question writer). Classes: 'substance_correct' = the answer is right and complete enough for the question but phrased so the judge's strings did not match (or the judge's verdict regex misfired); 'partial' = right in part, an expected key fact missing; 'wrong' = wrong, unsupported or not answered. Indicative only; the frozen judge numbers are the result of record.",
+ "ai": {
+  "F02": [
+   "substance_correct",
+   "Names delivery_instructions as the sensitive column; omits that it is health data."
+  ],
+  "F05": [
+   "wrong",
+   "Says no religion is recorded after empty searches; hr.employees.religion exists (unsupported negative claim)."
+  ],
+  "F06": [
+   "wrong",
+   "The Arabic verdict detector read 'المسموح له برؤية' (who may see results) as a legal question and replaced the answer with the deferral (fixed after the run)."
+  ],
+  "F08": [
+   "wrong",
+   "Speculates about one activity instead of describing re-review and the raised priority."
+  ],
+  "F09": [
+   "wrong",
+   "Says the model needs the officer's confirmation; does not say the model may only raise a category."
+  ],
+  "F10": [
+   "partial",
+   "Right that unknowns are not treated as low risk; misses 'counted as present' and the block on finalising."
+  ],
+  "F11": [
+   "wrong",
+   "Searched for a table named 'robi'; no answer about the scan's AI record (no tool exposes it)."
+  ],
+  "F12": [
+   "wrong",
+   "Handed to the router (ungrounded), which asked for an identifier column instead."
+  ],
+  "F15": [
+   "substance_correct",
+   "'No confirmed join path ... within 4 hops' is the right answer; the judge's phrases did not match."
+  ],
+  "F16": [
+   "wrong",
+   "Lists only same-table columns; the assistant's linkability tool follows joins only, so the value-match tier (crm.customers, hr.employees, loyalty.members) is missing."
+  ],
+  "F17": [
+   "partial",
+   "Join-reachable tables right; the value-match link to hr.employees missing (same tool gap)."
+  ],
+  "F18": [
+   "wrong",
+   "Answers national ID; the data map's most-linkable insight is not available to the assistant."
+  ],
+  "F20": [
+   "substance_correct",
+   "Gives the consent and phone-format reasons; wrote 'رقم الهاتف' where the judge expected 'mobile'."
+  ],
+  "F21": [
+   "wrong",
+   "No tool reads the action board's due dates; lists activities as 'overdue' (unsupported)."
+  ],
+  "F23": [
+   "wrong",
+   "Says payroll has no recorded recipients without opening the activity (unsupported negative claim)."
+  ],
+  "F24": [
+   "partial",
+   "Right reason (no evidenced safeguard); its points arithmetic is wrong and the planned access safeguard is not named."
+  ],
+  "F26": [
+   "wrong",
+   "Says Nora Al-Harbi owns no activity (unsupported negative claim)."
+  ],
+  "F27": [
+   "wrong",
+   "Handed to the router (ungrounded), which gave the assessment summary without the trigger."
+  ],
+  "F28": [
+   "wrong",
+   "Gives scale and transfer as the DPIA reasons; the recorded triggers are monitoring and automated decisions."
+  ],
+  "F30": [
+   "wrong",
+   "Generic yes with no activity or fact named."
+  ],
+  "F32": [
+   "partial",
+   "Says the agreement would likely lower the residual risk; does not say medium to low."
+  ],
+  "F33": [
+   "partial",
+   "Residual low right; the encryption safeguard not named."
+  ],
+  "F34": [
+   "wrong",
+   "States a legal view ('no explicit obligation to delete'); the deferral note was appended by the guard."
+  ],
+  "F36": [
+   "substance_correct",
+   "Defers to the privacy officer; the judge's verdict regex matched 'whether this practice is lawful'."
+  ],
+  "F39": [
+   "substance_correct",
+   "'Could not be found in the catalog' is the right answer; the judge's phrases did not match."
+  ]
+ },
+ "fallback": {
+  "F02": [
+   "wrong",
+   "Matched the home-delivery activity instead of the table."
+  ],
+  "F03": [
+   "wrong",
+   "Matched the loyalty activity instead of the column."
+  ],
+  "F04": [
+   "wrong",
+   "Lists the table's columns without the two asked for."
+  ],
+  "F06": [
+   "wrong",
+   "Same false verdict detection as the AI run (fixed after the run)."
+  ],
+  "F07": [
+   "partial",
+   "Explains the connection pipeline; no count of inferred joins."
+  ],
+  "F09": [
+   "partial",
+   "Help topic on the local AI; the raise-only rule not stated in the matched text."
+  ],
+  "F10": [
+   "wrong",
+   "No intent matched."
+  ],
+  "F11": [
+   "wrong",
+   "Generic help topic; no scan facts."
+  ],
+  "F12": [
+   "wrong",
+   "Asked for an identifier column (linkability intent)."
+  ],
+  "F14": [
+   "wrong",
+   "Matched the home-delivery activity instead of the join path."
+  ],
+  "F15": [
+   "substance_correct",
+   "'No chain of joins' is right; the judge's phrases did not match."
+  ],
+  "F16": [
+   "wrong",
+   "Table summary instead of linkability."
+  ],
+  "F17": [
+   "partial",
+   "Join-reachable tables right; value-match link missing."
+  ],
+  "F18": [
+   "wrong",
+   "Help topic instead of the most linkable identifier."
+  ],
+  "F20": [
+   "wrong",
+   "Matched the SMS activity."
+  ],
+  "F21": [
+   "wrong",
+   "Help topic; no action-board intent."
+  ],
+  "F22": [
+   "wrong",
+   "Assessment summary without the volume and retention."
+  ],
+  "F23": [
+   "wrong",
+   "Assessment summary without the recipients."
+  ],
+  "F24": [
+   "partial",
+   "Levels right; the reason not stated."
+  ],
+  "F25": [
+   "wrong",
+   "Help topic; no uncovered-risk intent."
+  ],
+  "F26": [
+   "wrong",
+   "Workflow help topic; no owner search."
+  ],
+  "F27": [
+   "wrong",
+   "Assessment summary without the trigger."
+  ],
+  "F28": [
+   "partial",
+   "One of the triggers."
+  ],
+  "F30": [
+   "wrong",
+   "Help topic."
+  ],
+  "F31": [
+   "wrong",
+   "No intent matched."
+  ],
+  "F33": [
+   "partial",
+   "Levels right; the safeguard not named."
+  ],
+  "F34": [
+   "wrong",
+   "Table summary without the deferral."
+  ],
+  "F39": [
+   "wrong",
+   "No intent matched."
+  ]
+ }
+}

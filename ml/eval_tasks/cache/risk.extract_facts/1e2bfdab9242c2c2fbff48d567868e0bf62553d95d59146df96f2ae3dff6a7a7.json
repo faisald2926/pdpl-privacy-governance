@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.71,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "أرشيف لـ120,000 عميل سابق",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يُحفظ دون تاريخ انتهاء",
+    "field": "retention_period"
+   }
+  ],
+  "data_subjects_count": 120000,
+  "retention_period": "indefinite",
+  "data_types": [
+   "full_name",
+   "phone",
+   "email",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic"
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.79,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "loan applicants'",
+    "value": "credit_info"
+   },
+   {
+    "quote": "creditworthiness",
+    "value": "credit_info"
+   }
+  ]
+ }
+}

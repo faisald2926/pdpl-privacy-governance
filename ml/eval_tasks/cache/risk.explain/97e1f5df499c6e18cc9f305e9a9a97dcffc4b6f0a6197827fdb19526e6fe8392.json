@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.66,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the safeguards reduced the likelihood of data breaches, but the processing still involves continuous monitoring and data transfers outside the Kingdom.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن الإجراءات الأمنية خفّضت احتمال اختراق البيانات، ولكن المعالجة لا تزال تتضمن مراقبة مستمرة ونقل البيانات خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which increases the severity of the risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-05"
+    ],
+    "en": "The likelihood is high due to data being processed by third parties, transferred outside the Kingdom, and involving continuous monitoring.",
+    "ar": "الاحتمال مرتفع بسبب معالجة البيانات من قبل متعهدين، نقل البيانات خارج المملكة، ووجود مراقبة مستمرة."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards, such as standard contractual clauses, were applied to reduce the risk of data breaches during transfers.",
+    "ar": "تم تطبيق إجراءات أمان لنقل البيانات، مثل بنود العقود القياسية، لتقليل مخاطر اختراق البيانات أثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "A processor agreement with IR Art. 17 clauses and compliance checks was implemented to ensure data handling meets legal requirements.",
+    "ar": "تم تطبيق اتفاق مع المتعهدين يشمل بنود المادة 17 من IR وفحوصات الامتثال لضمان معالجة البيانات وفقًا للقوانين."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "The processing involves continuous monitoring of individuals, which is a key trigger for requiring a DPIA.",
+    "ar": "المعالجة تتضمن مراقبة مستمرة للأفراد، وهي أحد المحفزات الرئيسية لطلب تقييم تأثير الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "retention_period"
+    ],
+    "en": "Retention period was assumed to be missing, so it is counted as a factor but not fully assessed.",
+    "ar": "تم افتراض أن فترة الاحتفاظ بالبيانات غير متوفرة، لذلك تم حسابها كعامل ولكنها لم تُقيّم بشكل كامل."
+   }
+  ]
+ }
+}

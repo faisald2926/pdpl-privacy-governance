@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.13,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "automatically rejects candidates below a score",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "undetermined",
+   "value": "undetermined"
+  },
+  "controller_type": {
+   "quote": "ATS",
+   "value": "private_entity"
+  }
+ }
+}

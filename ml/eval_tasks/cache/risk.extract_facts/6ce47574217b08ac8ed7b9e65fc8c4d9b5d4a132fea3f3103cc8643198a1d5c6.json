@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.77,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Customer profiles",
+    "value": "full_name"
+   },
+   {
+    "quote": "email marketing",
+    "value": "email"
+   }
+  ]
+ }
+}

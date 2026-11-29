@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "combine purchase history from our stores with browsing data from the app",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "build customer segments for personalised offers",
+   "value": false
+  }
+ }
+}

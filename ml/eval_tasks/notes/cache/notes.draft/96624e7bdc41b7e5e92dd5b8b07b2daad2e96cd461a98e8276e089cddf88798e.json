@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.53,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 1471 rows of customer contact information in the Rawabi Retail system. The highest level of personal data protection is personal, and the highest level of non-disclosure is confidential. There are 4 personal data columns and 7 columns that are pending review.",
+  "about_en": "This table contains 1471 rows of customer contact information in the Rawabi Retail system. The highest level of personal data protection is personal, and the highest level of non-disclosure is confidential. There are 4 personal data columns and 7 columns that are pending review.",
+  "privacy_points_ar": [
+   "1. 4 من 7 أعمدة تحتوي على بيانات شخصية",
+   "2. 7 أعمدة معلقة للمراجعة",
+   "3. 9.8% من الملاحظات بصيغة غير قياسية",
+   "4. علاقة واحدة مع جدول 'crm.customers'"
+  ],
+  "privacy_points_en": [
+   "1. 4 out of 7 columns contain personal data",
+   "2. 7 columns are pending review",
+   "3. 9.8% of notes are in a non-standard format",
+   "4. One relationship with the 'crm.customers' table"
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من جدول 'crm.customer_contacts'؟",
+   "2. ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "3. ما هي البيانات المفقودة من هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of the 'crm.customer_contacts' table?",
+   "2. What is the retention policy for this table?",
+   "3. What data is missing from this table?"
+  ]
+ }
+}

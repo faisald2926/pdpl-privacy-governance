@@ -1,0 +1,60 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.07,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "مطالبات 600,000 مؤمَّن",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "جهة إدارة مطالبات",
+    "field": "controller_type"
+   },
+   {
+    "quote": "في الإمارات",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "تُشارك مع المستشفيات",
+    "field": "recipients"
+   }
+  ],
+  "data_subjects_count": 600000,
+  "transfer_countries": [
+   "AE"
+  ],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic",
+   "health_condition",
+   "medical_record_number"
+  ]
+ }
+}

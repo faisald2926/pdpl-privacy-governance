@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.82,
+ "ok": true,
+ "output": {
+  "recipients": [],
+  "no_recipients": {
+   "quote": "Only the activity name and purpose are known",
+   "value": true
+  },
+  "transfers_outside_ksa": {
+   "quote": "Only the activity name and purpose are known",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "Only the activity name and purpose are known",
+   "value": "indefinitely"
+  },
+  "access_scope": {
+   "quote": "Only the activity name and purpose are known",
+   "value": "organisation_wide"
+  }
+ }
+}

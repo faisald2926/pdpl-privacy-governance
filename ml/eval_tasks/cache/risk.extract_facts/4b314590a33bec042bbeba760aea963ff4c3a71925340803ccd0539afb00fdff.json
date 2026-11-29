@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.15,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "الشخص الذي يطلب نيابة عنك",
+    "name": "الشخص الذي يطلب نيابة عنك",
+    "role": "other",
+    "country": "none"
+   }
+  ],
+  "no_recipients": {
+   "quote": "سيُطلب منك تقديم المعلومات التالية",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "في حالة قيام شخص ما بتقديم الطلب نيابة عنك",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "التي تطلبها",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "سيُطلب منك تقديم المعلومات التالية",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 18.09,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "If required by partner agencies for identity verification",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "a self-photograph of the user is compared to the user’s state-issued ID portrait",
+    "field": "data_types"
+   },
+   {
+    "quote": "The third-party identity verification service retains state-issued ID images for a limited period, not to exceed one year",
+    "field": "retention_period"
+   },
+   {
+    "quote": "accessible only by Login.gov’s fraud operations team for investigations",
+    "field": "access_scope"
+   },
+   {
+    "quote": "Data from Login.gov verification transactions are not used for further AI model development",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Identity verifications combine AI with expert human reviewers",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "AI performance is audited regularly to ensure it continues to be resistant to fraud",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "to compare a picture of the applicant’s face to the portrait on their ID card to determine a match",
+    "field": "data_types"
+   },
+   {
+    "quote": "to perform liveness detection to mitigate imposters uploading images of stolen or counterfeit documents",
+    "field": "data_types"
+   },
+   {
+    "quote": "to conduct risk scoring, all with the goal of ensuring the applicant is the person they are claiming to be",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "The identity verification and fraud detection services of LexisNexis and Socure leverage AI for document authentication",
+    "field": "new_technology"
+   },
+   {
+    "quote": "Login.gov is certified at NIST 800-63 Identity Assurance Level 2 (IAL2)",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "The third-party identity verification service retains state-issued ID images for a limited period, not to exceed one year, accessible only by Login.gov’s fraud operations team for investigations",
+    "field": "retention_period"
+   },
+   {
+    "quote": "After this period the images are deleted, except in certain circumstances such as ongoing investigations",
+    "field": "retention_period"
+   },
+   {
+    "quote": "The third-party identity verification service retains state-issued ID images for a limited period, not to exceed one year",
+    "field": "retention_period"
+   },
+   {
+    "quote": "The identity verification and fraud detection services of LexisNexis and Socure leverage AI for document authentication",
+    "field": "new_technology"
+   },
+   {
+    "quote": "to compare a picture of the applicant’s face to the portrait on their ID card to determine a match",
+    "field": "data_types"
+   },
+   {
+    "quote": "to perform liveness detection to mitigate imposters uploading images of stolen or counterfeit documents",
+    "field": "data_types"
+   },
+   {
+    "quote": "to conduct risk scoring, all with the goal of ensuring the applicant is the person they are claiming to be",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Data from Login.gov verification transactions are not used for further AI model development",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Identity verifications combine AI with expert human reviewers",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "AI performance is audited regularly to ensure it continues to be resistant to fraud",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "If required by partner agencies for identity verification",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "a self-photograph of the user is compared to the user’s state-issued ID portrait",
+    "field": "data_types"
+   },
+   {
+    "quote": "The third-party identity verification service retains state-issued ID images for a limited period, not to exceed one year",
+    "field": "retention_period"
+   },
+   {
+    "quote": "accessible only by Login.gov’s fraud operations team for investigations",
+    "field": "access_scope"
+   },
+   {
+    "quote": "Data from Login.gov verification transactions are not used for further AI model development",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Identity verifications combine AI with expert human reviewers",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "AI performance is audited regularly to ensure it continues to be resistant to fraud",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "The identity verification and fraud detection services of LexisNexis and Socure leverage AI for document authentication",
+    "field": "new_technology"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "photo",
+   "national_id",
+   "biometric",
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban"
+  ]
+ }
+}

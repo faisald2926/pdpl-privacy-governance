@@ -1,0 +1,47 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.65,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the data is likely to be disclosed to other entities and there is a moderate severity due to the potential for financial loss.",
+  "summary_ar": "المستوى المتبقي للمخاطر الخصوصية هو متوسط لأن البيانات مرجح أن تُكشف لجهات أخرى وهناك خطورة متوسطة بسبب احتمال فقدان مالي مباشر.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities, which increases the likelihood of the risk.",
+    "ar": "البيانات تُكشف لجهات أخرى أو مُسيطرين، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of the risk.",
+    "ar": "المُسيطرين يتعاملون مع البيانات نيابة عن المُسيطر، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which increases the likelihood of the risk.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data is involved, which makes the severity of the risk significant.",
+    "ar": "البيانات المالية أو بيانات البطاقات مُشاركة، مما يجعل خطورة المخاطر جسيمة."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is an assumed fact that affects the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو حقيقة مُفترض أن يؤثر على التقييم."
+   }
+  ]
+ }
+}

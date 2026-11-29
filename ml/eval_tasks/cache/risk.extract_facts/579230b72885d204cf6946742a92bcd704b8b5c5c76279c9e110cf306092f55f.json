@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.79,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نحتفظ ببيانات العملاء ما دامت الحاجة قائمة لتقديم الخدمة",
+    "field": "retention_period"
+   },
+   {
+    "quote": "لا يطلع عليها إلا الموظفون المخولون",
+    "field": "access_scope"
+   }
+  ],
+  "retention_period": "until_purpose_ends",
+  "access_scope": "need_to_know"
+ }
+}

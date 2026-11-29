@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 20.78,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"marketing.campaigns\" في النظام \"Rawabi Retail\" يحتوي على معلومات عن الحملات التسويقية، بما في ذلك معلومات عن الميزانية والقنوات والتواريخ.",
+  "about_en": "The table \"marketing.campaigns\" in the system \"Rawabi Retail\" contains information about marketing campaigns, including budget, channels, and dates.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على معلومات شخصية مثل معرف الموظف (created_by) والتي تُعتبر مُعرّفة مباشرة.",
+   "يوجد تعلّق مباشر مع جدول \"employees\" عبر معرف الموظف، مما قد يُعرض بيانات الموظفين للخطر.",
+   "جميع الأعمدة مُعلّقة للتدقيق، مما يشير إلى عدم وجود تقييم كافٍ لمستوى الحماية.",
+   "البيانات المُعلّقة تشمل معلومات تُعتبر منخفضة المستوى من حيث PDPL وNDMO، لكنها لا تزال تتطلب مراجعة."
+  ],
+  "privacy_points_en": [
+   "The table contains personal information such as employee ID (created_by), which is a direct identifier.",
+   "There is a direct link to the \"employees\" table via employee ID, which may expose employee data to risk.",
+   "All columns are pending review, indicating a lack of adequate privacy assessment.",
+   "The pending data includes information considered low-level under PDPL and NDMO, but still requires review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين معرف الموظف في جدول الحملات؟",
+   "هل توجد سياسات واضحة لتحديد مدة الاحتفاظ بالحملات؟",
+   "هل تم تقييم مستوى الحماية المطلوب لكل عمود قبل إدراجه في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing employee ID in the campaigns table?",
+   "Are there clear policies defining the retention period for campaigns?",
+   "Has the required level of protection been assessed for each column before adding it to the table?"
+  ]
+ }
+}

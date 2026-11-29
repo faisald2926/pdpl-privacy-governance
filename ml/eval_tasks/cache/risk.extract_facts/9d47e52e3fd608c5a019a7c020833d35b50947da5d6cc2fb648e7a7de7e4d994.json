@@ -1,0 +1,95 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.73,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "stores and uses information describing contacts",
+    "field": "data_types"
+   },
+   {
+    "quote": "questions about DOL programs, requests for assistance, or other service requests",
+    "field": "data_types"
+   },
+   {
+    "quote": "audio recording capabilities to create and store audio of telephone calls",
+    "field": "data_types"
+   },
+   {
+    "quote": "stores incoming and outgoing messages received by the contact center",
+    "field": "data_types"
+   },
+   {
+    "quote": "The DOL-NCC system does not share any information outside the Department",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "comprises a customer relationship management (CRM) application (Salesforce)",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "telephony and multi-channel communication application (NICE inContact)",
+    "field": "recipients"
+   },
+   {
+    "quote": "secure file sharing application (Box)",
+    "field": "recipients"
+   },
+   {
+    "quote": "CRM application is used to record information about calls or other contacts",
+    "field": "data_types"
+   },
+   {
+    "quote": "telephony application is used by NCC agents to receive calls or other types of contacts",
+    "field": "data_types"
+   },
+   {
+    "quote": "create and store recordings of those calls",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "Salesforce",
+    "role": "processor",
+    "country": "US"
+   },
+   {
+    "name": "NICE inContact",
+    "role": "processor",
+    "country": "US"
+   },
+   {
+    "name": "Box",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "phone",
+   "email",
+   "geolocation",
+   "online_behavior",
+   "username_or_account",
+   "ip_address",
+   "device_id",
+   "timestamp"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.06,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "أرقام هويات الزوار",
+    "value": "national_id"
+   },
+   {
+    "quote": "أسماءهم",
+    "value": "full_name"
+   },
+   {
+    "quote": "صورهم",
+    "value": "photo"
+   }
+  ]
+ }
+}

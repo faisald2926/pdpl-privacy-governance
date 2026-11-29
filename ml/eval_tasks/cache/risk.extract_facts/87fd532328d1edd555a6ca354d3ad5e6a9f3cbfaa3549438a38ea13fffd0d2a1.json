@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.51,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "email marketing",
+   "value": "marketing"
+  },
+  "legal_basis": {
+   "quote": "linked with a data broker's dataset",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "Customer profiles linked with a data broker's dataset",
+   "value": "private_entity"
+  }
+ }
+}

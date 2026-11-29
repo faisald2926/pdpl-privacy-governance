@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.0,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the data processing involves continuous monitoring and precise location tracking, which are high-risk activities.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن معالجة البيانات تتضمن مراقبة مستمرة وتحديد الموقع بدقة، وهي أنشطة عالية الخطورة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood of privacy risks.",
+    "ar": "مراقبة الأفراد بشكل مستمر تزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals personal movements and habits, increasing severity.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن حركة الأفراد وعاداتهم، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "Processing that requires continuous monitoring is a DPIA trigger.",
+    "ar": "المعالجة التي تتطلب مراقبة مستمرة هي محفز لإجراء تقييم تأثير البيانات الشخصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is 'very high', which is a DPIA trigger.",
+    "ar": "الخطر المتأصل هو 'مرتفع جداً'، وهو محفز لإجراء تقييم تأثير البيانات الشخصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is a DPIA trigger, but the answer is unknown.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة هو محفز لإجراء تقييم تأثير البيانات الشخصية (DPIA)، لكن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "Collecting, comparing, or linking datasets is a DPIA trigger, but the answer is unknown.",
+    "ar": "جمع، مقارنة، أو ربط قواعد بيانات هو محفز لإجراء تقييم تأثير البيانات الشخصية (DPIA)، لكن الإجابة غير معروفة."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "value_issues", "arguments": {"limit": 8}}], "seconds": 0.962, "prompt_tokens": 3443, "output_tokens": 20}

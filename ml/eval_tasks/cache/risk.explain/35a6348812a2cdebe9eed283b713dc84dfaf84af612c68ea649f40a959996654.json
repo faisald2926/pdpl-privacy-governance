@@ -1,0 +1,61 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.06,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the inherent risk was Very high, but safeguards have reduced the likelihood and severity.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي هو متوسط لأن مستوى المخاطر الأصلية كان مرتفع جداً، لكن الإجراءات الوقائية خفّضت احتمال وشدة المخاطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing sensitive data like health information increases the risk due to its severity.",
+    "ar": "معالجة البيانات الحساسة مثل بيانات الصحة تزيد من المخاطر بسبب شدتها."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data being accessed outside the Kingdom raises the likelihood of privacy risks.",
+    "ar": "الوصول إلى البيانات خارج المملكة يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "Using new technology with unknown failure modes increases the likelihood of privacy risks.",
+    "ar": "استخدام تقنيات جديدة ذات عيوب غير معروفة يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL",
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Encryption, access controls, transfer safeguards, and processor contracts reduce the risk.",
+    "ar": "الترميز، وتحكم الوصول، وضمانات نقل البيانات، واتفاقيات المُعالِج تقلل من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of data reduces the risk by making direct identifiers less accessible.",
+    "ar": "إخفاء الهويات المباشرة يقلل من المخاطر من خلال جعل الهويات غير قابلة للوصول مباشرة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Using new technologies, automated decisions, and declaring serious harm are triggers for a DPIA, which is required here.",
+    "ar": "استخدام تقنيات جديدة، واتخاذ قرارات تلقائية، وتحديد مخاطر جسيمة هي محفزات لإجراء تقييم DPIA، وهو مطلوب هنا."
+   }
+  ]
+ }
+}

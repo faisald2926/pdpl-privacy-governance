@@ -1,0 +1,71 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 15.06,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed to be true, which means the processing may involve sensitive data, linking datasets, or processing people with limited legal capacity, and requires continuous monitoring.",
+    "ar": "المحفزات الخاصة بتحليل الخطر (DPIA) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تتضمن بيانات حساسة أو ربط قواعد بيانات من مصادر مختلفة أو معالجة أشخاص يفتقر بعضهم إلى القدرة القانونية الكاملة، ويتطلب مراقبة مستمرة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "The DPIA triggers are assumed to be true, which means the processing may involve new technologies, automated decisions, or likely serious harm to privacy.",
+    "ar": "المحفزات الخاصة بتحليل الخطر (DPIA) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تتضمن استخدام تقنيات جديدة أو اتخاذ قرارات تلقائية أو قد تؤدي إلى ضرر خاص بالخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors are assumed to be true, which means the processing may involve sensitive data, biometric or genetic data, security/criminal data, or health data, all of which can cause severe harm.",
+    "ar": "عوامل الخطورة (الحدّية) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تتضمن بيانات حساسة أو بيانات بصريّة أو جينية أو بيانات الأمن/الجرائم أو بيانات الصحة، جميعها قد تؤدي إلى ضرر كبير."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-06",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "The severity factors are assumed to be true, which means the processing may involve credit data, data of minors or people lacking legal capacity, official identity numbers, or financial data, all of which can lead to serious harm.",
+    "ar": "عوامل الخطورة (الحدّية) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تتضمن بيانات الائتمان أو بيانات أشخاص غير كبار أو يفتقر بعضهم إلى القدرة القانونية الكاملة أو أرقام الهوية الرسمية أو بيانات المصرفية، جميعها قد تؤدي إلى ضرر كبير."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The likelihood factors are assumed to be true, which means the data may be transferred outside the Kingdom, retained indefinitely, or accessed continuously, and datasets may be linked from different sources.",
+    "ar": "عوامل الاحتمال مُفترض أنها صحيحة، مما يعني أن البيانات قد تُنقل خارج المملكة أو تُحتفظ بها إلى الأبد أو تُستخدم في مراقبة مستمرة، وربما تُربط قواعد البيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The likelihood factors are assumed to be true, which means the data may be processed using new technology, obtained without the data subject's knowledge, used for marketing or profiling, and accessed by a broad internal group.",
+    "ar": "عوامل الاحتمال مُفترض أنها صحيحة، مما يعني أن البيانات قد تُعالج باستخدام تقنيات جديدة أو تُحصل عليها دون علم مُستفيد البيانات أو تُستخدم في التسويق أو التصنيف، وربما تُستخدم بواسطة مجموعة واسعة داخلية."
+   }
+  ]
+ }
+}

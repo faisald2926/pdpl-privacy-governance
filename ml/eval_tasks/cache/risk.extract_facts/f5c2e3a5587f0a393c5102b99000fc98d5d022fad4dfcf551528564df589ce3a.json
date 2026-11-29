@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.4,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "flags messages for review",
+   "value": "assistive"
+  },
+  "continuous_monitoring": {
+   "quote": "continuously scans",
+   "value": true
+  },
+  "new_technology": {
+   "quote": "AI-based DLP",
+   "value": true
+  }
+ }
+}

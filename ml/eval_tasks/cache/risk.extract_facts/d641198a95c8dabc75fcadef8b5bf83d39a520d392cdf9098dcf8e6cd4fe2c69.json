@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.93,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "kept for 90 days",
+   "value": "90 days"
+  },
+  "access_scope": {
+   "quote": "at reception",
+   "value": "organisation_wide"
+  }
+ }
+}

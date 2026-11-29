@@ -1,0 +1,59 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.32,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Watchlists are deployment-specific, time-limited and purpose-specific.",
+    "field": "large_scale"
+   },
+   {
+    "quote": "They are created only for an authorised LFR deployment",
+    "field": "controller_type"
+   },
+   {
+    "quote": "They are limited to individuals who meet the eligibility criteria set out in the IE LFR Policy",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "The watchlist contains limited information required to support identification and officer review, such as the individual’s name, date of birth, nationality and facial image.",
+    "field": "data_types"
+   },
+   {
+    "quote": "The LFR system converts the facial image into a biometric template for comparison against live probe images captured during the deployment.",
+    "field": "data_types"
+   },
+   {
+    "quote": "Watchlist data is subject to strict access controls.",
+    "field": "access_scope"
+   },
+   {
+    "quote": "It is handled only by trained and appropriately cleared personnel",
+    "field": "recipients"
+   },
+   {
+    "quote": "Data relating to non-matches is deleted immediately by the LFR system.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Watchlist data and associated biometric templates are deleted from the LFR system and any transfer media within the approved retention period following the conclusion of the deployment.",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "public_entity_security_judicial",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "biometric",
+   "photo"
+  ]
+ }
+}

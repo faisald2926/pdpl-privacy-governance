@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.46,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "لا يمكن تحديد هوية الأفراد من خلال إجاباتهم",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "تُلزم الحكومة بضمان بقاء الأشخاص الذين يمكنهم الوصول إليها عند الحد الأدنى",
+   "value": false
+  }
+ }
+}

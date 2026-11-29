@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.29,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "خدمات أبشر أو يقين",
+    "name": "أبشر",
+    "role": "processor",
+    "country": "السعودية"
+   },
+   {
+    "quote": "خدمات أبشر أو يقين",
+    "name": "يقين",
+    "role": "processor",
+    "country": "السعودية"
+   }
+  ],
+  "access_scope": {
+   "quote": "البيانات المُتبادلة خلال تواصلنا معك",
+   "value": "organisation_wide"
+  }
+ }
+}

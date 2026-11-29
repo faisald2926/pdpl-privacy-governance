@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.81,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "help us plan and carry out our inspections",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "Section 537A of the Education Act 1996",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "We get information about pupils from the Department for Education",
+   "value": "private_entity"
+  }
+ }
+}

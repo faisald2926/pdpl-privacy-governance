@@ -1,0 +1,1 @@
+{"content": "الجداول التي تحتوي على بيانات الموقع الجغرافي هي:\n\n- app.events (تحتوي على 2 أعمدة: lat و lng)\n- crm.customer_addresses (تحتوي على 2 أعمدة: latitude و longitude)\n- delivery.shipments (تحتوي على 1 عمود: drop_geo)\n- delivery.tracking_points (تحتوي على 2 عمود: lat و lon)", "tool_calls": [], "seconds": 1.988, "prompt_tokens": 3907, "output_tokens": 85}

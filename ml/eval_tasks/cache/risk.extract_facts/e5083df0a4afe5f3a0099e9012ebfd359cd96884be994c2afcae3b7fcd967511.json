@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.39,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "until the end of the study when it will be deleted",
+   "value": "until the end of the study"
+  },
+  "access_scope": {
+   "quote": "NHS Digital national cancer registration service",
+   "value": "organisation_wide"
+  }
+ }
+}

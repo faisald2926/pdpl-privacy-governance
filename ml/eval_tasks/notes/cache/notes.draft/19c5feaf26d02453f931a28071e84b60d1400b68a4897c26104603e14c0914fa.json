@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.54,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"catalog.stores\" في النظام \"Rawabi Retail\" يحتوي على معلومات حول المتاجر، بما في ذلك أسماءها، مواقعها، وبيانات الاتصال، بالإضافة إلى معلومات عن مدير المتجر.",
+  "about_en": "The table \"catalog.stores\" in the system \"Rawabi Retail\" contains information about stores, including their names, locations, contact details, and information about the store manager.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على معلومات شخصية مباشرة (manager_emp_id) مع مستوى حماية NDMO \"مُحَفَّظٌ\".",
+   "جميع الأعمدة مُعلَّقة للتدقيق، مما يستدعي مراجعة شاملة لتحديد مستوى الخصوصية.",
+   "القيمة المُحَدَّدة لـ manager_emp_id تشير إلى سجلات غير موجودة بنسبة 5.0%، مما يستدعي مراجعة بيانات المُشرف.",
+   "الجدول مرتبط بجداول أخرى (daily_store_sales وorders) مما قد يزيد من مسؤولية الحماية."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal identifiers (manager_emp_id) with NDMO level \"confidential\".",
+   "All columns are pending review, requiring a comprehensive privacy assessment.",
+   "The value statement indicates that 5.0% of manager_emp_id point to missing records, requiring data validation.",
+   "The table is linked to other tables (daily_store_sales and orders), which may increase privacy responsibilities."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من الجدول \"catalog.stores\"؟",
+   "من لديه الوصول إلى بيانات المتاجر والموظفين؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table \"catalog.stores\"?",
+   "Who has access to store and employee data?",
+   "What is the retention period for data in the table?"
+  ]
+ }
+}

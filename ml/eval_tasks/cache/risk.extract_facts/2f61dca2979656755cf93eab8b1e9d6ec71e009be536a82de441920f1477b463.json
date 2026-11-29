@@ -1,0 +1,57 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.84,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "أداة ذكية جديدة لفحص الأعراض",
+    "field": "data_types"
+   },
+   {
+    "quote": "يدعم الأطباء",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "لـ120,000 مريض",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يعمل النموذج لدى مورد أمريكي",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subjects_count": 120000,
+  "recipients": [
+   {
+    "name": "المورد الأمريكي",
+    "role": "other",
+    "country": "US"
+   }
+  ],
+  "data_types": [
+   "health_condition",
+   "medical_record_number",
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "national_id",
+   "phone",
+   "email",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number"
+  ]
+ }
+}

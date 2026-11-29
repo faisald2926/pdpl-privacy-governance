@@ -1,0 +1,52 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.56,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "TECSSVC database",
+    "name": "TECSSVC database",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "TECS microservice",
+    "name": "TECS microservice",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "ATLAS",
+    "name": "ATLAS",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "CBP TECS",
+    "name": "CBP TECS",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "National Archives and Records Administration (NARA)",
+    "name": "National Archives and Records Administration",
+    "role": "independent_controller",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "inside the United States",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "support the adjudication of the immigration request",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "appropriate case management system",
+   "value": "team"
+  }
+ }
+}

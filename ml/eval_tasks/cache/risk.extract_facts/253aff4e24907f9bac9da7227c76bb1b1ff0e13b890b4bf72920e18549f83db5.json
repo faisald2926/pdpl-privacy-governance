@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.0,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "CRM archive of 120,000 former customers kept with no end date",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "CRM archive of 120,000 former customers kept with no end date",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "CRM archive of 120,000 former customers kept with no end date",
+   "value": false
+  }
+ }
+}

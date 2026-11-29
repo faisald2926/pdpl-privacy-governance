@@ -1,0 +1,79 @@
+{
+  "id": "RK-028",
+  "title": "Event registration with an irrelevant safeguard",
+  "description_en": "Event sign-ups through a local ticketing processor; the team attaches transfer safeguards although no data leaves the Kingdom.",
+  "description_ar": "تسجيل في فعالية عبر جهة تذاكر محلية؛ وأرفق الفريق ضمانات نقل رغم أن البيانات لا تخرج من المملكة.",
+  "facts": {
+    "activity_id": "act-event",
+    "activity_name": "Event registration",
+    "purpose": "Register attendees",
+    "purpose_category": "service_delivery",
+    "legal_basis": "previous_agreement",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "email",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "phone",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 5000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Ticketing (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P6M",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "need_to_know",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 1,
+  "expected_likelihood": 1,
+  "expected_inherent_level": "low",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-ENCRYPTION"
+  ],
+  "expected_priority": "P4",
+  "notes": "Severity 1, processor 1 point -> 1: low. Transfer safeguards are not relevant (no cross-border) and are ignored."
+}

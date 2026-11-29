@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.73,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "The data is processed by third parties and transferred outside the Kingdom, increasing the risk of exposure.",
+    "ar": "تُعالج البيانات من قبل طرف ثالث وتُنقل خارج المملكة، مما يزيد من مخاطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, meaning data may be kept indefinitely, increasing the risk of long-term exposure.",
+    "ar": "لا يوجد فترة احتفاظ محددة، مما يعني أن البيانات قد تُحتفظ بها لفترة طويلة، مما يزيد من مخاطر التعرض طويل الأمد."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "The processing involves financial data, which could lead to direct financial loss for individuals.",
+    "ar": "تتضمن المعالجة بيانات مالية، والتي قد تؤدي إلى خسائر مالية مباشرة للأشخاص."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the risk of misuse.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من مخاطر الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "The data has broad internal access, meaning more people within the organization can access it, increasing the risk of exposure.",
+    "ar": "تُحتفظ البيانات بداخل المنظمة بوصول واسع، مما يعني أن المزيد من الأشخاص داخل المنظمة يمكنهم الوصول إليها، مما يزيد من مخاطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which is considered a trigger for a Data Protection Impact Assessment (DPIA).",
+    "ar": "مستوى المخاطر الأصلي مرتفع جداً، وهو ما يُعتبر محفز لإجراء تقييم تأثير على الخصوصية (DPIA)."
+   }
+  ]
+ }
+}

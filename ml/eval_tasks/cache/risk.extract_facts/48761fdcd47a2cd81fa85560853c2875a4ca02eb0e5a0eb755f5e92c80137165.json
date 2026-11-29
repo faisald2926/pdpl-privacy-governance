@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.56,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "التدابير المتعلقة بتقييم مخاطر أمن المعلومات",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "في بعض الحالات يتم نقل البيانات الشخصية ومعالجتها خارج المملكة",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "التدابير المتعلقة بتقييم مخاطر أمن المعلومات",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "في بعض الحالات يتم نقل البيانات الشخصية ومعالجتها خارج المملكة",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.03,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Visitors' ID numbers",
+    "field": "data_types"
+   },
+   {
+    "quote": "names and photos",
+    "field": "data_types"
+   },
+   {
+    "quote": "kept for 90 days",
+    "field": "retention_period"
+   },
+   {
+    "quote": "no recipients",
+    "field": "recipients"
+   }
+  ],
+  "data_types": [
+   "national_id",
+   "full_name",
+   "photo",
+   "national_address",
+   "phone",
+   "email",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "timestamp",
+   "public_info",
+   "unknown",
+   "national_id"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.38,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "تقييمات الأداء في أداة سحابية للموارد البشرية",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "تقييمات الأداء في أداة سحابية للموارد البشرية",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "تقييمات الأداء في أداة سحابية للموارد البشرية",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "لم تُحدد مدة الحفظ",
+   "value": false
+  }
+ }
+}

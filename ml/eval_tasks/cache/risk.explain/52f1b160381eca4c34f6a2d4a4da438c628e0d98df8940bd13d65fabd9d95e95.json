@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.19,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Very high because the inherent risk was already Very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Combining data from different sources and linking datasets increases the risk because it can lead to more detailed personal profiles.",
+    "ar": "دمج البيانات من مصادر مختلفة وربط المجموعات البياناتية يزيد المخاطر لأن ذلك يمكن أن يؤدي إلى إنشاء صور شخصية أكثر تفصيلًا."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals and processing that requires ongoing observation increases the risk because it can lead to long-term tracking.",
+    "ar": "مراقبة الأفراد بشكل مستمر ومعالجة البيانات التي تتطلب مراقبة مستمرة تزيد المخاطر لأن ذلك يمكن أن يؤدي إلى تتبع مستمر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technologies and technologies with unknown failure modes increases the risk because they may not be secure or reliable.",
+    "ar": "استخدام التكنولوجيا الجديدة والتكنولوجيا ذات الوضعيات غير المعروفة تزيد المخاطر لأنها قد تكون غير آمنة أو غير موثوقة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "LIK-09"
+    ],
+    "en": "Automated decisions and marketing or profiling use of data increases the risk because it can affect people without human review.",
+    "ar": "اتخاذ قرارات تلقائية واستخدام البيانات لأغراض التسويق أو التصنيف يزيد المخاطر لأن ذلك يمكن أن يؤثر على الأفراد دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-08"
+    ],
+    "en": "Likely serious harm to privacy and data obtained from third parties increases the risk because people may not know their data is being used.",
+    "ar": "الخطر المحتمل على الخصوصية وحصول البيانات من طرف ثالث يزيد المخاطر لأن الأفراد قد لا يعلمون استخدام بياناتهم."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "Large-scale processing and decisions made solely by automated processing increase the risk because they affect more people and lack human oversight.",
+    "ar": "معالجة البيانات على نطاق واسع واتخاذ قرارات بالكامل بواسطة الأنظمة الآلية تزيد المخاطر لأنها تؤثر على عدد أكبر من الأفراد وتخلو من الرقابة البشرية."
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.81,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is High because the data is likely to be processed indefinitely and may involve continuous monitoring of individuals.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع لأن البيانات قد تُعالج لفترة غير محددة وقد تتضمن مراقبة مستمرة للأفراد.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-05"
+    ],
+    "en": "Data is kept indefinitely and may involve continuous monitoring of individuals.",
+    "ar": "البيانات تُحتفظ بها لفترة غير محددة وقد تتضمن مراقبة مستمرة للأفراد."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom.",
+    "ar": "البيانات تُنقل أو تُصلح خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Data is used for marketing or profiling purposes.",
+    "ar": "البيانات تُستخدم لأغراض التسويق أو التصنيف."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Data is accessed by a broad internal audience instead of on a need-to-know basis.",
+    "ar": "البيانات تُصلح بواسطة فئة داخلية واسعة بدلًا من من يحتاجها."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "There is a likelihood of serious harm to privacy.",
+    "ar": "هناك احتمال كبير لضرر جسيم للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions may affect people without human review.",
+    "ar": "القرارات الآلية قد تؤثر على الأفراد دون مراجعة بشرية."
+   }
+  ]
+ }
+}

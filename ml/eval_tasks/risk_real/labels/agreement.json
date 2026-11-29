@@ -1,0 +1,108 @@
+{
+ "descriptions": 50,
+ "scalar": {
+  "purpose_category": {
+   "kappa": 0.824,
+   "agree": 43,
+   "of": 50
+  },
+  "legal_basis": {
+   "kappa": 0.938,
+   "agree": 49,
+   "of": 50
+  },
+  "controller_type": {
+   "kappa": 0.92,
+   "agree": 48,
+   "of": 50
+  },
+  "data_subjects_count": {
+   "kappa": 1.0,
+   "agree": 50,
+   "of": 50
+  },
+  "large_scale": {
+   "kappa": 1.0,
+   "agree": 50,
+   "of": 50
+  },
+  "transfers_outside_ksa": {
+   "kappa": 1.0,
+   "agree": 50,
+   "of": 50
+  },
+  "retention_period": {
+   "kappa": 0.963,
+   "agree": 49,
+   "of": 50
+  },
+  "automated_decisions": {
+   "kappa": 0.775,
+   "agree": 47,
+   "of": 50
+  },
+  "profiling": {
+   "kappa": 1.0,
+   "agree": 50,
+   "of": 50
+  },
+  "continuous_monitoring": {
+   "kappa": 0.931,
+   "agree": 49,
+   "of": 50
+  },
+  "new_technology": {
+   "kappa": 1.0,
+   "agree": 50,
+   "of": 50
+  },
+  "links_datasets_from_different_sources": {
+   "kappa": 1.0,
+   "agree": 50,
+   "of": 50
+  },
+  "access_scope": {
+   "kappa": 0.88,
+   "agree": 49,
+   "of": 50
+  },
+  "serious_harm_likely": {
+   "kappa": null,
+   "agree": 50,
+   "of": 50
+  }
+ },
+ "list": {
+  "data_subject_categories": {
+   "kappa": 0.842,
+   "items": 500
+  },
+  "collection_sources": {
+   "kappa": 0.78,
+   "items": 250
+  },
+  "recipients.role": {
+   "kappa": 0.773,
+   "items": 250
+  },
+  "data_types": {
+   "kappa": 0.933,
+   "items": 3000
+  },
+  "transfer_countries": {
+   "kappa": 1.0,
+   "items": 50
+  },
+  "recipients.country": {
+   "kappa": 0.493,
+   "items": 150
+  }
+ },
+ "scalar_pooled_kappa": 0.976,
+ "unit_agreement": {
+  "both": 371,
+  "only_a": 66,
+  "only_b": 17,
+  "f1": 0.899
+ }
+}

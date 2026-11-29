@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Precise delivery locations of 150,000 customers",
+    "field": "data_types"
+   },
+   {
+    "quote": "sent to a US maps API",
+    "field": "recipients"
+   },
+   {
+    "quote": "one safeguard is only claimed",
+    "field": "security_fraud_prevention"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "geolocation"
+  ]
+ }
+}

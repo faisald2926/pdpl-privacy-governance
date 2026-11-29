@@ -1,0 +1,71 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.93,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "We are legally authorised under revenue laws to collect information from 3rd parties if someone is not meeting their tax obligations",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "We are also authorised to collect information: to apply the revenue laws; to carry out our lawful functions",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We may collect information indirectly to confirm details you’ve given us",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "The sources we collect information from vary but could include: banks; credit unions; financial institutions; utility companies (like power and phone providers); credit reporters; local authorities",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "We sometimes collect personal information that is publicly available on open-source websites or public registers",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "We do not tell people we are collecting information indirectly",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "We may also use this information for intelligence purposes",
+    "field": "purpose_category"
+   }
+  ],
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "business_contacts",
+   "public"
+  ],
+  "collection_sources": [
+   "third_party",
+   "publicly_available"
+  ],
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "border_number",
+   "full_name",
+   "name_part",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic"
+  ]
+ }
+}

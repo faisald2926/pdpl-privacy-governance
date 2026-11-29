@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.33,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "third parties such as Microsoft Clarity",
+    "name": "Microsoft Clarity",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Google Analytics",
+    "name": "Google Analytics",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Coveo",
+    "name": "Coveo",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Sitecore",
+    "name": "Sitecore",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Cloudflare",
+    "name": "Cloudflare",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "third parties such as Microsoft Clarity",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "United States",
+    "value": "United States"
+   }
+  ],
+  "access_scope": {
+   "quote": "We use third parties",
+   "value": "organisation_wide"
+  }
+ }
+}

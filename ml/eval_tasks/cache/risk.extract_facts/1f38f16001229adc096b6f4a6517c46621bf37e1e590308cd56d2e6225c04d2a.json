@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.67,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "banks; credit unions; financial institutions",
+    "name": "banks, credit unions, financial institutions",
+    "role": "independent_controller",
+    "country": "none"
+   },
+   {
+    "quote": "utility companies (like power and phone providers)",
+    "name": "utility companies (like power and phone providers)",
+    "role": "independent_controller",
+    "country": "none"
+   },
+   {
+    "quote": "credit reporters; local authorities",
+    "name": "credit reporters; local authorities",
+    "role": "independent_controller",
+    "country": "none"
+   },
+   {
+    "quote": "open-source websites or public registers",
+    "name": "open-source websites or public registers",
+    "role": "public_entity",
+    "country": "none"
+   }
+  ],
+  "no_recipients": {
+   "quote": "we do not tell people we are collecting information indirectly",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "none",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "carry out our lawful functions",
+   "value": "organisation_wide"
+  }
+ }
+}

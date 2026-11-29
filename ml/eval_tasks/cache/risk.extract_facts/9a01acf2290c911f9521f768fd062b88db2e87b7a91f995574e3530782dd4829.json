@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.97,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "payroll file",
+    "value": "salary_income"
+   },
+   {
+    "quote": "payroll officers",
+    "value": "employee_id"
+   },
+   {
+    "quote": "bank",
+    "value": "iban"
+   }
+  ]
+ }
+}

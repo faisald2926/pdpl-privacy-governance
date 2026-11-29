@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.88,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [],
+  "large_scale": {
+   "quote": "لا يُعرف إلا اسم النشاط وغرضه",
+   "value": false
+  },
+  "collection_sources": []
+ }
+}

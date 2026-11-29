@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.82,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Continuous GPS tracking of 3,000 drivers",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "3,000 drivers",
+   "value": 3000
+  },
+  "large_scale": {
+   "quote": "3,000 drivers",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "by a telematics vendor",
+    "value": "third_party"
+   }
+  ]
+ }
+}

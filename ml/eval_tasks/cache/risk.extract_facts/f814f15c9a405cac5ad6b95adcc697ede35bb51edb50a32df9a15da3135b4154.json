@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.48,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مقدمي الخدمات الخاضعين لالتزامات تعاقدية",
+    "name": "مقدمي الخدمات",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "الجهات التنظيمية والجهات الأمنية",
+    "name": "الجهات التنظيمية والجهات الأمنية",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "في بعض الحالات يتم نقل البيانات الشخصية ومعالجتها خارج المملكة",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "في تلك الدول",
+    "value": "الدول المذكورة"
+   }
+  ],
+  "access_scope": {
+   "quote": "بغض النظر عن مقر عملهم",
+   "value": "need_to_know"
+  }
+ }
+}

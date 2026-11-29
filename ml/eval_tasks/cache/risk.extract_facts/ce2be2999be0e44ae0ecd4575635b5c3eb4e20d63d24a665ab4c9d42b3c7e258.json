@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.14,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Patient records with diagnoses and medication",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "hosted by a processor",
+   "value": "private_entity"
+  }
+ }
+}

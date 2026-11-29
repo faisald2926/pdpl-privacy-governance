@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.54,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "4,000 employees' emails",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "4,000 employees'",
+   "value": 4000
+  },
+  "collection_sources": [
+   {
+    "quote": "AI-based DLP continuously scans",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

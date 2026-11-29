@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.96,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains daily sales data for stores in the Rawabi Retail system, with 18,244 estimated rows.",
+  "about_en": "This table contains daily sales data for stores in the Rawabi Retail system, with 18,244 estimated rows.",
+  "privacy_points_ar": [
+   "Data subject: org",
+   "Highest PDPL category: non_personal; highest NDMO level: confidential",
+   "Columns pending review: 5",
+   "Domain: Business reference / بيانات الأعمال"
+  ],
+  "privacy_points_en": [
+   "Data subject: org",
+   "Highest PDPL category: non_personal; highest NDMO level: confidential",
+   "Columns pending review: 5",
+   "Domain: Business reference / بيانات الأعمال"
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this table?",
+   "What is the access control policy for this table?",
+   "What is the retention policy for this table?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the access control policy for this table?",
+   "What is the retention policy for this table?"
+  ]
+ }
+}

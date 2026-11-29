@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.14,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Human Research Program (HRP)",
+    "name": "Human Research Program (HRP)",
+    "role": "independent_controller",
+    "country": "United States"
+   }
+  ],
+  "no_recipients": {
+   "quote": "This collection will help to select subjects for the Analog missions",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "NASA's Human Research Program (HRP) employs human analog missions",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "to assess compatibility with research protocol requirements",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "We will use the information to determine eligibility for the Flight Analog Project",
+   "value": "organisation_wide"
+  }
+ }
+}

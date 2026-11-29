@@ -1,0 +1,64 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.92,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Through its users, the module collects data from veterans in need",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "dispatches aid to those veterans that require immediate assistance",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "identification, demographic, military history, and medical data for the veterans",
+    "field": "data_types"
+   },
+   {
+    "quote": "The SF VCL Medoraforce system will share data with the VA’s internal Suicide Data Repository (SDR) system",
+    "field": "recipients"
+   },
+   {
+    "quote": "The information will be used for statistical reports for the purpose of evaluating the need for development of further suicide prevention efforts",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "These statistical reports will also be used to provide information related to suicide to VA officials, congressional members, and the public",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "The SF VCL Medoraforce system will share data with the VA’s internal Suicide Data Repository (SDR) system",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "data_subject_categories": [
+   "other"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "marital_status",
+   "medical_record_number",
+   "health_condition",
+   "medical_record_number",
+   "marital_status",
+   "marital_status",
+   "marital_status",
+   "marital_status",
+   "marital_status",
+   "marital_status",
+   "marital_status",
+   "marital_status",
+   "marital_status",
+   "marital_status"
+  ]
+ }
+}

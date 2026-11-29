@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.79,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "name",
+    "value": "full_name"
+   },
+   {
+    "quote": "national ID number",
+    "value": "national_id"
+   }
+  ]
+ }
+}

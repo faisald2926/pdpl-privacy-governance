@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.89,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "purpose_category": "health_care",
+  "legal_basis": "actual_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_subjects_count": 300000,
+  "large_scale": false,
+  "recipients": [],
+  "transfers_outside_ksa": true,
+  "retention_period": "P90D",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "organisation_wide",
+  "serious_harm_likely": false,
+  "data_types": []
+ }
+}

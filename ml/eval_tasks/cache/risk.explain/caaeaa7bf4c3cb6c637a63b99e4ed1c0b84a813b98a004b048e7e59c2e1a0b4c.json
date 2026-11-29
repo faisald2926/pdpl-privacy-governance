@@ -1,0 +1,65 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.87,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the inherent risk was Very high, but safeguards have reduced the likelihood of serious harm.",
+  "summary_ar": "الخطر الخفي هو مرتفع جداً، لكن الخطر المتبقي هو متوسط لأن الإجراءات الأمنية خفّضت احتمال حدوث ضرر جسيم.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T07"
+    ],
+    "en": "Processing sensitive data and the risk of serious harm to privacy contributed to the inherent risk being Very high.",
+    "ar": "التعامل مع البيانات الحساسة والخطر المحتمل لضرر جسيم للخصوصية ساهم في أن الخطر الخفي كان مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Sensitive data, health data, official identity numbers, and financial data all increase the severity of the risk.",
+    "ar": "البيانات الحساسة والبيانات الصحية ورقم الهوية الرسمية والبيانات المالية جميعها تزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Data being shared with others, handled by processors, or accessed outside the Kingdom increases the likelihood of harm.",
+    "ar": "البيانات التي تُشارك مع الآخرين أو تُعالج من قبل مُعالجين أو تُصلح خارج المملكة تزيد من احتمال حدوث ضرر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL",
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Encryption, access controls, transfer safeguards, and processor contracts reduce the likelihood of harm.",
+    "ar": "الإغلاق التشفيري والتحكم في الوصول والإجراءات الأمنية أثناء النقل والاتفاقيات مع المُعالجين تقلل من احتمال حدوث ضرر."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing means more people are affected, increasing the severity of the risk.",
+    "ar": "التعامل مع بيانات على نطاق واسع يعني تأثير أكبر على عدد أكبر من الأشخاص، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Assumed factors about data sharing and transfers are considered because they are not confirmed in the assessment.",
+    "ar": "تم اعتبار عوامل مثل مشاركة البيانات والنقل كأمور مفترضة لأنها لم تُؤكد في التقييم."
+   }
+  ]
+ }
+}

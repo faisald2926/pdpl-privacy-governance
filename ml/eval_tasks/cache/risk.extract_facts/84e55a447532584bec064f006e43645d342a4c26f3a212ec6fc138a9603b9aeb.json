@@ -1,0 +1,15 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.02,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "serious_harm_likely",
+    "stated": true,
+    "quote": "Serious harm is not likely."
+   }
+  ]
+ }
+}

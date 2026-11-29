@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 5.38,
+ "ok": true,
+ "output": {
+  "meaning_en": "Special categories under PDPL Art. 1(11): beliefs, origin, criminal records.",
+  "meaning_ar": "الفئات الخاصة وفقًا للفصل 1(11) من مرسوم الخصوصية: الإيمان، الأصل، السجلات الجنائية.",
+  "contents_en": "1 elements in 1 tables (hr.employees): religion / belief (1).",
+  "contents_ar": "1 عنصر في 1 جدول (hr.employees): الإيمان / الإيمان (1).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 1 elements are personal, 1 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر ينتمي إلى هذا المجال؛ مفاتيح الجداول، ورموزها ووقتاتها إذا كانت بيانات الشخص الأساسية تأتي بشكل رئيسي من هذا المجال. 1 عنصر شخصي، 1 عنصر حساس.",
+  "relations_en": "Linked to Identity (in 1 shared tables); Employment (in 1 shared tables); Contact (in 1 shared tables); Financial (in 1 shared tables).",
+  "relations_ar": "مرتبطة بـ الهوية (في 1 جدول مشترك)؛ العمل (في 1 جدول مشترك)؛ الاتصال (في 1 جدول مشترك)؛ المالية (في 1 جدول مشترك)."
+ }
+}

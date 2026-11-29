@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.2,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "name": "وزارة الداخلية",
+    "role": "public_entity",
+    "country": "المملكة المتحدة"
+   },
+   {
+    "quote": "الشرطة",
+    "name": "الشرطة",
+    "role": "public_entity",
+    "country": "المملكة المتحدة"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "المملكة المتحدة",
+    "value": "المملكة المتحدة"
+   }
+  ],
+  "access_scope": {
+   "quote": "الشرطة",
+   "value": "organisation_wide"
+  }
+ }
+}

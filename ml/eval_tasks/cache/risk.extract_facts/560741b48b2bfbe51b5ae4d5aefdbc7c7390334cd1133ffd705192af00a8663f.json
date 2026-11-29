@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.55,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "البيانات التي تزودنا بها",
+    "value": "customers"
+   },
+   {
+    "quote": "طلبات خدمات دعم العملاء",
+    "value": "customers"
+   },
+   {
+    "quote": "بيانات ملفات تعريف الارتباط",
+    "value": "website_visitors"
+   },
+   {
+    "quote": "بيانات موقع العميل",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "البيانات التي تزودنا بها",
+    "value": "data_subject"
+   },
+   {
+    "quote": "قد يتم الحصول على البيانات الشخصية من مصادر أخرى حكومية",
+    "value": "third_party"
+   }
+  ]
+ }
+}

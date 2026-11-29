@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.88,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تحليلات العملاء",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "مستودع بيانات مستضاف في أيرلندا",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "النقل والترميز وضبط الصلاحيات مع الأدلة",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "يُعاد التقييم ويُشرح الفرق",
+    "field": "continuous_monitoring"
+   }
+  ],
+  "purpose_category": "analytics",
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IE"
+  ],
+  "continuous_monitoring": true
+ }
+}

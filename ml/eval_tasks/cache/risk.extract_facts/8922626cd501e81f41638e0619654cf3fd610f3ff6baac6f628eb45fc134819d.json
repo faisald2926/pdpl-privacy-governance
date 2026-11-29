@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.76,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Employee fingerprints are captured at the gate for attendance",
+    "field": "data_types"
+   },
+   {
+    "quote": "templates are stored on a local server",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "deleted when the employee leaves",
+    "field": "retention_period"
+   }
+  ],
+  "data_types": [
+   "biometric"
+  ]
+ }
+}

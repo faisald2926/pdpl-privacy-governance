@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 9.27,
+ "ok": true,
+ "output": {
+  "about_ar": "تذاكر دعم العملاء تُستخدم لرد طلبات العملاء عبر نظام التذاكر، حيث يكتب العملاء إلى مكتب المساعدة ويقوم الموظفون بالرد.",
+  "about_en": "Customer support tickets are used to respond to customer requests via a ticketing system, where customers write to the help desk and agents reply.",
+  "privacy_points_ar": [
+   "تحتوي التذاكر على بيانات شخصية بما في ذلك معلومات شخصية وبيانات حساسة مثل معلومات الصحة.",
+   "تُربط التذاكر ببيانات من قاعدة بيانات العملاء، مما يزيد من خطر التجميع.",
+   "لا توجد إجراءات مراقبة مستمرة لضمان الامتثال.",
+   "لا توجد إجراءات محددة لحماية البيانات الحساسة."
+  ],
+  "privacy_points_en": [
+   "The tickets contain personal data, including sensitive information such as health-related data.",
+   "Tickets are linked to data from the customer database, increasing the risk of data aggregation.",
+   "There is no ongoing monitoring to ensure compliance.",
+   "There are no specific safeguards for sensitive data."
+  ],
+  "open_questions_ar": [
+   "ما هو الهدف الدقيق من تخزين تذاكر الدعم؟",
+   "من يمكنه الوصول إلى بيانات العملاء في التذاكر؟",
+   "هل تم تقييم المخاطر المرتبطة بالبيانات الحساسة؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of storing support tickets?",
+   "Who can access customer data in the tickets?",
+   "Has the risk related to sensitive data been assessed?"
+  ]
+ }
+}

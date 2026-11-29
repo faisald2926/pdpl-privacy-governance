@@ -1,0 +1,10 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.35,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium (severity 3, likelihood 2, 3 likelihood points) and the residual level after safeguards is also Medium (severity 3, 2 likelihood points) with a review priority of P3. The DPIA triggers are none and the main severity factors are SEV-09 and SEV-A1. The main likelihood factors are LIK-02 and LIK-03. Safeguards applied include MIT-RETENTION-AUTOMATION but not MIT-TRANSFER-SAFEGUARDS. The residual level is Medium due to the inherent level and the safeguards not applied.",
+  "summary_ar": "مستوى الخطورة المتوسط (3 من 4، احتمال 2 من 4، 3 نقاط احتمال) ومستوى الخطورة المتبقي بعد تطبيق الإجراءات الأمنية هو أيضًا متوسط (3، 2 احتمال). الأولوية للمراجعة هي P3. عوامل الخطورة الرئيسية هي SEV-09 وSEV-A1. عوامل الاحتمال الرئيسية هي LIK-02 وLIK-03. تم تطبيق إجراءات الأمان MIT-RETENTION-AUTOMATION ولكن لم يتم تطبيق إجراءات الأمان MIT-TRANSFER-SAFEGUARDS. المستوى المتبقي هو متوسط بسبب مستوى الخطورة الأصلي والإجراءات الأمنية غير المطبقة."
+ }
+}

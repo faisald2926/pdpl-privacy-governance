@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.29,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "الاستمارة؟ حالة الإعاقة",
+   "value": "indefinitely"
+  },
+  "access_scope": {
+   "quote": "الاستمارة؟ حالة الإعاقة",
+   "value": "organisation_wide"
+  }
+ }
+}

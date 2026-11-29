@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.15,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "e-Passport",
+    "value": "passport_number"
+   },
+   {
+    "quote": "facial images",
+    "value": "photo"
+   },
+   {
+    "quote": "biometric image",
+    "value": "biometric"
+   },
+   {
+    "quote": "e-Passport and real-time facial images",
+    "value": "photo"
+   },
+   {
+    "quote": "personally identifiable information (PII)",
+    "value": "full_name"
+   },
+   {
+    "quote": "e-Passport and real-time facial images",
+    "value": "passport_number"
+   }
+  ]
+ }
+}

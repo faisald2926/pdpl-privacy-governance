@@ -1,0 +1,93 @@
+# Athar | أثر — local stack. The internal code name stays `mizan` (project, images, volumes, DB role).
+# First run: scripts/setup.ps1 (Windows) or scripts/setup.sh (Linux/macOS) creates .env and starts this file.
+name: mizan
+
+# Demo company databases (fictional) the Discovery module connects to, read-only.
+include:
+  - path: data/synthetic/compose.yml
+    env_file: .env
+
+x-backend: &backend
+  build: ./backend
+  image: mizan-backend:local
+  env_file: .env
+  environment: &backend-env
+    # Containers reach Postgres on the compose network, not on the host port used for local dev.
+    DATABASE_URL: postgresql+psycopg://${APP_DB_USER:-mizan}:${APP_DB_PASSWORD:?run scripts/setup first}@db:5432/${POSTGRES_DB:-governance}
+    # Least privilege: the app connects as APP_DB_USER and never needs the database superuser password.
+    POSTGRES_PASSWORD: ""
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+  restart: unless-stopped
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/setup first}
+      POSTGRES_DB: ${POSTGRES_DB:-governance}
+      APP_DB_USER: ${APP_DB_USER:-mizan}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?run scripts/setup first}
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Runs once, on an empty volume: creates the non-superuser application role.
+      - ./scripts/db-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ${POSTGRES_DB:-governance}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  api:
+    <<: *backend
+    command: ["api"]
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  worker:
+    <<: *backend
+    command: ["worker"]
+    environment:
+      <<: *backend-env
+      MIZAN_PROCESS: worker
+    depends_on:
+      # The API container applies migrations before it reports healthy.
+      api:
+        condition: service_healthy
+
+  web:
+    build: ./frontend
+    image: mizan-web:local
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  # Optional containerised Ollama with GPU: `docker compose --profile ollama up -d`.
+  # To use it instead of the host's Ollama, set OLLAMA_BASE_URL=http://ollama:11434 in .env
+  # and restart api and worker. The default (host Ollama) is http://host.docker.internal:11434.
+  ollama:
+    image: ollama/ollama:0.18.0
+    profiles: ["ollama"]
+    volumes:
+      - ollama:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  ollama:

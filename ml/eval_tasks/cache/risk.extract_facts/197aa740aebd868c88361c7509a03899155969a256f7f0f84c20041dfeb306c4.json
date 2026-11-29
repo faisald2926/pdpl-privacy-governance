@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.12,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "the free-text field of support tickets",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "the activity's data becomes sensitive",
+   "value": true
+  }
+ }
+}

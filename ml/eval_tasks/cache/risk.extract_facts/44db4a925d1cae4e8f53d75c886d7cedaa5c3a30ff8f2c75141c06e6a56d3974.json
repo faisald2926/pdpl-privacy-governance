@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.19,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "فحص الأعراض تدعم الأطباء",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "يوجد لدى مورد أمريكي",
+   "value": "private_entity"
+  }
+ }
+}

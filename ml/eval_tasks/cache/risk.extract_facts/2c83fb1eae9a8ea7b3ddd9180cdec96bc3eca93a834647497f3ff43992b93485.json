@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "HR keeps employees' religion for leave planning",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "HR keeps employees' religion",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "employees' religion",
+    "field": "religion_or_belief"
+   },
+   {
+    "quote": "everyone in HR and management can see it",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_types": [
+   "religion_or_belief"
+  ],
+  "access_scope": "team"
+ },
+ "frontier_request": "r0008"
+}

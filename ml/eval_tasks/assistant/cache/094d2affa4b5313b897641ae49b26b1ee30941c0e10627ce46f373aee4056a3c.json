@@ -1,0 +1,1 @@
+{"content": "Mizan connects to the Rawabi Retail database using a read-only account named `mizan_reader`, and this read-only access has been verified.", "tool_calls": [], "seconds": 1.004, "prompt_tokens": 3868, "output_tokens": 32}

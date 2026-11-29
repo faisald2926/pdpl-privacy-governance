@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"needs_attention": true, "query": "مسير الرواتب الشهري", "min_residual_level": "low"}}], "seconds": 1.029, "prompt_tokens": 3324, "output_tokens": 41}

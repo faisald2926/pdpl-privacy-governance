@@ -1,0 +1,70 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.14,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T06",
+     "DPIA-T07",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are activated because the processing involves sensitive data, automated decisions, continuous monitoring, and linking datasets from different sources.",
+    "ar": "تم تفعيل محفزات تقييم DPIA لأن المعالجة تشمل بيانات حساسة واتخاذ قرارات تلقائية ومراقبة مستمرة وربط بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors include sensitive data, biometric or genetic data, security/criminal data, and health data, which all pose a high risk to privacy.",
+    "ar": "تشمل عوامل الخطورة مستوى عالٍ من الخطر الخصوصي بيانات حساسة وبيانات بصريّة أو جينية وبيانات الأمن/الجرائم وبيانات الصحة."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The likelihood factors include data transfers outside the Kingdom, no defined retention period, continuous monitoring, and linking datasets from different sources.",
+    "ar": "تشمل عوامل الاحتمال نقل البيانات خارج المملكة، عدم وجود فترة احتفاظ محددة، مراقبة مستمرة، وربط بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "data_categories",
+     "recipients"
+    ],
+    "en": "Missing facts include the purpose, legal basis, data categories, and recipients, which are required to finalize the assessment.",
+    "ar": "الحقائق المفقودة تشمل الغرض، والأساس القانوني، وفئات البيانات، والمستلمين، وهي ضرورية لتحديد التقييم النهائي."
+   },
+   {
+    "factor_ids": [
+     "data_subjects_count",
+     "retention_period",
+     "continuous_monitoring",
+     "new_technology"
+    ],
+    "en": "Missing facts also include the number of individuals, retention period, continuous monitoring, and whether new technology is used.",
+    "ar": "تشمل الحقائق المفقودة أيضًا عدد الأفراد، وفترة الاحتفاظ بالبيانات، ومراقبة مستمرة، وwhether تُستخدم تقنيات جديدة."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "serious_harm_likely"
+    ],
+    "en": "Missing facts include the internal access scope and whether serious harm to privacy is likely.",
+    "ar": "تشمل الحقائق المفقودة أيضًا نطاق الوصول الداخلي وwhether يُتوقع حدوث ضرر جسيم للخصوصية."
+   }
+  ]
+ }
+}

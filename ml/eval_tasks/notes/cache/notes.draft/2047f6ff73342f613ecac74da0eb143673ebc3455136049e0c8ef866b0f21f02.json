@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.07,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على معلومات عن مواقف العملاء في النظام Rawabi Retail.",
+  "about_en": "The table contains information about customer addresses in the Rawabi Retail system.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل العنوان والمنطقة والرمز البريدي.",
+   "يوجد بيانات تحديد الموقع (latitude وlongitude) مع تصنيف NDMO كسرية.",
+   "يوجد 3.0% من الرمز البريدي فارغ، مما قد يؤثر على دقة البيانات.",
+   "جميع الأعمدة مُعلقة للتدقيق، مما يشير إلى الحاجة إلى مراجعة شاملة."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as address, district, and postal code.",
+   "There are geolocation data (latitude and longitude) with NDMO classification as secret.",
+   "3.0% of the postal code is empty, which may affect data accuracy.",
+   "All columns are pending review, indicating the need for a comprehensive audit."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين بيانات الموقع بدقة عالية؟",
+   "هل يتم التحقق من صحة الرمز البريدي قبل تخزينه؟",
+   "ما هي سياسات الاحتفاظ بالبيانات المتعلقة بعنوان العميل؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing geolocation data with high precision?",
+   "Is the postal code validated before being stored?",
+   "What are the data retention policies related to customer address information?"
+  ]
+ }
+}

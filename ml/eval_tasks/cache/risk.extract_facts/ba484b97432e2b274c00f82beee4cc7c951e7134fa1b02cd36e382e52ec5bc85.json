@@ -1,0 +1,76 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.07,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "management of application(s) submitted in response to vacancy announcements",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "pre-selection (short-listing) for an interview",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "any applicant who has submitted his/her final application becomes a data subject",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "non-interviewed, interviewed and selected individual",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "ECB uses an external consultant based in Germany",
+    "field": "recipients"
+   },
+   {
+    "quote": "pre-selection stage of a recruitment campaign",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ask candidates to conduct online pre-recorded interviews with our current provider www.viasto.com",
+    "field": "recipients"
+   },
+   {
+    "quote": "external consultant based in Germany",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "job_applicants"
+  ],
+  "recipients": [
+   {
+    "name": "www.viasto.com",
+    "role": "independent_controller",
+    "country": "DE"
+   },
+   {
+    "name": "external consultant",
+    "role": "independent_controller",
+    "country": "DE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "DE"
+  ],
+  "data_types": [
+   "full_name",
+   "email",
+   "phone",
+   "national_id",
+   "passport_number",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "job_info",
+   "education",
+   "consent_or_preference"
+  ]
+ }
+}

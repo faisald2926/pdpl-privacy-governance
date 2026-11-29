@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 11.11,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'app.app_users' في النظام 'Rawabi Retail' يحتوي على بيانات المستخدمين الشخصية والغير شخصية، ويُعتبر من الأنظمة ذات القيمة العالية.",
+  "about_en": "The table 'app.app_users' in the system 'Rawabi Retail' contains personal and non-personal user data, and is considered a high-value system.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية تُعتبر من الدرجة 'top_secret' مثل 'password_hash' و'otp_seed'.",
+   "يوجد تواصل مع جدول آخر 'crm.customers' عبر 'customer_id'، مما قد يزيد من مسؤولية الخصوصية.",
+   "جميع الأعمدة مُعلنة كـ 'pending review'، مما يشير إلى الحاجة إلى مراجعة شاملة.",
+   "يوجد 0.4% من السجلات غير المحدّثة منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data classified as 'top_secret' such as 'password_hash' and 'otp_seed'.",
+   "There is a connection to another table 'crm.customers' via 'customer_id', which may increase privacy responsibility.",
+   "All columns are marked as 'pending review', indicating the need for a comprehensive review.",
+   "0.4% of records are not updated for over 3 years, which may affect data accuracy."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'app.app_users'؟",
+   "من لديه الوصول إلى البيانات في هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بالسجلات في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'app.app_users' table?",
+   "Who has access to the data in this table?",
+   "What is the retention period for records in this table?"
+  ]
+ }
+}

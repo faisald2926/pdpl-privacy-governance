@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.97,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "The information we collect on childhood hepatitis B and C is held by us and linked to data on the treatment and health outcomes of infected children as they进度",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "For example, we monitor over the long term for health conditions that are related to childhood hepatitis, such as cirrhosis or liver cancer diagnoses, that may",
+   "value": true
+  }
+ }
+}

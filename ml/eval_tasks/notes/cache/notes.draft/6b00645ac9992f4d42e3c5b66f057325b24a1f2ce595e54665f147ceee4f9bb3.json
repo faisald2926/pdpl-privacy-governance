@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.47,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains information about the drivers in the Rawabi Retail system, including their personal details and identification numbers.",
+  "about_en": "This table contains information about the drivers in the Rawabi Retail system, including their personal details and identification numbers.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على بيانات شخصية حساسة مثل أرقام الهوية الوطنية وأرقام جوازات السفر.",
+   "2. يحتوي الجدول على بيانات قيد المراجعة لـ 11 عمودًا.",
+   "3. لا توجد علاقات مع جداول أخرى."
+  ],
+  "privacy_points_en": [
+   "1. The table contains sensitive personal data such as national ID numbers and passport numbers.",
+   "2. The table has 11 columns pending review.",
+   "3. There are no relationships with other tables."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "3. ما هي البيانات المفقودة أو غير المكتملة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. What is the retention policy for this table?",
+   "3. What data is missing or incomplete in this table?"
+  ]
+ }
+}

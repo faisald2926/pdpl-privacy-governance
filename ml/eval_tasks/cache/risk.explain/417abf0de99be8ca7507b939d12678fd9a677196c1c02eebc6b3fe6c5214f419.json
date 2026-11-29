@@ -1,0 +1,71 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 12.18,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي للخصوصية ما زال مرتفعًا جدًا لأن الخطر الخفي كان مرتفعًا جدًا ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-06"
+    ],
+    "en": "The data includes sensitive information, health data, and data of minors or people lacking legal capacity, which increases the severity of the risk.",
+    "ar": "تشمل البيانات معلومات حساسة وبيانات صحية وبيانات أشخاص غير البالغين أو الذين لا يمتلكون قدرة قانونية، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The data may be kept indefinitely, obtained from third parties, used for marketing, and accessed by many people inside the organization, increasing the likelihood of exposure.",
+    "ar": "قد تُحتفظ بالبيانات إلى الأبد، وقد تم الحصول عليها من طرف ثالث، وستُستخدم للتسويق، وستُستعرض من قبل العديد من الأشخاص داخل المنظمة، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, and possibly large-scale processing of people lacking legal capacity, which are all triggers for a DPIA.",
+    "ar": "تتضمن المعالجة بيانات حساسة وربط قواعد بيانات، وربما معالجة على نطاق واسع لأشخاص غير البالغين، وهي جميعها محفزات لإجراء تقييم تأثير خصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-07",
+     "LIK-09"
+    ],
+    "en": "Continuous monitoring, linking datasets, use of new technology, and marketing use of data are all factors that increase the likelihood of privacy risk.",
+    "ar": "المراقبة المستمرة، وربط قواعد البيانات، واستخدام تقنيات جديدة، واستخدام البيانات للتسويق جميعها عوامل تزيد من احتمال خطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-01",
+     "LIK-02",
+     "LIK-08"
+    ],
+    "en": "Data may be transferred outside the Kingdom, shared with other entities, handled by processors, or obtained from third parties, all of which increase the likelihood of exposure.",
+    "ar": "قد تُنقل البيانات خارج المملكة، أو تُشارك مع جهات أخرى، أو تُعالج من قبل مُعالجين، أو تُحصل عليها من طرف ثالث، وكل ذلك يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "data_subjects_count",
+     "purpose",
+     "recipients"
+    ],
+    "en": "Missing facts such as the number of individuals, purpose, recipients, and access scope are assumed, which affects the final assessment.",
+    "ar": "البيانات المفقودة مثل عدد الأفراد والغرض والمستلمين ونطاق الوصول مُفترض، مما يؤثر على التقييم النهائي."
+   }
+  ]
+ }
+}

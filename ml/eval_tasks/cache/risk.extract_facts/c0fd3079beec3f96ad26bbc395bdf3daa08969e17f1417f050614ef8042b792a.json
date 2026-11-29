@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.39,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Veterans",
+    "value": "customers"
+   },
+   {
+    "quote": "dependents",
+    "value": "other"
+   },
+   {
+    "quote": "VA employees",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "nearly 6,787,884",
+   "value": 6787884
+  },
+  "large_scale": {
+   "quote": "nearly 6,787,884",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "VA systems acquire data from Veterans",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

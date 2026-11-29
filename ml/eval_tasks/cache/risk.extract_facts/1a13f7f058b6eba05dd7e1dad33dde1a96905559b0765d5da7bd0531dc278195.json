@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.68,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "use of force by law enforcement officers",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "Section 6 of Executive Order 14074",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "The FBI",
+   "value": "public_entity"
+  }
+ }
+}

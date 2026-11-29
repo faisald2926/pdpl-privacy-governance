@@ -1,0 +1,34 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.57,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the data involves financial information and there is a likelihood of data being handled by processors or accessed outside the Kingdom.",
+  "summary_ar": "المستوى المتبقي للمخاطر الخصوصية هو متوسط لأن البيانات تشمل معلومات مالية واحتمال وجود معالجة للبيانات من قبل مُعالجين أو الوصول إليها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial data is involved, which could lead to direct financial loss.",
+    "ar": "تتضمن البيانات معلومات مالية، مما قد يؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Data is handled by processors or accessed outside the Kingdom, increasing the likelihood of risk.",
+    "ar": "تُعالج البيانات من قبل مُعالجين أو تُصلَّح خارج المملكة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which affects the overall risk assessment.",
+    "ar": "غائب هدف معالجة البيانات، مما يؤثر على تقييم المخاطر بشكل عام."
+   }
+  ]
+ }
+}

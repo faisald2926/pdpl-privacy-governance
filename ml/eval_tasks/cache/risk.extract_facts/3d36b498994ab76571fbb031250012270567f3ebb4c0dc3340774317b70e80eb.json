@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.37,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "المستفيدين بالوصول إلى الخدمات الحكومية",
+    "value": "customers"
+   },
+   {
+    "quote": "فهم احتياجات المستفيد",
+    "value": "customers"
+   },
+   {
+    "quote": "حل ومعالجة الاستفسارات أو الشكاوى",
+    "value": "customers"
+   },
+   {
+    "quote": "تخصيص تجربة المستفيد",
+    "value": "customers"
+   },
+   {
+    "quote": "تحليل البيانات وإصدار التقارير الداخلية",
+    "value": "customers"
+   },
+   {
+    "quote": "تخصيص تجربة المستفيد والخدمات المقدمة له",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "لا يُذكر عدد المستفيدين",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "لا يُذكر عدد المستفيدين",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "استيفاء البيانات المطلوبة لتقديم الخدمات",
+    "value": "data_subject"
+   },
+   {
+    "quote": "الاستفسارات أو الشكاوى التي قد تكون لديك",
+    "value": "data_subject"
+   },
+   {
+    "quote": "بياناته ومعلومات حسابه، وعلى تفاعلاته مع خدمات المنصة",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

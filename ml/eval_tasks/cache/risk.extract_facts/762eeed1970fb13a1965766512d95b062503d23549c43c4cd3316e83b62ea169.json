@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.29,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "your medical conditions",
+    "value": "health_condition"
+   },
+   {
+    "quote": "your barriers to work",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "recommended interventions",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "your capacity to work due to disability, illness or injury",
+    "value": "health_condition"
+   },
+   {
+    "quote": "whether a referral to an employment services provider is appropriate",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "what type of employment services provider is best for you",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

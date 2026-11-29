@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.93,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "we will use your particularly sensitive personal information in the following ways",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to comply with employment and other laws",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "we will use information about your physical or mental health, or disability status",
+    "field": "data_types"
+   },
+   {
+    "quote": "to ensure your health and safety in the workplace and to assess your fitness to work",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to provide appropriate workplace adjustments",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to monitor and manage sickness absence",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to administer benefits",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "we will use information about your race or national or ethnic origin",
+    "field": "data_types"
+   },
+   {
+    "quote": "religious, philosophical or moral beliefs",
+    "field": "data_types"
+   },
+   {
+    "quote": "or your sexual life or sexual orientation",
+    "field": "data_types"
+   },
+   {
+    "quote": "to ensure meaningful equal opportunity monitoring and reporting",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We will use trade union membership information to pay trade union premiums",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to register the status of a protected employee",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to comply with employment law obligations",
+    "field": "legal_basis"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "legal_basis": "another_law",
+  "data_types": [
+   "health_condition",
+   "disability",
+   "religion_or_belief",
+   "nationality",
+   "tribe_or_ethnicity",
+   "marital_status",
+   "gender",
+   "family_member",
+   "parent_unknown_indicator",
+   "political_opinion",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "full_name",
+   "name_part",
+   "date_of_birth",
+   "age",
+   "email",
+   "phone",
+   "national_address"
+  ]
+ }
+}

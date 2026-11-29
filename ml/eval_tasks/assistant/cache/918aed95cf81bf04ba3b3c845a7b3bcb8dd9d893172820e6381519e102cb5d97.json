@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "التسليم المنزلي مع التتبع المباشر"}}], "seconds": 1.05, "prompt_tokens": 3326, "output_tokens": 29}

@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.84,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Patient records with diagnoses",
+    "value": "patients"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "300,000 patients",
+   "value": 300000
+  },
+  "large_scale": {
+   "quote": "300,000 patients",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "hosted by a processor",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

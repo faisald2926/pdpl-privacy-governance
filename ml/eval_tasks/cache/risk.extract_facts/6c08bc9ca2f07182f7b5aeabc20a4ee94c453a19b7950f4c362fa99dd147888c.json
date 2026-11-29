@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.45,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "USCIS receives immigration requests from individuals seeking immigration and non-immigration benefits.",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "To initiate an automatic TECS Name Check, the case management system sends limited biographic information to the TECSSVC database when a new case is created.",
+    "field": "data_types"
+   },
+   {
+    "quote": "TECSSVC, in turn, sends the query to TECS microservice to send to ATLAS.",
+    "field": "recipients"
+   },
+   {
+    "quote": "ATLAS queries CBP TECS through the Enterprise Service Bus (ESB) using first name, last name, and date of birth",
+    "field": "data_types"
+   },
+   {
+    "quote": "and provides realtime Hit (derogatory information) or No Hit results to the TECS microservice for viewing in TbE.",
+    "field": "data_types"
+   },
+   {
+    "quote": "USCIS is developing a retention schedule for the records stored in USCIS ELIS that is subject to final approval by the National Archives and Records Administration (NARA).",
+    "field": "retention_period"
+   },
+   {
+    "quote": "USCIS is negotiating a proposed retention schedule that will allow USCIS to maintain records to support the adjudication of the immigration request",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "any follow-up inquiries or requests related to the application, including inquiries related to law enforcement, public safety, national security, and Freedom of Information Act and Privacy Act (FOIA/П",
+    "field": "purpose_category"
+   }
+  ],
+  "data_subject_categories": [
+   "other"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "criminal_record"
+  ]
+ }
+}

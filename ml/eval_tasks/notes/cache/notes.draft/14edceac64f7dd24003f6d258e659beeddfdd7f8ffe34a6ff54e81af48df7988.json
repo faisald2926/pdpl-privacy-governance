@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.88,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"support.ticket_messages\" في النظام \"Rawabi Retail\" يحتوي على رسائل دعم تتعلق بأشياء، ويتضمن بيانات شخصية وحساسة.",
+  "about_en": "The table \"support.ticket_messages\" in the system \"Rawabi Retail\" contains support messages related to things, and includes personal and sensitive data.",
+  "privacy_points_ar": [
+   "يحتوي العمود \"message_text\" على بيانات شخصية حساسة، بما في ذلك معلومات مالية وصحية وأرقام الهوية الرسمية.",
+   "الجدول مرتبط بجدول آخر (support.tickets) عبر مفتاح خارجي، مما قد يزيد من مساحة البيانات الشخصية.",
+   "جميع الأعمدة معلقة للتدقيق، مما يشير إلى الحاجة إلى مراجعة شاملة.",
+   "البيانات الحرة النصية (free text) تحتوي على بيانات شخصية، وقد لا تكون مخفية قبل التحليل."
+  ],
+  "privacy_points_en": [
+   "The column \"message_text\" contains personal sensitive data, including financial, health, and official ID information.",
+   "The table is linked to another table (support.tickets) via a foreign key, which may expand the scope of personal data.",
+   "All columns are pending review, indicating the need for a comprehensive audit.",
+   "Free text data contains personal data and may not be masked before analysis."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الأشياء في هذا الجدول؟",
+   "من لديه الوصول إلى بيانات الأشياء والرسائل؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing data about things in this table?",
+   "Who has access to data about things and the messages?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

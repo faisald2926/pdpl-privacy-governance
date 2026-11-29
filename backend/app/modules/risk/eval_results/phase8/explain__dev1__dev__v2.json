@@ -1,0 +1,599 @@
+{
+ "task": "risk.explain",
+ "pipeline": "v2",
+ "set": "dev",
+ "generated_at": "2026-11-29T02:34:20+00:00",
+ "scenarios": 57,
+ "cache": {
+  "hits": 4,
+  "misses": 53,
+  "changed": 0
+ },
+ "results": {
+  "qwen3:8b": {
+   "counts": {
+    "answers": 57,
+    "points_written": 340,
+    "points_shown": 340,
+    "summary_replaced": 20
+   },
+   "examples": [
+    {
+     "id": "ar-001",
+     "summary": {
+      "en": "Residual risk is very high; review priority P1.",
+      "ar": "المخاطر المتبقية مرتفع جداً؛ أولوية المراجعة P1."
+     },
+     "points": [
+      {
+       "en": "Processing of sensitive data, including health data, triggers high severity factors.",
+       "ar": "معالجة البيانات الحساسة، بما في ذلك بيانات الصحة، تُعتبر عوامل ل mức خطورة مرتفع."
+      },
+      {
+       "en": "The inherent risk is already very high, which means serious harm to privacy is likely.",
+       "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن الضرر الجسيم للخصوصية ممكن."
+      },
+      {
+       "en": "Linking datasets from different sources increases the likelihood of privacy harm.",
+       "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد من احتمال ضرر الخصوصية."
+      }
+     ],
+     "cited": [
+      "DPIA-T01",
+      "SEV-01",
+      "SEV-04",
+      "DPIA-T07",
+      "DPIA-T02",
+      "LIK-06",
+      "DPIA-T05",
+      "LIK-07",
+      "DPIA-T06",
+      "SEV-A2",
+      "access_scope",
+      "LIK-10"
+     ]
+    },
+    {
+     "id": "ar-002",
+     "summary": {
+      "en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+      "ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات."
+     },
+     "points": [
+      {
+       "en": "The system may be collecting, comparing, or linking datasets from different sources, and datasets from different sources may be linked.",
+       "ar": "قد تكون النظام يقوم بجمع، مقارنة، أو ربط بيانات من مصادر مختلفة، وقد تكون بيانات من مصادر مختلفة مُربوطة."
+      },
+      {
+       "en": "The system may be processing official identity numbers or documents, which increases the risk of identity fraud.",
+       "ar": "قد تكون النظام يقوم بمعالجة أرقام الهوية الرسمية أو الوثائق، مما يزيد من خطر الاحتيال على الهوية."
+      },
+      {
+       "en": "The system may not have a defined retention period, or data may be kept indefinitely.",
+       "ar": "قد لا يكون النظام لديه فترة احتفاظ محددة، أو قد يتم الاحتفاظ بالبيانات إلى الأبد."
+      }
+     ],
+     "cited": [
+      "DPIA-T02",
+      "LIK-06",
+      "SEV-07",
+      "LIK-04",
+      "DPIA-T07",
+      "access_scope",
+      "data_subjects_count",
+      "legal_basis",
+      "purpose",
+      "LIK-10"
+     ]
+    },
+    {
+     "id": "ar-003",
+     "summary": {
+      "en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+      "ar": "الخطر الخفي مرتفع جداً والخطر المتبقي مرتفع جداً لأن لا يوجد أي ضمانات أمان تم تطبيقها."
+     },
+     "points": [
+      {
+       "en": "The processing of sensitive data, collecting or linking datasets from different sources, and large-scale processing of data of people lacking legal capacity, and processing requiring continuous monitoring are all factors that could lead to very high risk.",
+       "ar": "التعامل مع البيانات الحساسة، جمع أو مقارنة أو ربط بيانات من مصادر مختلفة، ومعالجة بيانات الأشخاص الذين لا يملكون قدرة قانونية كاملة على نطاق واسع، والمعالجة التي تتطلب مراقبة مستمرة هي عوامل قد تؤدي إلى خطر مرتفع جداً."
+      },
+      {
+       "en": "Using new technologies, making decisions based on automated processing, and likely serious harm to privacy are also factors that could lead to very high risk.",
+       "ar": "استخدام التكنولوجيا الجديدة، اتخاذ قرارات بناءً على المعالجة الآلية، والخطر المحتمل لضرر جسيم للخصوصية هي عوامل أخرى قد تؤدي إلى خطر مرتفع جداً."
+      },
+      {
+       "en": "Sensitive data, biometric or genetic data, security/criminal data, and health data are all factors that could lead to very high risk.",
+       "ar": "البيانات الحساسة، والبيانات البيومترية أو الجينية، والبيانات الأمنية أو الجنائية، والبيانات الصحية هي عوامل قد تؤدي إلى خطر مرتفع جداً."
+      }
+     ],
+     "cited": [
+      "DPIA-T01",
+      "DPIA-T02",
+      "DPIA-T03",
+      "DPIA-T04",
+      "DPIA-T05",
+      "DPIA-T06",
+      "DPIA-T07",
+      "SEV-01",
+      "SEV-02",
+      "SEV-03",
+      "SEV-04",
+      "SEV-05",
+      "SEV-06",
+      "SEV-07",
+      "SEV-08",
+      "SEV-09",
+      "SEV-A1",
+      "SEV-A2",
+      "access_scope",
+      "automated_decisions",
+      "collection_sources",
+      "continuous_monitoring"
+     ]
+    }
+   ],
+   "cases": [
+    {
+     "id": "ar-001",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 10.24
+    },
+    {
+     "id": "ar-002",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.69
+    },
+    {
+     "id": "ar-003",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 14.03
+    },
+    {
+     "id": "ar-004",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.13
+    },
+    {
+     "id": "ar-005",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.67
+    },
+    {
+     "id": "ar-006",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.87
+    },
+    {
+     "id": "ar-025",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 9.42
+    },
+    {
+     "id": "ar-026",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.83
+    },
+    {
+     "id": "ar-027",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.86
+    },
+    {
+     "id": "ar-029",
+     "written": 4,
+     "dropped": 0,
+     "shown": 4,
+     "summary_replaced": false,
+     "seconds": 12.0
+    },
+    {
+     "id": "ar-030",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.17
+    },
+    {
+     "id": "ar-031",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 9.98
+    },
+    {
+     "id": "ar-032",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 9.6
+    },
+    {
+     "id": "en1-003",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.19
+    },
+    {
+     "id": "en1-004",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.39
+    },
+    {
+     "id": "en1-010",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 13.28
+    },
+    {
+     "id": "en1-013",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.22
+    },
+    {
+     "id": "en1-014",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 10.75
+    },
+    {
+     "id": "en1-015",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 11.85
+    },
+    {
+     "id": "en1-018",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.92
+    },
+    {
+     "id": "en1-023",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.12
+    },
+    {
+     "id": "en1-026",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.87
+    },
+    {
+     "id": "en1-027",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 10.35
+    },
+    {
+     "id": "en1-028",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.68
+    },
+    {
+     "id": "en1-029",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.39
+    },
+    {
+     "id": "en1-030",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 13.26
+    },
+    {
+     "id": "en1-031",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.38
+    },
+    {
+     "id": "en2-017",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.25
+    },
+    {
+     "id": "en2-018",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.79
+    },
+    {
+     "id": "en2-019",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.35
+    },
+    {
+     "id": "en2-020",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.05
+    },
+    {
+     "id": "en2-021",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 9.42
+    },
+    {
+     "id": "en2-022",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.68
+    },
+    {
+     "id": "en2-026",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.25
+    },
+    {
+     "id": "en2-027",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 9.64
+    },
+    {
+     "id": "en2-034",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 9.55
+    },
+    {
+     "id": "en2-035",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.28
+    },
+    {
+     "id": "sd-01",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 6.81
+    },
+    {
+     "id": "sd-02",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.39
+    },
+    {
+     "id": "sd-03",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.76
+    },
+    {
+     "id": "sd-04",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.5
+    },
+    {
+     "id": "sd-05",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.88
+    },
+    {
+     "id": "sd-06",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.52
+    },
+    {
+     "id": "sd-07",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.18
+    },
+    {
+     "id": "sd-08",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.59
+    },
+    {
+     "id": "sd-09",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.81
+    },
+    {
+     "id": "sd-10",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 12.72
+    },
+    {
+     "id": "sd-11",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.61
+    },
+    {
+     "id": "sd-12",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 10.29
+    },
+    {
+     "id": "sd-13",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.91
+    },
+    {
+     "id": "sd-14",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.73
+    },
+    {
+     "id": "sd-15",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.75
+    },
+    {
+     "id": "sd-16",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 9.55
+    },
+    {
+     "id": "sd-17",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.08
+    },
+    {
+     "id": "sd-18",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.16
+    },
+    {
+     "id": "sd-19",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.17
+    },
+    {
+     "id": "sd-20",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.39
+    }
+   ],
+   "latency_s": {
+    "median": 9.55,
+    "max": 14.03
+   }
+  }
+ }
+}

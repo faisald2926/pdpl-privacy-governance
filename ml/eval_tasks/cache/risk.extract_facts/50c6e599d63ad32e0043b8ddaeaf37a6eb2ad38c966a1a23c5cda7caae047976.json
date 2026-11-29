@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.87,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "المرشحين",
+    "value": "employee_id"
+   },
+   {
+    "quote": "نموذج تعلم آلي",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

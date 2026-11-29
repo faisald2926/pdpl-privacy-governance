@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.52,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على مراجعات الأداء للأشخاص في شركة Rawabi Retail. يحتوي على 1259 صفًا، وكل صف يحتوي على معلومات حول مراجعة أداء شخص ما. البيانات حساسة وتشمل معلومات شخصية وسرية.",
+  "about_en": "This table contains performance reviews for people in Rawabi Retail. It contains 1,259 rows, each with information on a person's performance review. The data is sensitive and includes personal and secret information.",
+  "privacy_points_ar": [
+   "البيانات الشخصية والسرية موجودة في الجدول.",
+   "المراجعات معلقة وقد تحتوي على معلومات حساسة.",
+   "الجدول يحتوي على عمود 'comments' الذي يسمح بإدخال نص حر.",
+   "الجدول يحتوي على علاقة مع جدول 'employees'."
+  ],
+  "privacy_points_en": [
+   "Personal and sensitive data is present in the table.",
+   "The reviews are pending and may contain sensitive information.",
+   "The table has an 'comments' column that allows free-text input.",
+   "The table has a relationship with the 'employees' table."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذه المراجعات؟",
+   "ما هي الإجراءات الأمنية الموجودة لحماية البيانات الحساسة؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for these reviews?",
+   "What security measures are in place to protect sensitive data?"
+  ]
+ }
+}

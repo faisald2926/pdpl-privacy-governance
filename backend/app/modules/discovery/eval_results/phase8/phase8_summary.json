@@ -1,0 +1,9008 @@
+{
+ "gold_test": {
+  "baseline:rules": {
+   "columns": 125,
+   "point": {
+    "pdpl_accuracy": 0.648,
+    "sensitive_recall": 0.6666666666666666,
+    "personal_or_sensitive_recall": 0.8214285714285714,
+    "over_flag_rate": 0.463768115942029,
+    "under_flag_rate": 0.088,
+    "type_accuracy": 0.544,
+    "ndmo_accuracy": 0.688,
+    "review_share": 1.0,
+    "high_band_share": 0.0,
+    "high_band_precision": null
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.56,
+     0.728
+    ],
+    "sensitive_recall": [
+     0.4375,
+     0.875
+    ],
+    "personal_or_sensitive_recall": [
+     0.7143,
+     0.9149
+    ],
+    "over_flag_rate": [
+     0.3485,
+     0.5789
+    ],
+    "under_flag_rate": [
+     0.04,
+     0.144
+    ],
+    "type_accuracy": [
+     0.456,
+     0.632
+    ],
+    "ndmo_accuracy": [
+     0.608,
+     0.768
+    ],
+    "review_share": [
+     1.0,
+     1.0
+    ],
+    "high_band_share": [
+     0.0,
+     0.0
+    ],
+    "high_band_precision": null
+   },
+   "miss_counts": {
+    "under_flag": 11,
+    "over_flag": 33,
+    "wrong_type": 13
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.056,
+      0.056
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.1111,
+     "ci": [
+      -0.2667,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0893,
+     "ci": [
+      -0.1698,
+      -0.0204
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.087,
+     "ci": [
+      -0.1613,
+      -0.0282
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.048,
+     "ci": [
+      0.016,
+      0.088
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.048,
+     "ci": [
+      -0.016,
+      0.112
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.04,
+      0.04
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "baseline:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 125,
+   "point": {
+    "pdpl_accuracy": 0.648,
+    "sensitive_recall": 0.7777777777777778,
+    "personal_or_sensitive_recall": 0.9107142857142857,
+    "over_flag_rate": 0.5507246376811594,
+    "under_flag_rate": 0.04,
+    "type_accuracy": 0.496,
+    "ndmo_accuracy": 0.688,
+    "review_share": 1.0,
+    "high_band_share": 0.0,
+    "high_band_precision": null
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.56,
+     0.736
+    ],
+    "sensitive_recall": [
+     0.5714,
+     0.95
+    ],
+    "personal_or_sensitive_recall": [
+     0.8269,
+     0.9815
+    ],
+    "over_flag_rate": [
+     0.4355,
+     0.6667
+    ],
+    "under_flag_rate": [
+     0.008,
+     0.08
+    ],
+    "type_accuracy": [
+     0.408,
+     0.584
+    ],
+    "ndmo_accuracy": [
+     0.608,
+     0.768
+    ],
+    "review_share": [
+     1.0,
+     1.0
+    ],
+    "high_band_share": [
+     0.0,
+     0.0
+    ],
+    "high_band_precision": null
+   },
+   "miss_counts": {
+    "under_flag": 5,
+    "over_flag": 39,
+    "wrong_type": 19
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.056,
+      0.056
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.1111,
+     "ci": [
+      0.0,
+      0.2667
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0893,
+     "ci": [
+      0.0204,
+      0.1698
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.087,
+     "ci": [
+      0.0282,
+      0.1613
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.048,
+     "ci": [
+      -0.088,
+      -0.016
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.048,
+     "ci": [
+      -0.112,
+      0.016
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.04,
+      0.04
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "ai": {
+    "calls": 55,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 13,
+    "model_seconds": 94.7
+   }
+  },
+  "final:rules": {
+   "columns": 125,
+   "point": {
+    "pdpl_accuracy": 0.648,
+    "sensitive_recall": 0.6666666666666666,
+    "personal_or_sensitive_recall": 0.8214285714285714,
+    "over_flag_rate": 0.463768115942029,
+    "under_flag_rate": 0.088,
+    "type_accuracy": 0.544,
+    "ndmo_accuracy": 0.688,
+    "review_share": 1.0,
+    "high_band_share": 0.0,
+    "high_band_precision": null
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.56,
+     0.728
+    ],
+    "sensitive_recall": [
+     0.4375,
+     0.875
+    ],
+    "personal_or_sensitive_recall": [
+     0.7143,
+     0.9149
+    ],
+    "over_flag_rate": [
+     0.3485,
+     0.5789
+    ],
+    "under_flag_rate": [
+     0.04,
+     0.144
+    ],
+    "type_accuracy": [
+     0.456,
+     0.632
+    ],
+    "ndmo_accuracy": [
+     0.608,
+     0.768
+    ],
+    "review_share": [
+     1.0,
+     1.0
+    ],
+    "high_band_share": [
+     0.0,
+     0.0
+    ],
+    "high_band_precision": null
+   },
+   "miss_counts": {
+    "under_flag": 11,
+    "over_flag": 33,
+    "wrong_type": 13
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.056,
+      0.056
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.1111,
+     "ci": [
+      -0.2667,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0893,
+     "ci": [
+      -0.1698,
+      -0.0204
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.087,
+     "ci": [
+      -0.1613,
+      -0.0282
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.048,
+     "ci": [
+      0.016,
+      0.088
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.048,
+     "ci": [
+      -0.016,
+      0.112
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.04,
+      0.04
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 125,
+   "point": {
+    "pdpl_accuracy": 0.784,
+    "sensitive_recall": 0.7777777777777778,
+    "personal_or_sensitive_recall": 0.8928571428571429,
+    "over_flag_rate": 0.2898550724637681,
+    "under_flag_rate": 0.048,
+    "type_accuracy": 0.552,
+    "ndmo_accuracy": 0.752,
+    "review_share": 1.0,
+    "high_band_share": 0.0,
+    "high_band_precision": null
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.704,
+     0.856
+    ],
+    "sensitive_recall": [
+     0.5714,
+     0.95
+    ],
+    "personal_or_sensitive_recall": [
+     0.8036,
+     0.9661
+    ],
+    "over_flag_rate": [
+     0.1912,
+     0.4
+    ],
+    "under_flag_rate": [
+     0.016,
+     0.088
+    ],
+    "type_accuracy": [
+     0.464,
+     0.632
+    ],
+    "ndmo_accuracy": [
+     0.672,
+     0.824
+    ],
+    "review_share": [
+     1.0,
+     1.0
+    ],
+    "high_band_share": [
+     0.0,
+     0.0
+    ],
+    "high_band_precision": null
+   },
+   "miss_counts": {
+    "under_flag": 6,
+    "over_flag": 21,
+    "wrong_type": 29
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.136,
+     "ci": [
+      0.072,
+      0.2
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0179,
+     "ci": [
+      -0.0577,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.2609,
+     "ci": [
+      -0.3649,
+      -0.1571
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.008,
+     "ci": [
+      0.0,
+      0.024
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.056,
+     "ci": [
+      0.0,
+      0.112
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.064,
+     "ci": [
+      0.008,
+      0.12
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.136,
+     "ci": [
+      0.056,
+      0.216
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.1111,
+     "ci": [
+      0.0,
+      0.2667
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0714,
+     "ci": [
+      -0.0161,
+      0.16
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": -0.1739,
+     "ci": [
+      -0.3012,
+      -0.0328
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.04,
+     "ci": [
+      -0.088,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.008,
+     "ci": [
+      -0.08,
+      0.096
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.064,
+     "ci": [
+      0.0,
+      0.136
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "ai": {
+    "calls": 55,
+    "second_calls": 10,
+    "lowered": 19,
+    "raised": 13,
+    "model_seconds": 127.8
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km~raise-only": {
+   "columns": 125,
+   "point": {
+    "pdpl_accuracy": 0.648,
+    "sensitive_recall": 0.7777777777777778,
+    "personal_or_sensitive_recall": 0.9107142857142857,
+    "over_flag_rate": 0.5507246376811594,
+    "under_flag_rate": 0.04,
+    "type_accuracy": 0.512,
+    "ndmo_accuracy": 0.68,
+    "review_share": 1.0,
+    "high_band_share": 0.0,
+    "high_band_precision": null
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.56,
+     0.736
+    ],
+    "sensitive_recall": [
+     0.5714,
+     0.95
+    ],
+    "personal_or_sensitive_recall": [
+     0.8269,
+     0.9815
+    ],
+    "over_flag_rate": [
+     0.4355,
+     0.6667
+    ],
+    "under_flag_rate": [
+     0.008,
+     0.08
+    ],
+    "type_accuracy": [
+     0.424,
+     0.6
+    ],
+    "ndmo_accuracy": [
+     0.6,
+     0.76
+    ],
+    "review_share": [
+     1.0,
+     1.0
+    ],
+    "high_band_share": [
+     0.0,
+     0.0
+    ],
+    "high_band_precision": null
+   },
+   "miss_counts": {
+    "under_flag": 5,
+    "over_flag": 39,
+    "wrong_type": 17
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.016,
+     "ci": [
+      -0.024,
+      0.056
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.008,
+     "ci": [
+      -0.024,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.056,
+      0.056
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.1111,
+     "ci": [
+      0.0,
+      0.2667
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0893,
+     "ci": [
+      0.0204,
+      0.1698
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.087,
+     "ci": [
+      0.0282,
+      0.1613
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.048,
+     "ci": [
+      -0.088,
+      -0.016
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.032,
+     "ci": [
+      -0.112,
+      0.04
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.008,
+     "ci": [
+      -0.048,
+      0.032
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "ai": {
+    "calls": 55,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 13,
+    "model_seconds": 94.7
+   }
+  },
+  "final:rules+llm:qwen3-base:4b-q4km": {
+   "columns": 125,
+   "point": {
+    "pdpl_accuracy": 0.592,
+    "sensitive_recall": 0.7222222222222222,
+    "personal_or_sensitive_recall": 0.875,
+    "over_flag_rate": 0.5652173913043478,
+    "under_flag_rate": 0.056,
+    "type_accuracy": 0.496,
+    "ndmo_accuracy": 0.656,
+    "review_share": 1.0,
+    "high_band_share": 0.0,
+    "high_band_precision": null
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.504,
+     0.68
+    ],
+    "sensitive_recall": [
+     0.5,
+     0.9231
+    ],
+    "personal_or_sensitive_recall": [
+     0.7818,
+     0.9538
+    ],
+    "over_flag_rate": [
+     0.4444,
+     0.6857
+    ],
+    "under_flag_rate": [
+     0.016,
+     0.104
+    ],
+    "type_accuracy": [
+     0.4,
+     0.584
+    ],
+    "ndmo_accuracy": [
+     0.576,
+     0.736
+    ],
+    "review_share": [
+     1.0,
+     1.0
+    ],
+    "high_band_share": [
+     0.0,
+     0.0
+    ],
+    "high_band_precision": null
+   },
+   "miss_counts": {
+    "under_flag": 7,
+    "over_flag": 44,
+    "wrong_type": 16
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.056,
+     "ci": [
+      -0.128,
+      0.008
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.0556,
+     "ci": [
+      -0.1818,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0357,
+     "ci": [
+      -0.1045,
+      0.0312
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0145,
+     "ci": [
+      -0.0769,
+      0.1143
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.016,
+     "ci": [
+      -0.016,
+      0.048
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.072,
+      0.064
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.032,
+     "ci": [
+      -0.08,
+      0.016
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": -0.056,
+     "ci": [
+      -0.12,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0556,
+     "ci": [
+      0.0,
+      0.1818
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0536,
+     "ci": [
+      0.0,
+      0.1207
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.1014,
+     "ci": [
+      0.0375,
+      0.1806
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.032,
+     "ci": [
+      -0.064,
+      -0.008
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.048,
+     "ci": [
+      -0.096,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.032,
+     "ci": [
+      -0.08,
+      0.016
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": null
+   },
+   "ai": {
+    "calls": 55,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 15,
+    "model_seconds": 107.5
+   }
+  }
+ },
+ "shifa_clinic": {
+  "baseline:rules": {
+   "columns": 138,
+   "point": {
+    "pdpl_accuracy": 0.7536231884057971,
+    "sensitive_recall": 0.9736842105263158,
+    "personal_or_sensitive_recall": 0.9540229885057471,
+    "over_flag_rate": 0.3137254901960784,
+    "under_flag_rate": 0.028985507246376812,
+    "type_accuracy": 0.6884057971014492,
+    "ndmo_accuracy": 0.8043478260869565,
+    "review_share": 0.8260869565217391,
+    "high_band_share": 0.17391304347826086,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6812,
+     0.8261
+    ],
+    "sensitive_recall": [
+     0.9111,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.907,
+     0.989
+    ],
+    "over_flag_rate": [
+     0.1875,
+     0.449
+    ],
+    "under_flag_rate": [
+     0.0072,
+     0.058
+    ],
+    "type_accuracy": [
+     0.6087,
+     0.7609
+    ],
+    "ndmo_accuracy": [
+     0.7391,
+     0.8696
+    ],
+    "review_share": [
+     0.7609,
+     0.8841
+    ],
+    "high_band_share": [
+     0.1159,
+     0.2391
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 30,
+    "wrong_type": 9
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.0362,
+      0.0435
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.0263,
+     "ci": [
+      -0.0889,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.046,
+     "ci": [
+      -0.093,
+      -0.011
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0588,
+     "ci": [
+      -0.1321,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.029,
+     "ci": [
+      0.0072,
+      0.058
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0217,
+     "ci": [
+      -0.0217,
+      0.0652
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0145,
+     "ci": [
+      -0.0145,
+      0.0435
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "baseline:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 138,
+   "point": {
+    "pdpl_accuracy": 0.7536231884057971,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "over_flag_rate": 0.37254901960784315,
+    "under_flag_rate": 0.0,
+    "type_accuracy": 0.6666666666666666,
+    "ndmo_accuracy": 0.7898550724637681,
+    "review_share": 0.8260869565217391,
+    "high_band_share": 0.17391304347826086,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6812,
+     0.8188
+    ],
+    "sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.2444,
+     0.5098
+    ],
+    "under_flag_rate": [
+     0.0,
+     0.0
+    ],
+    "type_accuracy": [
+     0.587,
+     0.7391
+    ],
+    "ndmo_accuracy": [
+     0.7174,
+     0.8551
+    ],
+    "review_share": [
+     0.7609,
+     0.8841
+    ],
+    "high_band_share": [
+     0.1159,
+     0.2391
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 0,
+    "over_flag": 34,
+    "wrong_type": 12
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.0435,
+      0.0362
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0263,
+     "ci": [
+      0.0,
+      0.0889
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.046,
+     "ci": [
+      0.011,
+      0.093
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0588,
+     "ci": [
+      0.0,
+      0.1321
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.029,
+     "ci": [
+      -0.058,
+      -0.0072
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.0217,
+     "ci": [
+      -0.0652,
+      0.0217
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0145,
+     "ci": [
+      -0.0435,
+      0.0145
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 16,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 8,
+    "model_seconds": 70.0
+   }
+  },
+  "final:rules": {
+   "columns": 138,
+   "point": {
+    "pdpl_accuracy": 0.7536231884057971,
+    "sensitive_recall": 0.9736842105263158,
+    "personal_or_sensitive_recall": 0.9540229885057471,
+    "over_flag_rate": 0.3137254901960784,
+    "under_flag_rate": 0.028985507246376812,
+    "type_accuracy": 0.6884057971014492,
+    "ndmo_accuracy": 0.8043478260869565,
+    "review_share": 0.8188405797101449,
+    "high_band_share": 0.18115942028985507,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6812,
+     0.8261
+    ],
+    "sensitive_recall": [
+     0.9111,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.907,
+     0.989
+    ],
+    "over_flag_rate": [
+     0.1875,
+     0.449
+    ],
+    "under_flag_rate": [
+     0.0072,
+     0.058
+    ],
+    "type_accuracy": [
+     0.6087,
+     0.7609
+    ],
+    "ndmo_accuracy": [
+     0.7391,
+     0.8696
+    ],
+    "review_share": [
+     0.7536,
+     0.8768
+    ],
+    "high_band_share": [
+     0.1232,
+     0.2464
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 30,
+    "wrong_type": 9
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.0362,
+      0.0435
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.0263,
+     "ci": [
+      -0.0889,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.046,
+     "ci": [
+      -0.093,
+      -0.011
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0588,
+     "ci": [
+      -0.1321,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.029,
+     "ci": [
+      0.0072,
+      0.058
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0217,
+     "ci": [
+      -0.0217,
+      0.0652
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0145,
+     "ci": [
+      -0.0145,
+      0.0435
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0217,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0072,
+     "ci": [
+      0.0,
+      0.0217
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0217,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0072,
+     "ci": [
+      0.0,
+      0.0217
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 138,
+   "point": {
+    "pdpl_accuracy": 0.7681159420289855,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 0.9885057471264368,
+    "over_flag_rate": 0.3137254901960784,
+    "under_flag_rate": 0.007246376811594203,
+    "type_accuracy": 0.6594202898550725,
+    "ndmo_accuracy": 0.782608695652174,
+    "review_share": 0.8405797101449275,
+    "high_band_share": 0.15942028985507245,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6957,
+     0.8333
+    ],
+    "sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.963,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.1951,
+     0.4468
+    ],
+    "under_flag_rate": [
+     0.0,
+     0.0217
+    ],
+    "type_accuracy": [
+     0.5797,
+     0.7319
+    ],
+    "ndmo_accuracy": [
+     0.7174,
+     0.8478
+    ],
+    "review_share": [
+     0.7754,
+     0.8986
+    ],
+    "high_band_share": [
+     0.1014,
+     0.2246
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 1,
+    "over_flag": 31,
+    "wrong_type": 15
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0145,
+     "ci": [
+      -0.0145,
+      0.0507
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0115,
+     "ci": [
+      -0.037,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0588,
+     "ci": [
+      -0.1458,
+      0.0204
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0072,
+     "ci": [
+      0.0,
+      0.0217
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0072,
+     "ci": [
+      -0.058,
+      0.0435
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0362,
+      0.0145
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0145,
+     "ci": [
+      0.0,
+      0.0362
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0145,
+     "ci": [
+      -0.0362,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0145,
+     "ci": [
+      -0.0362,
+      0.0652
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0263,
+     "ci": [
+      0.0,
+      0.0889
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0345,
+     "ci": [
+      -0.0116,
+      0.0875
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      -0.1071,
+      0.1111
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.0217,
+     "ci": [
+      -0.058,
+      0.0072
+     ],
+     "significant": false,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.029,
+     "ci": [
+      -0.0942,
+      0.0362
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0217,
+     "ci": [
+      -0.058,
+      0.0145
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0145,
+     "ci": [
+      0.0,
+      0.0362
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0145,
+     "ci": [
+      -0.0362,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 16,
+    "second_calls": 5,
+    "lowered": 5,
+    "raised": 9,
+    "model_seconds": 77.8
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km~raise-only": {
+   "columns": 138,
+   "point": {
+    "pdpl_accuracy": 0.7463768115942029,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "over_flag_rate": 0.39215686274509803,
+    "under_flag_rate": 0.0,
+    "type_accuracy": 0.6376811594202898,
+    "ndmo_accuracy": 0.782608695652174,
+    "review_share": 0.8405797101449275,
+    "high_band_share": 0.15942028985507245,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6739,
+     0.8116
+    ],
+    "sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.2632,
+     0.5283
+    ],
+    "under_flag_rate": [
+     0.0,
+     0.0
+    ],
+    "type_accuracy": [
+     0.558,
+     0.7101
+    ],
+    "ndmo_accuracy": [
+     0.7101,
+     0.8478
+    ],
+    "review_share": [
+     0.7754,
+     0.8986
+    ],
+    "high_band_share": [
+     0.1014,
+     0.2246
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 0,
+    "over_flag": 35,
+    "wrong_type": 15
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0217,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0196,
+     "ci": [
+      0.0,
+      0.0638
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.029,
+     "ci": [
+      -0.0725,
+      0.0072
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0217,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0145,
+     "ci": [
+      0.0,
+      0.0362
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0145,
+     "ci": [
+      -0.0362,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0507,
+      0.0362
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0263,
+     "ci": [
+      0.0,
+      0.0889
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.046,
+     "ci": [
+      0.011,
+      0.093
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0784,
+     "ci": [
+      0.0172,
+      0.1579
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.029,
+     "ci": [
+      -0.058,
+      -0.0072
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.0507,
+     "ci": [
+      -0.1087,
+      0.0072
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0217,
+     "ci": [
+      -0.0507,
+      0.0072
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0145,
+     "ci": [
+      0.0,
+      0.0362
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0145,
+     "ci": [
+      -0.0362,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 16,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 9,
+    "model_seconds": 71.9
+   }
+  },
+  "final:rules+llm:qwen3-base:4b-q4km": {
+   "columns": 138,
+   "point": {
+    "pdpl_accuracy": 0.6739130434782609,
+    "sensitive_recall": 0.9736842105263158,
+    "personal_or_sensitive_recall": 0.9540229885057471,
+    "over_flag_rate": 0.5098039215686274,
+    "under_flag_rate": 0.028985507246376812,
+    "type_accuracy": 0.6159420289855072,
+    "ndmo_accuracy": 0.7536231884057971,
+    "review_share": 0.8333333333333334,
+    "high_band_share": 0.16666666666666666,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6014,
+     0.7536
+    ],
+    "sensitive_recall": [
+     0.9111,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.907,
+     0.989
+    ],
+    "over_flag_rate": [
+     0.3654,
+     0.6415
+    ],
+    "under_flag_rate": [
+     0.0072,
+     0.058
+    ],
+    "type_accuracy": [
+     0.5362,
+     0.6957
+    ],
+    "ndmo_accuracy": [
+     0.6812,
+     0.8261
+    ],
+    "review_share": [
+     0.7681,
+     0.8913
+    ],
+    "high_band_share": [
+     0.1087,
+     0.2319
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 41,
+    "wrong_type": 8
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0797,
+     "ci": [
+      -0.1377,
+      -0.0217
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.0263,
+     "ci": [
+      -0.0889,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.046,
+     "ci": [
+      -0.093,
+      -0.011
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.1373,
+     "ci": [
+      0.0189,
+      0.2642
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.029,
+     "ci": [
+      0.0072,
+      0.058
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0507,
+     "ci": [
+      -0.1087,
+      0.0072
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0362,
+     "ci": [
+      -0.087,
+      0.0072
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0072,
+     "ci": [
+      0.0,
+      0.0217
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0217,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": -0.0797,
+     "ci": [
+      -0.1304,
+      -0.0362
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.1961,
+     "ci": [
+      0.0893,
+      0.3077
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0725,
+     "ci": [
+      -0.1159,
+      -0.029
+     ],
+     "significant": true,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0507,
+     "ci": [
+      -0.0942,
+      -0.0145
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0072,
+     "ci": [
+      0.0,
+      0.0217
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0072,
+     "ci": [
+      -0.0217,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 16,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 11,
+    "model_seconds": 96.4
+   }
+  }
+ },
+ "masar_fintech": {
+  "baseline:rules": {
+   "columns": 148,
+   "point": {
+    "pdpl_accuracy": 0.8783783783783784,
+    "sensitive_recall": 0.8333333333333334,
+    "personal_or_sensitive_recall": 0.925531914893617,
+    "over_flag_rate": 0.18518518518518517,
+    "under_flag_rate": 0.05405405405405406,
+    "type_accuracy": 0.75,
+    "ndmo_accuracy": 0.8851351351351351,
+    "review_share": 0.7972972972972973,
+    "high_band_share": 0.20270270270270271,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.8243,
+     0.9257
+    ],
+    "sensitive_recall": [
+     0.5,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.8673,
+     0.9697
+    ],
+    "over_flag_rate": [
+     0.0893,
+     0.2941
+    ],
+    "under_flag_rate": [
+     0.0203,
+     0.0946
+    ],
+    "type_accuracy": [
+     0.6757,
+     0.8176
+    ],
+    "ndmo_accuracy": [
+     0.8311,
+     0.9324
+    ],
+    "review_share": [
+     0.7365,
+     0.8581
+    ],
+    "high_band_share": [
+     0.1419,
+     0.2635
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 8,
+    "over_flag": 10,
+    "wrong_type": 19
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0068,
+     "ci": [
+      -0.0405,
+      0.027
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.1667,
+     "ci": [
+      -0.5,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0319,
+     "ci": [
+      -0.0741,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0556,
+     "ci": [
+      -0.1207,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.027,
+     "ci": [
+      0.0068,
+      0.0541
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0405,
+     "ci": [
+      -0.0811,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0338,
+     "ci": [
+      -0.0743,
+      0.0068
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0068,
+     "ci": [
+      0.0,
+      0.0203
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0068,
+     "ci": [
+      -0.0203,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "baseline:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 148,
+   "point": {
+    "pdpl_accuracy": 0.8851351351351351,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 0.9574468085106383,
+    "over_flag_rate": 0.24074074074074073,
+    "under_flag_rate": 0.02702702702702703,
+    "type_accuracy": 0.7905405405405406,
+    "ndmo_accuracy": 0.918918918918919,
+    "review_share": 0.7905405405405406,
+    "high_band_share": 0.20945945945945946,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.8311,
+     0.9324
+    ],
+    "sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.913,
+     0.9898
+    ],
+    "over_flag_rate": [
+     0.1343,
+     0.3621
+    ],
+    "under_flag_rate": [
+     0.0068,
+     0.0541
+    ],
+    "type_accuracy": [
+     0.723,
+     0.8514
+    ],
+    "ndmo_accuracy": [
+     0.8716,
+     0.9595
+    ],
+    "review_share": [
+     0.7297,
+     0.8514
+    ],
+    "high_band_share": [
+     0.1486,
+     0.2703
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 13,
+    "wrong_type": 14
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0068,
+     "ci": [
+      -0.027,
+      0.0405
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.1667,
+     "ci": [
+      0.0,
+      0.5
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0319,
+     "ci": [
+      0.0,
+      0.0741
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0556,
+     "ci": [
+      0.0,
+      0.1207
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.027,
+     "ci": [
+      -0.0541,
+      -0.0068
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0405,
+     "ci": [
+      0.0,
+      0.0811
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0338,
+     "ci": [
+      -0.0068,
+      0.0743
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": -0.0068,
+     "ci": [
+      -0.0203,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0068,
+     "ci": [
+      0.0,
+      0.0203
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 18,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 7,
+    "model_seconds": 70.7
+   }
+  },
+  "final:rules": {
+   "columns": 148,
+   "point": {
+    "pdpl_accuracy": 0.8716216216216216,
+    "sensitive_recall": 0.8333333333333334,
+    "personal_or_sensitive_recall": 0.9148936170212766,
+    "over_flag_rate": 0.18518518518518517,
+    "under_flag_rate": 0.060810810810810814,
+    "type_accuracy": 0.75,
+    "ndmo_accuracy": 0.8851351351351351,
+    "review_share": 0.7972972972972973,
+    "high_band_share": 0.20270270270270271,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.8176,
+     0.9189
+    ],
+    "sensitive_recall": [
+     0.5,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.8515,
+     0.9651
+    ],
+    "over_flag_rate": [
+     0.0893,
+     0.2941
+    ],
+    "under_flag_rate": [
+     0.027,
+     0.1014
+    ],
+    "type_accuracy": [
+     0.6757,
+     0.8176
+    ],
+    "ndmo_accuracy": [
+     0.8311,
+     0.9324
+    ],
+    "review_share": [
+     0.7365,
+     0.8581
+    ],
+    "high_band_share": [
+     0.1419,
+     0.2635
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 9,
+    "over_flag": 10,
+    "wrong_type": 18
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0135,
+     "ci": [
+      -0.0541,
+      0.0203
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.1667,
+     "ci": [
+      -0.5,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0426,
+     "ci": [
+      -0.0918,
+      -0.0102
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0556,
+     "ci": [
+      -0.1207,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0338,
+     "ci": [
+      0.0068,
+      0.0676
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0405,
+     "ci": [
+      -0.0811,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0338,
+     "ci": [
+      -0.0743,
+      0.0068
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0068,
+     "ci": [
+      0.0,
+      0.0203
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0068,
+     "ci": [
+      -0.0203,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": -0.0068,
+     "ci": [
+      -0.0203,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0106,
+     "ci": [
+      -0.0345,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0068,
+     "ci": [
+      0.0,
+      0.0203
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 148,
+   "point": {
+    "pdpl_accuracy": 0.9054054054054054,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 0.925531914893617,
+    "over_flag_rate": 0.12962962962962962,
+    "under_flag_rate": 0.0472972972972973,
+    "type_accuracy": 0.8445945945945946,
+    "ndmo_accuracy": 0.8986486486486487,
+    "review_share": 0.8243243243243243,
+    "high_band_share": 0.17567567567567569,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.8581,
+     0.9527
+    ],
+    "sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.8692,
+     0.977
+    ],
+    "over_flag_rate": [
+     0.0526,
+     0.2264
+    ],
+    "under_flag_rate": [
+     0.0135,
+     0.0878
+    ],
+    "type_accuracy": [
+     0.7838,
+     0.8986
+    ],
+    "ndmo_accuracy": [
+     0.8514,
+     0.9459
+    ],
+    "review_share": [
+     0.7635,
+     0.8784
+    ],
+    "high_band_share": [
+     0.1216,
+     0.2365
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 7,
+    "over_flag": 7,
+    "wrong_type": 9
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0203,
+     "ci": [
+      -0.0203,
+      0.0608
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0319,
+     "ci": [
+      -0.0714,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.1111,
+     "ci": [
+      -0.2,
+      -0.0377
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0203,
+     "ci": [
+      0.0,
+      0.0473
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0541,
+     "ci": [
+      0.0203,
+      0.0878
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0203,
+     "ci": [
+      -0.0473,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0338,
+     "ci": [
+      0.0068,
+      0.0676
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0338,
+     "ci": [
+      -0.0676,
+      -0.0068
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.027,
+     "ci": [
+      -0.027,
+      0.0811
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.1667,
+     "ci": [
+      0.0,
+      0.5
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      -0.0521,
+      0.0562
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0556,
+     "ci": [
+      -0.1633,
+      0.0435
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.0068,
+     "ci": [
+      -0.0405,
+      0.027
+     ],
+     "significant": false,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0946,
+     "ci": [
+      0.0473,
+      0.1486
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0135,
+     "ci": [
+      -0.0338,
+      0.0608
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.027,
+     "ci": [
+      0.0068,
+      0.0541
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.027,
+     "ci": [
+      -0.0541,
+      -0.0068
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 18,
+    "second_calls": 7,
+    "lowered": 9,
+    "raised": 8,
+    "model_seconds": 81.3
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km~raise-only": {
+   "columns": 148,
+   "point": {
+    "pdpl_accuracy": 0.8851351351351351,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 0.9574468085106383,
+    "over_flag_rate": 0.24074074074074073,
+    "under_flag_rate": 0.02702702702702703,
+    "type_accuracy": 0.8040540540540541,
+    "ndmo_accuracy": 0.9054054054054054,
+    "review_share": 0.8243243243243243,
+    "high_band_share": 0.17567567567567569,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.8311,
+     0.9324
+    ],
+    "sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.913,
+     0.9898
+    ],
+    "over_flag_rate": [
+     0.1343,
+     0.3621
+    ],
+    "under_flag_rate": [
+     0.0068,
+     0.0541
+    ],
+    "type_accuracy": [
+     0.7365,
+     0.8649
+    ],
+    "ndmo_accuracy": [
+     0.8581,
+     0.9527
+    ],
+    "review_share": [
+     0.7635,
+     0.8784
+    ],
+    "high_band_share": [
+     0.1216,
+     0.2365
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 13,
+    "wrong_type": 12
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0135,
+     "ci": [
+      0.0,
+      0.0338
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0135,
+     "ci": [
+      -0.0338,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0338,
+     "ci": [
+      0.0068,
+      0.0676
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0338,
+     "ci": [
+      -0.0676,
+      -0.0068
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0068,
+     "ci": [
+      -0.027,
+      0.0405
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.1667,
+     "ci": [
+      0.0,
+      0.5
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0319,
+     "ci": [
+      0.0,
+      0.0741
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0556,
+     "ci": [
+      0.0,
+      0.1207
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.027,
+     "ci": [
+      -0.0541,
+      -0.0068
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0541,
+     "ci": [
+      0.0135,
+      0.1014
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0203,
+     "ci": [
+      -0.0203,
+      0.0676
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.027,
+     "ci": [
+      0.0068,
+      0.0541
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.027,
+     "ci": [
+      -0.0541,
+      -0.0068
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 18,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 8,
+    "model_seconds": 70.7
+   }
+  },
+  "final:rules+llm:qwen3-base:4b-q4km": {
+   "columns": 148,
+   "point": {
+    "pdpl_accuracy": 0.8243243243243243,
+    "sensitive_recall": 0.8333333333333334,
+    "personal_or_sensitive_recall": 0.925531914893617,
+    "over_flag_rate": 0.24074074074074073,
+    "under_flag_rate": 0.05405405405405406,
+    "type_accuracy": 0.7162162162162162,
+    "ndmo_accuracy": 0.8513513513513513,
+    "review_share": 0.7905405405405406,
+    "high_band_share": 0.20945945945945946,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.7568,
+     0.8784
+    ],
+    "sensitive_recall": [
+     0.5,
+     1.0
+    ],
+    "personal_or_sensitive_recall": [
+     0.866,
+     0.97
+    ],
+    "over_flag_rate": [
+     0.1333,
+     0.36
+    ],
+    "under_flag_rate": [
+     0.0203,
+     0.0946
+    ],
+    "type_accuracy": [
+     0.6419,
+     0.7905
+    ],
+    "ndmo_accuracy": [
+     0.7905,
+     0.9054
+    ],
+    "review_share": [
+     0.7297,
+     0.8514
+    ],
+    "high_band_share": [
+     0.1486,
+     0.2703
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 8,
+    "over_flag": 18,
+    "wrong_type": 16
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0608,
+     "ci": [
+      -0.1081,
+      -0.0203
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.1667,
+     "ci": [
+      -0.5,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0319,
+     "ci": [
+      -0.075,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      -0.0536,
+      0.0536
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.027,
+     "ci": [
+      0.0068,
+      0.0541
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0743,
+     "ci": [
+      -0.1216,
+      -0.0405
+     ],
+     "significant": true,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0676,
+     "ci": [
+      -0.1081,
+      -0.0338
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": -0.0541,
+     "ci": [
+      -0.0946,
+      -0.0135
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      -0.0316,
+      0.0323
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0556,
+     "ci": [
+      0.0,
+      0.1231
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      -0.0203,
+      0.0203
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0338,
+     "ci": [
+      -0.0676,
+      -0.0068
+     ],
+     "significant": true,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0338,
+     "ci": [
+      -0.0676,
+      -0.0068
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0068,
+     "ci": [
+      -0.0203,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0068,
+     "ci": [
+      0.0,
+      0.0203
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 18,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 9,
+    "model_seconds": 101.5
+   }
+  }
+ },
+ "public_real_test": {
+  "baseline:rules": {
+   "columns": 438,
+   "point": {
+    "pdpl_accuracy": 0.2808219178082192,
+    "sensitive_recall": 0.3225806451612903,
+    "personal_or_sensitive_recall": 0.9625,
+    "over_flag_rate": 0.8044692737430168,
+    "under_flag_rate": 0.0547945205479452,
+    "type_accuracy": 0.18036529680365296,
+    "ndmo_accuracy": 0.4680365296803653,
+    "review_share": 0.9337899543378996,
+    "high_band_share": 0.06621004566210045,
+    "high_band_precision": 0.10344827586206896
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.242,
+     0.3265
+    ],
+    "sensitive_recall": [
+     0.16,
+     0.5
+    ],
+    "personal_or_sensitive_recall": [
+     0.9167,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.7622,
+     0.8443
+    ],
+    "under_flag_rate": [
+     0.0342,
+     0.0753
+    ],
+    "type_accuracy": [
+     0.1461,
+     0.2169
+    ],
+    "ndmo_accuracy": [
+     0.4224,
+     0.5137
+    ],
+    "review_share": [
+     0.9087,
+     0.9543
+    ],
+    "high_band_share": [
+     0.0457,
+     0.0913
+    ],
+    "high_band_precision": [
+     0.0,
+     0.2286
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 24,
+    "over_flag": 291,
+    "wrong_type": 44
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0411,
+     "ci": [
+      -0.0616,
+      -0.0228
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.5484,
+     "ci": [
+      -0.7222,
+      -0.3704
+     ],
+     "significant": true,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0375,
+     "ci": [
+      -0.0833,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0056,
+     "ci": [
+      -0.0142,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0457,
+     "ci": [
+      0.0274,
+      0.0662
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0685,
+     "ci": [
+      -0.0959,
+      -0.0434
+     ],
+     "significant": true,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0525,
+     "ci": [
+      -0.0776,
+      -0.0297
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "baseline:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 438,
+   "point": {
+    "pdpl_accuracy": 0.3219178082191781,
+    "sensitive_recall": 0.8709677419354839,
+    "personal_or_sensitive_recall": 1.0,
+    "over_flag_rate": 0.8100558659217877,
+    "under_flag_rate": 0.0091324200913242,
+    "type_accuracy": 0.24885844748858446,
+    "ndmo_accuracy": 0.5205479452054794,
+    "review_share": 0.9337899543378996,
+    "high_band_share": 0.06621004566210045,
+    "high_band_precision": 0.10344827586206896
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.2808,
+     0.3676
+    ],
+    "sensitive_recall": [
+     0.7391,
+     0.9706
+    ],
+    "personal_or_sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.7686,
+     0.8499
+    ],
+    "under_flag_rate": [
+     0.0023,
+     0.0183
+    ],
+    "type_accuracy": [
+     0.21,
+     0.2922
+    ],
+    "ndmo_accuracy": [
+     0.4749,
+     0.5685
+    ],
+    "review_share": [
+     0.9087,
+     0.9543
+    ],
+    "high_band_share": [
+     0.0457,
+     0.0913
+    ],
+    "high_band_precision": [
+     0.0,
+     0.2286
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 293,
+    "wrong_type": 32
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0411,
+     "ci": [
+      0.0228,
+      0.0616
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.5484,
+     "ci": [
+      0.3704,
+      0.7222
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0375,
+     "ci": [
+      0.0,
+      0.0833
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0056,
+     "ci": [
+      0.0,
+      0.0142
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.0457,
+     "ci": [
+      -0.0662,
+      -0.0274
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0685,
+     "ci": [
+      0.0434,
+      0.0959
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0525,
+     "ci": [
+      0.0297,
+      0.0776
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 76,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 26,
+    "model_seconds": 0.0
+   }
+  },
+  "final:rules": {
+   "columns": 438,
+   "point": {
+    "pdpl_accuracy": 0.3744292237442922,
+    "sensitive_recall": 0.3225806451612903,
+    "personal_or_sensitive_recall": 0.9625,
+    "over_flag_rate": 0.6899441340782123,
+    "under_flag_rate": 0.0547945205479452,
+    "type_accuracy": 0.2648401826484018,
+    "ndmo_accuracy": 0.4680365296803653,
+    "review_share": 0.8721461187214612,
+    "high_band_share": 0.1278538812785388,
+    "high_band_precision": 0.5357142857142857
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.3311,
+     0.4201
+    ],
+    "sensitive_recall": [
+     0.16,
+     0.5
+    ],
+    "personal_or_sensitive_recall": [
+     0.9167,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.6409,
+     0.7378
+    ],
+    "under_flag_rate": [
+     0.0342,
+     0.0753
+    ],
+    "type_accuracy": [
+     0.226,
+     0.3059
+    ],
+    "ndmo_accuracy": [
+     0.4224,
+     0.5137
+    ],
+    "review_share": [
+     0.8402,
+     0.9041
+    ],
+    "high_band_share": [
+     0.0959,
+     0.1598
+    ],
+    "high_band_precision": [
+     0.4032,
+     0.6667
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 24,
+    "over_flag": 250,
+    "wrong_type": 48
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0525,
+     "ci": [
+      0.016,
+      0.0845
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": -0.5484,
+     "ci": [
+      -0.7222,
+      -0.3704
+     ],
+     "significant": true,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0375,
+     "ci": [
+      -0.0833,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.1201,
+     "ci": [
+      -0.1534,
+      -0.0868
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0457,
+     "ci": [
+      0.0274,
+      0.0662
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.016,
+     "ci": [
+      -0.0228,
+      0.0525
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0525,
+     "ci": [
+      -0.0776,
+      -0.0297
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0616,
+     "ci": [
+      -0.0845,
+      -0.0388
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0616,
+     "ci": [
+      0.0388,
+      0.0845
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.4323,
+     "ci": [
+      0.2995,
+      0.5637
+     ],
+     "significant": true,
+     "better": true
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0936,
+     "ci": [
+      0.0662,
+      0.121
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.1145,
+     "ci": [
+      -0.1478,
+      -0.0824
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0845,
+     "ci": [
+      0.0594,
+      0.1096
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0616,
+     "ci": [
+      -0.0845,
+      -0.0388
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0616,
+     "ci": [
+      0.0388,
+      0.0845
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.4323,
+     "ci": [
+      0.2995,
+      0.5637
+     ],
+     "significant": true,
+     "better": true
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 438,
+   "point": {
+    "pdpl_accuracy": 0.6415525114155252,
+    "sensitive_recall": 0.8709677419354839,
+    "personal_or_sensitive_recall": 0.925,
+    "over_flag_rate": 0.4134078212290503,
+    "under_flag_rate": 0.0136986301369863,
+    "type_accuracy": 0.5136986301369864,
+    "ndmo_accuracy": 0.5684931506849316,
+    "review_share": 0.9360730593607306,
+    "high_band_share": 0.0639269406392694,
+    "high_band_precision": 0.07142857142857142
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.5959,
+     0.6872
+    ],
+    "sensitive_recall": [
+     0.7391,
+     0.9706
+    ],
+    "personal_or_sensitive_recall": [
+     0.8625,
+     0.9756
+    ],
+    "over_flag_rate": [
+     0.3639,
+     0.4631
+    ],
+    "under_flag_rate": [
+     0.0046,
+     0.0251
+    ],
+    "type_accuracy": [
+     0.468,
+     0.5616
+    ],
+    "ndmo_accuracy": [
+     0.5228,
+     0.6164
+    ],
+    "review_share": [
+     0.9132,
+     0.9566
+    ],
+    "high_band_share": [
+     0.0434,
+     0.0868
+    ],
+    "high_band_precision": [
+     0.0,
+     0.1818
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 6,
+    "over_flag": 151,
+    "wrong_type": 56
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.3196,
+     "ci": [
+      0.2763,
+      0.3653
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.075,
+     "ci": [
+      -0.1375,
+      -0.0244
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.3966,
+     "ci": [
+      -0.4478,
+      -0.3462
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0046,
+     "ci": [
+      0.0,
+      0.0114
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.2648,
+     "ci": [
+      0.2215,
+      0.3082
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0479,
+     "ci": [
+      0.0137,
+      0.0822
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0023,
+     "ci": [
+      0.0,
+      0.0068
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0023,
+     "ci": [
+      -0.0068,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.032,
+     "ci": [
+      -0.1071,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.3607,
+     "ci": [
+      0.3151,
+      0.4064
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.5484,
+     "ci": [
+      0.3704,
+      0.7222
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0375,
+     "ci": [
+      -0.1111,
+      0.0299
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.3911,
+     "ci": [
+      -0.4444,
+      -0.339
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.0411,
+     "ci": [
+      -0.0616,
+      -0.0205
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.3333,
+     "ci": [
+      0.2854,
+      0.3813
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.1005,
+     "ci": [
+      0.0594,
+      0.1393
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0023,
+     "ci": [
+      0.0,
+      0.0068
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0023,
+     "ci": [
+      -0.0068,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.032,
+     "ci": [
+      -0.1071,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 75,
+    "second_calls": 47,
+    "lowered": 110,
+    "raised": 28,
+    "model_seconds": 403.2
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km~raise-only": {
+   "columns": 438,
+   "point": {
+    "pdpl_accuracy": 0.408675799086758,
+    "sensitive_recall": 0.8709677419354839,
+    "personal_or_sensitive_recall": 1.0,
+    "over_flag_rate": 0.7039106145251397,
+    "under_flag_rate": 0.0091324200913242,
+    "type_accuracy": 0.3401826484018265,
+    "ndmo_accuracy": 0.5228310502283106,
+    "review_share": 0.9360730593607306,
+    "high_band_share": 0.0639269406392694,
+    "high_band_precision": 0.07142857142857142
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.3653,
+     0.4589
+    ],
+    "sensitive_recall": [
+     0.7391,
+     0.9706
+    ],
+    "personal_or_sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.6553,
+     0.75
+    ],
+    "under_flag_rate": [
+     0.0023,
+     0.0183
+    ],
+    "type_accuracy": [
+     0.2991,
+     0.3881
+    ],
+    "ndmo_accuracy": [
+     0.4772,
+     0.5708
+    ],
+    "review_share": [
+     0.9132,
+     0.9566
+    ],
+    "high_band_share": [
+     0.0434,
+     0.0868
+    ],
+    "high_band_precision": [
+     0.0,
+     0.1818
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 255,
+    "wrong_type": 30
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0868,
+     "ci": [
+      0.0616,
+      0.1142
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.1061,
+     "ci": [
+      -0.1393,
+      -0.0757
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0913,
+     "ci": [
+      0.0639,
+      0.1187
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0023,
+     "ci": [
+      0.0,
+      0.0068
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0023,
+     "ci": [
+      0.0,
+      0.0068
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0023,
+     "ci": [
+      -0.0068,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.032,
+     "ci": [
+      -0.1071,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.1279,
+     "ci": [
+      0.0982,
+      0.1598
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.5484,
+     "ci": [
+      0.3704,
+      0.7222
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0375,
+     "ci": [
+      0.0,
+      0.0833
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": -0.1006,
+     "ci": [
+      -0.1345,
+      -0.068
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.0457,
+     "ci": [
+      -0.0662,
+      -0.0274
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.1598,
+     "ci": [
+      0.1233,
+      0.1963
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0548,
+     "ci": [
+      0.032,
+      0.0799
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0023,
+     "ci": [
+      0.0,
+      0.0068
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0023,
+     "ci": [
+      -0.0068,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.032,
+     "ci": [
+      -0.1071,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 75,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 28,
+    "model_seconds": 256.6
+   }
+  },
+  "final:rules+llm:qwen3-base:4b-q4km": {
+   "columns": 438,
+   "point": {
+    "pdpl_accuracy": 0.3904109589041096,
+    "sensitive_recall": 0.8709677419354839,
+    "personal_or_sensitive_recall": 1.0,
+    "over_flag_rate": 0.7150837988826816,
+    "under_flag_rate": 0.0091324200913242,
+    "type_accuracy": 0.319634703196347,
+    "ndmo_accuracy": 0.5068493150684932,
+    "review_share": 0.9269406392694064,
+    "high_band_share": 0.0730593607305936,
+    "high_band_precision": 0.1875
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.3493,
+     0.4406
+    ],
+    "sensitive_recall": [
+     0.7391,
+     0.9706
+    ],
+    "personal_or_sensitive_recall": [
+     1.0,
+     1.0
+    ],
+    "over_flag_rate": [
+     0.6676,
+     0.7591
+    ],
+    "under_flag_rate": [
+     0.0023,
+     0.0183
+    ],
+    "type_accuracy": [
+     0.2763,
+     0.3653
+    ],
+    "ndmo_accuracy": [
+     0.4612,
+     0.5548
+    ],
+    "review_share": [
+     0.9018,
+     0.9498
+    ],
+    "high_band_share": [
+     0.0502,
+     0.0982
+    ],
+    "high_band_precision": [
+     0.0588,
+     0.3333
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 4,
+    "over_flag": 263,
+    "wrong_type": 33
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0685,
+     "ci": [
+      0.0411,
+      0.0959
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.095,
+     "ci": [
+      -0.1261,
+      -0.0652
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0708,
+     "ci": [
+      0.0411,
+      0.1027
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0137,
+     "ci": [
+      -0.0297,
+      0.0023
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0068,
+     "ci": [
+      -0.016,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0068,
+     "ci": [
+      0.0,
+      0.016
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0841,
+     "ci": [
+      0.0,
+      0.1812
+     ],
+     "significant": false,
+     "better": true
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.1096,
+     "ci": [
+      0.0776,
+      0.1416
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.5484,
+     "ci": [
+      0.3704,
+      0.7222
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0375,
+     "ci": [
+      0.0,
+      0.0833
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": -0.0894,
+     "ci": [
+      -0.1205,
+      -0.0593
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.0457,
+     "ci": [
+      -0.0662,
+      -0.0274
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.1393,
+     "ci": [
+      0.105,
+      0.1735
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0388,
+     "ci": [
+      0.016,
+      0.0639
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": -0.0068,
+     "ci": [
+      -0.016,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0068,
+     "ci": [
+      0.0,
+      0.016
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0841,
+     "ci": [
+      0.0,
+      0.1812
+     ],
+     "significant": false,
+     "better": true
+    }
+   },
+   "ai": {
+    "calls": 75,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 42,
+    "model_seconds": 323.8
+   }
+  }
+ },
+ "pooled 411 (gold, shifa, masar)": {
+  "baseline:rules": {
+   "columns": 411,
+   "point": {
+    "pdpl_accuracy": 0.7664233576642335,
+    "sensitive_recall": 0.8709677419354839,
+    "personal_or_sensitive_recall": 0.9113924050632911,
+    "over_flag_rate": 0.3333333333333333,
+    "under_flag_rate": 0.05596107055961071,
+    "type_accuracy": 0.6666666666666666,
+    "ndmo_accuracy": 0.7980535279805353,
+    "review_share": 0.8686131386861314,
+    "high_band_share": 0.13138686131386862,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.7251,
+     0.8078
+    ],
+    "sensitive_recall": [
+     0.7846,
+     0.9464
+    ],
+    "personal_or_sensitive_recall": [
+     0.8761,
+     0.9444
+    ],
+    "over_flag_rate": [
+     0.2658,
+     0.4031
+    ],
+    "under_flag_rate": [
+     0.0365,
+     0.0779
+    ],
+    "type_accuracy": [
+     0.6253,
+     0.7105
+    ],
+    "ndmo_accuracy": [
+     0.7591,
+     0.8345
+    ],
+    "review_share": [
+     0.837,
+     0.9002
+    ],
+    "high_band_share": [
+     0.0998,
+     0.163
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 23,
+    "over_flag": 73,
+    "wrong_type": 41
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0268,
+      0.0219
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.0645,
+     "ci": [
+      -0.1296,
+      -0.0149
+     ],
+     "significant": true,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0506,
+     "ci": [
+      -0.0805,
+      -0.0252
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.069,
+     "ci": [
+      -0.1073,
+      -0.0339
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0341,
+     "ci": [
+      0.017,
+      0.0511
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0073,
+     "ci": [
+      -0.0219,
+      0.0365
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0073,
+     "ci": [
+      -0.0268,
+      0.0122
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0024,
+     "ci": [
+      0.0,
+      0.0073
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0073,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "baseline:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 411,
+   "point": {
+    "pdpl_accuracy": 0.7688564476885644,
+    "sensitive_recall": 0.9354838709677419,
+    "personal_or_sensitive_recall": 0.9620253164556962,
+    "over_flag_rate": 0.40229885057471265,
+    "under_flag_rate": 0.021897810218978103,
+    "type_accuracy": 0.6593673965936739,
+    "ndmo_accuracy": 0.805352798053528,
+    "review_share": 0.8661800486618005,
+    "high_band_share": 0.13381995133819952,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.7275,
+     0.8102
+    ],
+    "sensitive_recall": [
+     0.8676,
+     0.9846
+    ],
+    "personal_or_sensitive_recall": [
+     0.9375,
+     0.9835
+    ],
+    "over_flag_rate": [
+     0.3297,
+     0.4759
+    ],
+    "under_flag_rate": [
+     0.0097,
+     0.0365
+    ],
+    "type_accuracy": [
+     0.6156,
+     0.7032
+    ],
+    "ndmo_accuracy": [
+     0.7664,
+     0.8418
+    ],
+    "review_share": [
+     0.8321,
+     0.8978
+    ],
+    "high_band_share": [
+     0.1022,
+     0.1679
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 9,
+    "over_flag": 86,
+    "wrong_type": 45
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0024,
+     "ci": [
+      -0.0219,
+      0.0268
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0645,
+     "ci": [
+      0.0149,
+      0.1296
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0506,
+     "ci": [
+      0.0252,
+      0.0805
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.069,
+     "ci": [
+      0.0339,
+      0.1073
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.0341,
+     "ci": [
+      -0.0511,
+      -0.017
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.0073,
+     "ci": [
+      -0.0365,
+      0.0219
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0073,
+     "ci": [
+      -0.0122,
+      0.0268
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0073,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0024,
+     "ci": [
+      0.0,
+      0.0073
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 89,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 28,
+    "model_seconds": 235.4
+   }
+  },
+  "final:rules": {
+   "columns": 411,
+   "point": {
+    "pdpl_accuracy": 0.7639902676399026,
+    "sensitive_recall": 0.8709677419354839,
+    "personal_or_sensitive_recall": 0.9071729957805907,
+    "over_flag_rate": 0.3333333333333333,
+    "under_flag_rate": 0.058394160583941604,
+    "type_accuracy": 0.6666666666666666,
+    "ndmo_accuracy": 0.7980535279805353,
+    "review_share": 0.8661800486618005,
+    "high_band_share": 0.13381995133819952,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.7226,
+     0.8054
+    ],
+    "sensitive_recall": [
+     0.7846,
+     0.9464
+    ],
+    "personal_or_sensitive_recall": [
+     0.8705,
+     0.9404
+    ],
+    "over_flag_rate": [
+     0.2658,
+     0.4031
+    ],
+    "under_flag_rate": [
+     0.0389,
+     0.0803
+    ],
+    "type_accuracy": [
+     0.6253,
+     0.7105
+    ],
+    "ndmo_accuracy": [
+     0.7591,
+     0.8345
+    ],
+    "review_share": [
+     0.8321,
+     0.8978
+    ],
+    "high_band_share": [
+     0.1022,
+     0.1679
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 24,
+    "over_flag": 73,
+    "wrong_type": 40
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0049,
+     "ci": [
+      -0.0292,
+      0.0195
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.0645,
+     "ci": [
+      -0.1296,
+      -0.0149
+     ],
+     "significant": true,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0549,
+     "ci": [
+      -0.0855,
+      -0.0279
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.069,
+     "ci": [
+      -0.1073,
+      -0.0339
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0365,
+     "ci": [
+      0.0195,
+      0.056
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0073,
+     "ci": [
+      -0.0219,
+      0.0365
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0073,
+     "ci": [
+      -0.0268,
+      0.0122
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      -0.0073,
+      0.0073
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      -0.0073,
+      0.0073
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0073,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0042,
+     "ci": [
+      -0.0135,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0024,
+     "ci": [
+      0.0,
+      0.0073
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0073,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0024,
+     "ci": [
+      0.0,
+      0.0073
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 411,
+   "point": {
+    "pdpl_accuracy": 0.8223844282238443,
+    "sensitive_recall": 0.9354838709677419,
+    "personal_or_sensitive_recall": 0.9409282700421941,
+    "over_flag_rate": 0.2471264367816092,
+    "under_flag_rate": 0.0340632603406326,
+    "type_accuracy": 0.6934306569343066,
+    "ndmo_accuracy": 0.8150851581508516,
+    "review_share": 0.8832116788321168,
+    "high_band_share": 0.11678832116788321,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.7859,
+     0.8589
+    ],
+    "sensitive_recall": [
+     0.8676,
+     0.9846
+    ],
+    "personal_or_sensitive_recall": [
+     0.9106,
+     0.9689
+    ],
+    "over_flag_rate": [
+     0.1856,
+     0.3121
+    ],
+    "under_flag_rate": [
+     0.017,
+     0.0511
+    ],
+    "type_accuracy": [
+     0.6496,
+     0.7348
+    ],
+    "ndmo_accuracy": [
+     0.7762,
+     0.8516
+    ],
+    "review_share": [
+     0.8491,
+     0.9124
+    ],
+    "high_band_share": [
+     0.0876,
+     0.1509
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 14,
+    "over_flag": 59,
+    "wrong_type": 53
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0535,
+     "ci": [
+      0.0243,
+      0.0827
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0211,
+     "ci": [
+      -0.0407,
+      -0.0043
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.1552,
+     "ci": [
+      -0.2139,
+      -0.0994
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0122,
+     "ci": [
+      0.0024,
+      0.0243
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0341,
+     "ci": [
+      0.0073,
+      0.0633
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0097,
+     "ci": [
+      -0.0122,
+      0.0316
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.017,
+     "ci": [
+      0.0049,
+      0.0316
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.017,
+     "ci": [
+      -0.0316,
+      -0.0049
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.056,
+     "ci": [
+      0.017,
+      0.0925
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0645,
+     "ci": [
+      0.0149,
+      0.1296
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0295,
+     "ci": [
+      -0.0041,
+      0.062
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": -0.0862,
+     "ci": [
+      -0.1591,
+      -0.0164
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.0219,
+     "ci": [
+      -0.0414,
+      -0.0024
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0268,
+     "ci": [
+      -0.0146,
+      0.0657
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.017,
+     "ci": [
+      -0.0122,
+      0.0462
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0146,
+     "ci": [
+      0.0049,
+      0.0268
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0146,
+     "ci": [
+      -0.0268,
+      -0.0049
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 89,
+    "second_calls": 22,
+    "lowered": 33,
+    "raised": 30,
+    "model_seconds": 286.9
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km~raise-only": {
+   "columns": 411,
+   "point": {
+    "pdpl_accuracy": 0.7664233576642335,
+    "sensitive_recall": 0.9354838709677419,
+    "personal_or_sensitive_recall": 0.9620253164556962,
+    "over_flag_rate": 0.40804597701149425,
+    "under_flag_rate": 0.021897810218978103,
+    "type_accuracy": 0.6593673965936739,
+    "ndmo_accuracy": 0.7956204379562044,
+    "review_share": 0.8832116788321168,
+    "high_band_share": 0.11678832116788321,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.7251,
+     0.8078
+    ],
+    "sensitive_recall": [
+     0.8676,
+     0.9846
+    ],
+    "personal_or_sensitive_recall": [
+     0.9375,
+     0.9835
+    ],
+    "over_flag_rate": [
+     0.3353,
+     0.4819
+    ],
+    "under_flag_rate": [
+     0.0097,
+     0.0365
+    ],
+    "type_accuracy": [
+     0.6156,
+     0.7056
+    ],
+    "ndmo_accuracy": [
+     0.7567,
+     0.8345
+    ],
+    "review_share": [
+     0.8491,
+     0.9124
+    ],
+    "high_band_share": [
+     0.0876,
+     0.1509
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 9,
+    "over_flag": 87,
+    "wrong_type": 44
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0073,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0057,
+     "ci": [
+      0.0,
+      0.0187
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.0195,
+      0.0195
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0097,
+     "ci": [
+      -0.0195,
+      -0.0024
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.017,
+     "ci": [
+      0.0049,
+      0.0316
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.017,
+     "ci": [
+      -0.0316,
+      -0.0049
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      -0.0243,
+      0.0243
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0645,
+     "ci": [
+      0.0149,
+      0.1296
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0506,
+     "ci": [
+      0.0252,
+      0.0805
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0747,
+     "ci": [
+      0.0373,
+      0.1145
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.0341,
+     "ci": [
+      -0.0511,
+      -0.017
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.0073,
+     "ci": [
+      -0.0414,
+      0.0268
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0243,
+      0.0195
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0146,
+     "ci": [
+      0.0049,
+      0.0268
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0146,
+     "ci": [
+      -0.0268,
+      -0.0049
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 89,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 30,
+    "model_seconds": 237.3
+   }
+  },
+  "final:rules+llm:qwen3-base:4b-q4km": {
+   "columns": 411,
+   "point": {
+    "pdpl_accuracy": 0.7031630170316302,
+    "sensitive_recall": 0.8870967741935484,
+    "personal_or_sensitive_recall": 0.9240506329113924,
+    "over_flag_rate": 0.4482758620689655,
+    "under_flag_rate": 0.046228710462287104,
+    "type_accuracy": 0.6155717761557178,
+    "ndmo_accuracy": 0.7591240875912408,
+    "review_share": 0.8686131386861314,
+    "high_band_share": 0.13138686131386862,
+    "high_band_precision": 1.0
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6594,
+     0.747
+    ],
+    "sensitive_recall": [
+     0.8036,
+     0.96
+    ],
+    "personal_or_sensitive_recall": [
+     0.8902,
+     0.9549
+    ],
+    "over_flag_rate": [
+     0.3784,
+     0.5257
+    ],
+    "under_flag_rate": [
+     0.0292,
+     0.0657
+    ],
+    "type_accuracy": [
+     0.5718,
+     0.6618
+    ],
+    "ndmo_accuracy": [
+     0.7178,
+     0.8005
+    ],
+    "review_share": [
+     0.8345,
+     0.9002
+    ],
+    "high_band_share": [
+     0.0998,
+     0.1655
+    ],
+    "high_band_precision": [
+     1.0,
+     1.0
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 19,
+    "over_flag": 103,
+    "wrong_type": 40
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0657,
+     "ci": [
+      -0.0973,
+      -0.0341
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.0484,
+     "ci": [
+      -0.1061,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.038,
+     "ci": [
+      -0.0669,
+      -0.0126
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.046,
+     "ci": [
+      -0.0057,
+      0.1011
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0243,
+     "ci": [
+      0.0097,
+      0.0414
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0438,
+     "ci": [
+      -0.0754,
+      -0.0122
+     ],
+     "significant": true,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0462,
+     "ci": [
+      -0.073,
+      -0.0219
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0024,
+     "ci": [
+      0.0,
+      0.0073
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0073,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": -0.0633,
+     "ci": [
+      -0.0925,
+      -0.0365
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0161,
+     "ci": [
+      0.0,
+      0.0545
+     ],
+     "significant": false,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0127,
+     "ci": [
+      -0.0043,
+      0.031
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.1149,
+     "ci": [
+      0.0696,
+      0.1648
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.0097,
+     "ci": [
+      -0.0219,
+      0.0024
+     ],
+     "significant": false,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": -0.0511,
+     "ci": [
+      -0.0754,
+      -0.0292
+     ],
+     "significant": true,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0389,
+     "ci": [
+      -0.0633,
+      -0.017
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      -0.0073,
+      0.0073
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      -0.0073,
+      0.0073
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 89,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 35,
+    "model_seconds": 305.4
+   }
+  }
+ },
+ "pooled all four": {
+  "baseline:rules": {
+   "columns": 849,
+   "point": {
+    "pdpl_accuracy": 0.5159010600706714,
+    "sensitive_recall": 0.6881720430107527,
+    "personal_or_sensitive_recall": 0.9242902208201893,
+    "over_flag_rate": 0.650375939849624,
+    "under_flag_rate": 0.05535924617196702,
+    "type_accuracy": 0.41578327444051827,
+    "ndmo_accuracy": 0.6277974087161367,
+    "review_share": 0.9022379269729093,
+    "high_band_share": 0.0977620730270907,
+    "high_band_precision": 0.6867469879518072
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.4817,
+     0.5489
+    ],
+    "sensitive_recall": [
+     0.5938,
+     0.7812
+    ],
+    "personal_or_sensitive_recall": [
+     0.8952,
+     0.9519
+    ],
+    "over_flag_rate": [
+     0.6109,
+     0.6906
+    ],
+    "under_flag_rate": [
+     0.04,
+     0.0707
+    ],
+    "type_accuracy": [
+     0.3816,
+     0.4464
+    ],
+    "ndmo_accuracy": [
+     0.5948,
+     0.6584
+    ],
+    "review_share": [
+     0.881,
+     0.9211
+    ],
+    "high_band_share": [
+     0.0789,
+     0.119
+    ],
+    "high_band_precision": [
+     0.5833,
+     0.7857
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 47,
+    "over_flag": 364,
+    "wrong_type": 85
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": -0.0224,
+     "ci": [
+      -0.0389,
+      -0.0071
+     ],
+     "significant": true,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": -0.2258,
+     "ci": [
+      -0.314,
+      -0.1429
+     ],
+     "significant": true,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0473,
+     "ci": [
+      -0.0726,
+      -0.0253
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0263,
+     "ci": [
+      -0.0409,
+      -0.0133
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.04,
+     "ci": [
+      0.0271,
+      0.053
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": -0.0318,
+     "ci": [
+      -0.0518,
+      -0.013
+     ],
+     "significant": true,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0306,
+     "ci": [
+      -0.0459,
+      -0.0153
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0012,
+     "ci": [
+      0.0,
+      0.0035
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0012,
+     "ci": [
+      -0.0035,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.0037,
+     "ci": [
+      -0.013,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "baseline:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 849,
+   "point": {
+    "pdpl_accuracy": 0.5382803297997645,
+    "sensitive_recall": 0.9139784946236559,
+    "personal_or_sensitive_recall": 0.9716088328075709,
+    "over_flag_rate": 0.6766917293233082,
+    "under_flag_rate": 0.015312131919905771,
+    "type_accuracy": 0.44758539458186103,
+    "ndmo_accuracy": 0.6584216725559482,
+    "review_share": 0.901060070671378,
+    "high_band_share": 0.0989399293286219,
+    "high_band_precision": 0.6904761904761905
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.5041,
+     0.5724
+    ],
+    "sensitive_recall": [
+     0.8544,
+     0.9655
+    ],
+    "personal_or_sensitive_recall": [
+     0.9521,
+     0.9877
+    ],
+    "over_flag_rate": [
+     0.6362,
+     0.7153
+    ],
+    "under_flag_rate": [
+     0.0082,
+     0.0236
+    ],
+    "type_accuracy": [
+     0.4134,
+     0.4817
+    ],
+    "ndmo_accuracy": [
+     0.6266,
+     0.6902
+    ],
+    "review_share": [
+     0.8799,
+     0.9199
+    ],
+    "high_band_share": [
+     0.0801,
+     0.1201
+    ],
+    "high_band_precision": [
+     0.5875,
+     0.7875
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 13,
+    "over_flag": 379,
+    "wrong_type": 77
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0224,
+     "ci": [
+      0.0071,
+      0.0389
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.2258,
+     "ci": [
+      0.1429,
+      0.314
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0473,
+     "ci": [
+      0.0253,
+      0.0726
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": 0.0263,
+     "ci": [
+      0.0133,
+      0.0409
+     ],
+     "significant": true,
+     "better": false
+    },
+    "under_flag_rate": {
+     "delta": -0.04,
+     "ci": [
+      -0.053,
+      -0.0271
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0318,
+     "ci": [
+      0.013,
+      0.0518
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0306,
+     "ci": [
+      0.0153,
+      0.0459
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": -0.0012,
+     "ci": [
+      -0.0035,
+      0.0
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0012,
+     "ci": [
+      0.0,
+      0.0035
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0037,
+     "ci": [
+      0.0,
+      0.013
+     ],
+     "significant": false,
+     "better": true
+    }
+   },
+   "ai": {
+    "calls": 165,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 54,
+    "model_seconds": 235.4
+   }
+  },
+  "final:rules": {
+   "columns": 849,
+   "point": {
+    "pdpl_accuracy": 0.5630153121319199,
+    "sensitive_recall": 0.6881720430107527,
+    "personal_or_sensitive_recall": 0.9211356466876972,
+    "over_flag_rate": 0.5733082706766918,
+    "under_flag_rate": 0.05653710247349823,
+    "type_accuracy": 0.45936395759717313,
+    "ndmo_accuracy": 0.6277974087161367,
+    "review_share": 0.8692579505300353,
+    "high_band_share": 0.13074204946996468,
+    "high_band_precision": 0.7657657657657657
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.5289,
+     0.5972
+    ],
+    "sensitive_recall": [
+     0.5938,
+     0.7812
+    ],
+    "personal_or_sensitive_recall": [
+     0.8914,
+     0.9505
+    ],
+    "over_flag_rate": [
+     0.5322,
+     0.6162
+    ],
+    "under_flag_rate": [
+     0.0412,
+     0.073
+    ],
+    "type_accuracy": [
+     0.4252,
+     0.4912
+    ],
+    "ndmo_accuracy": [
+     0.5948,
+     0.6584
+    ],
+    "review_share": [
+     0.8469,
+     0.8916
+    ],
+    "high_band_share": [
+     0.1084,
+     0.1531
+    ],
+    "high_band_precision": [
+     0.6838,
+     0.8426
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 48,
+    "over_flag": 323,
+    "wrong_type": 88
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0247,
+     "ci": [
+      0.0024,
+      0.0471
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": -0.2258,
+     "ci": [
+      -0.314,
+      -0.1429
+     ],
+     "significant": true,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0505,
+     "ci": [
+      -0.0769,
+      -0.028
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.1034,
+     "ci": [
+      -0.1286,
+      -0.0777
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0412,
+     "ci": [
+      0.0283,
+      0.0542
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0118,
+     "ci": [
+      -0.0118,
+      0.0342
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0306,
+     "ci": [
+      -0.0459,
+      -0.0153
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0318,
+     "ci": [
+      -0.0448,
+      -0.02
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0318,
+     "ci": [
+      0.02,
+      0.0448
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0753,
+     "ci": [
+      0.0437,
+      0.1166
+     ],
+     "significant": true,
+     "better": true
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0471,
+     "ci": [
+      0.033,
+      0.0612
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0032,
+     "ci": [
+      -0.0099,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0771,
+     "ci": [
+      -0.1004,
+      -0.0554
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0012,
+     "ci": [
+      0.0,
+      0.0035
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0436,
+     "ci": [
+      0.0306,
+      0.0577
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.033,
+     "ci": [
+      -0.0448,
+      -0.0212
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.033,
+     "ci": [
+      0.0212,
+      0.0448
+     ],
+     "significant": true,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.079,
+     "ci": [
+      0.0464,
+      0.1193
+     ],
+     "significant": true,
+     "better": true
+    }
+   },
+   "ai": {
+    "calls": 0,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 0,
+    "model_seconds": 0.0
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km": {
+   "columns": 849,
+   "point": {
+    "pdpl_accuracy": 0.7290930506478209,
+    "sensitive_recall": 0.9139784946236559,
+    "personal_or_sensitive_recall": 0.9369085173501577,
+    "over_flag_rate": 0.35902255639097747,
+    "under_flag_rate": 0.023557126030624265,
+    "type_accuracy": 0.6007067137809188,
+    "ndmo_accuracy": 0.6878680800942285,
+    "review_share": 0.9104829210836278,
+    "high_band_share": 0.0895170789163722,
+    "high_band_precision": 0.6578947368421053
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.6985,
+     0.7585
+    ],
+    "sensitive_recall": [
+     0.8544,
+     0.9655
+    ],
+    "personal_or_sensitive_recall": [
+     0.9105,
+     0.9626
+    ],
+    "over_flag_rate": [
+     0.3183,
+     0.3992
+    ],
+    "under_flag_rate": [
+     0.0141,
+     0.033
+    ],
+    "type_accuracy": [
+     0.5665,
+     0.6337
+    ],
+    "ndmo_accuracy": [
+     0.6572,
+     0.7173
+    ],
+    "review_share": [
+     0.8905,
+     0.9293
+    ],
+    "high_band_share": [
+     0.0707,
+     0.1095
+    ],
+    "high_band_precision": [
+     0.5476,
+     0.7636
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 20,
+    "over_flag": 210,
+    "wrong_type": 109
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.1908,
+     "ci": [
+      0.1649,
+      0.2191
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0347,
+     "ci": [
+      -0.0547,
+      -0.0155
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.3177,
+     "ci": [
+      -0.3583,
+      -0.2795
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0082,
+     "ci": [
+      0.0035,
+      0.0141
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.1531,
+     "ci": [
+      0.1249,
+      0.1802
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0294,
+     "ci": [
+      0.0094,
+      0.0495
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0094,
+     "ci": [
+      0.0035,
+      0.0165
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0094,
+     "ci": [
+      -0.0165,
+      -0.0035
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.0326,
+     "ci": [
+      -0.0597,
+      -0.0119
+     ],
+     "significant": true,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.2132,
+     "ci": [
+      0.1826,
+      0.2426
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.2258,
+     "ci": [
+      0.1429,
+      0.314
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0126,
+     "ci": [
+      -0.0191,
+      0.0436
+     ],
+     "significant": false,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": -0.2914,
+     "ci": [
+      -0.3346,
+      -0.2505
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.0318,
+     "ci": [
+      -0.0471,
+      -0.0177
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.1849,
+     "ci": [
+      0.1519,
+      0.2191
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0601,
+     "ci": [
+      0.0365,
+      0.086
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0082,
+     "ci": [
+      0.0024,
+      0.0153
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0082,
+     "ci": [
+      -0.0153,
+      -0.0024
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.0289,
+     "ci": [
+      -0.0554,
+      -0.0093
+     ],
+     "significant": true,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 164,
+    "second_calls": 69,
+    "lowered": 143,
+    "raised": 58,
+    "model_seconds": 690.1
+   }
+  },
+  "final:rules+llm:mizan-qwen3-ft:4b-q4km~raise-only": {
+   "columns": 849,
+   "point": {
+    "pdpl_accuracy": 0.5818610129564193,
+    "sensitive_recall": 0.9139784946236559,
+    "personal_or_sensitive_recall": 0.9716088328075709,
+    "over_flag_rate": 0.6071428571428571,
+    "under_flag_rate": 0.015312131919905771,
+    "type_accuracy": 0.49469964664310956,
+    "ndmo_accuracy": 0.6548881036513545,
+    "review_share": 0.9104829210836278,
+    "high_band_share": 0.0895170789163722,
+    "high_band_precision": 0.6578947368421053
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.5477,
+     0.616
+    ],
+    "sensitive_recall": [
+     0.8544,
+     0.9655
+    ],
+    "personal_or_sensitive_recall": [
+     0.9521,
+     0.9877
+    ],
+    "over_flag_rate": [
+     0.5652,
+     0.6492
+    ],
+    "under_flag_rate": [
+     0.0082,
+     0.0236
+    ],
+    "type_accuracy": [
+     0.4582,
+     0.53
+    ],
+    "ndmo_accuracy": [
+     0.6219,
+     0.6867
+    ],
+    "review_share": [
+     0.8905,
+     0.9293
+    ],
+    "high_band_share": [
+     0.0707,
+     0.1095
+    ],
+    "high_band_precision": [
+     0.5476,
+     0.7636
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 13,
+    "over_flag": 342,
+    "wrong_type": 74
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0436,
+     "ci": [
+      0.0306,
+      0.0577
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0695,
+     "ci": [
+      -0.092,
+      -0.0485
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0471,
+     "ci": [
+      0.0294,
+      0.0648
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0035,
+     "ci": [
+      -0.0082,
+      0.0012
+     ],
+     "significant": false,
+     "better": false
+    },
+    "review_share": {
+     "delta": 0.0094,
+     "ci": [
+      0.0035,
+      0.0165
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0094,
+     "ci": [
+      -0.0165,
+      -0.0035
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.0326,
+     "ci": [
+      -0.0597,
+      -0.0119
+     ],
+     "significant": true,
+     "better": false
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.066,
+     "ci": [
+      0.0459,
+      0.0872
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.2258,
+     "ci": [
+      0.1429,
+      0.314
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0473,
+     "ci": [
+      0.0253,
+      0.0726
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": -0.0432,
+     "ci": [
+      -0.0702,
+      -0.0176
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.04,
+     "ci": [
+      -0.053,
+      -0.0271
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0789,
+     "ci": [
+      0.053,
+      0.106
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0271,
+     "ci": [
+      0.0106,
+      0.0436
+     ],
+     "significant": true,
+     "better": true
+    },
+    "review_share": {
+     "delta": 0.0082,
+     "ci": [
+      0.0024,
+      0.0153
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_share": {
+     "delta": -0.0082,
+     "ci": [
+      -0.0153,
+      -0.0024
+     ],
+     "significant": true,
+     "better": false
+    },
+    "high_band_precision": {
+     "delta": -0.0289,
+     "ci": [
+      -0.0554,
+      -0.0093
+     ],
+     "significant": true,
+     "better": false
+    }
+   },
+   "ai": {
+    "calls": 164,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 58,
+    "model_seconds": 493.9
+   }
+  },
+  "final:rules+llm:qwen3-base:4b-q4km": {
+   "columns": 849,
+   "point": {
+    "pdpl_accuracy": 0.541813898704358,
+    "sensitive_recall": 0.8817204301075269,
+    "personal_or_sensitive_recall": 0.943217665615142,
+    "over_flag_rate": 0.6278195488721805,
+    "under_flag_rate": 0.027090694935217905,
+    "type_accuracy": 0.4628975265017668,
+    "ndmo_accuracy": 0.6289752650176679,
+    "review_share": 0.8987043580683156,
+    "high_band_share": 0.10129564193168433,
+    "high_band_precision": 0.6976744186046512
+   },
+   "ci": {
+    "pdpl_accuracy": [
+     0.5077,
+     0.576
+    ],
+    "sensitive_recall": [
+     0.8172,
+     0.9425
+    ],
+    "personal_or_sensitive_recall": [
+     0.9169,
+     0.9676
+    ],
+    "over_flag_rate": [
+     0.5872,
+     0.668
+    ],
+    "under_flag_rate": [
+     0.0165,
+     0.0377
+    ],
+    "type_accuracy": [
+     0.4287,
+     0.4982
+    ],
+    "ndmo_accuracy": [
+     0.596,
+     0.662
+    ],
+    "review_share": [
+     0.8775,
+     0.9176
+    ],
+    "high_band_share": [
+     0.0824,
+     0.1225
+    ],
+    "high_band_precision": [
+     0.5968,
+     0.7931
+    ]
+   },
+   "miss_counts": {
+    "under_flag": 23,
+    "over_flag": 366,
+    "wrong_type": 73
+   },
+   "vs baseline default": {
+    "pdpl_accuracy": {
+     "delta": 0.0035,
+     "ci": [
+      -0.0177,
+      0.0247
+     ],
+     "significant": false,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": -0.0323,
+     "ci": [
+      -0.0714,
+      0.0
+     ],
+     "significant": false,
+     "better": false
+    },
+    "personal_or_sensitive_recall": {
+     "delta": -0.0284,
+     "ci": [
+      -0.0489,
+      -0.0094
+     ],
+     "significant": true,
+     "better": false
+    },
+    "over_flag_rate": {
+     "delta": -0.0489,
+     "ci": [
+      -0.0785,
+      -0.021
+     ],
+     "significant": true,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": 0.0118,
+     "ci": [
+      0.0047,
+      0.02
+     ],
+     "significant": true,
+     "better": false
+    },
+    "type_accuracy": {
+     "delta": 0.0153,
+     "ci": [
+      -0.0071,
+      0.0377
+     ],
+     "significant": false,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": -0.0294,
+     "ci": [
+      -0.0436,
+      -0.0141
+     ],
+     "significant": true,
+     "better": false
+    },
+    "review_share": {
+     "delta": -0.0024,
+     "ci": [
+      -0.0071,
+      0.0024
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0024,
+     "ci": [
+      -0.0024,
+      0.0071
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0072,
+     "ci": [
+      -0.0061,
+      0.0227
+     ],
+     "significant": false,
+     "better": true
+    }
+   },
+   "vs baseline rules": {
+    "pdpl_accuracy": {
+     "delta": 0.0259,
+     "ci": [
+      0.0047,
+      0.0471
+     ],
+     "significant": true,
+     "better": true
+    },
+    "sensitive_recall": {
+     "delta": 0.1935,
+     "ci": [
+      0.1154,
+      0.2745
+     ],
+     "significant": true,
+     "better": true
+    },
+    "personal_or_sensitive_recall": {
+     "delta": 0.0189,
+     "ci": [
+      0.0031,
+      0.0385
+     ],
+     "significant": true,
+     "better": true
+    },
+    "over_flag_rate": {
+     "delta": -0.0226,
+     "ci": [
+      -0.0503,
+      0.0035
+     ],
+     "significant": false,
+     "better": true
+    },
+    "under_flag_rate": {
+     "delta": -0.0283,
+     "ci": [
+      -0.04,
+      -0.0177
+     ],
+     "significant": true,
+     "better": true
+    },
+    "type_accuracy": {
+     "delta": 0.0471,
+     "ci": [
+      0.0259,
+      0.0695
+     ],
+     "significant": true,
+     "better": true
+    },
+    "ndmo_accuracy": {
+     "delta": 0.0012,
+     "ci": [
+      -0.0165,
+      0.0188
+     ],
+     "significant": false,
+     "better": true
+    },
+    "review_share": {
+     "delta": -0.0035,
+     "ci": [
+      -0.0094,
+      0.0012
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_share": {
+     "delta": 0.0035,
+     "ci": [
+      -0.0012,
+      0.0094
+     ],
+     "significant": false,
+     "better": true
+    },
+    "high_band_precision": {
+     "delta": 0.0109,
+     "ci": [
+      -0.0038,
+      0.0291
+     ],
+     "significant": false,
+     "better": true
+    }
+   },
+   "ai": {
+    "calls": 164,
+    "second_calls": 0,
+    "lowered": 0,
+    "raised": 77,
+    "model_seconds": 629.2
+   }
+  }
+ }
+}

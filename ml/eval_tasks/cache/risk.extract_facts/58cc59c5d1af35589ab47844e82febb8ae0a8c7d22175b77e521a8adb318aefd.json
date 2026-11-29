@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.28,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "based on established retention schedules",
+   "value": "based on established retention schedules"
+  },
+  "access_scope": {
+   "quote": "systemically direct unfiled tax return",
+   "value": "organisation_wide"
+  }
+ }
+}

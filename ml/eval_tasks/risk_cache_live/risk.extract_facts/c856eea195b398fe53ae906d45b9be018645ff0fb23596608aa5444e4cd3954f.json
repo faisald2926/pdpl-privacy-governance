@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.27,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تحليلات العملاء",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "مستودع بيانات مستضاف في أيرلندا",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "النقل والترميز وضبط الصلاحيات",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "النقل والترميز وضبط الصلاحيات مع الأدلة",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "analytics",
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IE"
+  ],
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "online_behavior",
+   "email",
+   "phone",
+   "national_id",
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "biometric",
+   "photo",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability"
+  ]
+ }
+}

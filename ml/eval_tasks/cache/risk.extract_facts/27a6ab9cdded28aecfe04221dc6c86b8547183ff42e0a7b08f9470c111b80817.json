@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.57,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "the organisation Near Neighbours",
+    "name": "Near Neighbours",
+    "role": "processor",
+    "country": "United Kingdom"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "held solely by MHCLG and Near Neighbours",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "held for up to 7 years for audit purposes",
+   "value": "up to 7 years for audit purposes"
+  },
+  "access_scope": {
+   "quote": "MHCLG and Near Neighbours",
+   "value": "organisation_wide"
+  }
+ }
+}

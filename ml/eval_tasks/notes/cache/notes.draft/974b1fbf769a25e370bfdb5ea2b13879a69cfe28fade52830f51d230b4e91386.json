@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.14,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'app.devices' في نظام 'Rawabi Retail' يحتوي على 3586 صفًا من البيانات المتعلقة بالأجهزة.",
+  "about_en": "The 'app.devices' table in the 'Rawabi Retail' system contains 3586 rows of data about devices.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على بيانات شخصية وحساسة.",
+   "2. هناك 9 أعمدة في الجدول، منها 2 بيانات شخصية و9 أعمدة قيد المراجعة.",
+   "3. هناك علاقة واحدة بين الجدول 'app.devices' وجدول 'app_users'."
+  ],
+  "privacy_points_en": [
+   "1. The table contains personal and sensitive data.",
+   "2. There are 9 columns in the table, including 2 personal data and 9 columns under review.",
+   "3. There is one relationship between the 'app.devices' table and the 'app_users' table."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من جدول 'app.devices'؟",
+   "2. ما هي سياسة الاحتفاظ بالبيانات في جدول 'app.devices'؟",
+   "3. ما هي البيانات المفقودة أو غير الواضحة في جدول 'app.devices'؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of the 'app.devices' table?",
+   "2. What is the retention policy for the 'app.devices' table?",
+   "3. What missing or unclear data is in the 'app.devices' table?"
+  ]
+ }
+}

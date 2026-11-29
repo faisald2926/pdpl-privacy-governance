@@ -1,0 +1,164 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 19.41,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "كان أحد الموظفين المهنيين الموثوق بهم",
+    "field": "controller_type"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "يُرسل إلى وزارة الداخلية (باعتبارها جزء من الحكومة البريطانية)",
+    "field": "recipients"
+   }
+  ],
+  "controller_type": "public_entity",
+  "recipients": [
+   {
+    "name": "وزارة الداخلية",
+    "role": "public_entity",
+    "country": "GB"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "photo",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability",
+   "sick_leave",
+   "insurance_policy"
+  ]
+ }
+}

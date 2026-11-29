@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.33,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "assistive"
+  },
+  "continuous_monitoring": {
+   "quote": "eICF receives real time data updates from the SENTRY system",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "eICF serves as a repository for storing and managing collections of data",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "the safekeeping, care and custody of offenders",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.67,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "المعلومات الشخصية",
+    "value": "full_name"
+   },
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "الجنس",
+    "value": "gender"
+   },
+   {
+    "quote": "الحالة الاجتماعية",
+    "value": "marital_status"
+   },
+   {
+    "quote": "الصور الشخصية",
+    "value": "photo"
+   },
+   {
+    "quote": "تسجيل صوتك",
+    "value": "biometric"
+   },
+   {
+    "quote": "صورتك",
+    "value": "photo"
+   },
+   {
+    "quote": "تسجيلات صوتية",
+    "value": "biometric"
+   },
+   {
+    "quote": "تسجيلات فيديوية",
+    "value": "biometric"
+   }
+  ]
+ }
+}

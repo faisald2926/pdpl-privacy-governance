@@ -1,0 +1,52 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.3,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "HMRC stores your voice recordings",
+    "field": "data_types"
+   },
+   {
+    "quote": "converts them into biometric data",
+    "field": "data_types"
+   },
+   {
+    "quote": "We do this by using the sound and rhythm of your voice",
+    "field": "data_types"
+   },
+   {
+    "quote": "to identify a numerical pattern, known as a voice print",
+    "field": "data_types"
+   },
+   {
+    "quote": "We’ll only use this to identify you when you call HMRC",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We’ll ask you to consider and refresh your consent when you call us 3 years after your original recording",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "We use and store your biometric data for up to 7 years if we do not hear from you before, after which, we’ll delete it",
+    "field": "retention_period"
+   },
+   {
+    "quote": "We store your data in a UK data centre",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "We will never share this information with anyone else outside of HMRC",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_types": [
+   "biometric"
+  ]
+ }
+}

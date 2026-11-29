@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.73,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because safeguards like human review of automated decisions have significantly reduced the risk.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الإجراءات الأمنية مثل مراجعة البشر لقرارات الأنظمة الآلية خفّضت المخاطر بشكل كبير.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review can have serious impacts, which contributed to the inherent risk being Medium.",
+    "ar": "القرارات الآلية دون مراجعة بشرية قد تؤدي إلى تأثيرات خطيرة، مما ساهم في أن مستوى المخاطر الأصلية كان متوسطًا."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-07"
+    ],
+    "en": "The data is processed by third parties and the use of new technology increases uncertainty, which raised the inherent risk.",
+    "ar": "البيانات تُعالج بواسطة طرف ثالث والاعتماد على التكنولوجيا الجديدة يزيد من عدم اليقين، مما رفع مستوى المخاطر الأصلية."
+   },
+   {
+    "factor_ids": [
+     "MIT-HUMAN-REVIEW"
+    ],
+    "en": "Human review of automated decisions with a route to contest has reduced the risk to Low.",
+    "ar": "مراجعة البشر لقرارات الأنظمة الآلية مع وجود مسار للاعتراض خفّضت المخاطر إلى مستوى منخفض."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "A Data Protection Impact Assessment (DPIA) is required because the processing involves new technologies and automated decisions.",
+    "ar": "يجب إجراء تقييم تأثير المعالجة (DPIA) لأن المعالجة تشمل استخدام تكنولوجيا جديدة واتخاذ قرارات آلية."
+   },
+   {
+    "factor_ids": [
+     "retention_period"
+    ],
+    "en": "Retention period was assumed to be unknown, which is a factor in assessing risk.",
+    "ar": "تم افتراض أن فترة الاحتفاظ بالبيانات غير معروفة، وهي عامل في تقييم المخاطر."
+   },
+   {
+    "factor_ids": [
+     "review_priority"
+    ],
+    "en": "The review priority is P3, meaning it is not urgent but still requires attention.",
+    "ar": "مستوى الأولوية للتحقيق هو P3، مما يعني أنه غير عاجل لكنه يتطلب الانتباه."
+   }
+  ]
+ }
+}

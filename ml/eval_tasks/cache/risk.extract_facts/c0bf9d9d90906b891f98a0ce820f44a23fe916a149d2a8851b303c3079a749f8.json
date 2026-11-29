@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "remain securely contained in our systems",
+   "value": "as long as necessary"
+  },
+  "access_scope": {
+   "quote": "only aggregated information",
+   "value": "organisation_wide"
+  }
+ }
+}

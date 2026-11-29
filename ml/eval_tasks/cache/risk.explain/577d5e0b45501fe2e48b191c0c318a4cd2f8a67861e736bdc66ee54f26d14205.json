@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.38,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves continuous monitoring and precise location data, which can reveal personal habits and movements.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تتضمن مراقبة مستمرة وبيانات الموقع الدقيقة، والتي يمكن أن تكشف عن عادات وحركات الأفراد.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "The processing involves continuous monitoring of individuals, which is a high-risk activity.",
+    "ar": "تتضمن المعالجة مراقبة مستمرة للأفراد، وهي نشاط ذو خطر مرتفع."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data is being processed, which can reveal personal movements and habits.",
+    "ar": "تُعالج بيانات الموقع الدقيقة، والتي يمكن أن تكشف عن حركة الأفراد وعاداتهم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "There is a risk of linking datasets from different sources, which could lead to more detailed personal profiles.",
+    "ar": "هناك خطر لربط قواعد بيانات من مصادر مختلفة، مما قد يؤدي إلى إنشاء صور شخصية أكثر تفصيلًا."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means serious harm to privacy is likely.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن الضرر الجسيم للخصوصية ممكن."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "automated_decisions"
+    ],
+    "en": "Automated decisions are being made, which could affect people without human review.",
+    "ar": "تُتخذ قرارات تلقائية، والتي قد تؤثر على الأفراد دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "The internal access scope is unknown, which could mean the data is available to many people within the organization.",
+    "ar": "الوصول الداخلي غير معروف، مما قد يعني أن البيانات متاحة لعدد كبير من الأفراد داخل المنظمة."
+   }
+  ]
+ }
+}

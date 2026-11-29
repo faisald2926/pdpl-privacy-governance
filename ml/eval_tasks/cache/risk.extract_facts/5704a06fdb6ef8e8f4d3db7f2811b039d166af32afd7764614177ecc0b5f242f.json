@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.0,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "purpose_category": "profiling_personalisation",
+  "legal_basis": "actual_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "job_applicants"
+  ],
+  "data_subjects_count": 10000,
+  "large_scale": false,
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "retention_period": "P3Y",
+  "automated_decisions": "solely_automated",
+  "profiling": true,
+  "continuous_monitoring": false,
+  "new_technology": true,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "team",
+  "serious_harm_likely": false,
+  "data_types": []
+ }
+}

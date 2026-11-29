@@ -1,0 +1,51 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "جمعية تحفظ سجلات",
+    "field": "controller_type"
+   },
+   {
+    "quote": "سجلات 900 طفل",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "900 طفل",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "تدل على مجهولية الأبوين",
+    "field": "parent_unknown_indicator"
+   },
+   {
+    "quote": "تحفظ سجلات 900 طفل",
+    "field": "minor_indicator"
+   },
+   {
+    "quote": "وترفع تقارير لوزارة",
+    "field": "recipients"
+   }
+  ],
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "minors"
+  ],
+  "data_subjects_count": 900,
+  "recipients": [
+   {
+    "name": "وزارة",
+    "role": "public_entity",
+    "country": null
+   }
+  ],
+  "data_types": [
+   "parent_unknown_indicator",
+   "minor_indicator"
+  ]
+ },
+ "frontier_request": "r0042"
+}

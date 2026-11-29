@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.72,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "implemented across many sites using the LENEL Security Access System (LSAS)",
+    "name": "LENEL Security Access System (LSAS)",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "access_scope": {
+   "quote": "only authorised staff who need it, role-based",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.81,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-04",
+     "LIK-05"
+    ],
+    "en": "The likelihood is high due to data being handled by third parties, transferred outside the Kingdom, no defined retention period, and continuous monitoring of individuals.",
+    "ar": "الخطر مرتفع بسبب معالجة البيانات من قبل مُعالجين خارجيين، نقل البيانات خارج المملكة، عدم وجود فترة احتفاظ محددة، ومراقبة الأفراد بشكل مستمر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06",
+     "LIK-07",
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "The likelihood is high because datasets from different sources are linked, new technology is used, data is obtained from third parties, and data is used for marketing or profiling.",
+    "ar": "الخطر مرتفع لأن البيانات من مصادر مختلفة مُرتبطة، تُستخدم تقنيات جديدة، البيانات تُحصل من طرف ثالث، وتُستخدم البيانات لأغراض تسويقية أو تحليل سلوكي."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "The likelihood is high because data is accessed by a broad internal audience instead of on a need-to-know basis.",
+    "ar": "الخطر مرتفع لأن البيانات تُصلح لجميع الموظفين داخلياً بدل من منح الوصول حسب الحاجة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "The severity is high because the processing affects a large number of people and decisions are made solely by automated processing without human review.",
+    "ar": "الخطر مرتفع لأن معالجة البيانات تؤثر على عدد كبير من الأفراد واتخاذ القرارات بشكل تلقائي دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "The DPIA triggers are assumed to be present because the data is collected from different sources, involves continuous monitoring, uses new technology, and makes decisions based on automated processing.",
+    "ar": "تم افتراض وجود محفزات DPIA لأن البيانات تُجمع من مصادر مختلفة، وتتضمن مراقبة مستمرة، وتستخدم تقنيات جديدة، واتخاذ قرارات بناءً على معالجة تلقائية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The DPIA trigger for likely serious harm is assumed to be present because the inherent risk is very high.",
+    "ar": "تم افتراض وجود محفز DPIA لاحتمالية الإضرار الشديد بالخصوصية لأن الخطر الأصلي مرتفع جداً."
+   }
+  ]
+ }
+}

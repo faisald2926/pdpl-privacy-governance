@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.26,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مزود خط ساخن في المملكة المتحدة",
+    "name": "مزود خط ساخن",
+    "role": "processor",
+    "country": "المملكة المتحدة"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "في المملكة المتحدة",
+   "value": false
+  }
+ }
+}

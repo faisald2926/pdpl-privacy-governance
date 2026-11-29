@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.34,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "select subjects for the Analog missions",
+    "value": "employees"
+   },
+   {
+    "quote": "become a ground study subject",
+    "value": "employees"
+   },
+   {
+    "quote": "applicant is selected to become a ground study subject",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "wide variety of subject pools",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "wide variety of subject pools",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "We will use the information",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

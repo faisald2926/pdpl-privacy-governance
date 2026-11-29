@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.14,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.dependants\" في النظام \"Rawabi Retail\" يحتوي على بيانات الأبناء التابعين للعاملين، ويُعتبر من البيانات الشخصية.",
+  "about_en": "The table \"hr.dependants\" in the system \"Rawabi Retail\" contains data about dependents of employees, and is considered personal data.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية كاملة، مع عدم وجود بيانات حساسة.",
+   "يحتوي الجدول على مفاتيح تُعتبر مباشرة أو غير مباشرة، مما قد يؤدي إلى تجميع البيانات.",
+   "جميع الأعمدة في حالة مراجعة معلقة، مما يشير إلى الحاجة إلى تقييم شامل.",
+   "يحتوي الجدول على بيانات قاصرين، والتي تُعتبر من البيانات ذات القيمة المنخفضة."
+  ],
+  "privacy_points_en": [
+   "The table contains full personal data, with no sensitive data.",
+   "The table contains keys that are either direct or indirect, which may lead to data aggregation.",
+   "All columns are in pending review status, indicating the need for a comprehensive assessment.",
+   "The table contains data about minors, which are considered low-value data."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين بيانات الأبناء في هذا الجدول؟",
+   "من لديه الوصول إلى هذه البيانات، ولماذا؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing dependent data in this table?",
+   "Who has access to this data, and why?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

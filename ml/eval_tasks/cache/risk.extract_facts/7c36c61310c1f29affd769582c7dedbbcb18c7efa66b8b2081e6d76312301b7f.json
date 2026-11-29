@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.45,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "DVLA",
+    "name": "DVLA",
+    "role": "processor",
+    "country": "UK"
+   },
+   {
+    "quote": "Amazon Web Services",
+    "name": "Amazon Web Services",
+    "role": "processor",
+    "country": "Ireland"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "DVSA servers based in the UK or hosted within cloud servers (Amazon Web Services) in Ireland",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "UK",
+    "value": "UK"
+   },
+   {
+    "quote": "Ireland",
+    "value": "Ireland"
+   }
+  ],
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "access is restricted",
+   "value": "need_to_know"
+  }
+ }
+}

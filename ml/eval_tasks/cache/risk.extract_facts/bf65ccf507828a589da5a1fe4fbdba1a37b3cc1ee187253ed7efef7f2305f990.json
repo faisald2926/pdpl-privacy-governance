@@ -1,0 +1,51 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Continuous GPS tracking",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "GPS tracking of 3,000 drivers",
+    "field": "geolocation"
+   },
+   {
+    "quote": "3,000 drivers",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "by a telematics vendor in the UAE",
+    "field": "recipients"
+   },
+   {
+    "quote": "telematics vendor in the UAE",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "in the UAE",
+    "field": "transfer_countries"
+   }
+  ],
+  "continuous_monitoring": true,
+  "data_subjects_count": 3000,
+  "recipients": [
+   {
+    "name": "Telematics vendor",
+    "role": "processor",
+    "country": "AE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "AE"
+  ],
+  "data_types": [
+   "geolocation"
+  ]
+ },
+ "frontier_request": "r0021"
+}

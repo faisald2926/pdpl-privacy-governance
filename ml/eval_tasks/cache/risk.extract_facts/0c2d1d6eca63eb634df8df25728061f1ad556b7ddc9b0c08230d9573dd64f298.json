@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.98,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "DNA test results for 8,000 customers",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "a laboratory in the US",
+   "value": "private_entity"
+  }
+ }
+}

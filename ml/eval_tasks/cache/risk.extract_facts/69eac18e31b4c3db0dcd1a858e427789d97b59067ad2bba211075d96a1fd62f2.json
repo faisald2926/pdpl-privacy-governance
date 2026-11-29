@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "purpose_category",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "retention_period",
+    "stated": true,
+    "quote": "All personal identifiable information is planned to be retained until the end of the study when it will be deleted."
+   }
+  ]
+ }
+}

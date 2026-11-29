@@ -1,0 +1,190 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 29.51,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DE,",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "We may collect your personal information through assessments and from the following agencies: Department of Social Services (DSS); Department of Employment and Workplace Relations (DEWR); National",
+    "field": "data_subjects_count"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "Department of Social Services (DSS)",
+    "role": "independent_controller",
+    "country": "AU"
+   },
+   {
+    "name": "Department of Employment and Workplace Relations (DEWR)",
+    "role": "independent_controller",
+    "country": "AU"
+   },
+   {
+    "name": "National Indigenous Australians Agency (NIAA)",
+    "role": "independent_controller",
+    "country": "AU"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "medical_record_number",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability",
+   "sick_leave",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address"
+  ]
+ }
+}

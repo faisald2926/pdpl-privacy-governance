@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.15,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "retention_period",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "automated_decisions",
+    "stated": true,
+    "quote": "لا تُتخذ قرارات تلقائية"
+   },
+   {
+    "key": "profiling",
+    "stated": true,
+    "quote": "لا يتم تجميع البيانات"
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "لا يتم مراقبة الأفراد بشكل مستمر"
+   },
+   {
+    "key": "new_technology",
+    "stated": true,
+    "quote": "لا تُستخدم تقنيات جديدة"
+   },
+   {
+    "key": "links_datasets_from_different_sources",
+    "stated": true,
+    "quote": "لا يتم تجميع البيانات"
+   },
+   {
+    "key": "access_scope",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "serious_harm_likely",
+    "stated": true,
+    "quote": "لا توجد ضرر جسيم"
+   }
+  ]
+ }
+}

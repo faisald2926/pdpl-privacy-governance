@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "ديانة", "type_key": "none", "category": "personal_or_sensitive"}}], "seconds": 0.811, "prompt_tokens": 2364, "output_tokens": 32}

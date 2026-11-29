@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.97,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "عدادات ذكية ترسل الاستهلاك",
+    "field": "data_types"
+   },
+   {
+    "quote": "مليون منزل باستمرار",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "تُربط القراءات ببيانات الفوترة",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "online_behavior",
+   "transaction_amount",
+   "timestamp",
+   "national_address",
+   "phone",
+   "email",
+   "full_name",
+   "national_id",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "geolocation",
+   "ip_address"
+  ]
+ }
+}

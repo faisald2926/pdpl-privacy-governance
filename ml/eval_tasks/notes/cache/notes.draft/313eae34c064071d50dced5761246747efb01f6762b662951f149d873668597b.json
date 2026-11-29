@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.07,
+ "ok": true,
+ "output": {
+  "about_ar": "تذاكر دعم العملاء تُستخدم لرد طلبات العملاء عبر نظام التذاكر.",
+  "about_en": "Customer support tickets are used to respond to customer requests via the ticketing tool.",
+  "privacy_points_ar": [
+   "تحتوي التذاكر على بيانات شخصية بما في ذلك البريد الإلكتروني والاسم الكامل والهوية المُستخدمة.",
+   "تتضمن البيانات الحساسة معلومات مُفصّلة قد تشمل بيانات مالية أو صحية.",
+   "لا توجد إجراءات وقائية موثقة لحماية البيانات.",
+   "لا توجد مراقبة مستمرة لضمان الامتثال."
+  ],
+  "privacy_points_en": [
+   "The tickets contain personal data including email, full name, and customer ID.",
+   "The data includes sensitive information that may contain financial or health details.",
+   "There are no documented protective measures in place to secure the data.",
+   "There is no continuous monitoring to ensure compliance."
+  ],
+  "open_questions_ar": [
+   "ما هو الهدف الدقيق لمعالجة هذه التذاكر؟",
+   "من يمكنه الوصول إلى هذه البيانات وما هي سياسات الوصول؟",
+   "هل تم توثيق معايير الاحتفاظ بالبيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the precise purpose of processing these tickets?",
+   "Who can access this data and what are the access policies?",
+   "Has the data retention policy been documented?"
+  ]
+ }
+}

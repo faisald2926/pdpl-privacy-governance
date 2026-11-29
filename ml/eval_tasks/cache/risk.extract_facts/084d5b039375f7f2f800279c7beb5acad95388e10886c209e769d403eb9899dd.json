@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.2,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "subjects of, and persons relevant to",
+    "value": "customers"
+   },
+   {
+    "quote": "photographs contained within government photograph systems",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "photographs collected by FBI, law enforcement",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "unclassified photographs of subjects",
+    "value": "data_subject"
+   },
+   {
+    "quote": "photographs maintained in the Department of Defense’s (DoD) biometric system",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

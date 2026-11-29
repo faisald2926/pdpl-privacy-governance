@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.26,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "ترفع تقارير لوزارة",
+    "name": "وزارة",
+    "role": "public_entity",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "داخل الحدود الجغرافية للمملكة العربية السعودية",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "900 طفل تدل على مجهولية الأبوين",
+   "value": "900 طفل تدل على مجهولية الأبوين"
+  },
+  "access_scope": {
+   "quote": "ترفع تقارير لوزارة",
+   "value": "organisation_wide"
+  }
+ }
+}

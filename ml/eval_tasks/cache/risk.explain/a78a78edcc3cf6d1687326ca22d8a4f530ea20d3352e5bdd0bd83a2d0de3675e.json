@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.86,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "الخطر المتبقي لخصوصية البيانات مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر جسيم لخصوصية الأفراد.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, triggers a high inherent risk due to the nature of the data.",
+    "ar": "معالجة البيانات الحساسة، بما في ذلك بيانات الصحة، تُعد من أسباب الخطر المدمج المرتفع بسبب طبيعة البيانات."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means the residual risk remains very high even without additional safeguards.",
+    "ar": "الخطر المدمج هو مرتفع جداً، مما يعني أن الخطر المتبقي يبقى مرتفع جداً حتى بدون تطبيق إجراءات إضافية."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from third parties may not be known to the data subjects, increasing the risk of privacy harm.",
+    "ar": "البيانات المستمدة من طرف ثالث قد لا تكون معروفة للأفراد، مما يزيد من خطر الضرر لخصوصيتهم."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "The internal access scope is unknown, which could mean data is accessed by more people than necessary.",
+    "ar": "الوصول الداخلي غير معروف، مما قد يعني أن البيانات تُصلح لعدد أكبر من الأفراد من اللازم."
+   },
+   {
+    "factor_ids": [
+     "automated_decisions"
+    ],
+    "en": "Automated decisions are unknown, which could lead to decisions made without human review.",
+    "ar": "القرارات الآلية غير معروفة، مما قد يؤدي إلى اتخاذ قرارات دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "continuous_monitoring"
+    ],
+    "en": "Continuous monitoring is unknown, which could mean individuals are being monitored without their knowledge.",
+    "ar": "الرصد المستمر غير معروف، مما قد يعني أن الأفراد يتم مراقبتهم دون علمهم."
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.36,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "سنسألك عن: الاسم والعنوان",
+    "field": "data_types"
+   },
+   {
+    "quote": "معلومات عن تكاليف السكن",
+    "field": "data_types"
+   },
+   {
+    "quote": "اسم الساكن",
+    "field": "data_types"
+   },
+   {
+    "quote": "تاريخ ميلاد الساكن، إذا كنت تعرفه",
+    "field": "data_types"
+   },
+   {
+    "quote": "تفاصيل الاتصال الخاصة بالساكن",
+    "field": "data_types"
+   },
+   {
+    "quote": "مبلغ مدفوعات السكن مع الغير",
+    "field": "data_types"
+   },
+   {
+    "quote": "سنحتفظ باسمه الأول",
+    "field": "data_types"
+   },
+   {
+    "quote": "الحرف الأول من اسم العائلة",
+    "field": "data_types"
+   },
+   {
+    "quote": "المبلغ الذي يدفعونه للسكن معك",
+    "field": "data_types"
+   },
+   {
+    "quote": "سنتحقق مما إذا كان مبلغ السكن الذي تصرح به يتطابق مع المبلغ الذي أخبرنا ساكنك بدفعه",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "إذا لم يتطابق المبلغان، فقد نتواصل معك ومع الساكن لتأكيد المبلغ الصحيح",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "full_name",
+   "national_address",
+   "date_of_birth",
+   "phone",
+   "transaction_amount",
+   "email",
+   "name_part",
+   "national_id",
+   "salary_income"
+  ]
+ }
+}

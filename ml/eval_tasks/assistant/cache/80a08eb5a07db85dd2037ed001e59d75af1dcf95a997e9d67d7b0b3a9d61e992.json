@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"transfers_outside_ksa": true, "query": "Monthly payroll"}}], "seconds": 0.955, "prompt_tokens": 2134, "output_tokens": 32}

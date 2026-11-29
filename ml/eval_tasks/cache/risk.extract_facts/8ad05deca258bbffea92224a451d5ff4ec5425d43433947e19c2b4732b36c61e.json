@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.23,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Precise delivery locations of 150,000 customers",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "sent to a US maps API",
+   "value": "private_entity"
+  }
+ }
+}

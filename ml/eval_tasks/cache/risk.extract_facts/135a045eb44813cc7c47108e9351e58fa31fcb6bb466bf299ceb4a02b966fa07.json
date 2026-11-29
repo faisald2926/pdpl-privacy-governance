@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.8,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "vehicles of ECB staff members",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "maximum period of 10 years",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "maximum period of 10 years",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "licence plate recognition system",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.39,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The licence plate recognition system is put in place in order to control the access of vehicles to the premises of the ECB",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "as part of the security and safety concept of the ECB",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Identification data of the car of the data subject: licence plate number, make, model and colour of the car",
+    "field": "data_types"
+   },
+   {
+    "quote": "The ECB stores personal data related to the identification of a car for a maximum period of 10 years",
+    "field": "retention_period"
+   },
+   {
+    "quote": "commencing either when the data subject’s employment with the ECB ceases or following the last ECB pension payment",
+    "field": "retention_period"
+   },
+   {
+    "quote": "The personal data captured by the cameras of the licence plate recognition system are not stored beyond the access procedure",
+    "field": "retention_period"
+   },
+   {
+    "quote": "and are, as a rule, deleted immediately after the vehicle has been admitted to the staff members’ garage",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "device_id",
+   "geolocation",
+   "full_name",
+   "national_address",
+   "phone",
+   "email",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "border_number",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion"
+  ]
+ }
+}

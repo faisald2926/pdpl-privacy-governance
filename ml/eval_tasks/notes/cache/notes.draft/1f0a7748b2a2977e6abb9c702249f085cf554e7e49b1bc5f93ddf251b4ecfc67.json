@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.71,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains information about drivers in the Rawabi Retail system, including their personal details and contact information.",
+  "about_en": "This table contains information about drivers in the Rawabi Retail system, including their personal details and contact information.",
+  "privacy_points_ar": [
+   "The table contains highly sensitive personal data, including national ID numbers and secret information.",
+   "There are 11 columns in total, with 9 of them being personal data and all columns are pending review.",
+   "The table has two relationships with other tables, which may require additional safeguards to protect the data."
+  ],
+  "privacy_points_en": [
+   "The table contains highly sensitive personal data, including national ID numbers and secret information.",
+   "There are 11 columns in total, with 9 of them being personal data and all columns are pending review.",
+   "The table has two relationships with other tables, which may require additional safeguards to protect the data."
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this table and how is the data used?",
+   "What are the access controls in place to protect the data in this table?",
+   "What is the retention policy for the data in this table?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table and how is the data used?",
+   "What are the access controls in place to protect the data in this table?",
+   "What is the retention policy for the data in this table?"
+  ]
+ }
+}

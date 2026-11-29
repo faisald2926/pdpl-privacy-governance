@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.48,
+ "ok": true,
+ "output": {
+  "about_ar": "كاميرات المراقبة في المتاجر تسجل الصالات والمداخل وتراقب شركة أمن البث المباشر.",
+  "about_en": "CCTV cameras in stores record shop floors and entrances; a security contractor monitors live feeds.",
+  "privacy_points_ar": [
+   "بيانات حساسة: لا توجد بيانات حساسة معلنة.",
+   "بيانات شخصية: 2 بيانات شخصية معلنة.",
+   "بيانات شخصية حساسة: لا توجد بيانات شخصية حساسة معلنة."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: No sensitive data declared.",
+   "Personal data: 2 personal data declared.",
+   "Sensitive personal data: No sensitive personal data declared."
+  ],
+  "open_questions_ar": [
+   "الغرض: ما هو الغرض من نشاط كاميرات المراقبة؟",
+   "الوصول: من لديه حق الوصول إلى بيانات كاميرات المراقبة؟",
+   "التخزين: ما هي مدة الاحتفاظ ببيانات كاميرات المراقبة؟ (غير معلنة)"
+  ],
+  "open_questions_en": [
+   "Purpose: What is the purpose of the CCTV activity?",
+   "Access: Who has access to CCTV data?",
+   "Retention: What is the retention period for CCTV data? (Undeclared)"
+  ]
+ }
+}

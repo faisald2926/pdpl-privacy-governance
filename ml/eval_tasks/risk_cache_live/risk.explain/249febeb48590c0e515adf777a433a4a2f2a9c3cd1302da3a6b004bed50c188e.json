@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.34,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the inherent risk was very high, but safeguards like encryption, access controls, and transfer safeguards have significantly reduced the risk.",
+  "summary_ar": "الخطر الخفي مرتفع جداً، لكن الخطر المتبقي متوسط بسبب تطبيق إجراءات مثل التشفير والتحكم في الوصول وضمانات نقل البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Sensitive data (including health, identity, and financial data) increases severity due to potential harm like identity fraud or financial loss.",
+    "ar": "البيانات الحساسة (بما فيها البيانات الصحية والهوية والمالية) تزيد من مستوى الخطورة بسبب المخاطر المحتملة مثل الاحتيال الهوياتي أو الخسائر المالية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Data is shared with other entities, processed by third parties, and transferred outside the Kingdom, increasing the likelihood of exposure.",
+    "ar": "البيانات تُشارك مع جهات أخرى، تُعالج بواسطة طرف ثالث، وتُنقل خارج المملكة، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Encryption and access controls reduce the risk of unauthorized access or data breaches.",
+    "ar": "التشفير والتحكم في الوصول يقللان من خطر الوصول غير المصرح به أو اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Transfer safeguards and processor contracts ensure data is protected when shared with third parties.",
+    "ar": "ضمانات نقل البيانات واتفاقيات المُعالِج تضمن حماية البيانات عند مشاركتها مع الطرف الثالث."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T07"
+    ],
+    "en": "A DPIA is required because the processing involves sensitive data and has a high inherent risk.",
+    "ar": "يجب إجراء تقييم تأثير الخصوصية لأن المعالجة تشمل بيانات حساسة ولها خطر خفي مرتفع."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Some factors are assumed due to lack of information, such as retention periods or data subject rights management.",
+    "ar": "تم افتراض بعض العوامل بسبب عدم توفر المعلومات، مثل مدة الاحتفاظ بالبيانات أو إدارة حقوق أصحاب البيانات."
+   }
+  ]
+ }
+}

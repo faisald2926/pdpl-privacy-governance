@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.6,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "protect the integrity of the tax system",
+   "value": "legal_compliance"
+  },
+  "legal_basis": {
+   "quote": "legally authorised under revenue laws",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "We are legally authorised",
+   "value": "public_entity"
+  }
+ }
+}

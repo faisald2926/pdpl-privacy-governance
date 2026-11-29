@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.19,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the safeguards applied are not enough to fully address the risk, but the overall risk remains low due to the nature of the processing.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الإجراءات الأمنية المستخدمة لا تكفي لمعالجة المخاطر بشكل كامل، ولكن المخاطر العامة تبقى منخفضة بسبب طبيعة المعالجة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "The likelihood of a privacy incident is considered low because the technology is new and has less-known failure modes, but this is still a factor that could increase risk.",
+    "ar": "يُعتبر احتمال وقوع حادث خصوصية منخفضًا لأن التقنية جديدة ولها عيوب غير معروفة، ولكن هذا ما يزال عاملًا قد يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing. This is a critical missing fact that blocks the final assessment until it is answered.",
+    "ar": "غائب هدف المعالجة. هذا هو عامل غائب حيوي يمنع إتمام التقييم النهائي حتى يتم الإجابة عليه."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05"
+    ],
+    "en": "A DPIA is required because the processing involves using new technologies, which may pose privacy risks.",
+    "ar": "يجب إجراء تقييم تأثير خصوصية (DPIA) لأن المعالجة تشمل استخدام تقنيات جديدة قد تشكل مخاطر خصوصية."
+   },
+   {
+    "factor_ids": [
+     "severity_factors"
+    ],
+    "en": "There are no severity factors listed, which means there are no additional factors that would increase the severity of the risk.",
+    "ar": "لا توجد عوامل خطورة مُستبعدة، مما يعني أنه لا توجد عوامل إضافية قد تزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "safeguards_applied"
+    ],
+    "en": "No safeguards were applied, which means the risk was not reduced further by any protective measures.",
+    "ar": "لم تُستخدم أي إجراءات حماية، مما يعني أن المخاطر لم تُقلل بشكل إضافي بواسطة أي إجراءات وقائية."
+   },
+   {
+    "factor_ids": [
+     "review_priority"
+    ],
+    "en": "The review priority is P2, which means the risk should be reviewed within a medium timeframe.",
+    "ar": "مستوى الأولوية في المراجعة هو P2، مما يعني أن المخاطر يجب أن تُراجع خلال فترة وسطية."
+   }
+  ]
+ }
+}

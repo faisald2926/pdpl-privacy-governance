@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.99,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بلاغات عن مخالفات مزعومة",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "5,000 موظف",
+    "value": "employee_id"
+   }
+  ]
+ }
+}

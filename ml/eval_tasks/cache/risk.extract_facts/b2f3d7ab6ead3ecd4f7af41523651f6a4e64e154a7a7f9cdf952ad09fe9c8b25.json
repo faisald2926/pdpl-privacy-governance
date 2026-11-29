@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.03,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "video recorded images",
+    "value": "photo"
+   },
+   {
+    "quote": "time, date and location of people",
+    "value": "geolocation"
+   },
+   {
+    "quote": "time, date and location of people",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "time, date and location of people",
+    "value": "national_address"
+   },
+   {
+    "quote": "time, date and location of people",
+    "value": "city_region"
+   },
+   {
+    "quote": "time, date and location of people",
+    "value": "postal_code"
+   },
+   {
+    "quote": "vehicles near or inside EP premises",
+    "value": "national_address"
+   },
+   {
+    "quote": "vehicles near or inside EP premises",
+    "value": "city_region"
+   },
+   {
+    "quote": "vehicles near or inside EP premises",
+    "value": "postal_code"
+   }
+  ]
+ }
+}

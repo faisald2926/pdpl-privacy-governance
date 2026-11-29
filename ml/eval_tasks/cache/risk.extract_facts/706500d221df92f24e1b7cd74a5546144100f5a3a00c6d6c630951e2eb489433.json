@@ -1,0 +1,88 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.64,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "third-party service providers (including contractors and designated agents)",
+    "name": "Third-party service providers",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "Shared Service Connect Limited (SSCL)",
+    "name": "Shared Service Connect Limited",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "pension providers",
+    "name": "Pension providers",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "Defence Business Service",
+    "name": "Defence Business Service",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "Disclosure Barring Service",
+    "name": "Disclosure Barring Service",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "National Security Vetting Service",
+    "name": "National Security Vetting Service",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "other government departments",
+    "name": "Other government departments",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "People Asset Management Ltd. (PAM Assist)",
+    "name": "People Asset Management Ltd.",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "Specsavers",
+    "name": "Specsavers",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "Edenred",
+    "name": "Edenred",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "no_recipients": {
+   "quote": "There is not an adequacy decision by the European Commission in respect of India",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "we transfer the personal information we collect about you to the following [country OR countries outside the EU [India]",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "[India]",
+    "value": "India"
+   }
+  ],
+  "access_scope": {
+   "quote": "third-party service providers (including contractors and designated agents)",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.79,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "legal_basis": "actual_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 500000,
+  "large_scale": true,
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "retention_period": "P1Y",
+  "automated_decisions": "solely_automated",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": []
+ }
+}

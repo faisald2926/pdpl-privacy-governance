@@ -1,0 +1,70 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.39,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "CRM archive",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "former customers",
+    "value": "full_name"
+   },
+   {
+    "quote": "former customers",
+    "value": "email"
+   },
+   {
+    "quote": "former customers",
+    "value": "phone"
+   },
+   {
+    "quote": "former customers",
+    "value": "national_id"
+   },
+   {
+    "quote": "former customers",
+    "value": "nationality"
+   },
+   {
+    "quote": "former customers",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "former customers",
+    "value": "age"
+   },
+   {
+    "quote": "former customers",
+    "value": "gender"
+   },
+   {
+    "quote": "former customers",
+    "value": "marital_status"
+   },
+   {
+    "quote": "former customers",
+    "value": "job_info"
+   },
+   {
+    "quote": "former customers",
+    "value": "salary_income"
+   },
+   {
+    "quote": "former customers",
+    "value": "purchase_history"
+   },
+   {
+    "quote": "former customers",
+    "value": "transaction_amount"
+   },
+   {
+    "quote": "former, customers",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

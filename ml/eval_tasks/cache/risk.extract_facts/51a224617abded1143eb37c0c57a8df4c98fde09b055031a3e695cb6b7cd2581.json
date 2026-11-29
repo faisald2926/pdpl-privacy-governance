@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.19,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يستخدم المستفيد لقنوات التواصل",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "يفوض منصة بلدي في تسجيل كافة اتصالاته ومحادثاته وطلباته",
+    "field": "data_types"
+   },
+   {
+    "quote": "يقبل المستفيد تلك التسجيلات الصوتية والكتابية",
+    "field": "data_types"
+   },
+   {
+    "quote": "باعتبارها بيّنه قطعية الدلالة على اثبات ما ورد فيها",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subjects_count": 0,
+  "data_types": [
+   "online_behavior",
+   "phone",
+   "full_name",
+   "email",
+   "timestamp"
+  ]
+ }
+}

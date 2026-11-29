@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.2,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "questions about DOL programs",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "The DOL-NCC system",
+   "value": "public_entity"
+  }
+ }
+}

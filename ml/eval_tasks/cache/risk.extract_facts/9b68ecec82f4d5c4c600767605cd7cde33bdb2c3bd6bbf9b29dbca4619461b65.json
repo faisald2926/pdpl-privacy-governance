@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.57,
+ "ok": true,
+ "output": {
+  "transfers_outside_ksa": {
+   "quote": "hosted in Ireland",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "hosted in Ireland",
+    "value": "Ireland"
+   }
+  ],
+  "access_scope": {
+   "quote": "access control with evidence",
+   "value": "organisation_wide"
+  }
+ }
+}

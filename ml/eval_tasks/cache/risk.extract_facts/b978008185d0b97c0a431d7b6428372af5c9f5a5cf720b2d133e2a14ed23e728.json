@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.45,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "maximum 10 years after the end of the year of closure",
+   "value": "10 years after the end of the year of closure"
+  },
+  "access_scope": {
+   "quote": "access is given to different processors",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.93,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "the participant’s voice",
+    "value": "biometric"
+   },
+   {
+    "quote": "audio-recorded",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "consent forms",
+    "value": "consent_or_preference"
+   },
+   {
+    "quote": "audio/video recordings",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "personal data",
+    "value": "full_name"
+   },
+   {
+    "quote": "personal data",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "personal data",
+    "value": "gender"
+   },
+   {
+    "quote": "personal data",
+    "value": "nationality"
+   },
+   {
+    "quote": "personal data",
+    "value": "marital_status"
+   },
+   {
+    "quote": "personal data",
+    "value": "family_member"
+   },
+   {
+    "quote": "personal data",
+    "value": "email"
+   },
+   {
+    "quote": "personal data",
+    "value": "phone"
+   },
+   {
+    "quote": "personal data",
+    "value": "national_address"
+   },
+   {
+    "quote": "personal data",
+    "value": "street_address"
+   },
+   {
+    "quote": "personal data",
+    "value": "city_region"
+   },
+   {
+    "quote": "personal data",
+    "value": "postal_code"
+   },
+   {
+    "quote": "personal, data",
+    "value": "geolocation"
+   },
+   {
+    "quote": "personal data",
+    "value": "ip_address"
+   },
+   {
+    "quote": "personal data",
+    "value": "device_id"
+   },
+   {
+    "quote": "personal data",
+    "value": "username_or_account"
+   }
+  ]
+ }
+}

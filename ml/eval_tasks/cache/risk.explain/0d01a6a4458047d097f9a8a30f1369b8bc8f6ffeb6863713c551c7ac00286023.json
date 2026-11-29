@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.62,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the likelihood and severity are both moderate, and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن مستوى الخطورة والشدة متوسطان، ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial data is processed, which could lead to direct financial loss.",
+    "ar": "يتم معالجة البيانات المالية، والتي قد تؤدي إلى خسارة مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, increasing the risk.",
+    "ar": "يقوم المُعالجين بمعالجة البيانات نيابة عن المُسيطر، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, increasing the risk.",
+    "ar": "تُنقل البيانات أو تُصلح خارج المملكة، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is missing, which is required for the final assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لإجراء التقييم النهائي."
+   },
+   {
+    "factor_ids": [
+     "safeguards applied"
+    ],
+    "en": "No safeguards were applied, which means the risk was not reduced.",
+    "ar": "لم تُستخدم أي ضمانات، مما يعني أن المخاطر لم تُقلل."
+   },
+   {
+    "factor_ids": [
+     "written DPIA required"
+    ],
+    "en": "A written DPIA is not required, but the risk assessment is still ongoing.",
+    "ar": "لا يتطلب تقييم DPIA كتابيًا، ولكن التقييم لا يزال مستمرًا."
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.74,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the likelihood and severity remain at moderate levels despite no safeguards being applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن مستوى الاحتمال والخطورة ما زالا معتدلين رغم عدم تطبيق أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "The risk is considered medium because there is a potential for direct financial loss if financial account or card data is exposed.",
+    "ar": "يُعتبر المخاطر متوسطة لأن هناك إمكانية لخسارة مالية مباشرة إذا تم تسريب بيانات الحسابات أو البطاقات المالية."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "The likelihood is medium because the data is processed by third-party processors and there is broad internal access across the organization.",
+    "ar": "يُعتبر الاحتمال متوسطًا لأن البيانات تُعالج بواسطة مُعالجين خارجيين وتنموذج الوصول الداخلي على نطاق واسع عبر المنظمة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit was assumed to be missing because there is no evidence attached to support its application.",
+    "ar": "تم افتراض أن التشفير في حالة الراحة والنقل مفقود لأن لا يوجد دليل مرفق لدعم تطبيقه."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based, need-to-know access with logging and periodic review was assumed to be missing because there is no evidence attached to support its application.",
+    "ar": "تم افتراض أن الوصول بناءً على الأدوار والاحتياج إلى المعرفة مع تسجيل الأنشطة وفحص دوري مفقود لأن لا يوجد دليل مرفق لدعم تطبيقه."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, which means the inherent and residual risk levels are the same.",
+    "ar": "لم تُستخدم أي إجراءات وقائية، مما يعني أن مستويات المخاطر المتأصلة والمتبقيّة هي نفسها."
+   },
+   {
+    "factor_ids": [],
+    "en": "A Data Protection Impact Assessment (DPIA) is not required because there are no triggers for one.",
+    "ar": "لا يتطلب تقييم تأثير الخصوصية (DPIA) لأن لا توجد مؤشرات على الحاجة إليه."
+   }
+  ]
+ }
+}

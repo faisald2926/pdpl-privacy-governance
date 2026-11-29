@@ -1,0 +1,95 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.09,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "قد نشارك بياناتك الشخصية",
+    "field": "recipients"
+   },
+   {
+    "quote": "مقدمي الخدمات الخاضعين لالتزامات تعاقدية",
+    "field": "recipients"
+   },
+   {
+    "quote": "الالتزامات تحتم عليهم الامتثال لقائمة من التدابير الأمنية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "النظام واللوائح المعمول بها",
+    "field": "recipients"
+   },
+   {
+    "quote": "الجهات التنظيمية والجهات الأمنية",
+    "field": "recipients"
+   },
+   {
+    "quote": "نقل البيانات الشخصية ومعالجتها خارج المملكة",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "مستوى مناسب لحماية البيانات الشخصية",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "نموذج قياسي تصدره سدايا",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "recipients": [
+   {
+    "name": "مقدمي الخدمات الخاضعين لالتزامات تعاقدية",
+    "role": "processor",
+    "country": "SA"
+   },
+   {
+    "name": "الجهات التنظيمية والجهات الأمنية",
+    "role": "public_entity",
+    "country": "SA"
+   },
+   {
+    "name": "جهة تنظيمية",
+    "role": "public_entity",
+    "country": "SA"
+   },
+   {
+    "name": "محكمة",
+    "role": "public_entity",
+    "country": "SA"
+   },
+   {
+    "name": "لجنة قضائية",
+    "role": "public_entity",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "SA"
+  ],
+  "data_types": [
+   "full_name",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "email",
+   "phone",
+   "national_address",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "salary_income",
+   "credit_info"
+  ]
+ }
+}

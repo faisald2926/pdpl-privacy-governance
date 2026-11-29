@@ -1,0 +1,35 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.42,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the processing involves sensitive data and health information, which are serious risks.",
+  "summary_ar": "الخطر الخفي هو متوسط لأن المعالجة تشمل بيانات حساسة وبيانات صحية، وهي خطر جسيم.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing sensitive data and health information increases the risk level because these are serious privacy concerns.",
+    "ar": "المعالجة البيانات الحساسة وبيانات الصحة تزيد من مستوى الخطر لأنها مسائل خصوصية جسيمة."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals personal movements and habits, which is a serious privacy risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن حركة الشخص وعاداته، وهي خطر خصوصية جسيم."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing, which is an assumed factor that affects the risk assessment.",
+    "ar": "غائب هدف المعالجة، وهو عامل مفترض يؤثر على تقييم الخطر."
+   }
+  ]
+ }
+}

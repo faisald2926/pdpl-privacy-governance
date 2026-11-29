@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.32,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"marketing.audience_members\" في النظام \"Rawabi Retail\" يحتوي على بيانات الأعضاء المستهدفين في الحملات التسويقية، ويُعتبر من قاعدة بيانات الاتصال.",
+  "about_en": "The table \"marketing.audience_members\" in the system \"Rawabi Retail\" contains data on targeted members for marketing campaigns, and is considered part of the contact database.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل customer_id، email، وmobile.",
+   "يوجد 5.8% من البيانات في mobile بصيغة غير موحدة، مما قد يؤثر على جودة البيانات.",
+   "1.0% من customer_id تشير إلى سجلات غير موجودة، مما قد يشير إلى مشاكل في مصداقية البيانات.",
+   "جميع الأعمدة مُعلقة للتدقيق، ولا توجد إجراءات حماية واضحة."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal identifiers such as customer_id, email, and mobile.",
+   "5.8% of the mobile data is in a non-standard format, which may affect data quality.",
+   "1.0% of customer_id point to non-existent records, which may indicate data integrity issues.",
+   "All columns are pending review, and there are no clear protective measures in place."
+  ],
+  "open_questions_ar": [
+   "ما هو الهدف من استخدام هذه البيانات في الحملات التسويقية؟",
+   "من لديه الوصول إلى هذه البيانات وما هي سياسات الوصول المُطبقة؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات وما هي سياسات التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using this data in marketing campaigns?",
+   "Who has access to this data and what are the access policies in place?",
+   "What is the retention period for this data and what are the data disposal policies?"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.43,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "Most CCTV footage is deleted 30 days after it’s recorded",
+   "value": "30 days"
+  },
+  "access_scope": {
+   "quote": "Only authorised members of staff can access footage",
+   "value": "need_to_know"
+  }
+ }
+}

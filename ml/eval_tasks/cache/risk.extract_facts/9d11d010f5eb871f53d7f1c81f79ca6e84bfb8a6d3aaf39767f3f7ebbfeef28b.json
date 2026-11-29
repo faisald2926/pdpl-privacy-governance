@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.39,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "to assess your fitness to work",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "to monitor and manage sickness absence",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "to monitor and manage sickness absence",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "to ensure meaningful equal opportunity monitoring and reporting",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "to ensure your health and safety in the workplace",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.53,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Face recognition at mall entrances",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "declared likely to cause serious harm",
+   "value": "undetermined"
+  },
+  "controller_type": {
+   "quote": "Face recognition at mall entrances",
+   "value": "private_entity"
+  }
+ }
+}

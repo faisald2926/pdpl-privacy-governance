@@ -1,0 +1,1 @@
+{"content": "الجداول الأكثر ارتباطًا بغيرها في خريطة البيانات هي:\n\n- **crm.customers** مع 9 جداول مرتبطة.\n- **hr.employees** مع 9 جداول مرتبطة.\n- **sales.orders** مع 8 جداول مرتبطة.\n- **catalog.stores** مع 3 جداول مرتبطة.\n- **delivery.shipments** مع 3 جداول مرتبطة.", "tool_calls": [], "seconds": 2.032, "prompt_tokens": 3679, "output_tokens": 94}

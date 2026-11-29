@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.45,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "يتم معالجة بيانات حساسة، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "Data showing that parents are unknown could cause severe social harm.",
+    "ar": "البيانات التي تظهر أن الأباء غير معروفين قد تسبب ضرراً اجتماعياً خطيراً."
+   },
+   {
+    "factor_ids": [
+     "SEV-05"
+    ],
+    "en": "Credit data is being processed, which could lead to direct financial loss.",
+    "ar": "يتم معالجة بيانات الائتمان، مما قد يؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data is being processed, which could lead to direct financial loss.",
+    "ar": "يتم معالجة بيانات الحسابات أو البطاقات المالية، مما قد يؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities, increasing the likelihood of exposure.",
+    "ar": "تُ Disclosed البيانات إلى مُعالجي آخرين أو جهات أخرى، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Data is being used for marketing or profiling, which increases the likelihood of misuse.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من احتمال الاستخدام غير المشروع."
+   }
+  ]
+ }
+}

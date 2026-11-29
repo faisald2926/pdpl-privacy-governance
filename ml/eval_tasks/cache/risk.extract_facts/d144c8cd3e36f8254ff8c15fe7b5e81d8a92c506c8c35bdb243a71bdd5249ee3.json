@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.27,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "purpose_category": "other",
+  "legal_basis": "actual_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_subjects_count": 1000,
+  "large_scale": false,
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "retention_period": "P1Y",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "team",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "biometric",
+   "photo",
+   "genetic",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability",
+   "sick_leave",
+   "insurance_policy",
+   "email"
+  ]
+ }
+}

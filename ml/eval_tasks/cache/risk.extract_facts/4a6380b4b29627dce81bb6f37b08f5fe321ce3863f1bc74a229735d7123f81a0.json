@@ -1,0 +1,47 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.64,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نرسل بيانات المرضى المؤمَّن عليهم إلى شركات التأمين لمطالبات السداد",
+    "field": "recipients"
+   },
+   {
+    "quote": "نحتفظ بالسجلات الطبية عشر سنوات",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "health_care",
+  "legal_basis": "another_law",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "شركات التأمين",
+    "role": "independent_controller",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "P10Y",
+  "data_types": [
+   "medical_record_number",
+   "health_condition",
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "nationality",
+   "gender"
+  ]
+ }
+}

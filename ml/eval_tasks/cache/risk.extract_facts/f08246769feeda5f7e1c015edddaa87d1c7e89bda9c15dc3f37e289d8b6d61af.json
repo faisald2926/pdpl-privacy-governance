@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.42,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "لا يتم مشاركة بيانات الموظفين مع أي جهة خارجية",
+   "value": "employment_hr"
+  },
+  "controller_type": {
+   "quote": "لا يتم مشاركة بيانات الموظفين مع أي جهة خارجية",
+   "value": "private_entity"
+  }
+ }
+}

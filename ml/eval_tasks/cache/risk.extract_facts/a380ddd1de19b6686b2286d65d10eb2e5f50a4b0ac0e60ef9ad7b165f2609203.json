@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.1,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "reports to a ministry",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "keeps records of 900 children",
+   "value": false
+  }
+ }
+}

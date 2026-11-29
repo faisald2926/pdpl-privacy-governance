@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.9,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "no recipients",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "no recipients",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "no recipients",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "no recipients",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "no recipients",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "no recipients",
+   "value": false
+  }
+ }
+}

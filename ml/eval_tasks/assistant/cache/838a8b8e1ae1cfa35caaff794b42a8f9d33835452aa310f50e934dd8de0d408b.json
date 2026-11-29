@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "value_issues", "arguments": {"table": "crm.customers"}}], "seconds": 0.861, "prompt_tokens": 3449, "output_tokens": 22}

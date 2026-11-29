@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "voice recordings",
+    "value": "biometric"
+   },
+   {
+    "quote": "biometric data",
+    "value": "biometric"
+   },
+   {
+    "quote": "voice print",
+    "value": "biometric"
+   },
+   {
+    "quote": "numerical pattern",
+    "value": "biometric"
+   },
+   {
+    "quote": "fingerprint",
+    "value": "biometric"
+   }
+  ]
+ }
+}

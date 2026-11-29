@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.14,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "hosted by a learning platform",
+    "name": "learning platform",
+    "role": "processor",
+    "country": "none"
+   }
+  ],
+  "access_scope": {
+   "quote": "hosted by a learning platform",
+   "value": "organisation_wide"
+  }
+ }
+}

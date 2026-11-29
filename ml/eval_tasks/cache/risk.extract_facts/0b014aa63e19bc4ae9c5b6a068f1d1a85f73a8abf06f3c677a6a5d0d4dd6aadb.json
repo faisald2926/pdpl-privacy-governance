@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.22,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "In its support of assessments and investigations",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "FACE Operations Services accepts unclassified photographs",
+    "field": "data_types"
+   },
+   {
+    "quote": "automated FR software developed and built by the FBI",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "does not search probe photographs against any private, public, or nongovernmental photograph system",
+    "field": "recipients"
+   },
+   {
+    "quote": "Federal photograph repositories include the photographs collected by FBI, law enforcement, and other federal partners",
+    "field": "recipients"
+   },
+   {
+    "quote": "NARA has approved the destruction of FCMS data when queries, photographs, or log entries (1) are 20 years old",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Audit log data will be deleted/destroyed when 20 years old",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "photo"
+  ]
+ }
+}

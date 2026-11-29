@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.79,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 1,259 rows of performance reviews for employees in the Rawabi Retail system. The highest PDPL category is personal, and the highest NDMO level is secret. The table has 5 personal data columns and 2 pending review columns.",
+  "about_en": "This table contains 1,259 rows of performance reviews for employees in the Rawabi Retail system. The highest PDPL category is personal, and the highest NDMO level is secret. The table has 5 personal data columns and 2 pending review columns.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على بيانات شخصية حساسة (مثل التقييمات السرية).",
+   "2. يحتوي الجدول على أعمدة تحتوي على بيانات معلقة للمراجعة.",
+   "3. يحتوي الجدول على علاقات مع جداول أخرى (مثل جدول الموظفين).",
+   "4. قد تحتوي البيانات على معلومات حساسة عن الموظفين."
+  ],
+  "privacy_points_en": [
+   "1. The table contains sensitive personal data (such as secret ratings).",
+   "2. The table has columns with pending review data.",
+   "3. The table has relationships with other tables (such as the employees table).",
+   "4. The data may contain sensitive information about employees."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. من لديه حق الوصول إلى هذه البيانات؟",
+   "3. ما هي سياسة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. Who has access to this data?",
+   "3. What is the retention policy for this data?"
+  ]
+ }
+}

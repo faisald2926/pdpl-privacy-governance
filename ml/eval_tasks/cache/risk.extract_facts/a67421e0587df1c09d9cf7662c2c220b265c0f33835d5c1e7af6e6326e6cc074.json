@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.65,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "applications for grants and contracts",
+    "value": "customers"
+   },
+   {
+    "quote": "individuals, charities, limited and non-limited companies",
+    "value": "business_contacts"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "applications for grants and contracts",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "applications for grants and contracts",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "applications for grants and contracts",
+    "value": "data_subject"
+   },
+   {
+    "quote": "government departments, Arms Length Bodies, and Local Authorities",
+    "value": "third_party"
+   },
+   {
+    "quote": "our data processors",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

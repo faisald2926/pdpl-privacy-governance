@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 3.64,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "large_scale": false,
+  "recipients": [],
+  "retention_period": "indefinite",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": []
+ }
+}

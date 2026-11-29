@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.26,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نظام حضور بالبصمة",
+    "field": "data_types"
+   },
+   {
+    "quote": "1,200 موظف",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "استخدام سحابة مورد",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "أجهزة محلي",
+    "field": "collection_sources"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "biometric",
+   "full_name",
+   "phone",
+   "national_id",
+   "national_address",
+   "email",
+   "timestamp",
+   "device_id",
+   "ip_address",
+   "geolocation",
+   "company_identifier",
+   "employee_id",
+   "job_info",
+   "performance_or_discipline",
+   "salary_income",
+   "nationality",
+   "gender",
+   "date_of_birth",
+   "age",
+   "marital_status"
+  ]
+ }
+}

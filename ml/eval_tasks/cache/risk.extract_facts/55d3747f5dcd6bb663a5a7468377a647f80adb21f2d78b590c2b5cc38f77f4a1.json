@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.94,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "الشخص الذي كنت على اتصال به والمكان الذي كنت فيه",
+   "value": "health_care"
+  },
+  "legal_basis": {
+   "quote": "لن يتم الكشف عن هويتك ما لم تُعطِ الإذن بذلك",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "سيُطلب منك تزويدنا بمعلومات",
+   "value": "private_entity"
+  }
+ }
+}

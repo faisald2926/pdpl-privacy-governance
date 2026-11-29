@@ -1,0 +1,33 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 3.32,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "purpose_category": "other",
+  "legal_basis": "undetermined",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "other"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "other_internal_system"
+  ],
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "retention_period": "indefinite",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "unknown"
+  ]
+ }
+}

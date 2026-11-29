@@ -1,0 +1,60 @@
+{
+ "runs": [
+  {
+   "model": "iKhalid/ALLaM:7b",
+   "dataset": "masar_fintech",
+   "requests": 17,
+   "columns": 112,
+   "invalid": 0,
+   "latency_mean_s": 6.51,
+   "latency_p50_s": 6.74,
+   "latency_p95_s": 10.24,
+   "prompt_tokens_mean": 1954,
+   "answer_tokens_mean": 408,
+   "answer_tokens_per_s": 62.7,
+   "measured_at": "2026-11-25T14:17:47"
+  },
+  {
+   "model": "allam-base:7b-q4km",
+   "dataset": "masar_fintech",
+   "requests": 17,
+   "columns": 112,
+   "invalid": 0,
+   "latency_mean_s": 7.19,
+   "latency_p50_s": 7.18,
+   "latency_p95_s": 10.61,
+   "prompt_tokens_mean": 1954,
+   "answer_tokens_mean": 422,
+   "answer_tokens_per_s": 58.8,
+   "measured_at": "2026-11-25T14:20:04"
+  },
+  {
+   "model": "mizan-qwen3-ft:4b-q4km",
+   "dataset": "masar_fintech",
+   "requests": 17,
+   "columns": 112,
+   "invalid": 0,
+   "latency_mean_s": 3.97,
+   "latency_p50_s": 3.94,
+   "latency_p95_s": 6.54,
+   "prompt_tokens_mean": 1745,
+   "answer_tokens_mean": 368,
+   "answer_tokens_per_s": 92.6,
+   "measured_at": "2026-11-25T16:37:08"
+  },
+  {
+   "model": "mizan-allam-ft:7b-q4km",
+   "dataset": "masar_fintech",
+   "requests": 17,
+   "columns": 112,
+   "invalid": 0,
+   "latency_mean_s": 8.16,
+   "latency_p50_s": 7.89,
+   "latency_p95_s": 12.5,
+   "prompt_tokens_mean": 1954,
+   "answer_tokens_mean": 448,
+   "answer_tokens_per_s": 54.9,
+   "measured_at": "2026-11-25T16:39:43"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.91,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "SMS gateway provider is based in the UAE",
+    "name": "SMS gateway provider",
+    "role": "processor",
+    "country": "UAE"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "SMS gateway provider is based in the UAE",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "UAE",
+    "value": "UAE"
+   }
+  ]
+ }
+}

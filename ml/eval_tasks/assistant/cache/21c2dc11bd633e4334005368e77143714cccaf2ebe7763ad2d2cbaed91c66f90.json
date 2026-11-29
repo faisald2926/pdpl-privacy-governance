@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "How does Mizan calculate the inherent risk of a processing activity, and what happens when a fact is unknown?"}}], "seconds": 1.227, "prompt_tokens": 3450, "output_tokens": 41}

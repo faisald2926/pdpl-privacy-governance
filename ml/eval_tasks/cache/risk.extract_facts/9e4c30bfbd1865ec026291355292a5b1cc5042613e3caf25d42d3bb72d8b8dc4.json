@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.23,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "أرقام الهويات وبيانات الأسرة",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "تُشارك مع جهة عامة أخرى",
+   "value": "public_entity"
+  }
+ }
+}

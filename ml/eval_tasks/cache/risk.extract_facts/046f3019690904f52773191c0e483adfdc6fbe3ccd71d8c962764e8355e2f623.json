@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.67,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "لم تُحدد مدة الحفظ",
+   "value": "not specified"
+  }
+ }
+}

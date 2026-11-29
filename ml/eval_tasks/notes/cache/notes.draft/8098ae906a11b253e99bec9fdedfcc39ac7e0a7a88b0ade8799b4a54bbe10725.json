@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.03,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 50,552 rows of employee location tracking data in the Rawabi Retail system.",
+  "about_en": "This table contains 50,552 rows of employee location tracking data in the Rawabi Retail system.",
+  "privacy_points_ar": [
+   "Data subject: thing",
+   "Highest PDPL category: personal",
+   "Highest NDMO level: secret",
+   "Columns with pending reviews: 7"
+  ],
+  "privacy_points_en": [
+   "Data subject: thing",
+   "Highest PDPL category: personal",
+   "Highest NDMO level: secret",
+   "Columns with pending reviews: 7"
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this data?",
+   "How is this data accessed?",
+   "What is the retention period for this data?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "How is this data accessed?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

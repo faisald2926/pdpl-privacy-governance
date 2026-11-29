@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "يُعاد التقييم ويُشرح الفرق",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "تُجرى تحليلات العملاء",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "تُجرى تحليلات العملاء",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "يُعاد التقييم ويُشرح الفرق",
+   "value": false
+  }
+ }
+}

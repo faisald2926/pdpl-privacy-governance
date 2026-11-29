@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "Customer support tickets"}}], "seconds": 0.869, "prompt_tokens": 3444, "output_tokens": 23}

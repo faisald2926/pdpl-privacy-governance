@@ -1,0 +1,3 @@
+# Local caches: profiles of the fictional synthetic databases (they hold raw sample values)
+# and model responses. Never committed.
+.cache/

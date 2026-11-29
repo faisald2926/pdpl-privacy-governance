@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.84,
+ "ok": true,
+ "output": {
+  "about_ar": "يحتوي هذا الكائن على نشاط معالجة بيانات كاميرات المراقبة في الفروع، ويهدف إلى منع السرقة وحماية الموظفين والعملاء.",
+  "about_en": "This object contains a data processing activity of store CCTV cameras, aimed at preventing theft and protecting staff and customers.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية غير حساسة مثل مقاطع الفيديو (الوجوه، الحركات) و تقارير الحوادث.",
+   "يتم مراقبة البث المباشر بواسطة شركة أمن، ولا توجد معلومات عن إجراءات حماية إضافية.",
+   "لا توجد مدة احتفاظ محددة، مما يزيد من المخاطر المرتبطة بحفظ البيانات أطول من اللازم.",
+   "يتم تجميع البيانات من مصدر شخصي (العملاء والموظفين والجمهور)، ولا توجد روابط مع مصادر بيانات أخرى."
+  ],
+  "privacy_points_en": [
+   "Contains non-sensitive personal data such as CCTV footage (faces, movements) and incident reports.",
+   "Live feed is monitored by a security contractor, with no additional protection measures mentioned.",
+   "No defined retention period, increasing the risk of data being kept longer than needed.",
+   "Data is collected from a personal source (customers, employees, public), with no links to other data sources."
+  ],
+  "open_questions_ar": [
+   "ما هي المدة المحددة لاحتفاظ البيانات؟",
+   "هل توجد إجراءات حماية إضافية لضمان أمان البيانات؟",
+   "هل تم تقييم المخاطر المرتبطة بحفظ البيانات لفترة طويلة؟"
+  ],
+  "open_questions_en": [
+   "What is the defined retention period for the data?",
+   "Are there additional protection measures in place to ensure data security?",
+   "Has the risk of keeping data for longer than necessary been assessed?"
+  ]
+ }
+}

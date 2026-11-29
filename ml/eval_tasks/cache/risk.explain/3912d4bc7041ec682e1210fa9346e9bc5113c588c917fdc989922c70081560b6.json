@@ -1,0 +1,67 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 12.69,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "The DPIA triggers are assumed to be true, but the answers are unknown. These include collecting and linking datasets, continuous monitoring, using new technologies, and automated decisions.",
+    "ar": "تم افتراض أن المحفزات DPIA صحيحة، لكن الإجابات غير معروفة. هذه المحفزات تشمل جمع وربط البيانات، والرصد المستمر، واستخدام التكنولوجيا الجديدة، واتخاذ قرارات تلقائية."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "The severity factors are assumed to be true, but the answers are unknown. These include large-scale processing and decisions made solely by automated processing without human review.",
+    "ar": "تم افتراض أن عوامل الخطورة هي صحيحة، لكن الإجابات غير معروفة. هذه العوامل تشمل معالجة البيانات على نطاق واسع واتخاذ قرارات تلقائية دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-05"
+    ],
+    "en": "The likelihood factors are assumed to be true, but the answers are unknown. These include data disclosure, processing by third parties, data transfer outside the Kingdom, and continuous monitoring.",
+    "ar": "تم افتراض أن عوامل الاحتمال هي صحيحة، لكن الإجابات غير معروفة. هذه العوامل تشمل إفصاح البيانات، معالجة البيانات من قبل طرف ثالث، نقل البيانات خارج المملكة، والرصد المستمر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06",
+     "LIK-07",
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "The likelihood factors are assumed to be true, but the answers are unknown. These include linking datasets from different sources, new technology with unknown risks, data obtained from third parties, and marketing or profiling use of the data.",
+    "ar": "تم افتراض أن عوامل الاحتمال هي صحيحة، لكن الإجابات غير معروفة. هذه العوامل تشمل ربط البيانات من مصادر مختلفة، التكنولوجيا الجديدة مع مخاطر غير معروفة، البيانات المستمدة من طرف ثالث، واستخدام البيانات في التسويق أو التصنيف."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "The likelihood factor is assumed to be true, but the answer is unknown. This includes broad internal access instead of need-to-know.",
+    "ar": "تم افتراض أن عامل الاحتمال هو صحيح، لكن الإجابة غير معروفة. هذا يشمل الوصول الداخلي الواسع بدلًا من الحاجة إلى المعرفة."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "collection_sources",
+     "recipients"
+    ],
+    "en": "Missing facts include the purpose, legal basis, data sources, and recipients. These are required to complete the assessment.",
+    "ar": "العوامل المفقودة تشمل الغرض، والأساس القانوني، ومصادر البيانات، والمستلمين. هذه هي المطلوبة ل завершение التقييم."
+   }
+  ]
+ }
+}

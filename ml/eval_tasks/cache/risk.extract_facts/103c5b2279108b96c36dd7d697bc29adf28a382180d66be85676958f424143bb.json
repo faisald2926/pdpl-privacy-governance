@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.6,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "applicants, recipients, and sub-recipients",
+    "value": "customers"
+   }
+  ],
+  "large_scale": {
+   "quote": "40-plus grant programs",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "GMM SPARTA collects",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

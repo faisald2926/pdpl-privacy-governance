@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.38,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "The DOL-NCC system does not share any information outside the Department",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "The DOL-NCC system stores and uses information describing contacts",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "The DOL-NCC system does not share any information outside the Department",
+   "value": false
+  }
+ }
+}

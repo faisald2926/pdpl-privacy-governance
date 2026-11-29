@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.96,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'sales.orders' في نظام 'Rawabi Retail' يحتوي على 50000 صف من بيانات العملاء الحساسة والسرية.",
+  "about_en": "The 'sales.orders' table in the 'Rawabi Retail' system contains 50,000 rows of sensitive and secret customer data.",
+  "privacy_points_ar": [
+   "بيانات حساسة: بيانات حساسة محدودة الاستخدام فقط",
+   "عمود 'gift_message' يحتوي على بيانات حساسة (الصحة)",
+   "8 أعمدة قيد المراجعة"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: Purpose-limited use only",
+   "Column 'gift_message' contains sensitive data (health)",
+   "8 columns are under review"
+  ],
+  "open_questions_ar": [
+   "الغرض من البيانات",
+   "سياسات الوصول",
+   "مدة الاحتفاظ"
+  ],
+  "open_questions_en": [
+   "Purpose of the data",
+   "Access policies",
+   "Retention duration"
+  ]
+ }
+}

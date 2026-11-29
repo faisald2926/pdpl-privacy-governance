@@ -1,0 +1,1 @@
+{"content": "للحصول على طلبات الأدلة المفتوحة حاليًا وإلى من وُجّهت، نحتاج إلى استعراض قائمة المراجعات أو التقييمات المرتبطة بالأنشطة. إليك الخطوة التالية:", "tool_calls": [{"name": "action_board", "arguments": {"open_only": true, "overdue_only": false, "status": "planned", "limit": 25}}], "seconds": 2.181, "prompt_tokens": 3459, "output_tokens": 96}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "كيف يتم تحديث تقييم المخاطر عند تغيير تصنيف عمود في نشاط معالجة مُعتمد؟"}}], "seconds": 1.162, "prompt_tokens": 2359, "output_tokens": 47}

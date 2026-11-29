@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 7.71,
+ "ok": true,
+ "output": {
+  "meaning_en": "Who a person is: names, official identifiers and core demographic attributes.",
+  "meaning_ar": "من هو الشخص: الأسماء، الهويات الرسمية والخصائص الديموغرافية الأساسية.",
+  "contents_en": "60 elements in 12 tables (crm.customers, hr.employees, delivery.drivers, legacy.tmp_import_2019, sales.returns (+7)): full name (10), date of birth (9), name part (first/father/family) (7), timestamp / audit date (7), saudi national id (6), internal key / reference / status code (6).",
+  "contents_ar": "60 عنصرًا في 12 جدول (crm.customers، hr.employees، delivery.drivers، legacy.tmp_import_2019، sales.returns (+7)): اسم كامل (10)، تاريخ ميلاد (9)، جزء الاسم (الاسم الأول / اسم الأب / العائلة) (7)، توقيت / تاريخ المراجعة (7)، هوية المقيم السعودي (6)، مفتاح داخلي / مرجع / كود الحالة (6).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 47 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوعه في هذا المجال؛ مفاتيح، كودات، وتوقيتات الجداول التي تضم بيانات شخصية رئيسية من هذا المجال. 47 عنصرًا شخصي، 0 عنصر حساس.",
+  "relations_en": "Linked to Contact (in 9 shared tables); Financial (in 7 shared tables); Location (in 4 shared tables); Online & device (in 4 shared tables).",
+  "relations_ar": "مرتبطة بالاتصال (في 9 جداول مشتركة)؛ المالية (في 7 جداول مشتركة)؛ الموقع (في 4 جداول مشتركة)؛ الإنترنت والأجهزة (في 4 جداول مشتركة)."
+ }
+}

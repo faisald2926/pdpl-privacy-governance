@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.47,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على معلومات حول المتاجر في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains information about stores in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "5.0% من manager_emp_id تشير إلى سجلات غير موجودة.",
+   "11 عمودًا في المجموع، 1 عمود شخصي، 0 بيانات حساسة، 11 عمودًا قيد المراجعة.",
+   "عمود manager_emp_id يحتوي على معرف مباشر."
+  ],
+  "privacy_points_en": [
+   "5.0% of manager_emp_id points to missing records.",
+   "11 columns in total, 1 non-sensitive personal column, 0 sensitive columns, 11 columns pending review.",
+   "The manager_emp_id column has a direct identifier."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات المفقودة من هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for this table?",
+   "What data is missing from this table?"
+  ]
+ }
+}

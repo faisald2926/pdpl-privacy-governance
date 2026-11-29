@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.35,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "provide you with direct",
+    "value": "customers"
+   },
+   {
+    "quote": "questions related to the activities",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "your personal information",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

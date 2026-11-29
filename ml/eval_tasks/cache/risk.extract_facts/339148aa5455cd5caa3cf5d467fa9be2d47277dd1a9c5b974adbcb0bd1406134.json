@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.35,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "الجنس",
+    "value": "gender"
+   },
+   {
+    "quote": "الحالة الاجتماعية",
+    "value": "marital_status"
+   },
+   {
+    "quote": "الصور الشخصية",
+    "value": "photo"
+   },
+   {
+    "quote": "بصمة الوجه",
+    "value": "biometric"
+   },
+   {
+    "quote": "العمر",
+    "value": "age"
+   },
+   {
+    "quote": "العنوان الوطني",
+    "value": "national_address"
+   },
+   {
+    "quote": "البريد الإلكتروني",
+    "value": "email"
+   },
+   {
+    "quote": "رقم الهاتف",
+    "value": "phone"
+   },
+   {
+    "quote": "العنوان البريدي",
+    "value": "postal_code"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "full_name"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "gender"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "marital_status"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "age"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "national_address"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "email"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "phone"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "postal_code"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "photo"
+   },
+   {
+    "quote": "البيانات الشخصية الأساسية",
+    "value": "biometric"
+   }
+  ]
+ }
+}

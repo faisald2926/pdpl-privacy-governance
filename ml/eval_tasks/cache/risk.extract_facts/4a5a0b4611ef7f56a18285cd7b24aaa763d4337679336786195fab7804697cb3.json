@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.17,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "the final assessment is blocked",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "the final assessment is blocked",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "the final assessment is blocked",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "the final assessment is blocked",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "the final assessment is blocked",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "the final assessment is blocked",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نظام حضور",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "حضور بالبصمة",
+    "field": "biometric"
+   },
+   {
+    "quote": "نظام حضور بالبصمة",
+    "field": "new_technology"
+   },
+   {
+    "quote": "لـ1,200 موظف",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "بالبصمة لـ1,200 موظف",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "باستخدام سحابة مورد أجهزة محلي",
+    "field": "recipients"
+   },
+   {
+    "quote": "سحابة مورد أجهزة محلي",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_types": [
+   "biometric"
+  ],
+  "new_technology": true,
+  "data_subjects_count": 1200,
+  "data_subject_categories": [
+   "employees"
+  ],
+  "recipients": [
+   {
+    "name": "سحابة مورد أجهزة محلي",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false
+ },
+ "frontier_request": "r0006"
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.74,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "سجلّي الصحي",
+    "name": "My Health Record",
+    "role": "independent_controller",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "access_scope": {
+   "quote": "من فرد من العائلة أو صديق أو مقدم رعاية أو شخص آخر",
+   "value": "organisation_wide"
+  }
+ }
+}

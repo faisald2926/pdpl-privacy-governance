@@ -1,0 +1,41 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.8,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Access to the payroll file is restricted to two payroll officers",
+    "field": "access_scope"
+   },
+   {
+    "quote": "the file is shared monthly with our bank to pay salaries",
+    "field": "recipients"
+   }
+  ],
+  "access_scope": "need_to_know",
+  "data_types": [
+   "employee_id",
+   "salary_income",
+   "phone",
+   "national_id",
+   "full_name",
+   "nationality",
+   "date_of_birth",
+   "gender",
+   "email",
+   "iban",
+   "card_number",
+   "card_token_or_last4",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior"
+  ]
+ }
+}

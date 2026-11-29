@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.64,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "أوامر توظيف",
+   "value": "organisation_wide"
+  }
+ }
+}

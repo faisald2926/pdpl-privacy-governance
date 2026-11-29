@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.94,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity are both low, even though there is a factor related to marketing use of the data.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الاحتمال والخطورة منخفضة، حتى مع وجود عامل مرتبط باستخدام البيانات للتسويق.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data increases the likelihood slightly, but the overall risk remains low.",
+    "ar": "استخدام البيانات للتسويق أو التصنيف يزيد من الاحتمال قليلاً، لكن المخاطر العامة ما زالت منخفضة."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which blocks the final assessment until it is answered.",
+    "ar": "غرض معالجة البيانات غير متوفر، مما يمنع إتمام التقييم النهائي حتى يتم الإجابة عليه."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "Automated processing decisions are part of the DPIA triggers, which requires a written DPIA.",
+    "ar": "اتخاذ قرارات بناءً على معالجة تلقائية هو جزء من محفزات DPIA، مما يتطلب إعداد تقرير DPIA مكتوب."
+   },
+   {
+    "factor_ids": [
+     "severity_factors"
+    ],
+    "en": "There are no severity factors listed, which means the severity remains at the lowest level.",
+    "ar": "لا توجد عوامل خطورة مُسجلة، مما يعني أن مستوى الخطورة ما زال في أدنى مستوى."
+   },
+   {
+    "factor_ids": [
+     "likelihood_factors"
+    ],
+    "en": "The likelihood factors include LIK-09, which slightly increases the likelihood, but the overall likelihood remains low.",
+    "ar": "عوامل الاحتمال تشمل LIK-09، والتي تزيد من الاحتمال قليلاً، لكن الاحتمال العام ما زال منخفضًا."
+   },
+   {
+    "factor_ids": [
+     "safeguards_applied"
+    ],
+    "en": "No safeguards were applied, which means the inherent and residual levels are the same.",
+    "ar": "لم تُستخدم أي ضمانات، مما يعني أن مستويات الخطورة المتأصلة والمتبقي هي نفسها."
+   }
+  ]
+ }
+}

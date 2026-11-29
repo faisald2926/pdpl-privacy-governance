@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.82,
+ "ok": true,
+ "output": {
+  "meaning_en": "How a person can be reached: phone numbers and e-mail addresses.",
+  "meaning_ar": "كيفية الوصول إلى الشخص: أرقام الهواتف وعناوين البريد الإلكتروني.",
+  "contents_en": "25 elements in 10 tables (marketing.audience_members, finance.suppliers, hr.employees, crm.customers, legacy.customers_2015 (+5)): phone number (10), email address (8), internal key / reference / status code (6), timestamp / audit date (1)",
+  "contents_ar": "25 عنصرًا في 10 جداول (marketing.audience_members, finance.suppliers, hr.employees, crm.customers, legacy.customers_2015 (+5)): رقم الهاتف (10)، عنوان البريد الإلكتروني (8)، المفتاح الداخلي / المرجع / رمز الحالة (6)، الطابع الزمني / تاريخ المراجعة (1)",
+  "boundaries_en": "يشمل كل عنصر من هذا المجال؛ المفاتيح، الأكواد، والطوابع الزمنية للجداول التي تأتي منها البيانات الشخصية بشكل رئيسي من هذا المجال. 18 عنصرًا شخصيًا، 0 حساس.",
+  "boundaries_ar": "يشمل كل عنصر من هذا المجال؛ المفاتيح، الأكواد، والطوابع الزمنية للجداول التي تأتي منها البيانات الشخصية بشكل رئيسي من هذا المجال. 18 عنصرًا شخصيًا، 0 حساس.",
+  "relations_en": "مرتبط بالهوية (في 9 جداول مشتركة); عبر الإنترنت والجهاز (في 5 جداول مشتركة); الموقع (في 4 جداول مشتركة); التوظيف (في 3 جداول مشتركة).",
+  "relations_ar": "مرتبط بالهوية (في 9 جداول مشتركة); عبر الإنترنت والجهاز (في 5 جداول مشتركة); الموقع (في 4 جداول مشتركة); التوظيف (في 3 جداول مشتركة)."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "pupils registered by their parents",
+    "value": "students"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "250,000 pupils",
+   "value": 250000
+  },
+  "large_scale": {
+   "quote": "250,000 pupils",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "registered by their parents",
+    "value": "legal_guardian"
+   }
+  ]
+ }
+}

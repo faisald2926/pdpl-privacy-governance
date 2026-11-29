@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.75,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "call recordings",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

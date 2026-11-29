@@ -1,0 +1,30 @@
+{
+ "runs": [
+  {
+   "model": "mizan-allam-ft:7b-q4km",
+   "dataset": "rawabi_retail",
+   "columns": 354,
+   "seconds_total": 324.9,
+   "seconds_ai_pass": 319.49,
+   "columns_sent": 270,
+   "calls": 41,
+   "invalid_calls": 0,
+   "latency_mean_s": 7.79,
+   "latency_p95_s": 11.78,
+   "measured_at": "2026-11-25T14:25:34"
+  },
+  {
+   "model": "mizan-qwen3-ft:4b-q4km",
+   "dataset": "rawabi_retail",
+   "columns": 354,
+   "seconds_total": 177.1,
+   "seconds_ai_pass": 171.03,
+   "columns_sent": 270,
+   "calls": 41,
+   "invalid_calls": 0,
+   "latency_mean_s": 4.17,
+   "latency_p95_s": 6.52,
+   "measured_at": "2026-11-25T16:42:46"
+  }
+ ]
+}

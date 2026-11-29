@@ -1,0 +1,59 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.05,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and requires continuous monitoring of people.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وتتطلب مراقبة مستمرة للأفراد.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data, which is a key factor in the high risk.",
+    "ar": "معالجة بيانات حساسة، وهي عامل رئيسي في الارتفاع العالي للخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Processing that requires continuous monitoring of people increases the risk.",
+    "ar": "المعالجة التي تتطلب مراقبة مستمرة للأفراد تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which contributes to the residual level.",
+    "ar": "الخطر الأساسي مرتفع جداً، وهو ما يسهم في مستوى الخطر المتبقي."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T03",
+     "SEV-06"
+    ],
+    "en": "Large-scale processing of data of people lacking legal capacity is assumed, which adds to the risk.",
+    "ar": "المعالجة الضخمة لبيانات الأفراد الذين لا يمتلكون قدرة قانونية مُفترض، وهو ما يضيف إلى الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review are assumed, which increases the risk.",
+    "ar": "القرارات الآلية دون مراجعة بشرية مُفترض، وهو ما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which contributes to the high risk.",
+    "ar": "ربط بيانات من مصادر مختلفة مُفترض، وهو ما يسهم في الارتفاع العالي للخطر."
+   }
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 20.41,
+ "ok": true,
+ "output": {
+  "about_ar": "نشاط معالجة حملات التسويق عبر الرسائل النصية",
+  "about_en": "Processing activity for SMS marketing campaigns",
+  "privacy_points_ar": [
+   "1. الشرائح مبنية من سجل المشتريات",
+   "2. بيانات شخصية من مصادر متعددة",
+   "3. عدم وجود تدابير أمان كافية"
+  ],
+  "privacy_points_en": [
+   "1. Audience segments are built from purchase history",
+   "2. Personal data from multiple sources",
+   "3. Insufficient security measures"
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من حملات التسويق عبر الرسائل النصية؟",
+   "2. من لديه حق الوصول إلى البيانات الشخصية؟",
+   "3. ما هي فترة الاحتفاظ بالبيانات الشخصية؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of the SMS marketing campaigns?",
+   "2. Who has access to the personal data?",
+   "3. What is the retention period for personal data?"
+  ]
+ }
+}

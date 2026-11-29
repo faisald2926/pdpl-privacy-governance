@@ -1,0 +1,40 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.19,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the processing involves continuous monitoring of individuals and reveals precise location data, which is a serious issue.",
+  "summary_ar": "الخطر الخفي للخصوصية هو متوسط لأن المعالجة تتضمن مراقبة مستمرة للأفراد وتُكشف بيانات الموقع الدقيقة، وهي قضية جسيمة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "The processing involves continuous monitoring of people, which is a key factor in the risk assessment.",
+    "ar": "تتضمن المعالجة مراقبة مستمرة للأفراد، وهي عامل رئيسي في تقييم الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood of privacy risks.",
+    "ar": "مراقبة الأفراد بشكل مستمر تزيد من احتمال خطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which is a serious privacy concern.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركات والعادات، وهي قضية خصوصية جسيمة."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which affects the overall risk assessment.",
+    "ar": "غائب هدف المعالجة، وهو يؤثر على تقييم الخطر بشكل عام."
+   }
+  ]
+ }
+}

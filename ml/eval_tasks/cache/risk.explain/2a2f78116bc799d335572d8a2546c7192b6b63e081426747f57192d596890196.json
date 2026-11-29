@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.81,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the severity was reduced by pseudonymisation, but sensitive data and potential disclosure remain.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن المخاطر كانت تراجعت بسبب تطبيق التشفير، ولكن البيانات الحساسة والكشف المحتمل ما زالا موجودين.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is processed, which increases severity.",
+    "ar": "البيانات الحساسة تُعالج، مما يزيد من مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "Data showing unknown parentage is processed, which causes severe social harm.",
+    "ar": "البيانات التي تُظهر عدم معرفة الأبوين تُعالج، مما يسبب ضررًا اجتماعيًا خطيرًا."
+   },
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "Data of minors or people lacking legal capacity is processed, requiring guardian rules.",
+    "ar": "البيانات الخاصة بالأحداث أو الأشخاص الذين لا يملكون قدرة قانونية تُعالج، مما يتطلب قواعد الرعاية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities, increasing likelihood.",
+    "ar": "البيانات تُكشف إلى مُعالجين آخرين أو جهات، مما يزيد من احتمال الحدوث."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation is applied, which reduces severity.",
+    "ar": "تم تطبيق التشفير، مما يقلل من مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Assumed that data is not retained longer than necessary, but this is not confirmed.",
+    "ar": "تم افتراض أن البيانات لا تُحتفظ بها لأكثر من اللازم، ولكن هذا غير مؤكَّد."
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.88,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Very high because the inherent risk was already Very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may collect, compare, or link datasets from different sources, and datasets from different sources may be linked.",
+    "ar": "قد يتم جمع البيانات أو مقارنتها أو ربطها من مصادر مختلفة، وقد يتم ربط مجموعات بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data may be transferred or accessed outside the Kingdom.",
+    "ar": "قد يتم نقل البيانات أو الوصول إليها خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, or data may be kept indefinitely.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو قد يتم الاحتفاظ بالبيانات إلى الأبد."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data may be processed, which could lead to direct financial loss.",
+    "ar": "قد يتم معالجة بيانات الحسابات أو البطاقات المالية، مما قد يؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "The internal access scope is missing, but it is assumed to be broad instead of need-to-know.",
+    "ar": "النطاق الداخلي للوصول غير متوفر، لكنه مفترض أن يكون واسعًا بدلًا من الحاجة إلى المعرفة."
+   },
+   {
+    "factor_ids": [
+     "serious_harm_likely"
+    ],
+    "en": "It is assumed that there is a likely serious harm to privacy due to the inherent risk being Very high.",
+    "ar": "مفترض أن هناك خطر كبير على الخصوصية بسبب مستوى المخاطر الأصلية المرتفع جداً."
+   }
+  ]
+ }
+}

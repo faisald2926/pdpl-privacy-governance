@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.6,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'app.devices' في النظام 'Rawabi Retail' يحتوي على معلومات مرتبطة بالأجهزة والمستخدمين، بما في ذلك معرفات المستخدمين، مفاتيح الأجهزة، وبيانات الإصدار.",
+  "about_en": "The table 'app.devices' in the system 'Rawabi Retail' contains information related to devices and users, including user identifiers, device keys, and version details.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل معرفات المستخدمين (user_id) ومفاتيح الأجهزة (device_id) ورمز الدفع (push_token)، والتي تُصنف على أنها مستوى 'top_secret'.",
+   "يحتوي الجدول على مفاتيح الخارجية (foreign key) إلى جدول 'app.app_users'، مما قد يؤدي إلى تجميع بيانات المستخدمين.",
+   "يحتوي الجدول على بيانات لم تُحدّث منذ أكثر من 3 سنوات (26% من السجلات)، مما قد يؤثر على دقة البيانات.",
+   "جميع الأعمدة في الجدول لم تُراجع بعد، مما يشير إلى الحاجة إلى مراجعة شاملة."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as user identifiers (user_id), device keys (device_id), and push tokens (push_token), which are classified as 'top_secret'.",
+   "The table contains foreign keys to the 'app.app_users' table, which may lead to user data aggregation.",
+   "The table contains data that has not been updated for over 3 years (26% of records), which may affect data accuracy.",
+   "All columns in the table have not been reviewed yet, indicating the need for a comprehensive review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'app.devices' وما البيانات التي يتم استخدامها له؟",
+   "ما هي سياسات الوصول إلى البيانات الشخصية في هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بالسجلات في الجدول وما هي سياسة التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'app.devices' table and what data is it used for?",
+   "What are the access policies for the personal data in this table?",
+   "What is the retention period for records in this table and what is the data disposal policy?"
+  ]
+ }
+}

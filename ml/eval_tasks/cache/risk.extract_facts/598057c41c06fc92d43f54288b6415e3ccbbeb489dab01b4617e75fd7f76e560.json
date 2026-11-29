@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.02,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "data broker's dataset",
+    "name": "data broker",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "access_scope": {
+   "quote": "for email marketing",
+   "value": "organisation_wide"
+  }
+ }
+}

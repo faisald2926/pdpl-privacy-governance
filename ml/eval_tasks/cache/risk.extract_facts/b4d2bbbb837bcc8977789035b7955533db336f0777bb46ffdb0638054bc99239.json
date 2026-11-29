@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.07,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "unfiled tax return and/or unpaid tax assessment cases",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "upwards of 20 million annually",
+   "value": 20000000
+  },
+  "large_scale": {
+   "quote": "upwards of 20 million annually",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "unfiled tax return and/or unpaid tax assessment cases",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

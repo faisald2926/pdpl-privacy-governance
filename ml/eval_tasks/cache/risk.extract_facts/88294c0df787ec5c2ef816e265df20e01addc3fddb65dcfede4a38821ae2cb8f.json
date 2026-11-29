@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.62,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "تم إخبار الشرطة أيضًا بأنك ضحية محتملة لجريمة ما",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "لضمان الحفاظ على سلامتك وسلامة الشباب الآخرين بعيدًا عن الضرر",
+   "value": true
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.33,
+ "ok": true,
+ "output": {
+  "new_technology": {
+   "quote": "Artificial Intelligence (AI) and machine learning techniques",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "assessing and managing the associated risks",
+   "value": false
+  }
+ }
+}

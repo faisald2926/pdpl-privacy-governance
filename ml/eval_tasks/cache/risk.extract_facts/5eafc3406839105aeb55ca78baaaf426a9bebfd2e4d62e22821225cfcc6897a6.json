@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.04,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Nationality or statelessness status",
+    "value": "nationality"
+   },
+   {
+    "quote": "Region of residence in the country of origin",
+    "value": "national_address"
+   },
+   {
+    "quote": "Sex",
+    "value": "gender"
+   },
+   {
+    "quote": "Age group, indicated by decade with the second digit removed",
+    "value": "age"
+   },
+   {
+    "quote": "applicants under 18 years of age shall be explicitly identified as minors",
+    "value": "minor_indicator"
+   },
+   {
+    "quote": "Family status, including unaccompanied child, family with children, etc.",
+    "value": "family_member"
+   },
+   {
+    "quote": "Language(s)",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "medical status",
+    "value": "health_condition"
+   },
+   {
+    "quote": "age assessment",
+    "value": "age"
+   }
+  ]
+ }
+}

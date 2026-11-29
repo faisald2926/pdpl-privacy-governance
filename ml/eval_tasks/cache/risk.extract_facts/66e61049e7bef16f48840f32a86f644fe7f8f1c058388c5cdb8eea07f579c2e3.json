@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.51,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا يتعيّن عليكم القيام بأي شيء",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "لا يمكن إزالة المعلومات التي يكون قد تم تبادلها أو كتابة تقارير بها أو نشرها",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "يشمل ذلك معلومات معروفة عن صحة طفلكم",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "لن تزود أحداً آخر بها",
+   "value": false
+  }
+ }
+}

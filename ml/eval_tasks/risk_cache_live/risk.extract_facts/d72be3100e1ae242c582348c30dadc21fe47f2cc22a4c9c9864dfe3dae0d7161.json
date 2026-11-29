@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.4,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Analytics on 1.5 million visitors",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "Analytics on 1.5 million visitors",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "Analytics on 1.5 million visitors",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "US analytics provider",
+    "field": "recipients"
+   }
+  ],
+  "data_subjects_count": 1500000,
+  "data_types": [
+   "online_behavior"
+  ]
+ }
+}

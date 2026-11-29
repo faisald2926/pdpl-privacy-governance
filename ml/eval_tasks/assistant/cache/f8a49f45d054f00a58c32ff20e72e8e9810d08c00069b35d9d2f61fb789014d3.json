@@ -1,0 +1,1 @@
+{"content": "جدول المرتجعات sales.returns يرتبط بالطلبات sales.orders عبر مفتاح أجنبي معرّف في قاعدة البيانات. يتم الربط عبر العمود order_id، حيث يُستخدم كمفتاح خارجي في جدول sales.returns ليشير إلى سجل الطلبات في جدول sales.orders.", "tool_calls": [], "seconds": 1.676, "prompt_tokens": 3587, "output_tokens": 72}

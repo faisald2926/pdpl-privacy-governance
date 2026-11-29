@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.5,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "identity verification",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "required by partner agencies",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "Login.gov",
+   "value": "private_entity"
+  }
+ }
+}

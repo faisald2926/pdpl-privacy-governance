@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.11,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "بما أنك مسجل لدى طبيب عام",
+    "value": "patients"
+   },
+   {
+    "quote": "كجزء من رعايتك",
+    "value": "patients"
+   },
+   {
+    "quote": "نحتاج إلى القيام بذلك لضمان حصول الرجال على علاج",
+    "value": "patients"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "لا يوجد عدد مذكور",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "لا يوجد إشارة إلى نطاق كبير",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "بما أنك مسجل لدى طبيب عام",
+    "value": "data_subject"
+   },
+   {
+    "quote": "تتضمن هذه المعلومات إجاباتك على الأسئلة المتعلقة بصحتك",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

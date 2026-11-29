@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.56,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.sick_leaves\" في النظام \"Rawabi Retail\" يحتوي على بيانات متعلقة بفترة الإجازات المرضية للموظفين.",
+  "about_en": "The table \"hr.sick_leaves\" in the system \"Rawabi Retail\" contains data related to sick leave periods for employees.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات حساسة مرتبطة بالصحة، مثل أيام الإجازة المرضية وسببها.",
+   "جميع الأعمدة مُعلنة كتحت القيمة المنخفضة، مع استخدام مقيد بالغرض.",
+   "جميع الأعمدة مُعلنة كتحت مستوى سرية في NDMO.",
+   "جميع الأعمدة مُعلنة كتحت فئة بيانات خاصة في PDPL."
+  ],
+  "privacy_points_en": [
+   "The table contains sensitive health-related data, such as sick leave days and reasons.",
+   "All columns are declared as under low value, with purpose-limited use.",
+   "All columns are declared as under secret level in NDMO.",
+   "All columns are declared as under personal data category in PDPL."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الإجازات المرضية في هذا الجدول؟",
+   "من يمكنه الوصول إلى هذه البيانات وما هي سياسات الوصول المُطبقة؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات وما هي سياسات التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing sick leave data in this table?",
+   "Who can access this data and what are the access policies in place?",
+   "What is the retention period for this data and what are the data disposal policies?"
+  ]
+ }
+}

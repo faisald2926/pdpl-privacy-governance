@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.74,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "قرارات ائتمانية آلية بالكامل",
+   "value": "solely_automated"
+  },
+  "new_technology": {
+   "quote": "استخدام بيانات شركة المعلومات الائتمانية",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "استخدام بيانات شركة المعلومات الائتمانية",
+   "value": true
+  }
+ }
+}

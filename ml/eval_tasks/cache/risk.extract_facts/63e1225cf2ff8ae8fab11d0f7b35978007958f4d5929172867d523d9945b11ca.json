@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.83,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "قد يتم الحصول على البيانات الشخصية من مصادر أخرى حكومية أو غير حكومية",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "تجمع ملفات الارتباط بيانات عن كيفية استخدامك للموقع الخاص بنا",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "بيانات موقع العميل",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "قد يتم الحصول على البيانات الشخصية من مصادر أخرى حكومية أو غير حكومية",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "none",
+   "value": false
+  }
+ }
+}

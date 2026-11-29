@@ -1,0 +1,81 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 9.13,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تحرص الهيئة العامة للإحصاء على حماية خصوصية بيانات الأفراد",
+    "field": "controller_type"
+   },
+   {
+    "quote": "تلتزم بعدم الإفصاح عن أي بيانات شخصية يتم جمعها لأغراض إحصائية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "وبدون مشاركتها مع أي جهة أو طرف ثالث",
+    "field": "recipients"
+   },
+   {
+    "quote": "في نطاق ضيق وفق ما تقرره الأنظمة ذات العلاقة",
+    "field": "recipients"
+   },
+   {
+    "quote": "أكَّد على سرية البيانات الفردية",
+    "field": "data_types"
+   },
+   {
+    "quote": "الإفصاح أو الإبلاغ أو التبادل مع جهات أخرى يعد محظورًا",
+    "field": "recipients"
+   },
+   {
+    "quote": "أجاز استثناءات محددة يمكن فيها الإفصاح عن البيانات الشخصية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "إذا كانت البيانات قد جُمعت من مصادر متاحة للعموم",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "إذا كان طلب الإفصاح لأغراض أمنية، أو لتطبيق نظام آخر، أو لتلبية متطلبات قضائية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "إذا كان الإفصاح ضروريًّا لحماية الصحة العامة والسلامة العامة",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "أن يقتصر الإفصاح على معالجة البيانات الشخصية اللاحقة التي لا تؤدي إلى تحديد هوية صاحب البيانات الشخصية",
+    "field": "data_types"
+   },
+   {
+    "quote": "إذا كان الإفصاح ضروريًّا لتحقيق المصالح المشروعة للهيئة العامة للإحصاء",
+    "field": "legal_basis"
+   }
+  ],
+  "controller_type": "public_entity",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "nationality",
+   "gender",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "email",
+   "phone",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference"
+  ]
+ }
+}

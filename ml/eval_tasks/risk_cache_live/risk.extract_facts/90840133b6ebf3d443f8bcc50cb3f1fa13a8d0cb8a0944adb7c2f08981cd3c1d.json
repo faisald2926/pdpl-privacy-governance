@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.61,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "HR keeps employees' religion",
+    "field": "data_types"
+   },
+   {
+    "quote": "everyone in HR and management can see it",
+    "field": "access_scope"
+   }
+  ],
+  "data_types": [
+   "religion_or_belief",
+   "full_name",
+   "employee_id",
+   "job_info",
+   "national_id",
+   "nationality",
+   "gender",
+   "date_of_birth",
+   "age",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic",
+   "health_condition",
+   "medical_record_number"
+  ]
+ }
+}

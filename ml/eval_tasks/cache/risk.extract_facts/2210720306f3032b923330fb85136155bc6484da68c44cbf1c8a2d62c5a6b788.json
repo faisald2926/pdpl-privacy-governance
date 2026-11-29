@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.59,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "process and manage your claims",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "giving us consent to",
+   "value": "consent"
+  },
+  "controller_type": {
+   "quote": "we’ll collect records with your personal information",
+   "value": "public_entity"
+  }
+ }
+}

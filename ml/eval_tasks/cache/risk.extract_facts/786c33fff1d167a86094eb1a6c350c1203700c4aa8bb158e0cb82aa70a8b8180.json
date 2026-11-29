@@ -1,0 +1,179 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 20.84,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The National Use-of-Force Data Collection (NUOFDC), a collection within the Uniform Crime Reporting (UCR) Program",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "results in the death or serious bodily injury of a person",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Section 6 of Executive Order 14074, Advancing Effective, Accountable Policing and Criminal Justice Practices to Enhance Public Trust and Public Safety, requires federal law enforcement agencies to",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical, statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the combination of the data elements might allow, in certain circumstances, individuals involved in the incidents to be identified",
+    "field": "profiling"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data on the use of force",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "publicly_available"
+  ],
+  "recipients": [
+   {
+    "name": "FBI",
+    "role": "public_entity",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": true,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "username_or_account",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "timestamp",
+   "public_info"
+  ]
+ }
+}

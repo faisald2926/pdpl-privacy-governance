@@ -1,0 +1,31 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.29,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يحتفظ قسم الموارد البشرية بالسير الذاتية",
+    "field": "data_types"
+   },
+   {
+    "quote": "المتقدمين للوظائف",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "لمدة سنتين",
+    "field": "retention_period"
+   },
+   {
+    "quote": "ويطلع عليها مديرو التوظيف في الإدارة المعنية فقط",
+    "field": "access_scope"
+   }
+  ],
+  "data_subject_categories": [
+   "job_applicants"
+  ],
+  "retention_period": "P2Y",
+  "access_scope": "need_to_know"
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "كيف تُحسب مخاطر الخصوصية في ميزان؟"}}], "seconds": 1.105, "prompt_tokens": 2138, "output_tokens": 36}

@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.83,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may collect, compare, or link datasets from different sources, and may link datasets from different sources.",
+    "ar": "قد يقوم النظام بجمع أو مقارنة أو ربط بيانات من مصادر مختلفة، وقد يربط بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "The system may require continuous monitoring of people, and may involve continuous monitoring of individuals.",
+    "ar": "قد يتطلب النظام مراقبة مستمرة للأفراد، وقد يتضمن مراقبة مستمرة للأفراد."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "The system may use new technologies to process personal data, and may involve new technology with less-known failure modes.",
+    "ar": "قد يستخدم النظام تقنيات جديدة لمعالجة بيانات شخصية، وقد يتضمن تقنيات جديدة ذات عيوب غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "LIK-09"
+    ],
+    "en": "The system may make decisions based on automated processing, and may use data for marketing or profiling.",
+    "ar": "قد يقوم النظام باتخاذ قرارات بناءً على المعالجة الآلية، وقد يستخدم البيانات لأغراض التسويق أو التصنيف."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Data may be transferred outside the Kingdom, may be kept indefinitely, may be used for marketing or profiling, and may have broad internal access.",
+    "ar": "قد يتم نقل البيانات خارج المملكة، وقد تُحتفظ بها إلى الأبد، وقد تُستخدم لأغراض التسويق أو التصنيف، وقد تُحتفظ بها بوصول داخلي واسع."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "The system may process large-scale data affecting many people, and may make decisions solely by automated processing without human review.",
+    "ar": "قد يقوم النظام بمعالجة بيانات على نطاق واسع تؤثر على عدد كبير من الأفراد، وقد يتخذ قرارات بالكامل عبر المعالجة الآلية دون مراجعة بشرية."
+   }
+  ]
+ }
+}

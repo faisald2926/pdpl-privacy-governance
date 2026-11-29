@@ -1,0 +1,40 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.19,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity is low and the likelihood is low.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن مستوى الخطورة منخفض واحتمال حدوثه منخفض.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents could lead to identity fraud, which is a moderate severity risk.",
+    "ar": "الأرقام أو الوثائق الرسمية للهوية قد تؤدي إلى سرقة الهوية، وهي خطورة متوسطة."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which is a moderate severity risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، وهي خطورة متوسطة."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject may not be known to people, which increases the likelihood.",
+    "ar": "البيانات المستمدة من شخص غير مُستفيد البيانات قد لا تكون معروفة للجميع، مما يزيد من الاحتمال."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is an assumed fact that affects the assessment.",
+    "ar": "غرض معالجة البيانات غير متوفر، وهو حقيقة مُفترضَة تؤثر على التقييم."
+   }
+  ]
+ }
+}

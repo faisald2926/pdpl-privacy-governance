@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.64,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.payroll\" في النظام \"Rawabi Retail\" يحتوي على بيانات مالية مرتبطة بالموظفين، بما في ذلك الرواتب والخصومات والتحويلات المصرفية.",
+  "about_en": "The table \"hr.payroll\" in the system \"Rawabi Retail\" contains financial data related to employees, including salaries, deductions, and bank transfers.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل رواتب الموظفين وخصوماتهم وتحويلاتهم المصرفية.",
+   "يوجد تعلق مباشر مع جدول \"employees\" عبر مفتاح \"emp_id\"، مما قد يزيد من مسؤولية الحماية.",
+   "جميع الأعمدة معلقة للتدقيق، مما يستدعي مراجعة شاملة قبل التأكد من الامتثال.",
+   "البيانات المُعلقة تُصنف كسرية (secret) في NDMO، مما يتطلب إجراءات حماية إضافية."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as employee salaries, deductions, and bank transfers.",
+   "There is a direct link to the \"employees\" table via the \"emp_id\" key, which may increase protection responsibilities.",
+   "All columns are pending review, requiring a comprehensive check before confirming compliance.",
+   "The pending data is classified as secret in NDMO, requiring additional protection measures."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول \"hr.payroll\" وما البيانات التي تُستخدم في التحليل؟",
+   "ما هي سياسات الوصول إلى البيانات في الجدول \"hr.payroll\"؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول \"hr.payroll\"؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the \"hr.payroll\" table and what data is used in analysis?",
+   "What are the access policies for data in the \"hr.payroll\" table?",
+   "What is the retention period for data in the \"hr.payroll\" table?"
+  ]
+ }
+}

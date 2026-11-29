@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.47,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة تُعالج، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "The data includes security or criminal records, which can cause severe social harm.",
+    "ar": "تشمل البيانات سجلات الأمن أو الجرائم، والتي يمكن أن تسبب ضرراً اجتماعياً خطيراً."
+   },
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "The data includes minors or people without full legal capacity, which requires special protection.",
+    "ar": "تشمل البيانات بيانات الأطفال أو الأشخاص الذين لا يمتلكون قدرة قانونية كاملة، مما يتطلب حماية خاصة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "The data is shared with other controllers or entities, increasing the likelihood of exposure.",
+    "ar": "البيانات تُشارك مع مُعالجين آخرين أو جهات أخرى، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "The data was obtained from third parties, which may not be known to the data subjects.",
+    "ar": "البيانات تم الحصول عليها من طرف ثالث، والتي قد لا تكون معروفة للأشخاص المعنيين."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the likelihood of misuse.",
+    "ar": "البيانات تُستخدم للتسويق أو التصنيف، مما يزيد من احتمال الاستخدام غير المشروع."
+   }
+  ]
+ }
+}

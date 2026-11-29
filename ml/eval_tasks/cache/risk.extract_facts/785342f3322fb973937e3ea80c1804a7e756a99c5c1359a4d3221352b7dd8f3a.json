@@ -1,0 +1,15 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.93,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "data_subject_categories",
+    "stated": true,
+    "quote": "website visitors"
+   }
+  ]
+ }
+}

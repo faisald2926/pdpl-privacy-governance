@@ -1,0 +1,52 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.0,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Defense Counterintelligence and Security Agency (DCSA)",
+    "name": "Defense Counterintelligence and Security Agency",
+    "role": "independent_controller",
+    "country": "United States"
+   },
+   {
+    "quote": "Job Corps security analyst",
+    "name": "Job Corps security analyst",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "admissions counselor",
+    "name": "admissions counselor",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Division of Personnel Security and Suitability (DPSS) staff",
+    "name": "Division of Personnel Security and Suitability",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Office of the Assistant Secretary for Administration and Management (OASAM)",
+    "name": "Office of the Assistant Secretary for Administration and Management",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "PII is collected from members of the public (U.S citizens)",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "DPSS staff",
+   "value": "team"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.97,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "يتم تسجيل جميع المكالمات التي ترِد إلى خط المساعدة",
+   "value": "organisation_wide"
+  }
+ }
+}

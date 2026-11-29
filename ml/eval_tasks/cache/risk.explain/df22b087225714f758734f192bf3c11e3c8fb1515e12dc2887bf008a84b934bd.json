@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.13,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves serious privacy risks and is likely to cause serious harm.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل خطر خصوصي خطير وربما تؤدي إلى ضرر خطير.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The processing likely causes serious harm to privacy because the inherent risk is very high.",
+    "ar": "المعالجة قد تؤدي إلى ضرر خطير للخصوصية لأن الخطر المتأصل مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The processing involves official identity numbers or documents, which increases the risk of identity fraud.",
+    "ar": "المعالجة تشمل أرقام الهوية الرسمية أو الوثائق، مما يزيد من خطر الاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "The processing includes precise location data, which reveals people's movements and habits.",
+    "ar": "المعالجة تشمل بيانات الموقع الدقيقة، مما يكشف عن حركة الأشخاص وعاداتهم."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "The data was obtained from someone other than the data subject, which may not be known to the people involved.",
+    "ar": "البيانات تم الحصول عليها من شخص غير مُستفيد البيانات، وقد لا يكون الأشخاص المعنيون على علم بذلك."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "The internal access scope is missing, but it is assumed to be broad instead of need-to-know.",
+    "ar": "الوصول الداخلي غير محدد، لكنه مُفترض أن يكون واسعًا بدلًا من الحاجة إلى المعرفة."
+   },
+   {
+    "factor_ids": [
+     "data_subjects_count"
+    ],
+    "en": "The number of individuals affected is missing, but it is assumed to be large-scale processing.",
+    "ar": "عدد الأفراد المتأثرين غير محدد، لكنه مُفترض أن يكون معالجة على نطاق واسع."
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 12.62,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the processing involves sensitive data and continuous monitoring, even with the applied safeguards.",
+  "summary_ar": "الخطر الخصوصي المتبقي لا يزال مرتفعًا جدًا لأن المعالجة تشمل بيانات حساسة ومراقبة مستمرة، حتى مع وجود الإجراءات الوقائية المطبقة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-A1"
+    ],
+    "en": "The processing involves sensitive data (SEV-01), biometric or genetic data (SEV-02), and large-scale processing (SEV-A1), which significantly increase the severity of the risk.",
+    "ar": "تتضمن المعالجة بيانات حساسة (SEV-01)، وبيانات بصمة أو جينية (SE3-02)، ومعالجة على نطاق واسع (SEV-A1)، مما يزيد بشكل كبير من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-05",
+     "LIK-07"
+    ],
+    "en": "The data is transferred or accessed outside the Kingdom (LIK-03), there is continuous monitoring of individuals (LIK-05), and new technology with unknown failure modes is used (LIK-07), increasing the likelihood of a privacy incident.",
+    "ar": "البيانات تُنقل أو تُوصَّل خارج المملكة (LIK-03)، وهناك مراقبة مستمرة للأفراد (LIK-05)، وتقنية جديدة ذات عيوب غير معروفة (LIK-07)، مما يزيد من احتمال وقوع حادث خصوصي."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T07"
+    ],
+    "en": "The processing meets multiple DPIA triggers: sensitive data (DPIA-T01), continuous monitoring (DPIA-T04), use of new technologies (DPIA-T05), and likely serious harm (DPIA-T07).",
+    "ar": "تتوافق المعالجة مع عدة محفزات لإجراء تقييم خصوصية مسبق: بيانات حساسة (DPIA-T01)، مراقبة مستمرة (DPIA-T04)، استخدام تقنيات جديدة (DPIA-T05)، واحتمال ضرر جسيم (DPIA-T07)."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Encryption (MIT-ENCRYPTION) and role-based access control with logging and review (MIT-ACCESS-CONTROL) are applied as safeguards.",
+    "ar": "تم تطبيق التشفير (MIT-ENCRYPTION) وتحكم الوصول بناءً على الأدوار مع تسجيل الأنشطة وتحليلها (MIT-ACCESS-CONTROL) كإجراءات وقائية."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The processors handle data on the controller's behalf (LIK-02), which increases the likelihood of data exposure.",
+    "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المُسيطر (LIK-02)، مما يزيد من احتمال تسرب البيانات."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Some factors are assumed due to lack of information, such as the exact nature of the new technology (LIK-07) and the scope of data processing (SEV-A1).",
+    "ar": "تم افتراض بعض العوامل بسبب عدم توفر المعلومات، مثل طبيعة التقنية الجديدة (LIK-07) ونطاق معالجة البيانات (SEV-A1)."
+   }
+  ]
+ }
+}

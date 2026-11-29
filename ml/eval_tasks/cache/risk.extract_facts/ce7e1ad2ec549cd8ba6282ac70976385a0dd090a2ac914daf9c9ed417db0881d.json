@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.18,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "unclassified photographs",
+    "value": "photo"
+   },
+   {
+    "quote": "probe photographs",
+    "value": "photo"
+   },
+   {
+    "quote": "photographs contained within government photograph systems",
+    "value": "photo"
+   },
+   {
+    "quote": "Federal photograph repositories",
+    "value": "photo"
+   },
+   {
+    "quote": "photographs maintained in the FBI’s Next Generation Identification (NGI) Interstate Photo System (IPS)",
+    "value": "photo"
+   },
+   {
+    "quote": "visa and passport photographs",
+    "value": "photo"
+   },
+   {
+    "quote": "photographs maintained in the Department of Defense’s (DoD) biometric system",
+    "value": "biometric"
+   },
+   {
+    "quote": "drivers’ licenses",
+    "value": "national_address"
+   },
+   {
+    "quote": "identification cards",
+    "value": "national_address"
+   },
+   {
+    "quote": "criminal photographs",
+    "value": "photo"
+   }
+  ]
+ }
+}

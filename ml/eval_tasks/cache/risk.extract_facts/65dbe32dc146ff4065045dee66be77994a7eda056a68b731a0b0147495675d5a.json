@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاتصالات",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "المحادثات",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "طلباته",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "التسجيلات الصوتية",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "التسجيلات الكتابية",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

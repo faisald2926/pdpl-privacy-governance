@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.86,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"delivery.drivers\" في النظام \"Rawabi Retail\" يحتوي على بيانات شخصية لسائقي التوصيل، بما في ذلك الهويات والهاتف والiban.",
+  "about_en": "The table \"delivery.drivers\" in the system \"Rawabi Retail\" contains personal data for delivery drivers, including identities, phone numbers, and iban.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل رقم الهوية (iqama_no)، ورقم الترخيص (license_no)، ورقم الهاتف (mobile)، وiban (payout_iban)، وصور (photo_url).",
+   "جميع الأعمدة مُعلقة للتدقيق، ولا توجد إجراءات حماية محددة مُسجلة.",
+   "البيانات الشخصية مثل رقم الهوية قد تكون مرتبطة بسجلات أخرى في النظام.",
+   "البيانات المُعلقة للتدقيق قد تتضمن معلومات حساسة غير مُصنفة."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal data such as iqama number, license number, mobile number, iban, and photo URL.",
+   "All columns are pending review, and no specific protection measures are registered.",
+   "Personal data such as iqama number may be linked to other records in the system.",
+   "The pending review data may include sensitive information not classified."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين بيانات السائقين في هذا الجدول؟",
+   "هل يتم الوصول إلى هذه البيانات من قبل أطراف خارجية؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing driver data in this table?",
+   "Is this data accessed by external parties?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

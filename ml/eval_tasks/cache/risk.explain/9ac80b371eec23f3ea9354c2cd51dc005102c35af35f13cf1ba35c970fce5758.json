@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.57,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Low because the safeguards significantly reduce the likelihood and severity of the inherent Medium risk.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن الإجراءات الأمنية تقلل بشكل كبير من احتمال وشدة المخاطر الأصلية المتوسطة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Collecting, comparing, or linking datasets from different sources, and linking datasets from different sources increase the risk, but safeguards reduce it.",
+    "ar": "جمع، مقارنة، أو ربط بيانات من مصادر مختلفة، وربط بيانات من مصادر مختلفة يزيد من المخاطر، لكن الإجراءات الأمنية تقلل من ذلك."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Processing that requires continuous monitoring of people and continuous monitoring of individuals increases the risk, but safeguards reduce it.",
+    "ar": "العملية التي تتطلب مراقبة مستمرة للأفراد ومراقبة الأفراد بشكل مستمر تزيد من المخاطر، لكن الإجراءات الأمنية تقلل من ذلك."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affecting more people increases the severity, but safeguards reduce it.",
+    "ar": "العملية الضخمة التي تؤثر على عدد كبير من الأفراد تزيد من الشدة، لكن الإجراءات الأمنية تقلل من ذلك."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handling data on the controller's behalf increases the likelihood, but safeguards reduce it.",
+    "ar": "العملاء الذين يتعاملون مع البيانات نيابة عن المُسيطر يزيدون من الاحتمال، لكن الإجراءات الأمنية تقلل من ذلك."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers and keeping keys separately reduces the risk.",
+    "ar": "إخفاء الهويات المباشرة واحتفاظ المفاتيح بشكل منفصل يقلل من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and periodic review reduces the risk.",
+    "ar": "الوصول بناءً على الأدوار مع تسجيل الأنشطة وفحص دوري يقلل من المخاطر."
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.75,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي كان مرتفعًا جدًا ولم تُستخدم أي ضمانات، لذا يبقى الخطر الخفي مرتفعًا جدًا.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-03"
+    ],
+    "en": "The data processed is sensitive (SEV-01) and includes data that could cause severe social harm (SEV-03).",
+    "ar": "البيانات المعالجة حساسة (SEV-01) وتتضمن بيانات قد تسبب ضررًا اجتماعيًا خطيرًا (SEV-03)."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-06",
+     "LIK-08"
+    ],
+    "en": "The data is shared with other entities (LIK-01), may be accessed outside the Kingdom (LIK-03 - assumed), datasets are linked (LIK-06), and data is obtained from third parties (LIK-08).",
+    "ar": "البيانات مشاركة مع جهات أخرى (LIK-01)، قد تُصلح خارج المملكة (LIK-03 - مفترض)، البيانات من مصادر مختلفة مُرتبطة (LIK-06)، والبيانات تُحصل من طرف ثالث (LIK-08)."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "The processing meets the DPIA triggers: sensitive data (DPIA-T01), linking datasets (DPIA-T02), automated decisions (DPIA-T06), and likely serious harm (DPIA-T07).",
+    "ar": "المعالجة تتوافق مع محفزات DPIA: بيانات حساسة (DPIA-T01)، ربط بيانات من مصادر مختلفة (DPIA-T02)، قرارات تلقائية (DPIA-T06)، وخطر ضرر جسيم (DPIA-T07)."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is required for the final assessment.",
+    "ar": "غائب هدف المعالجة، وهو ضروري لإجراء التقييم النهائي."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied to reduce the risk.",
+    "ar": "لم تُستخدم أي ضمانات لتقليل الخطر."
+   },
+   {
+    "factor_ids": [],
+    "en": "A written DPIA is required due to the high risk.",
+    "ar": "يُطلب إعداد تقرير DPIA كتابي بسبب الخطر المرتفع."
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+  "seed_search": "greedy by database, best of 4000 seeds",
+  "databases": {
+    "allergy_1": "dev",
+    "apartment_rentals": "dev",
+    "behavior_monitoring": "train",
+    "california_schools": "train",
+    "card_games": "test",
+    "chinook_1": "train",
+    "club_1": "train",
+    "codebase_community": "dev",
+    "company_employee": "test",
+    "county_public_safety": "train",
+    "customers_and_addresses": "train",
+    "customers_card_transactions": "train",
+    "debit_card_specializing": "train",
+    "department_store": "dev",
+    "dog_kennels": "test",
+    "driving_school": "train",
+    "e_government": "dev",
+    "e_learning": "test",
+    "election_representative": "train",
+    "european_football_2": "train",
+    "financial": "dev",
+    "formula_1": "train",
+    "gymnast": "test",
+    "hospital_1": "train",
+    "hr_1": "test",
+    "insurance_and_eClaims": "test",
+    "insurance_fnol": "test",
+    "insurance_policies": "train",
+    "loan_1": "train",
+    "perpetrator": "dev",
+    "pets_1": "train",
+    "sakila_1": "train",
+    "scholar": "train",
+    "school_bus": "train",
+    "small_bank_1": "train",
+    "store_1": "train",
+    "student_1": "train",
+    "student_assessment": "train",
+    "student_club": "train",
+    "superhero": "train",
+    "synthea": "test",
+    "thrombosis_prediction": "train",
+    "toxicology": "train",
+    "tracking_grants_for_research": "train",
+    "twitter_1": "train",
+    "voter_1": "train",
+    "voter_2": "train",
+    "wedding": "test"
+  },
+  "counts": {
+    "train": {
+      "databases": 31,
+      "columns": 304
+    },
+    "dev": {
+      "databases": 7,
+      "columns": 73
+    },
+    "test": {
+      "databases": 10,
+      "columns": 125
+    }
+  }
+}

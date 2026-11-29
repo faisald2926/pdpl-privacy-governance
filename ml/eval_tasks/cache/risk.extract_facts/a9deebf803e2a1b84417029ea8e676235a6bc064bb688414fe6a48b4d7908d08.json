@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.19,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Our newsletter goes to 12,000 subscribers",
+   "value": "marketing"
+  },
+  "controller_type": {
+   "quote": "email addresses are stored by Mailchimp",
+   "value": "private_entity"
+  }
+ }
+}

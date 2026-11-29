@@ -1,0 +1,41 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.65,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "A new AI symptom checker",
+    "field": "data_types"
+   },
+   {
+    "quote": "supports doctors for 120,000 patients",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "the model runs at a US vendor",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_types": [
+   "health_condition",
+   "medical_record_number",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "full_name",
+   "national_id",
+   "email",
+   "phone",
+   "national_address",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "consent_or_preference"
+  ]
+ }
+}

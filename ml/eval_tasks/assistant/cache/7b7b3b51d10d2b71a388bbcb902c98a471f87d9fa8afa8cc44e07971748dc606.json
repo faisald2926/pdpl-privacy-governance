@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"flag": "financial", "query": "IBAN", "category": "personal"}}], "seconds": 1.009, "prompt_tokens": 3306, "output_tokens": 33}

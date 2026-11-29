@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.81,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a cloud provider in Bahrain",
+    "name": "cloud provider",
+    "role": "processor",
+    "country": "Bahrain"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "hosted by a cloud provider in Bahrain",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "in Bahrain",
+    "value": "Bahrain"
+   }
+  ]
+ }
+}

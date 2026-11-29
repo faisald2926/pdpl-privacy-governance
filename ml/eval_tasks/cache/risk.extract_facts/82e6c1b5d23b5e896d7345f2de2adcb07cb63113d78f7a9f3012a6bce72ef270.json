@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.57,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "الدخول وخروج",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "على أساس البيانات البيومترية",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "نظام EES",
+   "value": "public_entity"
+  }
+ }
+}

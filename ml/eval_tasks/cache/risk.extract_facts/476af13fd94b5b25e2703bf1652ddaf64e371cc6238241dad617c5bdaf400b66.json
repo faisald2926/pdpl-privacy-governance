@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.84,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "150,000 customers",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "150,000 customers",
+   "value": 150000
+  },
+  "large_scale": {
+   "quote": "150,000 customers",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "Precise delivery locations",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.75,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "أعادت وحدة الاستكشاف تصنيف حقل النص الحر",
+    "field": "data_types"
+   },
+   {
+    "quote": "في تذاكر الدعم إذ يصف العملاء أمراضهم",
+    "field": "data_types"
+   },
+   {
+    "quote": "أصبحت بيانات النشاط حساسة",
+    "field": "serious_harm_likely"
+   },
+   {
+    "quote": "يجب أن ترتفع أولوية المراجعة",
+    "field": "continuous_monitoring"
+   }
+  ],
+  "data_types": [
+   "free_text_personal"
+  ]
+ }
+}

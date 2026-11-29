@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.34,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول 'sales.returns' في نظام 'Rawabi Retail' يحتوي على 2416 صفًا من البيانات غير المعروفة عن الأفراد. البيانات حساسة وسرية. يحتوي على 9 أعمدة، 5 منها بيانات شخصية، 1 بيانات حساسة، و9 أعمدة قيد المراجعة. البيانات تتعلق بالطلبات والتجارة.",
+  "about_en": "This 'sales.returns' table in the 'Rawabi Retail' system contains 2416 rows of unknown individual data. The data is sensitive and secret. It contains 9 columns, 5 of which are personal data, 1 sensitive data, and 9 are under review. The data pertains to orders and commerce.",
+  "privacy_points_ar": [
+   "بيانات حساسة وسرية",
+   "9 أعمدة قيد المراجعة",
+   "بيانات شخصية في نص حر يجب إخفاءها قبل التحليل",
+   "51% من refund_iban بصيغة غير قياسية"
+  ],
+  "privacy_points_en": [
+   "Sensitive and secret data",
+   "9 columns under review",
+   "Personal data in free text should be masked before analysis",
+   "51% of refund_iban is in a non-standard format"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذه البيانات؟",
+   "ما هي سياسة الوصول لهذه البيانات؟",
+   "ما هي سياسة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "What is the access policy for this data?",
+   "What is the retention policy for this data?"
+  ]
+ }
+}

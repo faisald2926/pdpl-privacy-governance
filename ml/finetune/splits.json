@@ -1,0 +1,82 @@
+{
+  "purpose": "Phase 5: fine-tuning ALLaM-7B for discovery.classify_column. Held out by database/company: no database appears in two roles.",
+  "prompt_version": "discovery.classify_column/v1",
+  "models": [
+    "mizan-allam-ft:7b-q4km",
+    "mizan-qwen3-ft:4b-q4km"
+  ],
+  "train": {
+    "synthetic": [
+      "rawabi_retail",
+      "nawras_telecom",
+      "manara_schools"
+    ],
+    "gold": [
+      "gold_train"
+    ]
+  },
+  "dev": {
+    "note": "Calibration and model selection only (dev loss per epoch, calibrator, policy and band thresholds). Never trained on.",
+    "synthetic": [
+      "qafila_logistics"
+    ],
+    "gold": [
+      "gold_dev"
+    ]
+  },
+  "test": {
+    "note": "Untouched: scored once with the final model. data/gold/public_gold_v1_test.jsonl is checked against data/gold/CHECKSUMS before every run.",
+    "synthetic": [
+      "shifa_clinic",
+      "masar_fintech"
+    ],
+    "gold": [
+      "gold_test"
+    ]
+  },
+  "versions": {
+    "v2": {
+      "purpose": "Phase 8: Qwen3-4B v2, the Phase-5 data plus real public tables (data/public/real). Split by source group: a Qatar header family, a UCI dataset or a US portal is in one split only.",
+      "models": [
+        "mizan-qwen3-ft:4b-v2-q4km"
+      ],
+      "train": {
+        "synthetic": [
+          "rawabi_retail",
+          "nawras_telecom",
+          "manara_schools"
+        ],
+        "gold": [
+          "gold_train"
+        ],
+        "real": [
+          "public_real_train"
+        ]
+      },
+      "dev": {
+        "synthetic": [
+          "qafila_logistics"
+        ],
+        "gold": [
+          "gold_dev"
+        ],
+        "real": [
+          "public_real_dev"
+        ]
+      },
+      "test": {
+        "note": "Frozen before any training or tuning: data/public/real/public_real_v1_test.jsonl is checked against data/public/real/CHECKSUMS.",
+        "synthetic": [
+          "shifa_clinic",
+          "masar_fintech"
+        ],
+        "gold": [
+          "gold_test"
+        ],
+        "real": [
+          "public_real_test"
+        ]
+      }
+    }
+  }
+}

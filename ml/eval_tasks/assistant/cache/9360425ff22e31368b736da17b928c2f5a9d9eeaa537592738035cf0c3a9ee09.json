@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"owner": "Legal team", "open_only": true, "overdue_only": false, "limit": 25}}], "seconds": 1.203, "prompt_tokens": 3448, "output_tokens": 41}

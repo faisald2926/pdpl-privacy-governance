@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.9,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "يدّعي الفريق التشفير وضبط الصلاحيات دون أدلة",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "لا يُخفض شيء",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "محفظة إلكترونية برموز البطاقات والآيبان ووصول على مستوى الجهة",
+   "value": true
+  }
+ }
+}

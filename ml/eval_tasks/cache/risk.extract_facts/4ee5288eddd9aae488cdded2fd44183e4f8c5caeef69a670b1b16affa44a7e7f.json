@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.04,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "CCTV footage",
+    "value": "geolocation"
+   },
+   {
+    "quote": "CCTV footage",
+    "value": "photo"
+   },
+   {
+    "quote": "CCTV footage",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

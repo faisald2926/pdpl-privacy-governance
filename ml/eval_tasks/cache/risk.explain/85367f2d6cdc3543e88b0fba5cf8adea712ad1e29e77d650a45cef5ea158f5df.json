@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.51,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing of sensitive data remains high in severity, even after encryption safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات الحساسة ما زالت مرتفعة في الخطورة حتى مع تطبيق إجراءات التشفير.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة يتم معالجتها، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-02"
+    ],
+    "en": "Biometric or genetic data is involved, which cannot be undone if a breach occurs.",
+    "ar": "البيانات البيومترية أو الجينية مُشاركة، والتي لا يمكن إلغاؤها إذا حدث اختراق."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The data is handled by processors on behalf of the controller, which increases the likelihood of a breach.",
+    "ar": "البيانات تُعالج من قبل المُعالجين نيابة عن المُسيطر، مما يزيد من احتمال اختراق."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption is applied at rest and in transit, which reduces the risk but does not eliminate it.",
+    "ar": "تم تطبيق التشفير في الراحة والنقل، مما يقلل المخاطر لكنه لا يزيلها."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "A Data Protection Impact Assessment (DPIA) is required because sensitive data is being processed.",
+    "ar": "يجب إجراء تقييم تأثير المعالجة (DPIA) لأن البيانات الحساسة يتم معالجتها."
+   },
+   {
+    "factor_ids": [
+     "retention_period"
+    ],
+    "en": "Retention period is assumed to be missing, which could increase the risk if data is kept longer than necessary.",
+    "ar": "فترة الاحتفاظ بالبيانات مُفترض أنها مفقودة، والتي قد تزيد المخاطر إذا تم الاحتفاظ بها لفترة أطول من اللازم."
+   }
+  ]
+ }
+}

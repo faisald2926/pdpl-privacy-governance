@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.67,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم الكامل",
+    "value": "full_name"
+   },
+   {
+    "quote": "العمر",
+    "value": "age"
+   },
+   {
+    "quote": "تاريخ الميلاد",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "الجنس",
+    "value": "gender"
+   },
+   {
+    "quote": "العنوان",
+    "value": "national_address"
+   },
+   {
+    "quote": "بيانات الاتصال",
+    "value": "phone"
+   },
+   {
+    "quote": "عنوان البريد الإلكتروني",
+    "value": "email"
+   },
+   {
+    "quote": "رقم الهوية",
+    "value": "national_id"
+   },
+   {
+    "quote": "الحالة الاجتماعية",
+    "value": "marital_status"
+   },
+   {
+    "quote": "معلومات الوظيفة الحالية",
+    "value": "job_info"
+   },
+   {
+    "quote": "معلومات الوظيفة السابقة",
+    "value": "job_info"
+   },
+   {
+    "quote": "معلومات عن المعالين، والزوج، وأفراد الأسرة",
+    "value": "family_member"
+   }
+  ]
+ }
+}

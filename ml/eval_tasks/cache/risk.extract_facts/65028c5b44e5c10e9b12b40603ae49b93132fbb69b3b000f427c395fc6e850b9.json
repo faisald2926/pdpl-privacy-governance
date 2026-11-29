@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.91,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "تسجيل في فعالية عبر جهة تذاكر محلية",
+    "value": "website_visitors"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "لا تخرج من المملكة",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "لا تخرج من المملكة",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "تسجيل في فعالية عبر جهة تذاكر محلية",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

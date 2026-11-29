@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.82,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "HMRC. These will be matched against HMRC records",
+    "name": "HMRC",
+    "role": "processor",
+    "country": "United Kingdom"
+   },
+   {
+    "quote": "Other parts of the DWP. These will be matched against DWP records",
+    "name": "Other parts of the DWP",
+    "role": "processor",
+    "country": "United Kingdom"
+   },
+   {
+    "quote": "Synectics Solutions Limited SIRA. These will be matched against the SIRA adverse fraud databases",
+    "name": "Synectics Solutions Limited SIRA",
+    "role": "processor",
+    "country": "United Kingdom"
+   },
+   {
+    "quote": "Credit Reference Agencies (CRA). These will be matched against credit reference agency data",
+    "name": "Credit Reference Agencies (CRA)",
+    "role": "processor",
+    "country": "United Kingdom"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "We will share records containing personal data with a number of third parties for them to undertake matching on behalf of the Department for Work and Pensions",
+   "value": false
+  },
+  "access_scope": {
+   "quote": "These will be matched against HMRC records and additional HMRC information, appended and fed back to the NFI securely",
+   "value": "need_to_know"
+  }
+ }
+}

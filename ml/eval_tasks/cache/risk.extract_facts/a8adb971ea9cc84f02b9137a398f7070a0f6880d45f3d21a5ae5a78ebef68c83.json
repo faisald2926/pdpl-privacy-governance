@@ -1,0 +1,21 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 3.95,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "large_scale": true,
+  "recipients": [],
+  "transfers_outside_ksa": true,
+  "retention_period": "P90D",
+  "automated_decisions": "solely_automated",
+  "profiling": true,
+  "continuous_monitoring": true,
+  "new_technology": true,
+  "links_datasets_from_different_sources": true,
+  "access_scope": "team",
+  "serious_harm_likely": true,
+  "data_types": []
+ }
+}

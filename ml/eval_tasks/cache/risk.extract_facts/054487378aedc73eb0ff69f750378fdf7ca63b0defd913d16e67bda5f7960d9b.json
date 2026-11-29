@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.11,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "الدائرة ستستخدم معلوماتك الشخصية للمساعدة في إنجاز المعاملات الحدودية",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "الدائرة ستستخدم معلوماتك الشخصية للتحقق من المعلومات الشخصية التي قدمتها",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "الدائرة ستستخدم معلوماتك الشخصية للتحقق من المعلومات الشخصية التي قدمتها في الوقت الذي تقدمت فيه بطلب للحصول على تأشيرة",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "الدائرة ستتعامل مع المعلومات الشخصية وفقا لمبادئ الخصوصية الأسترالية المدرجة في Privacy Act 1988",
+   "value": false
+  }
+ }
+}

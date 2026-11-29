@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.4,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is high and the residual level after safeguards is medium.",
+  "summary_ar": "المستوى الجوهري عالي والمستوى المتبقي بعد الإجراءات الأمنية متوسط.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-07",
+     "SEV-08",
+     "SEV-A1"
+    ],
+    "en": "The data includes credit data, official identity numbers or documents, financial account or card data, and large-scale processing.",
+    "ar": "البيانات تشمل بيانات الائتمان، أرقام الهوية الرسمية أو الوثائق، بيانات الحسابات أو البطاقات المالية، والمعالجة على نطاق واسع."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions affect people without human review.",
+    "ar": "القرارات التي تتخذ بواسطة المعالجة الآلية تؤثر على الناس دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-09"
+    ],
+    "en": "Data is disclosed to other controllers or entities and marketing or profiling use of the data.",
+    "ar": "يتم الكشف عن البيانات لمراقبين أو كيانات أخرى واستخدام التسويق أو التنميط."
+   },
+   {
+    "factor_ids": [
+     "MIT-HUMAN-REVIEW",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Human review of automated decisions and encryption at rest and in transit are applied.",
+    "ar": "يتم تطبيق مراجعة بشرية للقرارات الآلية والتشفير في حالة الراحة وأثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "DPIA is triggered by decisions based on automated processing.",
+    "ar": "يتم تفعيل DPIA بسبب القرارات التي تعتمد على المعالجة الآلية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-05",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "DPIA is triggered by decisions based on automated processing, credit data, official identity numbers or documents, and financial account or card data.",
+    "ar": "يتم تفعيل DPIA بسبب القرارات التي تعتمد على المعالجة الآلية، وبيانات الائتمان، وأرقام الهوية الرسمية أو الوثائق، وبيانات الحسابات أو البطاقات المالية."
+   }
+  ]
+ }
+}

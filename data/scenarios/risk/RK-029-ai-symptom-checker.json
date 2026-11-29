@@ -1,0 +1,109 @@
+{
+  "id": "RK-029",
+  "title": "AI symptom checker in telehealth",
+  "description_en": "A new AI symptom checker supports doctors for 120,000 patients; the model runs at a US vendor.",
+  "description_ar": "أداة ذكية جديدة لفحص الأعراض تدعم الأطباء لـ120,000 مريض، ويعمل النموذج لدى مورد أمريكي.",
+  "facts": {
+    "activity_id": "act-symptoms",
+    "activity_name": "Symptom checker",
+    "purpose": "Triage patients",
+    "purpose_category": "health_care",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "health_condition",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "health"
+        ]
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "date_of_birth",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "patients"
+    ],
+    "data_subjects_count": 120000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Cloud host (fictional)",
+        "role": "processor",
+        "country": "SA"
+      },
+      {
+        "name": "AI vendor (fictional)",
+        "role": "processor",
+        "country": "US"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "US"
+    ],
+    "retention_period": "P5Y",
+    "automated_decisions": "assistive",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": true,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-PROCESSOR-CONTRACT",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-PSEUDONYMISATION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01",
+    "DPIA-T05",
+    "DPIA-T06",
+    "DPIA-T07"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 3,
+  "expected_inherent_level": "very_high",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-ENCRYPTION",
+    "MIT-ACCESS-CONTROL",
+    "MIT-TRANSFER-SAFEGUARDS",
+    "MIT-PROCESSOR-CONTRACT",
+    "MIT-PSEUDONYMISATION"
+  ],
+  "expected_priority": "P1",
+  "notes": "Health 3 + large 1 = 4. Processor 1 + cross-border 2 + new tech 1 = 4 -> 3. 4x3 = very_high. Four likelihood safeguards -> 0 -> 1; pseudonymisation -> 3; 3x1 = medium."
+}

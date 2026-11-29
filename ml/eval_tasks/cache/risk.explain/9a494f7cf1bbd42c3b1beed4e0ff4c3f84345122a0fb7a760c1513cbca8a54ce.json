@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.63,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي لم ينخفض إلى مستوى منخفض، وبالتالي يبقى الخطر الخفي مرتفعًا أيضًا.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة يتم معالجتها، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "The data includes information that could cause severe social harm, such as security or criminal data.",
+    "ar": "تشمل البيانات معلومات قد تسبب ضررًا اجتماعيًا خطيرًا، مثل البيانات الأمنية أو البيانات الجنائية."
+   },
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "The data involves minors or people lacking legal capacity, which increases the severity of the risk.",
+    "ar": "تشمل البيانات بيانات أشخاص غير مقيدين أو أشخاص لا يملكون قدرة قانونية، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "The data is shared with other controllers or entities, increasing the likelihood of exposure.",
+    "ar": "البيانات مشاركة مع مسؤولين آخرين أو جهات أخرى، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which is assumed to increase the likelihood of exposure.",
+    "ar": "البيانات نقلت أو تم الوصول إليها خارج المملكة، وهذا مفترض أن يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "Data is obtained from third parties and used for marketing or profiling, which increases the likelihood of exposure.",
+    "ar": "البيانات تم الحصول عليها من طرف ثالث وتُستخدم لأغراض تسويقية أو تحليل سلوكية، مما يزيد من احتمال التعرض."
+   }
+  ]
+ }
+}

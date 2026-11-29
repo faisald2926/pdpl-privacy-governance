@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_activity", "arguments": {"activity": "كاميرات المراقبة في الفروع"}}], "seconds": 0.815, "prompt_tokens": 3558, "output_tokens": 29}

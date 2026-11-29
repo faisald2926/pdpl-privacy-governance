@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.86,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Data from different sources are linked, increasing the risk of personal data being combined.",
+    "ar": "البيانات من مصادر مختلفة مُرتبطة، مما يزيد من مخاطر تجميع البيانات الشخصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data is obtained from third parties, which may not be known to the data subject.",
+    "ar": "البيانات تم الحصول عليها من طرف ثالث، وقد لا يكون الشخص المعني على علم بها."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the risk of privacy violations.",
+    "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد من مخاطر انتهاك الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, meaning data may be kept indefinitely, increasing risk.",
+    "ar": "لا يوجد فترة احتفاظ محددة، مما يعني أن البيانات قد تُحتفظ بها إلى الأبد، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with unknown failure modes increases the risk of data misuse.",
+    "ar": "تقنية جديدة ذات نماذج فشل غير معروفة تزيد من مخاطر الاستخدام غير المشروع للبيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of data is assumed, which increases the risk of privacy violations.",
+    "ar": "يُفترض استخدام البيانات لأغراض التسويق أو التصنيف، مما يزيد من مخاطر انتهاك الخصوصية."
+   }
+  ]
+ }
+}

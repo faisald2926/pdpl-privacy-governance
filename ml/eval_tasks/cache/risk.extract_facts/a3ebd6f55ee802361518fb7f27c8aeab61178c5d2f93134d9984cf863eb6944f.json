@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.25,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "We use call recordings to: train our staff and improve customer service",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "understand the types of enquiries we receive",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "We store the recordings securely for a minimum of 10 years after the date of the call",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "We use call recordings to: train our staff and improve customer service",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "understand the types of enquiries we receive",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "We understand your personal information is important and we are committed to protecting it",
+   "value": false
+  }
+ }
+}

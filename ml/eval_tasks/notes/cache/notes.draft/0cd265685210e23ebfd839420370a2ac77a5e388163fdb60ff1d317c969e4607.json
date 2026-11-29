@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.55,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على 40 صفًا من الحملات التسويقية في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains 40 rows of marketing campaigns in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "بيانات حساسة: يحتوي الجدول على بيانات شخصية (PDPL) وبيانات سرية (NDMO).",
+   "عمود 'created_by' يحتوي على معرفات الموظفين (employee_id) التي تعتبر بيانات شخصية (PDPL).",
+   "عمود 'audience_members' يحتوي على مفتاح أجنبي (declared foreign key) إلى جدول 'audience_members'.",
+   "عمود 'campaign_id' يحتوي على مفتاح أجنبي (declared foreign key) إلى جدول 'campaigns'."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: The table contains personal (PDPL) and confidential (NDMO) data.",
+   "The 'created_by' column contains employee IDs (employee_id) which are personal (PDPL) data.",
+   "The 'audience_members' column has a declared foreign key to the 'audience_members' table.",
+   "The 'campaign_id' column has a declared foreign key to the 'campaigns' table."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات المفقودة أو غير المكتملة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for this table?",
+   "What missing or incomplete data is in this table?"
+  ]
+ }
+}

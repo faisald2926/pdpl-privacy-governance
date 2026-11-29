@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.48,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "no data leaves the Kingdom",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "no data leaves the Kingdom",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "no data leaves the Kingdom",
+   "value": false
+  }
+ }
+}

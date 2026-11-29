@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_tables", "arguments": {"query": "payments", "limit": 1}}], "seconds": 0.888, "prompt_tokens": 2288, "output_tokens": 26}

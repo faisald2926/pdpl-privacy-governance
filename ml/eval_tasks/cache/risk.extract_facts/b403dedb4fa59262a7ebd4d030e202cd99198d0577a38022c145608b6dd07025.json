@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.6,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "authorised DVSA colleagues",
+    "value": "employees"
+   }
+  ],
+  "large_scale": {
+   "quote": "not used to make automated decisions",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "We may use personal data",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

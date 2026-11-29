@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.79,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول 'app.events' في نظام 'Rawabi Retail' يحتوي على 80,000 صف من البيانات الشخصية، مع أعلى فئة من PDPL هي الشخصية وأعلى مستوى NDMO هو السري.",
+  "about_en": "This 'app.events' table in the 'Rawabi Retail' system contains 80,000 rows of personal data, with the highest PDPL category being personal and the highest NDMO level being secret.",
+  "privacy_points_ar": [
+   "حاليًا 8 من أصل 10 أعمدة في الجدول تحت المراجعة.",
+   "عمود 'lat' و 'lng' يحتويان على بيانات موقع دقيقة تتطلب موافقة.",
+   "عمود 'ip' يحتوي على بيانات عنوان IP التي تعتبر بيانات حساسة."
+  ],
+  "privacy_points_en": [
+   "Currently, 8 out of 10 columns in the table are under review.",
+   "The 'lat' and 'lng' columns contain precise location data that requires consent.",
+   "The 'ip' column contains sensitive IP address data."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي الإجراءات الأمنية المفقودة لهذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for this table?",
+   "What missing safeguards are there for this table?"
+  ]
+ }
+}

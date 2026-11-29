@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.31,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood of a privacy incident remains moderate, but the severity is low.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال وقوع حادث خصوصي ما يزال معتدل، ولكن مستوى الخطورة منخفض.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of a privacy incident.",
+    "ar": "يقوم المُعالِجُون بمعالجة البيانات نيابة عن المُحكِم، مما يزيد من احتمال وقوع حادث خصوصي."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, or data is kept indefinitely. This was assumed because the answer is unknown.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو يتم الاحتفاظ بالبيانات إلى الأبد. هذا تم افتراضه لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "retention_period"
+    ],
+    "en": "The retention period is missing, which is a key factor in determining the risk level.",
+    "ar": "فترة الاحتفاظ مفقودة، وهي عامل رئيسي في تحديد مستوى المخاطر."
+   }
+  ]
+ }
+}

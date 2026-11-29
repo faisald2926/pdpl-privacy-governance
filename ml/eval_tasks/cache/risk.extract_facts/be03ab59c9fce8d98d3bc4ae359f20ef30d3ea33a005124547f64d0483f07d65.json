@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.26,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نجمع بيانات الطلاب",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "من أولياء أمورهم عند التسجيل",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "الاسم وتاريخ الميلاد",
+    "field": "data_types"
+   },
+   {
+    "quote": "الحالة الصحية",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "students"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "health_condition"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.4,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 1500 rows of sick leaves data for employees in the Rawabi Retail system. The data is considered sensitive and secret.",
+  "about_en": "This table contains 1500 rows of sick leaves data for employees in the Rawabi Retail system. The data is considered sensitive and secret.",
+  "privacy_points_ar": [
+   "Data subject: person",
+   "Sensitive data: purpose-limited use only",
+   "Sensitive and personal data categories: highest PDPL category and highest NDMO level",
+   "9 columns in total, 6 personal, 4 sensitive, 9 pending review"
+  ],
+  "privacy_points_en": [
+   "Data subject: person",
+   "Sensitive data: purpose-limited use only",
+   "Sensitive and personal data categories: highest PDPL category and highest NDMO level",
+   "9 columns in total, 6 personal, 4 sensitive, 9 pending review"
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this data?",
+   "Who has access to this data?",
+   "How long is this data retained?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "Who has access to this data?",
+   "How long is this data retained?"
+  ]
+ }
+}

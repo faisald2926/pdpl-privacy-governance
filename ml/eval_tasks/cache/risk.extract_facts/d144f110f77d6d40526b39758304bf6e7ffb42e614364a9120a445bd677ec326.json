@@ -1,0 +1,29 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.21,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a local device vendor's cloud",
+    "name": "local device vendor",
+    "role": "processor",
+    "country": "Saudi Arabia"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "a local device vendor's cloud",
+   "value": false
+  },
+  "transfer_countries": [],
+  "retention_period": {
+   "quote": "not mentioned",
+   "value": "not mentioned"
+  },
+  "access_scope": {
+   "quote": "not mentioned",
+   "value": "organisation_wide"
+  }
+ }
+}

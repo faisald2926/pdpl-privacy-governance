@@ -1,0 +1,60 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.14,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "We get information about pupils from the Department for Education (DfE).",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "We use this to help us plan and carry out our inspections.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We hold it for 3 years.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Section 537A of the Education Act 1996 allows the Department for Education to share individual pupil data from the National Pupil Database with us.",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "We get a unique number for each pupil from the National Pupil Database, and data about: academic performance; age; distance from home to school; start/leave dates; ethnicity; first language; ...",
+    "field": "data_types"
+   },
+   {
+    "quote": "The information we receive from the National Pupil Database does not include pupils’ names.",
+    "field": "data_types"
+   },
+   {
+    "quote": "We will use the data we receive about pupils to select schools to visit.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Before inspection, inspectors use the data to help them decide what to look at during the inspection and to provide evidence for the report they publish.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "For example, they can use the data to compare and comment on the performance of different groups of children.",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "another_law",
+  "data_subject_categories": [
+   "students"
+  ],
+  "retention_period": "P3Y",
+  "data_types": [
+   "national_id",
+   "age",
+   "geolocation",
+   "nationality",
+   "free_text_personal",
+   "minor_indicator"
+  ]
+ }
+}

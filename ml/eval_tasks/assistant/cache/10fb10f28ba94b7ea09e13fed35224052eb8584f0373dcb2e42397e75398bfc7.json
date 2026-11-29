@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "connection_facts", "arguments": {"source": "all"}}], "seconds": 0.872, "prompt_tokens": 3454, "output_tokens": 21}

@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.98,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Visitors' ID numbers",
+    "value": "national_id"
+   },
+   {
+    "quote": "names",
+    "value": "full_name"
+   },
+   {
+    "quote": "photos",
+    "value": "photo"
+   }
+  ]
+ }
+}

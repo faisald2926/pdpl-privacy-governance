@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Claims of 600,000 members",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "600,000 members",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "600,000 members",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "processed by a third-party administrator in the UAE",
+    "field": "recipients"
+   },
+   {
+    "quote": "in the UAE",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "third-party administrator in the UAE",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "Claims of 600,000 members",
+    "field": "insurance_policy"
+   },
+   {
+    "quote": "shared with hospitals",
+    "field": "health_condition"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 600000,
+  "recipients": [
+   {
+    "name": "Third-party administrator",
+    "role": "processor",
+    "country": "AE"
+   },
+   {
+    "name": "Hospitals",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "AE"
+  ],
+  "data_types": [
+   "insurance_policy",
+   "health_condition"
+  ]
+ },
+ "frontier_request": "r0031"
+}

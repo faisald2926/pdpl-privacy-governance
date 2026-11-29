@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.8,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "تقييم مخاطر أمن المعلومات",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "بموجب النظام واللوائح المعمول بها",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "قد نفصح عن بياناتك الشخصية",
+   "value": "private_entity"
+  }
+ }
+}

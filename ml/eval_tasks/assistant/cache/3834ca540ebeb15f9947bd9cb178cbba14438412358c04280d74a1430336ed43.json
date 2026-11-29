@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "segment", "min_residual_level": "low"}}, {"name": "get_activity", "arguments": {"activity": "segment loyalty members for targeted offers"}}], "seconds": 1.189, "prompt_tokens": 2221, "output_tokens": 53}

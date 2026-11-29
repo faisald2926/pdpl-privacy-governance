@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 19.44,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"sales.order_items\" في النظام \"Rawabi Retail\" يحتوي على معلومات مرتبطة بالطلبات والشراء، بما في ذلك تفاصيل المنتجات والكميات والأسعار.",
+  "about_en": "The table 'sales.order_items' in the system 'Rawabi Retail' contains information related to orders and purchases, including product details, quantities, and prices.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل product_id و quantity و unit_price و discount_pct و line_total.",
+   "يوجد تعلقات مع جداول أخرى (orders و products) قد تؤدي إلى تجميع بيانات شخصية.",
+   "جميع الأعمدة معلقة للتدقيق، مما يستدعي مراجعة شاملة.",
+   "يوجد 0.6% من قيم quantity خارج النطاق المعقول."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as product_id, quantity, unit_price, discount_pct, and line_total.",
+   "There are relationships with other tables (orders and products) that could lead to personal data aggregation.",
+   "All columns are pending review, requiring a comprehensive audit.",
+   "0.6% of quantity values are out of range."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول sales.order_items؟",
+   "من لديه الوصول إلى البيانات في هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table sales.order_items?",
+   "Who has access to the data in this table?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

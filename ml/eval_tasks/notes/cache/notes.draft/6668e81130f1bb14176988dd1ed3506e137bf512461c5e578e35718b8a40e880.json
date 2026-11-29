@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.94,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'crm.customers' في النظام 'Rawabi Retail' يحتوي على بيانات العملاء الشخصية، بما في ذلك الأسماء، والهويات الوطنية، والأرقام المحمولة، والبريد الإلكتروني، وغيرها من المعلومات ذات الصلة بالاتصال.",
+  "about_en": "The table 'crm.customers' in the system 'Rawabi Retail' contains personal customer data, including names, national IDs, mobile numbers, email addresses, and other contact-related information.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل الهوية الوطنية، والبريد الإلكتروني، والأرقام المحمولة، والتي قد تتطلب إجراءات حماية إضافية.",
+   "يوجد عدد كبير من الأعمدة التي لم تُراجع بعد، مما قد يؤدي إلى عدم الامتثال للسياسات الخاصة بالخصوصية.",
+   "نسبة كبيرة من السجلات لم تُحدّث منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات.",
+   "يوجد عدد من البيانات التي تجاوزت مدة الاحتفاظ المسموح بها (5 سنوات)، مما يستدعي مراجعة."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal identifiers such as national IDs, email addresses, and mobile numbers, which may require additional protection measures.",
+   "A large number of columns have not been reviewed yet, which may lead to non-compliance with privacy policies.",
+   "A significant portion of the records have not been updated in over 3 years, which may affect data accuracy.",
+   "Some data has exceeded the allowed retention period (5 years), which requires review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من الجدول 'crm.customers' وما هي البيانات التي تُستخدم فيها؟",
+   "من لديه الوصول إلى البيانات في الجدول 'crm.customers' وما هي سياسات الوصول الخاصة به؟",
+   "ما هي سياسات الاحتفاظ بالبيانات في الجدول 'crm.customers' وما هي المعايير المستخدمة؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table 'crm.customers' and what data is it used for?",
+   "Who has access to the data in the table 'crm.customers' and what are the access policies?",
+   "What are the data retention policies for the table 'crm.customers' and what are the criteria used?"
+  ]
+ }
+}

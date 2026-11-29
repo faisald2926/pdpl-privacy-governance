@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.0,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "none",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "none",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "none",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "none",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "none",
+   "value": false
+  }
+ }
+}

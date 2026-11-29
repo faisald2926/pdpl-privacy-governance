@@ -1,0 +1,237 @@
+{
+  "nav": {
+    "label": "Assistant"
+  },
+  "crumbs": {
+    "help": "How Athar works",
+    "settings": "Settings"
+  },
+  "list_separator": ", ",
+  "launcher": {
+    "label": "Ask the assistant",
+    "short": "Ask"
+  },
+  "panel": {
+    "title": "Assistant",
+    "subtitle": "Answers from your catalog and risk register, with their sources.",
+    "engine_ai": "Answers with the local model",
+    "engine_fallback": "AI unavailable: answers from built-in rules",
+    "new": "New conversation",
+    "open_page": "Open the full page with history",
+    "close": "Close the assistant"
+  },
+  "empty": {
+    "title": "Ask about your catalog and risk register",
+    "body": "Every answer is looked up with your own permissions and cites the records it comes from. The assistant never shows data values and leaves legal decisions to the privacy officer."
+  },
+  "suggestions": {
+    "title": "Suggested questions",
+    "about": "Suggested questions about"
+  },
+  "composer": {
+    "label": "Your question",
+    "placeholder": "Ask about your data or its risks…",
+    "send": "Send",
+    "stop": "Stop",
+    "hint": "Enter sends, Shift + Enter starts a new line. E-mails, phone numbers, IDs, IBANs and card numbers are masked before anything is sent to the model."
+  },
+  "engine": {
+    "ai": "AI answer",
+    "fallback": "Answered without AI"
+  },
+  "reasons": {
+    "ai_disabled": "AI is switched off in the platform settings.",
+    "ai_unreachable": "The local AI server could not be reached.",
+    "ai_timeout": "The model took longer than the time limit.",
+    "ai_model_not_found": "The selected model is not installed on the AI server.",
+    "ai_invalid_output": "The model's answer could not be used.",
+    "ai_step_limit": "The model used up its lookup steps.",
+    "ai_ungrounded": "The model's answer was not based on any lookup, so it was not shown.",
+    "ai_server_error": "The AI server reported an error.",
+    "ai_request_rejected": "The AI server refused the request.",
+    "user_choice": "An answer without AI was requested.",
+    "unknown": "The AI could not answer."
+  },
+  "unavailable": {
+    "title_no_ai": "Answering without AI",
+    "title_partial": "Some questions can't be answered",
+    "no_ai": "{{reason}} The assistant still answers the most common questions with built-in rules and the same sources.",
+    "discovery": "Questions about the data catalog are unavailable: {{reason}}",
+    "risk": "Questions about the risk register are unavailable: {{reason}}"
+  },
+  "unavailable_reasons": {
+    "module_off": "Discovery or Risk assessment is not installed or is turned off.",
+    "no_permission": "your role is not allowed to read this module.",
+    "explore_missing": "the installed module does not offer the exploration interface yet."
+  },
+  "steps": {
+    "search": "Searching the catalog…",
+    "table": "Reading the table…",
+    "tables": "Listing tables…",
+    "sources": "Checking the data sources…",
+    "joins": "Tracing joins…",
+    "linkability": "Following links between tables…",
+    "domains": "Reading the data domains…",
+    "review": "Checking the review queue…",
+    "value": "Checking data value and quality…",
+    "activities": "Reading the activity register…",
+    "activity": "Reading the processing activity…",
+    "assessment": "Reading the risk assessment…",
+    "compare": "Comparing before and after…",
+    "help": "Looking up how Athar works…",
+    "find": "Finding what you named…",
+    "column": "Reading the column…",
+    "insights": "Reading the data map's insights…",
+    "connection": "Reading how Athar reads the source…",
+    "actions": "Reading the action board…",
+    "lookup": "Looking it up…",
+    "thinking": "Thinking…",
+    "writing": "Writing the answer…"
+  },
+  "steps_done": {
+    "search": "catalog search",
+    "table": "table",
+    "tables": "table list",
+    "sources": "data sources",
+    "joins": "join path",
+    "linkability": "linkability",
+    "domains": "data domains",
+    "review": "review queue",
+    "value": "data value",
+    "activities": "activity register",
+    "activity": "processing activity",
+    "assessment": "risk assessment",
+    "compare": "before and after",
+    "help": "platform help",
+    "find": "search",
+    "column": "column",
+    "insights": "data map insights",
+    "connection": "connection view",
+    "actions": "action board",
+    "lookup": "lookup"
+  },
+  "message": {
+    "answer": "Assistant answer",
+    "sources": "Sources",
+    "no_sources": "No record was looked up for this answer.",
+    "looked_up": "Looked up: {{steps}}",
+    "helpful": "Helpful",
+    "not_helpful": "Not helpful",
+    "stopped": "Stopped",
+    "empty": "No answer was written.",
+    "error": "The answer could not be completed. Try again.",
+    "masked": "Masked before sending: {{kinds}}",
+    "ungrounded": "This answer is not based on a lookup. Check it before relying on it.",
+    "grounding": "Statements the looked-up records did not support were removed from this answer."
+  },
+  "masked": {
+    "email": "e-mail",
+    "phone": "phone number",
+    "national_id": "ID number",
+    "iban": "IBAN",
+    "card": "card number",
+    "number": "long number"
+  },
+  "citation": {
+    "source": "Data source",
+    "table": "Table on the data map",
+    "column": "Column in the catalog",
+    "join_path": "Join path on the data map",
+    "linkability": "Linkability trace on the data map",
+    "domain": "Data domain",
+    "review_queue": "Review queue",
+    "value": "Data value",
+    "activity": "Processing activity",
+    "assessment": "Risk assessment",
+    "help": "How Athar works",
+    "map": "Data map insights",
+    "connection": "How Athar reads this source",
+    "actions": "Action board"
+  },
+  "page": {
+    "title": "Assistant",
+    "description": "Ask in Arabic or English about your data catalog and risk register. Answers are looked up with your permissions, cite their sources and are marked when AI wrote them.",
+    "help_link": "How Athar works",
+    "history_title": "Your conversations",
+    "history_empty": "No conversations yet. Your questions appear here.",
+    "retention_one": "Conversations are deleted {{formatted}} day after their last message.",
+    "retention_other": "Conversations are deleted {{formatted}} days after their last message.",
+    "delete": "Delete conversation",
+    "delete_confirm_title": "Delete this conversation?",
+    "delete_confirm_body": "Its questions and answers are removed for good. Ratings you gave stay, without text, for evaluation.",
+    "deleted": "Conversation deleted",
+    "delete_all": "Delete all my history",
+    "delete_all_confirm_title": "Delete all your conversations?",
+    "delete_all_confirm_body": "Every question and answer you have in the assistant is removed for good. This cannot be undone.",
+    "deleted_all": "History deleted",
+    "settings_link": "Settings"
+  },
+  "help": {
+    "title": "How Athar works",
+    "description": "The curated notes the assistant answers from when you ask how the platform itself works.",
+    "contents": "Topics",
+    "ask": "Ask about this"
+  },
+  "card": {
+    "ask": "Ask a question",
+    "history": "Conversations"
+  },
+  "status": {
+    "no_sources": "Neither the data catalog nor the risk register is available, so only questions about how Athar works can be answered.",
+    "ai_disabled": "AI is switched off: the assistant answers common questions with built-in rules.",
+    "ai_unreachable": "The local AI server is unreachable: the assistant answers common questions with built-in rules.",
+    "ai_model_not_found": "The assistant's model is not installed: it answers common questions with built-in rules.",
+    "partial": "The data catalog or the risk register is not connected, so some questions can't be answered."
+  },
+  "audit_actions": {
+    "conversation_started": "Started an assistant conversation",
+    "question_answered": "Asked the assistant a question",
+    "feedback_recorded": "Rated an assistant answer",
+    "conversation_deleted": "Deleted an assistant conversation",
+    "history_deleted": "Deleted their assistant history",
+    "settings_updated": "Changed the assistant settings",
+    "retention_purged": "Deleted expired assistant conversations"
+  },
+  "entry": {
+    "title": "Ask about your data and your risks",
+    "description": "Grounded answers from the data catalog and the risk register, each with links to the records it used. It never shows data values or gives a legal verdict.",
+    "suggested": "Suggested questions",
+    "hint": "For example: where we keep national IDs, how two tables are joined, or what is missing before an assessment can be approved."
+  },
+  "settings": {
+    "title": "Assistant settings",
+    "description": "How long conversations are kept and how much work the AI may do for one question. The model is chosen in the platform settings.",
+    "back": "Back to the assistant",
+    "load_failed": "The settings could not be loaded. Try again shortly.",
+    "limits_title": "Retention and limits",
+    "limits_description": "Changes apply to the next question. Expired conversations are hidden at once and deleted by the daily retention job.",
+    "retention": "Keep conversations for",
+    "retention_platform": "The platform's period",
+    "retention_custom": "A custom period",
+    "retention_platform_help": "Conversations follow the platform's retention period for samples: {{days}} days now.",
+    "retention_platform_help_generic": "Conversations will follow the platform's retention period for samples.",
+    "retention_days": "Days to keep a conversation",
+    "retention_days_help": "Counted from the conversation's last message. Ratings are kept for evaluation without the conversation's text.",
+    "max_steps": "Model calls per question",
+    "max_steps_help": "The last call offers no tools, so the model must answer. Beyond the limit the built-in rules answer.",
+    "time_budget": "Time budget per question",
+    "time_budget_help": "When it runs out, the built-in rules answer and say why.",
+    "days": "days",
+    "seconds": "s",
+    "range": "Enter a whole number from {{min}} to {{max}}.",
+    "model_line": "Model used for answers:",
+    "model_where": "Choose the model for the task \"assistant.chat\" in the platform settings.",
+    "save": "Save settings",
+    "saved": "Assistant settings saved.",
+    "save_failed": "The settings were not saved.",
+    "save_failed_code": "The settings were not saved ({{code}}).",
+    "feedback_title": "Ratings",
+    "feedback_description": "Thumbs up and down given to answers, by engine and model. Comments are not shown here.",
+    "feedback_empty": "No answer has been rated yet.",
+    "feedback_total": "Ratings",
+    "feedback_up": "Helpful",
+    "feedback_down": "Not helpful",
+    "engine_ai": "AI answers",
+    "engine_fallback": "Answered without AI"
+  }
+}

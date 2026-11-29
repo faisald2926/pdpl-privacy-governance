@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.22,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a local email service",
+    "name": "local email service",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "access_scope": {
+   "quote": "consent-based",
+   "value": "need_to_know"
+  }
+ }
+}

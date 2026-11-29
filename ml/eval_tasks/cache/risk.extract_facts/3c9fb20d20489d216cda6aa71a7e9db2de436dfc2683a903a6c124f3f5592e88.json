@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.25,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Claims of 600,000 members",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "processed by a third-party administrator",
+    "value": "employee_id"
+   },
+   {
+    "quote": "shared with hospitals",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

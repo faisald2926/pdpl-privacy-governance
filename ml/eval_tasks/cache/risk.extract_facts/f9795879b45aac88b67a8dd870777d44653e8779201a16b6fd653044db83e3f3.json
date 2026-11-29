@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.53,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Visitors' ID numbers",
+    "value": "website_visitors"
+   }
+  ],
+  "large_scale": {
+   "quote": "no recipients",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "Visitors' ID numbers",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.75,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الرسائل الإلكترونية",
+    "value": "email"
+   },
+   {
+    "quote": "مخرجات الاستطلاعات",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "بيانات المستخدمين",
+    "value": "full_name"
+   },
+   {
+    "quote": "الاحتفاظ بها فقط للمدة اللازمة",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "يربط جدول المدفوعات \"sales.payments\" بالطلبات عبر عمود \"order_id\"، حيث يشير إلى جدول الطلبات \"sales.orders\" باستخدام نفس اسم العمود \"order_id\". هذا الربط معلَّن (declared) ويعني أن كل عملية دفع مرتبطة بطلب معين.", "tool_calls": [], "seconds": 1.854, "prompt_tokens": 4383, "output_tokens": 74}

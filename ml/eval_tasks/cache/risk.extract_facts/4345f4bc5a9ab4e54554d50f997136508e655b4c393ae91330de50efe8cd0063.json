@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.62,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "صغار السن والشباب الذين تتراوح أعمارهم بين 5 الى19 عامًا",
+    "value": "students"
+   },
+   {
+    "quote": "الوالدين",
+    "value": "business_contacts"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "صغار السن والشباب الذين تتراوح أعمارهم بين 5 الى19 عامًا",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "التقاط مجموعة واسعة من الأبعاد التعليمية",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "الوالدين",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.66,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "still images",
+    "value": "photo"
+   },
+   {
+    "quote": "video recording",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "audio recording",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "still images of vehicle registration number",
+    "value": "photo"
+   },
+   {
+    "quote": "location and movement data",
+    "value": "geolocation"
+   },
+   {
+    "quote": "your name and address",
+    "value": "full_name"
+   },
+   {
+    "quote": "vehicle registration number",
+    "value": "national_id"
+   },
+   {
+    "quote": "driving licence number",
+    "value": "national_id"
+   },
+   {
+    "quote": "any other data deemed necessary",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

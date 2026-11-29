@@ -1,0 +1,37 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.13,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the severity remains high but the likelihood was reduced by safeguards.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن الخطورة تبقى مرتفعة لكن الاحتمال تمت تقليله بفضل الإجراءات الأمنية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T03",
+     "SEV-06",
+     "SEV-A1"
+    ],
+    "en": "The data involves people lacking legal capacity or minors, and large-scale processing, which increases severity.",
+    "ar": "تشمل البيانات أشخاصًا لا يملكون قدرة قانونية كاملة أو أطفالًا، وتعمل على نطاق واسع، مما يزيد من الخطورة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-08"
+    ],
+    "en": "The data is handled by processors on behalf of the controller, and it comes from third parties, increasing the likelihood.",
+    "ar": "تُعالج البيانات من قبل مُعالجي البيانات نيابة عن المُسيطر، وتُحصل من طرف ثالث، مما يزيد من الاحتمال."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Access controls and encryption reduce the likelihood, but the severity remains high.",
+    "ar": "التحكم في الوصول والشفير يقللان من الاحتمال، لكن الخطورة تبقى مرتفعة."
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.15,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "البريد الالكتروني",
+    "value": "email"
+   },
+   {
+    "quote": "رقم الجوال",
+    "value": "phone"
+   },
+   {
+    "quote": "رقم الجوال",
+    "value": "phone"
+   },
+   {
+    "quote": "رقم الجوال",
+    "value": "phone"
+   },
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "رقم الجوال",
+    "value": "phone"
+   }
+  ]
+ }
+}

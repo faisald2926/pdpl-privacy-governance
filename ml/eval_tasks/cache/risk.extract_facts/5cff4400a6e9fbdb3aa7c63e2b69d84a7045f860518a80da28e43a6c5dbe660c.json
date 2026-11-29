@@ -1,0 +1,59 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.64,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لا تقوم منصة \"حكومي\" بجمع معلومات شخصية عن المستخدمين إلا في حال احتياجها ضمن خدمات محددة متعلقة بلحظات الحياة.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يتم استخدام كل المعلومات التي يتم جمعها للأغراض المعلن عنها فقط.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "بناءً على الفقرة 1، يتم جمع كافة المعلومات الشخصية عن المستخدمين من خلال ما يقدمونه.",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "لن يتم نشر أو مشاركة المعلومات المجمَّعة عن المستخدمين مع أي طرف إلا الأطراف المعلن عنها وللأسباب المحددة فقط.",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "الأطراف المعلن عنها",
+    "role": "independent_controller",
+    "country": "SA"
+   }
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "iban",
+   "card_number",
+   "salary_income",
+   "job_info"
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"transfers_outside_ksa": true}}], "seconds": 0.924, "prompt_tokens": 2123, "output_tokens": 25}

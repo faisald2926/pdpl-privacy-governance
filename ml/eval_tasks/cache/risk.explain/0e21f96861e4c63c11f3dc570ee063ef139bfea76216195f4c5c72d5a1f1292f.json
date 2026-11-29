@@ -1,0 +1,29 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.08,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the processing involves sensitive data that could cause serious harm.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن المعالجة تشمل بيانات حساسة قد تؤدي إلى ضرر جسيم.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The processing involves sensitive data, including health data and data that could cause severe social harm, which are considered severe under the PDPL.",
+    "ar": "المعالجة تشمل بيانات حساسة، بما في ذلك بيانات صحية وبيانات قد تؤدي إلى ضرر اجتماعي جسيم، والتي تُعتبر جسيمة وفقاً للقانون."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is an assumed fact that could affect the risk level.",
+    "ar": "غائب هدف المعالجة، وهو حقيقة مفترضة قد تؤثر على مستوى الخطر."
+   }
+  ]
+ }
+}

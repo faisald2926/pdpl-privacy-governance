@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.07,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "شركات التأمين لمطالبات السداد",
+    "name": "شركات التأمين",
+    "role": "independent_controller",
+    "country": "none"
+   }
+  ],
+  "retention_period": {
+   "quote": "نحتفظ بالسجلات الطبية عشر سنوات",
+   "value": "عشر سنوات"
+  },
+  "access_scope": {
+   "quote": "نحتفظ بالسجلات الطبية عشر سنوات",
+   "value": "organisation_wide"
+  }
+ }
+}

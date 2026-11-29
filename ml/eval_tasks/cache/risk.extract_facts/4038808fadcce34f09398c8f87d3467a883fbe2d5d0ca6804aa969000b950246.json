@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.87,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "تقييمات الأداء في أداة سحابية للموارد البشرية",
+   "value": "employment_hr"
+  }
+ }
+}

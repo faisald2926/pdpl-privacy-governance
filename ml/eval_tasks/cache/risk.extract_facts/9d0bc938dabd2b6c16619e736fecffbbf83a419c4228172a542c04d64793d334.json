@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.61,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الأسماء",
+    "value": "full_name"
+   },
+   {
+    "quote": "أرقام الهويات الشخصية",
+    "value": "national_id"
+   },
+   {
+    "quote": "العناوين",
+    "value": "street_address"
+   },
+   {
+    "quote": "أرقام التواصل",
+    "value": "phone"
+   },
+   {
+    "quote": "صور المستخدم",
+    "value": "photo"
+   },
+   {
+    "quote": "طلبات خدمات دعم العملاء",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "البلاغات المُستلمة منك",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "ملفات تعريف الارتباط",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "تاريخ زيارتك ووقتها",
+    "value": "geolocation"
+   },
+   {
+    "quote": "نوع متصفح الإنترنت الذي تستخدمه",
+    "value": "device_id"
+   },
+   {
+    "quote": "خدمات أبشر أو يقين",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

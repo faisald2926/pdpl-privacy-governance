@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"needs_attention": true}}], "seconds": 0.981, "prompt_tokens": 2130, "output_tokens": 20}

@@ -1,0 +1,59 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.55,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-08"
+    ],
+    "en": "Credit and financial data increase severity because they can lead to direct financial loss.",
+    "ar": "بيانات الائتمان والمالية تزيد من مستوى الخطورة لأنها قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09"
+    ],
+    "en": "Use of new technology and marketing/profiling increases likelihood of data misuse.",
+    "ar": "استخدام التكنولوجيا الجديدة واستخدام البيانات للتسويق أو التصنيف يزيد من احتمال الاستخدام غير المشروع للبيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Broad internal access means more people can see the data, increasing risk.",
+    "ar": "الوصول الداخلي الواسع يعني أن أكثر الأشخاص يمكنهم رؤية البيانات، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of data is a factor that increases likelihood.",
+    "ar": "استخدام البيانات للتسويق أو التصنيف هو عامل يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with unknown failure modes increases likelihood of data issues.",
+    "ar": "التكنولوجيا الجديدة مع عدم معرفة أوجه الفشل تزيد من احتمال مشاكل البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-04"
+    ],
+    "en": "Unknown data sharing, processing by third parties, transfers outside the Kingdom, and no retention period are missing facts that affect likelihood.",
+    "ar": "البيانات غير المعروفة، معالجة بواسطة طرف ثالث، نقل البيانات خارج المملكة، وعدم وجود فترة احتفاظ هي عوامل مفقودة تؤثر على احتمال المخاطر."
+   }
+  ]
+ }
+}

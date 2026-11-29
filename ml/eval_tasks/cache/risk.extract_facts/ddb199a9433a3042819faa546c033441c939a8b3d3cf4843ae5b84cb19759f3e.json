@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.78,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "fingerprints",
+    "value": "biometric"
+   },
+   {
+    "quote": "templates",
+    "value": "biometric"
+   }
+  ]
+ }
+}

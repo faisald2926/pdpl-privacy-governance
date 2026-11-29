@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.58,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the safeguards significantly reduced the likelihood and severity of potential risks.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات الوقائية هو منخفض لأن الإجراءات الوقائية خفّضت بشكل كبير احتمال وشدة المخاطر المحتملة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The likelihood was reduced because the processors handle the data on the controller's behalf, which lowers the direct responsibility.",
+    "ar": "تم تقليل الاحتمال لأن المُعالِج يتعامل مع البيانات نيابة عن المُحكِم، مما يقلل المسؤولية المباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood, but safeguards help mitigate this risk.",
+    "ar": "مراقبة الأفراد بشكل مستمر تزيد من الاحتمال، لكن الإجراءات الوقائية تساعد في تقليل هذا المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with less-known failure modes increases the likelihood, but safeguards help manage this risk.",
+    "ar": "التقنية الجديدة ذات الأنماط الفشل غير المعروفة تزيد من الاحتمال، لكن الإجراءات الوقائية تساعد في إدارة هذا المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and periodic review reduces the likelihood of unauthorized access.",
+    "ar": "الوصول المُستندة إلى الأدوار مع تسجيل الأنشطة وفحص دوري يقلل من احتمال الوصول غير المصرح به."
+   },
+   {
+    "factor_ids": [
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Processor agreement with IR Art. 17 clauses and compliance checks ensure data handling meets legal requirements.",
+    "ar": "اتفاقية مع المُعالِج تتضمن بنود المادة 17 من الإرشادات وفحوصات الامتثال تضمن معالجة البيانات وفقًا للمتطلبات القانونية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "A DPIA is required because the processing involves continuous monitoring, new technologies, and automated decisions.",
+    "ar": "يجب إجراء تقييم تأثير الخصوصية لأن المعالجة تشمل مراقبة مستمرة، تقنيات جديدة، واتخاذ قرارات تلقائية."
+   }
+  ]
+ }
+}

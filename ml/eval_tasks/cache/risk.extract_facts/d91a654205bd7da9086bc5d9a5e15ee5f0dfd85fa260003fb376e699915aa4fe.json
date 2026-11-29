@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.12,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "provide better service",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "record most calls to our contact centres",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.38,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "did not say who receives the data",
+    "name": "none",
+    "role": "other",
+    "country": "none"
+   }
+  ],
+  "no_recipients": {
+   "quote": "did not say who receives the data",
+   "value": true
+  },
+  "transfers_outside_ksa": {
+   "quote": "whether data leaves the Kingdom",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "whether data leaves the Kingdom",
+    "value": "none"
+   }
+  ],
+  "retention_period": {
+   "quote": "how long it is kept",
+   "value": "none"
+  },
+  "access_scope": {
+   "quote": "how many customers are involved",
+   "value": "organisation_wide"
+  }
+ }
+}

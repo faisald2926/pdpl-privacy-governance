@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.9,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'sales.order_items' في نظام 'Rawabi Retail' يحتوي على 84316 صفًا مرتبطًا بالطلبات والتجارة.",
+  "about_en": "The 'sales.order_items' table in the 'Rawabi Retail' system contains 84316 rows related to orders and commerce.",
+  "privacy_points_ar": [
+   "حماية البيانات الشخصية الحساسة",
+   "التحقق من العلاقات مع الجداول الأخرى",
+   "تأكيد وجود ضوابط حماية البيانات",
+   "مراجعة الأعمدة التي لم يتم مراجعتها بعد"
+  ],
+  "privacy_points_en": [
+   "Protect sensitive personal data",
+   "Verify relationships with other tables",
+   "Confirm the presence of data protection controls",
+   "Review columns that are still pending review"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات؟",
+   "ما هي البيانات المفقودة أو غير الواضحة؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy?",
+   "What missing or unclear data is there?"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.63,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "immigration and non-immigration benefits",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "Freedom of Information Act and Privacy Act",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "USCIS receives immigration requests",
+   "value": "public_entity"
+  }
+ }
+}

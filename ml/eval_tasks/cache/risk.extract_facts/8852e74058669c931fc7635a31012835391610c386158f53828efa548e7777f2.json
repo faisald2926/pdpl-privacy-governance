@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.61,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الأشخاص الذين تتراوح أعمارهم بين 50 و 74 عاما",
+    "value": "patients"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "يزودنا مركز طبيبك العام بمعلومات الاتصال الخاصة بك",
+    "value": "third_party"
+   }
+  ]
+ }
+}

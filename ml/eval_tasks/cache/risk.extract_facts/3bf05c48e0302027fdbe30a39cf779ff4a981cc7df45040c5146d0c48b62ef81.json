@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.4,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "deleted from the EDCC databases at the latest 3 (three) years",
+   "value": "3 years"
+  },
+  "access_scope": {
+   "quote": "only authorised staff who need it, role-based",
+   "value": "need_to_know"
+  }
+ }
+}

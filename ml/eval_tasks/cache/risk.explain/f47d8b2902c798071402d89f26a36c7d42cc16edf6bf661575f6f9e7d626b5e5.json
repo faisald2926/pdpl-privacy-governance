@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.97,
+ "ok": true,
+ "output": {
+  "summary_en": "Inherent level is Low, Residual level is also Low, Review priority is P4, DPIA triggers are none, Severity factors are none, Likelihood factors include LIK-02, and Safeguards applied include MIT-ENCRYPTION, while Safeguards not applied include MIT-TRANSFER-SAFEGUARDS.",
+  "summary_ar": "مستوى الخطر الأصلي منخفض، ومستوى الخطر المتبقي أيضًا منخفض، وأولوية المراجعة هي P4، ولا توجد محفزات لـ DPIA، وعوامل الخطورة غير موجودة، وعوامل الاحتمالية تشمل LIK-02، وتدابير الحماية المطبقة تشمل MIT-ENCRYPTION، بينما تدابير الحماية غير المطبقة تشمل MIT-TRANSFER-SAFEGUARDS.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf.",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit is applied.",
+    "ar": "يتم تطبيق التشفير في حالة الراحة وأثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented safeguards for data transmission are not applied.",
+    "ar": "لم يتم تطبيق الضمانات الموثقة لنقل البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption is assumed to be applied.",
+    "ar": "يفترض تطبيق التشفير."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Transfer safeguards are not applied.",
+    "ar": "لم يتم تطبيق الضمانات لنقل البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption is not assumed to be applied.",
+    "ar": "التشفير غير مفترض."
+   }
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.71,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

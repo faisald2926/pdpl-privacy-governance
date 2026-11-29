@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.29,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "ملفات العملاء",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "مجموعة بيانات من وسيط بيانات",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "لأغراض التسويق بالبريد",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

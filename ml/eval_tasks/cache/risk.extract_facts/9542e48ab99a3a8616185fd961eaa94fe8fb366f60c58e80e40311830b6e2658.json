@@ -1,0 +1,29 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.24,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "ستقوم أصول بيانات الإعاقة الوطنية (National Disability Data Asset) بتجميع معلومات غير محددة الهوية من وكالات حكومية مختلفة",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "تعمل وزارة الخدمات الاجتماعية Department of Social Services مع مكتب الإحصاء الأسترالي (ABS) والمعهد الأسترالي للصحة والرعاية (AIHW) لإنشاء أصول بيانات الإعاقة الوطنية",
+    "field": "recipients"
+   },
+   {
+    "quote": "تشارك الولايات والأقاليم ومجتمع الإعاقة أيضًا في إنشاء الأصول وتقرير كيفية استخدامها",
+    "field": "recipients"
+   }
+  ],
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_types": [
+   "free_text_personal"
+  ]
+ }
+}

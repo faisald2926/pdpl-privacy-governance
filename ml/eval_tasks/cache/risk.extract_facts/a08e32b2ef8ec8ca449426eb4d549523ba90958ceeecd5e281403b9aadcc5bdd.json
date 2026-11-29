@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.57,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "TSA would instruct an aircraft operator to process the individual in the normal manner",
+   "value": "assistive"
+  },
+  "continuous_monitoring": {
+   "quote": "match identifying information of aviation passengers and certain non-travelers against the consolidated and integrated terrorist watch list",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "match identifying information of aviation passengers and certain non-travelers against the consolidated and integrated terrorist watch list",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "minimizing false matches and protecting personally identifiable information",
+   "value": true
+  }
+ }
+}

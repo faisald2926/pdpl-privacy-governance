@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 14.37,
+ "ok": true,
+ "output": {
+  "meaning_en": "The organisation's own reference data: products, suppliers and figures.",
+  "meaning_ar": "بيانات المرجعية الخاصة بالمؤسسة: المنتجات والموردين والمؤشرات.",
+  "contents_en": "52 elements in 8 tables (catalog.products, finance.supplier_invoices, catalog.stores, catalog.categories, finance.suppliers (+3)): published / public information (15), product / sku / price list (11), internal key / reference / status code (10), aggregated business figure (7), timestamp / audit date (6), company cr / vat / supplier code (3).",
+  "contents_ar": "52 عنصرًا في 8 جداول (catalog.products، finance.supplier_invoices، catalog.stores، catalog.categories، finance.suppliers (+3)): معلومات منشورة / عامة (15)، منتج / SKU / قائمة الأسعار (11)، مفتاح داخلي / مرجع / كود الحالة (10)، مؤشرات تجارية مجمعة (7)، توقيت / تاريخ المراجعة (6)، كود الشركة / ضريبة القيمة المضافة / كود المورد (3).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 0 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر ينتمي إلى هذا المجال؛ مفاتيح، كودات، وتوقيتات الجداول التي تمتلك بيانات شخصية معظمها من هذا المجال. لا يوجد عناصر شخصية، ولا يوجد عناصر حساسة.",
+  "relations_en": "Linked to Employment (in 3 shared tables); Contact (in 1 shared tables); Identity (in 1 shared tables); Financial (in 1 shared tables).",
+  "relations_ar": "مرتبطة بالتوظيف (في 3 جداول مشتركة)؛ الاتصال (في جدول واحد مشترك)؛ الهوية (في جدول واحد مشترك)؛ المالية (في جدول واحد مشترك)."
+ }
+}

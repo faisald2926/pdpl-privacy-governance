@@ -1,0 +1,33 @@
+/* Risk data-flow map: keyboard focus and theme colours for the React Flow canvas. */
+.risk-flow .react-flow {
+  --xy-background-color: transparent;
+  --xy-controls-button-background-color: var(--c-surface);
+  --xy-controls-button-background-color-hover: var(--c-surface-3);
+  --xy-controls-button-color: var(--c-fg-muted);
+  --xy-controls-button-border-color: var(--c-line);
+  --xy-attribution-background-color: transparent;
+  font-family: inherit;
+}
+
+.risk-flow .react-flow__node:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 4px;
+  border-radius: 10px;
+}
+
+.risk-flow .react-flow__controls {
+  box-shadow: none;
+  border: 1px solid var(--c-line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.risk-flow .react-flow__controls-button:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: -2px;
+}
+
+.risk-flow .react-flow__attribution {
+  font-size: 10px;
+  opacity: 0.7;
+}

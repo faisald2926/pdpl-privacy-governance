@@ -1,0 +1,7 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.34,
+ "ok": true,
+ "output": {}
+}

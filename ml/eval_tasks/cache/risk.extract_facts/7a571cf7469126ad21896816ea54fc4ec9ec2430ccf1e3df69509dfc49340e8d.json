@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.57,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "We may collect statistical information",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to help us improve the Service and understand how it is being used",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "This information is aggregated and does not identify you personally",
+    "field": "data_types"
+   },
+   {
+    "quote": "event type and session, timestamps",
+    "field": "data_types"
+   },
+   {
+    "quote": "the type of device being used",
+    "field": "data_types"
+   },
+   {
+    "quote": "Your My Health Account details (including NHI number",
+    "field": "data_types"
+   },
+   {
+    "quote": "age, address (suburb, town, and postcode and relevant Health New Zealand district)",
+    "field": "data_types"
+   },
+   {
+    "quote": "ethnicity, gender, New Zealand citizenship / residency status",
+    "field": "data_types"
+   },
+   {
+    "quote": "may be used for statistical reporting on the performance of My Health Account",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to enable performance monitoring and service improvement",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Your personal information will remain securely contained in our systems",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "only aggregated information (without your name details, NHI number, or contact details) will be used in reports",
+    "field": "data_types"
+   },
+   {
+    "quote": "My Health Account uses temporary session cookies",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "session cookies are limited to the lifetime of the session",
+    "field": "retention_period"
+   },
+   {
+    "quote": "provide support for features such as single sign-on (SSO)",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "enhancing the user experience within the My Health Account self-service portal",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "My Health Account does not use third-party or “tracking” cookies",
+    "field": "collection_sources"
+   }
+  ],
+  "purpose_category": "analytics",
+  "data_types": [
+   "online_behavior",
+   "timestamp",
+   "device_id",
+   "national_id",
+   "age",
+   "national_address",
+   "tribe_or_ethnicity",
+   "nationality",
+   "gender"
+  ]
+ }
+}

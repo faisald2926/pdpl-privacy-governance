@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.5,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "purpose_category",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "The cohort is currently still open to new members"
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.72,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "questions about DOL programs",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "requests for assistance",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "service requests",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "audio of telephone calls",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "incoming and outgoing messages",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "email",
+    "value": "email"
+   },
+   {
+    "quote": "web chat",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "text messaging",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "information received from or transmitted to the programs",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "customer relationship management (CRM) application",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "telephony and multi-channel communication application",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "secure file sharing application",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

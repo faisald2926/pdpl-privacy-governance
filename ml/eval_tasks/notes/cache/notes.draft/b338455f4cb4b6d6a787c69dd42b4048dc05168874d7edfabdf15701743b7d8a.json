@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.21,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 4000 rows of support tickets data, with sensitive and personal data. The highest PDPL category is sensitive, and the highest NDMO level is secret.",
+  "about_en": "This table contains 4000 rows of support tickets data, with sensitive and personal data. The highest PDPL category is sensitive, and the highest NDMO level is secret.",
+  "privacy_points_ar": [
+   "Data subject: thing",
+   "Sensitive data: purpose-limited use only",
+   "Pending reviews: 11 columns",
+   "Missing safeguards: open reviews"
+  ],
+  "privacy_points_en": [
+   "Data subject: thing",
+   "Sensitive data: purpose-limited use only",
+   "Pending reviews: 11 columns",
+   "Missing safeguards: open reviews"
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this data?",
+   "Who has access to this data?",
+   "How long is this data retained?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "Who has access to this data?",
+   "How long is this data retained?"
+  ]
+ }
+}

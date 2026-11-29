@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.26,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "public messages",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "posts",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "media (e.g., photos, documents, geolocation information)",
+    "value": "photo"
+   },
+   {
+    "quote": "geolocation information",
+    "value": "geolocation"
+   },
+   {
+    "quote": "publicly available information",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "public records data sources",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "social media platforms",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

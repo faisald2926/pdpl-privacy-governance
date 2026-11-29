@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.16,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على بيانات شخصية تخص أشياء، ويرتبط بالطلبات والتجارة، مع وجود 12 عمودًا شخصيًا وجميعها في مراجعة.",
+  "about_en": "The table contains personal data about things, related to Orders & commerce, with 12 personal columns all pending review.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية مع مستوى NDMO 'سرية' ويرتبط ببيانات مُعرّفة مباشرة.",
+   "يوجد 22% من البيانات في عمود col_08 بصيغة غير موحدة، مما قد يؤثر على قابلية الاستخدام.",
+   "يوجد 4.9% من البيانات الفارغة في عمود col_04، مما قد يشير إلى مشاكل في جودة البيانات.",
+   "يوجد 2.2% من البيانات في عمود col_03 بصيغة غير موحدة، مما قد يؤثر على قابلية الاستخدام."
+  ],
+  "privacy_points_en": [
+   "Contains personal data with NDMO level 'secret' and is linked to directly identifiable data.",
+   "22% of data in col_08 is in non-standard format, which may affect usability.",
+   "4.9% of data in col_04 is empty, which may indicate data quality issues.",
+   "2.2% of data in col_03 is in non-standard format, which may affect usability."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من هذا الجدول؟",
+   "من هو المالك الموثق لهذا الجدول؟",
+   "ما هي سياسات الاحتفاظ بالبيانات لهذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "Who is the documented owner of this table?",
+   "What are the data retention policies for this table?"
+  ]
+ }
+}

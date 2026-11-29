@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.51,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على بيانات موظفي الشركة، بما في ذلك معلومات شخصية وحساسة مثل الهويات الوطنية، الأرقام الهاتفية، والبريد الإلكتروني.",
+  "about_en": "The table contains employee data of the company, including personal and sensitive information such as national IDs, phone numbers, and email addresses.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات حساسة مثل الهويات الوطنية، والأرقام الهاتفية، والبريد الإلكتروني.",
+   "يوجد ارتباطات مع جداول أخرى قد تؤدي إلى تجميع بيانات الموظفين.",
+   "بعض البيانات مثل رقم الهوية الوطنية والرقم الوطني السعودي قد تحتوي على أخطاء.",
+   "لا توجد إجراءات واضحة لحماية البيانات الحساسة."
+  ],
+  "privacy_points_en": [
+   "The table contains sensitive data such as national IDs, phone numbers, and email addresses.",
+   "There are links to other tables that may lead to the aggregation of employee data.",
+   "Some data such as national ID and Saudi national ID may contain errors.",
+   "There are no clear measures in place to protect sensitive data."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الموظفين في هذا الجدول؟",
+   "من لديه الوصول إلى البيانات الحساسة في هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing employee data in this table?",
+   "Who has access to the sensitive data in this table?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

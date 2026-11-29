@@ -1,0 +1,42 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.46,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the data processed is sensitive and could be disclosed to other entities.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن البيانات المعالجة حساسة ويمكن أن تُكشف إلى جهات أخرى.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "The data processed is sensitive and includes health data, which increases the risk level.",
+    "ar": "البيانات المعالجة حساسة وتتضمن بيانات صحية، مما يزيد من مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "The data is disclosed to other controllers or entities, which increases the likelihood of a privacy breach.",
+    "ar": "البيانات تُكشف إلى جهات أخرى أو مُسيطرين، مما يزيد من احتمال انتهاك الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data may be transferred or accessed outside the Kingdom, which is assumed but not confirmed.",
+    "ar": "قد يتم نقل البيانات أو الوصول إليها خارج المملكة، وهو أمر مفترض لكنه غير مؤكَّد."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing the data is missing, which affects the overall risk assessment.",
+    "ar": "غائب هدف معالجة البيانات، مما يؤثر على تقييم الخطر بشكل عام."
+   }
+  ]
+ }
+}

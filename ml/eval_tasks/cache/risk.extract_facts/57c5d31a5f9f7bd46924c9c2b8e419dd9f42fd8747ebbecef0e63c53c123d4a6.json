@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "كل مجهول",
+    "value": "other"
+   }
+  ],
+  "large_scale": {
+   "quote": "كل مجهول",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "كل مجهول",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

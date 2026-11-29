@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.91,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر كبير للخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-02"
+    ],
+    "en": "Processing involves sensitive data, which can cause irreversible harm, such as biometric or genetic data.",
+    "ar": "المعالجة تشمل بيانات حساسة، والتي قد تسبب ضرراً لا يمكن التراجع عنه، مثل البيانات البيومترية أو الجينية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means there is a likely serious harm to privacy.",
+    "ar": "المخاطر المتأصلة مرتفعة جداً، مما يعني أن هناك احتمالاً كبيراً لحدوث ضرر كبير للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "New technologies are used, and these technologies have less-known failure modes that increase risk.",
+    "ar": "تُستخدم تقنيات جديدة، والتي تمتلك عيوب قد تكون غير معروفة، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions are made without human review, which can lead to serious harm.",
+    "ar": "تُتخذ قرارات تلقائية دون مراجعة بشرية، والتي قد تؤدي إلى ضرر كبير."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Data from different sources is being linked, which increases the risk of privacy breaches.",
+    "ar": "تُربط بيانات من مصادر مختلفة، مما يزيد من مخاطر اختراق الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is required, which is a high-risk activity.",
+    "ar": "يتم مراقبة الأفراد بشكل مستمر، وهو نشاط يُعتبر من المخاطر العالية."
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نتائج فحوص الحمض النووي",
+    "field": "genetic"
+   },
+   {
+    "quote": "8,000 عميل",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "لـ8,000 عميل",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يحللها مختبر في الولايات المتحدة",
+    "field": "recipients"
+   },
+   {
+    "quote": "مختبر في الولايات المتحدة",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "في الولايات المتحدة",
+    "field": "transfer_countries"
+   }
+  ],
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 8000,
+  "recipients": [
+   {
+    "name": "مختبر في الولايات المتحدة",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "data_types": [
+   "genetic"
+  ]
+ },
+ "frontier_request": "r0039"
+}

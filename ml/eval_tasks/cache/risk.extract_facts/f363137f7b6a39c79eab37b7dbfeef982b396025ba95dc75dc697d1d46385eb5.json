@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Smart meters stream consumption",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "one million households",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "readings are linked with billing data",
+    "field": "links_datasets_from_different_sources"
+   }
+  ],
+  "data_subjects_count": 1000000,
+  "continuous_monitoring": true,
+  "links_datasets_from_different_sources": true
+ },
+ "frontier_request": "r0057"
+}

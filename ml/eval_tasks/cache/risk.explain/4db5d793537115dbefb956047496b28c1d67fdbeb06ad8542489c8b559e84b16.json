@@ -1,0 +1,66 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.61,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Sensitive data and health data are being processed, which increases the severity of the risk.",
+    "ar": "تُعالج بيانات حساسة وبيانات صحية، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-04",
+     "LIK-08"
+    ],
+    "en": "Data is shared with other entities, transferred outside the Kingdom, and may be kept indefinitely, increasing the likelihood of exposure.",
+    "ar": "تُشارك البيانات مع جهات أخرى، وتُنقل خارج المملكة، وقد تُحتفظ بها لفترة غير محددة، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Continuous monitoring, linking datasets, marketing, and broad internal access are assumed, which increase the likelihood of privacy risks.",
+    "ar": "يُفترض أن تُراقب الأفراد بشكل مستمر، وتُربط قواعد البيانات، وتُستخدم البيانات للتسويق، وتحصل عليها جميع الموظفين، مما يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "New technology, marketing, and broad internal access are assumed, which increase the likelihood of privacy risks.",
+    "ar": "يُفترض استخدام تقنيات جديدة، واستخدام البيانات للتسويق، وتحصل عليها جميع الموظفين، مما يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, continuous monitoring, and new technology, which are all DPIA triggers.",
+    "ar": "تتضمن المعالجة بيانات حساسة، وربط قواعد البيانات، ومراقبة الأفراد بشكل مستمر، وتقنيات جديدة، وهي جميعها محفزات لإجراء تقييم تقييم الخصوصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is declared as very high, which is a trigger for a DPIA.",
+    "ar": "تم إعلان مستوى المخاطر الأصلية بأنه مرتفع جداً، وهو محفز لإجراء تقييم تقييم الخصوصية (DPIA)."
+   }
+  ]
+ }
+}

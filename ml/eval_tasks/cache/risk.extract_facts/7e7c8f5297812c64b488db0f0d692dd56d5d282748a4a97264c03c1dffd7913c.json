@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.19,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Discovery reclassifies the free-text field",
+    "field": "data_types"
+   },
+   {
+    "quote": "customers describe their illnesses",
+    "field": "data_types"
+   },
+   {
+    "quote": "The activity's data becomes sensitive",
+    "field": "serious_harm_likely"
+   }
+  ],
+  "data_types": [
+   "health_condition",
+   "free_text_personal",
+   "unknown",
+   "consent_or_preference",
+   "email",
+   "phone",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "full_name",
+   "name_part",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief"
+  ]
+ }
+}

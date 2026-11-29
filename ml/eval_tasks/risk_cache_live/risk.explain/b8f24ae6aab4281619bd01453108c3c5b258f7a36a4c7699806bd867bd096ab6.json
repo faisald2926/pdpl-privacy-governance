@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.16,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the safeguards reduced the likelihood of the data being accessed or misused.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية خفّضت احتمال الوصول إلى البيانات أو استخدامها بشكل غير صحيح.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "Data of minors or people lacking legal capacity increases severity because of guardian rules and legal requirements.",
+    "ar": "بيانات الأطفال أو الأشخاص الذين لا يمتلكون قدرة قانونية تزيد من مستوى الخطورة بسبب قواعد الرعاية القانونية والمتطلبات القانونية."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing increases severity because more people are affected.",
+    "ar": "المعالجة الضخمة للبيانات تزيد من مستوى الخطورة لأنها تؤثر على عدد أكبر من الأشخاص."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handling data on the controller's behalf increases likelihood because they may not follow all security measures.",
+    "ar": "الجهات التي تتعامل مع البيانات نيابة عن المُسيطر قد تزيد من احتمال حدوث مخاطر لأنها قد لا تتبع جميع إجراءات الأمان."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from third parties increases likelihood because people may not know they are being processed.",
+    "ar": "الحصول على البيانات من طرف ثالث يزيد من احتمال حدوث مخاطر لأن الأشخاص قد لا يعلمون أن بياناتهم تُعالج."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and review reduces likelihood by limiting who can access the data.",
+    "ar": "الوصول المُستندة إلى الأدوار مع تسجيل الأنشطة وتحليلها يقلل من احتمال الوصول إلى البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit reduces likelihood by making data harder to access or misuse.",
+    "ar": "التشفير أثناء الراحة والنقل يقلل من احتمال الوصول إلى البيانات أو استخدامها بشكل غير صحيح."
+   }
+  ]
+ }
+}

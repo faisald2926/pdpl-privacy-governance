@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.61,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "parents are unknown",
+    "value": "parent_unknown_indicator"
+   }
+  ]
+ }
+}

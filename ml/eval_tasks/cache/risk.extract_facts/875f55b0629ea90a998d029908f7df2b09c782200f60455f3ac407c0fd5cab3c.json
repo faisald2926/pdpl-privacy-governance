@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "HR performance reviews",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "HR performance reviews",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "performance reviews",
+    "field": "performance_or_discipline"
+   },
+   {
+    "quote": "in a SaaS tool",
+    "field": "recipients"
+   },
+   {
+    "quote": "retention period has not been decided",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "recipients": [
+   {
+    "name": "SaaS tool provider",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "retention_period": "indefinite",
+  "data_types": [
+   "performance_or_discipline"
+  ]
+ },
+ "frontier_request": "r0032"
+}

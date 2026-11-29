@@ -1,0 +1,58 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.69,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may be collecting, comparing, or linking datasets from different sources, and datasets from different sources may be linked.",
+    "ar": "قد تكون النظام يقوم بجمع، مقارنة، أو ربط بيانات من مصادر مختلفة، وقد تكون بيانات من مصادر مختلفة مُربوطة."
+   },
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The system may be processing official identity numbers or documents, which increases the risk of identity fraud.",
+    "ar": "قد تكون النظام يقوم بمعالجة أرقام الهوية الرسمية أو الوثائق، مما يزيد من خطر الاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "The system may not have a defined retention period, or data may be kept indefinitely.",
+    "ar": "قد لا يكون النظام لديه فترة احتفاظ محددة، أو قد يتم الاحتفاظ بالبيانات إلى الأبد."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The system may involve likely serious harm to privacy, either declared or due to the inherent risk being very high.",
+    "ar": "قد يكون النظام يتضمن خطرًا محتملًا جدًا على الخصوصية، إما معلَّنًا أو بسبب الخطر الأصلي المرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "data_subjects_count",
+     "legal_basis",
+     "purpose"
+    ],
+    "en": "Missing facts include the purpose, legal basis, number of individuals, and internal access scope.",
+    "ar": "الحقائق المفقودة تشمل الغرض، الأساس القانوني، عدد الأفراد، ونطاق الوصول الداخلي."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "The system may have broad internal access, which increases the risk of data exposure.",
+    "ar": "قد يكون النظام يتمتع بوصول داخلي واسع، مما يزيد من خطر تسرب البيانات."
+   }
+  ]
+ }
+}

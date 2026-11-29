@@ -1,0 +1,53 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.12,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the risk remains at severity 3 with likelihood 2 after no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن المخاطر تبقى عند مستوى الخطورة 3 مع احتمال 2 بعد عدم تطبيق أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "The processing involves sensitive data as defined by PDPL Art. 1(11), which increases the severity to 3.",
+    "ar": "المعالجة تشمل بيانات حساسة وفقًا لنص PDPL المادة 1(11)، مما يزيد من الخطورة إلى 3."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "The data is processed by processors on the controller's behalf and is transferred or accessed outside the Kingdom, increasing the likelihood to 2.",
+    "ar": "البيانات تُعالج من قبل المُعالجين على حساب المُسيطر وتم نقلها أو الوصول إليها خارج المملكة، مما يزيد من الاحتمال إلى 2."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is a required fact to finalize the assessment.",
+    "ar": "غرض المعالجة غير متوفر، وهو حقيقة ضرورية لتحديد المراجعة النهائية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "A DPIA is required because the processing involves sensitive data.",
+    "ar": "يجب إجراء تقييم تأثير خاص (DPIA) لأن المعالجة تشمل بيانات حساسة."
+   },
+   {
+    "factor_ids": [
+     "review_priority"
+    ],
+    "en": "The review priority is P2, indicating a medium risk that requires attention but not immediate action.",
+    "ar": "مستوى الأولوية للمراجعة هو P2، مما يشير إلى مخاطر متوسطة تتطلب الانتباه ولكن لا تتطلب إجراءات فورية."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, so the residual level is the same as the inherent level.",
+    "ar": "لم تُستخدم أي ضمانات، لذلك يظل مستوى المخاطر المتبقي كما هو في مستوى المخاطر الأصلية."
+   }
+  ]
+ }
+}

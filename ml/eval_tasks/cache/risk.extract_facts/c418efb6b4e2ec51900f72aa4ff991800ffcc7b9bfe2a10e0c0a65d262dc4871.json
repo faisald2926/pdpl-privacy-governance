@@ -1,0 +1,51 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.29,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Customers' card payments on the website are processed by a payment provider in Ireland",
+    "field": "recipients"
+   },
+   {
+    "quote": "we only keep the last four digits of the card",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "legitimate_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "payment provider",
+    "role": "processor",
+    "country": "IE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IE"
+  ],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "card_token_or_last4"
+  ]
+ }
+}

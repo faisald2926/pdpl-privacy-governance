@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.02,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "السكانية، والاجتماعية، والاقتصادية، والبيئية، والثقافية",
+    "value": "public"
+   },
+   {
+    "quote": "الاسم الكامل، والعمر، وتاريخ الميلاد، والجنس، والعنوان، وبيانات الاتصال",
+    "value": "public"
+   },
+   {
+    "quote": "الحالة الاجتماعية، ومعلومات الوظيفة الحالية، ومعلومات الوظيفة السابقة",
+    "value": "public"
+   },
+   {
+    "quote": "معلومات عن المعالين، والزوج، وأفراد الأسرة",
+    "value": "public"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "كل فرد وكل ساكني المنزل",
+   "value": 1000000
+  },
+  "large_scale": {
+   "quote": "كل فرد وكل ساكني المنزل",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "الزيارة الميدانية للأسرة أو المنشأة من خلال منسوبي الهيئة",
+    "value": "data_subject"
+   },
+   {
+    "quote": "بوساطة مندوبيها",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

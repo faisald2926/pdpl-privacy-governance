@@ -1,0 +1,395 @@
+# Mizan Privacy - deterministic rules for the Risk module (privacy risk assessment / DPIA).
+#
+# Editable by the privacy specialist. Every rule has an id, a citation (source_id + article, verified by
+# data/legal/tools/verify.py) or `platform_proposed`, and a bilingual explanation. Weights, levels and
+# thresholds are PLATFORM PROPOSALS (the Law and the Regulation give no scoring method); only the
+# triggers and the factors themselves are grounded in the cited articles.
+#
+# Conditions use the JSON-Logic subset documented in data/legal/README.md, evaluated with three-valued
+# logic over data/legal/risk-facts.schema.json: a fact that is absent or null is UNKNOWN.
+# Reference implementation: data/legal/tools/risk_engine.py (tested against data/scenarios/risk/).
+
+version: "1.0.0"
+last_verified: "2026-11-23"
+approval:
+  status: pending_specialist_approval
+  note: "Citations are verified automatically; weights and thresholds need specialist sign-off."
+facts_schema: data/legal/risk-facts.schema.json
+
+parameters:
+  large_volume_threshold:
+    value: 100000
+    citation: platform_proposed
+    explanation:
+      en: "Neither the Law nor the Regulation defines 'large scale'. 100,000 individuals is the platform's default prompt; the specialist may change it."
+      ar: "لا يعرّف النظام ولا اللائحة النطاق الواسع. 100,000 فرد هو المؤشر الافتراضي للمنصة، ويمكن للمختص تغييره."
+
+principles:
+  - id: RISK-P-001
+    citation: platform_proposed
+    related_articles: ["IR Art. 25(2)"]
+    rule: unknown_counts_as_present
+    explanation:
+      en: "Missing information never lowers risk: a factor or trigger whose facts are unknown counts as present until answered, and is listed as an assumption in the report."
+      ar: "نقص المعلومات لا يخفض المخاطر أبداً: أي عامل أو حالة تكون حقائقها غير معروفة تُحتسب قائمة حتى تُستكمل، وتُذكر كافتراض في التقرير."
+  - id: RISK-P-002
+    citation: platform_proposed
+    rule: missing_required_facts_block_final
+    explanation:
+      en: "If any required fact is missing, the assessment stays provisional (status blocked_missing_information): levels are shown as worst-case estimates and the specialist cannot approve it."
+      ar: "إذا نقصت أي حقيقة مطلوبة يبقى التقييم مبدئياً (حالة: موقوف لنقص المعلومات): تُعرض المستويات كتقدير لأسوأ حالة ولا يمكن للمختص اعتماده."
+  - id: RISK-P-003
+    citation: platform_proposed
+    rule: mitigation_requires_evidence
+    explanation:
+      en: "A safeguard lowers risk only when its evidence is attached. Claimed but unevidenced safeguards are shown but not applied."
+      ar: "لا يخفض الإجراء الوقائي المخاطر إلا إذا أُرفق دليله. الإجراءات المدّعاة دون دليل تُعرض ولا تُطبق."
+  - id: RISK-P-004
+    citation: {source_id: ndmo-data-classification-policy-ar, article: "§ المبدأ الرابع"}
+    rule: highest_wins
+    explanation:
+      en: "When an activity combines data of different sensitivity, the highest level applies (NDMO Data Classification Policy, principle 4: the highest level of protection)."
+      ar: "عند اجتماع بيانات بحساسيات مختلفة في نشاط واحد يُطبق المستوى الأعلى (سياسة تصنيف البيانات، المبدأ الرابع: المستوى الأعلى من الحماية)."
+  - id: RISK-P-005
+    citation: platform_proposed
+    rule: severity_floor_after_mitigation
+    explanation:
+      en: "Safeguards may lower severity by at most one level in total, and never below level 2 while sensitive data is still processed in identifiable or pseudonymised form."
+      ar: "يمكن أن تخفض الإجراءات الوقائية الجسامة بمستوى واحد كحد أقصى، ولا تنزل أبداً عن المستوى 2 ما دامت البيانات الحساسة تُعالج بصيغة معرِّفة أو مرمّزة."
+
+levels:
+  likelihood:
+    - {level: 1, key: rare, en: "Rare", ar: "نادر"}
+    - {level: 2, key: possible, en: "Possible", ar: "محتمل"}
+    - {level: 3, key: likely, en: "Likely", ar: "مرجح"}
+    - {level: 4, key: almost_certain, en: "Almost certain", ar: "شبه مؤكد"}
+  severity:
+    - {level: 1, key: limited, en: "Limited", ar: "محدودة"}
+    - {level: 2, key: significant, en: "Significant", ar: "ملموسة"}
+    - {level: 3, key: serious, en: "Serious", ar: "جسيمة"}
+    - {level: 4, key: very_serious, en: "Very serious", ar: "جسيمة جداً"}
+  risk:
+    - {key: low, en: "Low", ar: "منخفض"}
+    - {key: medium, en: "Medium", ar: "متوسط"}
+    - {key: high, en: "High", ar: "مرتفع"}
+    - {key: very_high, en: "Very high", ar: "مرتفع جداً"}
+
+required_facts:
+  # IR Art. 25(2)(a)-(d) and PDPL Art. 31 name these items; the list itself is a platform proposal.
+  - {path: purpose, citation: {source_id: ir-en, article: "IR Art. 25(2)(a)"}, en: "Purpose", ar: "الغرض"}
+  - {path: legal_basis, citation: {source_id: ir-en, article: "IR Art. 25(2)(a)"}, undetermined_is_missing: true, en: "Legal basis", ar: "الأساس النظامي"}
+  - {path: data_categories, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data categories", ar: "فئات البيانات"}
+  - {path: collection_sources, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data sources", ar: "مصادر البيانات"}
+  - {path: recipients, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, en: "Recipients (empty list = none)", ar: "الجهات المستلمة (القائمة الفارغة = لا يوجد)"}
+  - {path: data_subject_categories, citation: {source_id: pdpl-en, article: "PDPL Art. 31(3)"}, empty_is_missing: true, en: "Categories of data subjects", ar: "فئات أصحاب البيانات"}
+  - {path: data_subjects_count, citation: {source_id: ir-en, article: "IR Art. 25(2)(c)"}, en: "Number of individuals", ar: "عدد الأفراد"}
+  - {path: transfers_outside_ksa, citation: {source_id: pdpl-en, article: "PDPL Art. 31(5)"}, en: "Transfer outside the Kingdom", ar: "النقل خارج المملكة"}
+  - {path: retention_period, citation: {source_id: pdpl-en, article: "PDPL Art. 31(6)"}, en: "Retention period", ar: "مدة الاحتفاظ"}
+  - {path: automated_decisions, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "Automated decisions", ar: "القرارات الآلية"}
+  - {path: continuous_monitoring, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "Continuous monitoring", ar: "المراقبة المستمرة"}
+  - {path: new_technology, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "New technology", ar: "التقنية الجديدة"}
+  - {path: links_datasets_from_different_sources, citation: {source_id: ir-en, article: "IR Art. 25(1)(b)"}, en: "Linking datasets from different sources", ar: "ربط مجموعات بيانات من مصادر مختلفة"}
+  - {path: serious_harm_likely, citation: {source_id: ir-en, article: "IR Art. 25(1)(d)"}, en: "Likely serious harm to privacy", ar: "احتمال ضرر جسيم بالخصوصية"}
+  - {path: access_scope, citation: platform_proposed, en: "Internal access scope", ar: "نطاق الوصول الداخلي"}
+
+dpia_triggers:
+  # Any trigger TRUE (or UNKNOWN, per RISK-P-001) => written DPIA required (PDPL Art. 22, IR Art. 25(1)).
+  - id: DPIA-T01
+    citation: {source_id: ir-en, article: "IR Art. 25(1)(a)"}
+    condition: {var: derived.sensitive_data}
+    explanation: {en: "Processing of sensitive data.", ar: "معالجة بيانات حساسة."}
+  - id: DPIA-T02
+    citation: {source_id: ir-en, article: "IR Art. 25(1)(b)"}
+    condition: {var: links_datasets_from_different_sources}
+    explanation: {en: "Collecting, comparing or linking two or more datasets from different sources.", ar: "جمع أو مقارنة أو ربط مجموعتي بيانات أو أكثر من مصادر مختلفة."}
+  - id: DPIA-T03
+    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    condition: {and: [{var: derived.minors_involved}, {var: derived.large_volume}]}
+    explanation: {en: "Large-scale processing of data of people who lack full legal capacity.", ar: "معالجة واسعة لبيانات أشخاص ليست لديهم أهلية كاملة."}
+  - id: DPIA-T04
+    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    condition: {var: continuous_monitoring}
+    explanation: {en: "Processing that by its nature requires continuous monitoring of people.", ar: "معالجة تتطلب بطبيعتها مراقبة مستمرة للأفراد."}
+  - id: DPIA-T05
+    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    condition: {var: new_technology}
+    explanation: {en: "Processing personal data using new technologies.", ar: "معالجة البيانات الشخصية باستخدام تقنيات جديدة."}
+  - id: DPIA-T06
+    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    condition: {in: [{var: automated_decisions}, [assistive, solely_automated]]}
+    explanation: {en: "Making decisions based on automated processing.", ar: "اتخاذ قرارات بناءً على المعالجة الآلية."}
+  - id: DPIA-T07
+    citation: {source_id: ir-en, article: "IR Art. 25(1)(d)"}
+    phase: after_inherent
+    condition: {or: [{var: serious_harm_likely}, {"==": [{var: computed.inherent_level}, very_high]}]}
+    explanation:
+      en: "Likely serious harm to privacy (declared, or inherent risk 'very high' - the second part is a platform interpretation)."
+      ar: "احتمال ضرر جسيم بالخصوصية (مُعلن، أو مخاطر أصلية 'مرتفعة جداً' - والجزء الثاني تفسير من المنصة)."
+
+severity:
+  base_level: 1
+  base_explanation: {en: "Personal data is processed (PDPL Art. 1(4)).", ar: "تُعالج بيانات شخصية (المادة 1(4))."}
+  floors:
+    # Severity = highest floor among present factors (RISK-P-004), then + aggravating factors, capped at 4.
+    - id: SEV-01
+      citation: {source_id: pdpl-en, article: "PDPL Art. 1(11)"}
+      condition: {var: derived.sensitive_data}
+      level: 3
+      explanation: {en: "Sensitive data as defined in PDPL Art. 1(11).", ar: "بيانات حساسة كما تعرّفها المادة 1(11)."}
+    - id: SEV-02
+      citation: {source_id: pdpl-en, article: "PDPL Art. 1(11)"}
+      condition: {or: [{in: [biometric, {var: derived.data_flags}]}, {in: [genetic, {var: derived.data_flags}]}]}
+      level: 4
+      explanation: {en: "Biometric or genetic data: harm cannot be undone (identifiers cannot be changed).", ar: "بيانات حيوية أو وراثية: لا يمكن تدارك الضرر (المعرّفات لا تتغير)."}
+    - id: SEV-03
+      citation: {source_id: pdpl-en, article: "PDPL Art. 1(11)"}
+      condition: {or: [{in: [criminal, {var: derived.data_flags}]}, {in: [parent_unknown, {var: derived.data_flags}]}]}
+      level: 4
+      explanation: {en: "Security/criminal data or data showing that parents are unknown: severe social harm.", ar: "بيانات أمنية أو جنائية أو بيانات تدل على مجهولية الأبوين: ضرر اجتماعي بالغ."}
+    - id: SEV-04
+      citation: {source_id: pdpl-en, article: "PDPL Art. 1(13)"}
+      condition: {in: [health, {var: derived.data_flags}]}
+      level: 3
+      explanation: {en: "Health data (PDPL Art. 1(13); extra controls in Art. 23).", ar: "بيانات صحية (المادة 1(13)؛ وضوابط إضافية في المادة 23)."}
+    - id: SEV-05
+      citation: {source_id: pdpl-en, article: "PDPL Art. 1(15)"}
+      condition: {in: [credit, {var: derived.data_flags}]}
+      level: 3
+      explanation: {en: "Credit data (PDPL Art. 1(15); explicit consent in Art. 24).", ar: "بيانات ائتمانية (المادة 1(15)؛ وموافقة صريحة في المادة 24)."}
+    - id: SEV-06
+      citation: {source_id: ir-en, article: "IR Art. 13(1)"}
+      condition: {var: derived.minors_involved}
+      level: 3
+      explanation: {en: "Data of minors or people lacking legal capacity (guardian rules, IR Art. 13).", ar: "بيانات قاصرين أو عديمي الأهلية (أحكام الولي، المادة 13 من اللائحة)."}
+    - id: SEV-07
+      citation: {source_id: pdpl-en, article: "PDPL Art. 28"}
+      condition: {in: [official_id, {var: derived.data_flags}]}
+      level: 2
+      explanation: {en: "Official identity numbers or documents (PDPL Art. 28): identity-fraud risk.", ar: "أرقام أو وثائق هوية رسمية (المادة 28): خطر انتحال الهوية."}
+    - id: SEV-08
+      citation: platform_proposed
+      condition: {in: [financial, {var: derived.data_flags}]}
+      level: 2
+      explanation: {en: "Financial account or card data: direct financial loss possible (platform factor).", ar: "بيانات حسابات أو بطاقات مالية: خسارة مالية مباشرة محتملة (عامل من المنصة)."}
+    - id: SEV-09
+      citation: platform_proposed
+      condition: {in: [location, {var: derived.data_flags}]}
+      level: 2
+      explanation: {en: "Precise location: reveals movements and habits (platform factor).", ar: "موقع دقيق: يكشف التنقلات والعادات (عامل من المنصة)."}
+  aggravating:
+    - id: SEV-A1
+      citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+      condition: {var: derived.large_volume}
+      add: 1
+      explanation: {en: "Large-scale processing: more people affected (threshold is a platform parameter).", ar: "معالجة واسعة النطاق: عدد أكبر من المتأثرين (الحد معيار من المنصة)."}
+    - id: SEV-A2
+      citation: {source_id: ir-en, article: "IR Art. 11(2)(c)"}
+      condition: {"==": [{var: automated_decisions}, solely_automated]}
+      add: 1
+      explanation: {en: "Decisions made solely by automated processing affect people without human review.", ar: "قرارات آلية بالكامل تؤثر على الأفراد دون مراجعة بشرية."}
+
+likelihood:
+  # Points of present factors are summed and mapped to a level with `scale`.
+  factors:
+    - id: LIK-01
+      citation: {source_id: pdpl-en, article: "PDPL Art. 15"}
+      condition: {var: derived.has_disclosure_recipients}
+      points: 1
+      explanation: {en: "Data is disclosed to other controllers or entities.", ar: "يُفصح عن البيانات لجهات تحكم أو جهات أخرى."}
+    - id: LIK-02
+      citation: {source_id: pdpl-en, article: "PDPL Art. 8"}
+      condition: {var: derived.has_processors}
+      points: 1
+      explanation: {en: "Processors handle the data on the controller's behalf.", ar: "تتعامل جهات معالجة مع البيانات لحساب جهة التحكم."}
+    - id: LIK-03
+      citation: {source_id: pdpl-en, article: "PDPL Art. 29"}
+      condition: {var: derived.cross_border}
+      points: 2
+      explanation: {en: "Data is transferred or accessed outside the Kingdom.", ar: "تُنقل البيانات أو يُوصل إليها من خارج المملكة."}
+    - id: LIK-04
+      citation: {source_id: pdpl-en, article: "PDPL Art. 18(1)"}
+      condition: {var: derived.retention_missing_or_indefinite}
+      points: 1
+      explanation: {en: "No defined retention period, or data kept indefinitely.", ar: "لا توجد مدة احتفاظ محددة، أو تُحفظ البيانات إلى أجل غير محدد."}
+    - id: LIK-05
+      citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+      condition: {var: continuous_monitoring}
+      points: 2
+      explanation: {en: "Continuous monitoring of individuals.", ar: "مراقبة مستمرة للأفراد."}
+    - id: LIK-06
+      citation: {source_id: ir-en, article: "IR Art. 25(1)(b)"}
+      condition: {var: links_datasets_from_different_sources}
+      points: 1
+      explanation: {en: "Datasets from different sources are linked.", ar: "تُربط مجموعات بيانات من مصادر مختلفة."}
+    - id: LIK-07
+      citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+      condition: {var: new_technology}
+      points: 1
+      explanation: {en: "New technology with less-known failure modes.", ar: "تقنية جديدة بأنماط إخفاق أقل معرفة."}
+    - id: LIK-08
+      citation: {source_id: ir-en, article: "IR Art. 4(3)"}
+      condition: {var: derived.indirect_collection}
+      points: 1
+      explanation: {en: "Data obtained from someone other than the data subject (people may not know).", ar: "بيانات حُصل عليها من غير صاحبها (قد لا يعلم بها الأفراد)."}
+    - id: LIK-09
+      citation: {source_id: pdpl-en, article: "PDPL Art. 25"}
+      condition: {var: derived.marketing_or_profiling}
+      points: 1
+      explanation: {en: "Marketing or profiling use of the data.", ar: "استخدام البيانات للتسويق أو التنميط."}
+    - id: LIK-10
+      citation: platform_proposed
+      related_articles: ["PDPL Art. 23(1)", "IR Art. 26(3)"]
+      condition: {"==": [{var: access_scope}, organisation_wide]}
+      points: 1
+      explanation: {en: "Broad internal access (organisation-wide) instead of need-to-know.", ar: "وصول داخلي واسع (على مستوى الجهة) بدلاً من الحاجة إلى المعرفة."}
+  scale:
+    - {min_points: 0, level: 1}
+    - {min_points: 2, level: 2}
+    - {min_points: 4, level: 3}
+    - {min_points: 6, level: 4}
+  scale_citation: platform_proposed
+
+mitigations:
+  # Applied only when evidenced (RISK-P-003) and when `applies_if` is not FALSE.
+  - id: MIT-ENCRYPTION
+    citation: {source_id: pdpl-en, article: "PDPL Art. 19"}
+    applies_if: true
+    reduces: likelihood_points
+    amount: 1
+    en: "Encryption at rest and in transit"
+    ar: "التشفير أثناء الحفظ والنقل"
+    explanation: {en: "Encryption lowers the chance that a breach exposes readable data.", ar: "يقلل التشفير احتمال كشف بيانات مقروءة عند التسرب."}
+  - id: MIT-ACCESS-CONTROL
+    citation: {source_id: pdpl-en, article: "PDPL Art. 23(1)"}
+    applies_if: true
+    reduces: likelihood_points
+    amount: 1
+    en: "Role-based, need-to-know access with logging and periodic review"
+    ar: "صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية"
+    explanation: {en: "Fewer people with access means fewer chances of misuse.", ar: "قلة المخولين بالوصول تعني فرصاً أقل لإساءة الاستخدام."}
+  - id: MIT-PSEUDONYMISATION
+    citation: {source_id: ir-en, article: "IR Art. 1(7)"}
+    related_articles: ["IR Art. 30(3)"]
+    applies_if: true
+    reduces: severity_levels
+    amount: 1
+    en: "Pseudonymisation of direct identifiers, keys kept separately"
+    ar: "ترميز المعرّفات المباشرة مع حفظ المفاتيح منفصلة"
+    explanation: {en: "Exposed data is harder to tie to a person, so harm is smaller (data remains personal data).", ar: "يصعب ربط البيانات المكشوفة بشخص، فيقل الضرر (وتبقى بيانات شخصية)."}
+  - id: MIT-RETENTION-AUTOMATION
+    citation: {source_id: pdpl-en, article: "PDPL Art. 18(1)"}
+    applies_if: {"==": [{var: derived.retention_missing_or_indefinite}, false]}
+    reduces: likelihood_points
+    amount: 1
+    en: "Automatic deletion enforcing the retention schedule (incl. backups)"
+    ar: "حذف آلي يطبق جدول الاحتفاظ (بما في ذلك النسخ الاحتياطية)"
+    explanation: {en: "Less stored data over time means less data exposed.", ar: "تقليل البيانات المخزنة مع الوقت يعني بيانات أقل عرضة للكشف."}
+  - id: MIT-PROCESSOR-CONTRACT
+    citation: {source_id: ir-en, article: "IR Art. 17(1)"}
+    applies_if: {var: derived.has_processors}
+    reduces: likelihood_points
+    amount: 1
+    en: "Processor agreement with IR Art. 17 clauses and periodic compliance checks"
+    ar: "اتفاق مع جهة المعالجة يتضمن بنود المادة 17 مع تحقق دوري من الالتزام"
+    explanation: {en: "Contractual and audited controls at processors.", ar: "ضوابط تعاقدية ومُدقّقة لدى جهات المعالجة."}
+  - id: MIT-TRANSFER-SAFEGUARDS
+    citation: {source_id: pdpl-en, article: "PDPL Art. 29(2)"}
+    applies_if: {var: derived.cross_border}
+    reduces: likelihood_points
+    amount: 1
+    en: "Documented transfer safeguards (e.g. standard contractual clauses) approved by the specialist"
+    ar: "ضمانات نقل موثقة (مثل البنود التعاقدية القياسية) معتمدة من المختص"
+    explanation: {en: "Binding safeguards at the destination.", ar: "ضمانات ملزمة في دولة الوجهة."}
+  - id: MIT-HUMAN-REVIEW
+    citation: platform_proposed
+    related_articles: ["IR Art. 11(2)(c)", "IR Art. 25(1)(c)"]
+    applies_if: {"==": [{var: automated_decisions}, solely_automated]}
+    reduces: severity_levels
+    amount: 1
+    en: "Human review of automated decisions with a route to contest"
+    ar: "مراجعة بشرية للقرارات الآلية مع إمكانية الاعتراض"
+    explanation: {en: "A person can catch and correct wrong automated outcomes.", ar: "يمكن للشخص اكتشاف النتائج الآلية الخاطئة وتصحيحها."}
+  - id: MIT-CONSENT-OPTOUT
+    citation: {source_id: ir-en, article: "IR Art. 29(1)"}
+    applies_if: {var: derived.marketing_or_profiling}
+    reduces: likelihood_points
+    amount: 1
+    en: "Per-purpose consent and easy opt-out for marketing or profiling"
+    ar: "موافقة لكل غرض ووسيلة إيقاف سهلة للتسويق أو التنميط"
+    explanation: {en: "People control the marketing use of their data.", ar: "يتحكم الأفراد في استخدام بياناتهم للتسويق."}
+  - id: MIT-BREACH-READINESS
+    citation: {source_id: ir-en, article: "IR Art. 24(1)"}
+    applies_if: true
+    reduces: likelihood_points
+    amount: 1
+    en: "Tested breach detection and 72-hour response procedure"
+    ar: "رصد مُختبر للتسرب وإجراء استجابة خلال 72 ساعة"
+    explanation: {en: "Fast detection and response limit how far a breach spreads.", ar: "الرصد والاستجابة السريعان يحدّان من انتشار التسرب."}
+
+severity_mitigation_limits:
+  id: RISK-P-005
+  max_total_reduction: 1
+  floor_if_sensitive: 2
+  floor_otherwise: 1
+
+matrix:
+  # severity (rows) x likelihood (columns) -> risk level. Platform proposal.
+  citation: platform_proposed
+  related_articles: ["IR Art. 25(2)(f)"]
+  rows:
+    "1": {"1": low, "2": low, "3": medium, "4": medium}
+    "2": {"1": low, "2": medium, "3": medium, "4": high}
+    "3": {"1": medium, "2": medium, "3": high, "4": very_high}
+    "4": {"1": medium, "2": high, "3": very_high, "4": very_high}
+
+review_priority:
+  citation: platform_proposed
+  levels:
+    very_high: {priority: P1, review_within_days: 5, en: "Review before any processing starts", ar: "المراجعة قبل بدء أي معالجة"}
+    high: {priority: P2, review_within_days: 10, en: "Review before launch", ar: "المراجعة قبل الإطلاق"}
+    medium: {priority: P3, review_within_days: 30, en: "Review within 30 days", ar: "المراجعة خلال 30 يوماً"}
+    low: {priority: P4, review_within_days: 365, en: "Annual review", ar: "مراجعة سنوية"}
+  blocked_priority: {priority: P2, en: "Missing information: complete the facts first", ar: "معلومات ناقصة: أكمل الحقائق أولاً"}
+
+reassessment_triggers:
+  - id: REASSESS-01
+    event: discovery.element.classification_changed
+    when: {var: sensitivity_raised}
+    citation: {source_id: ir-en, article: "IR Art. 25(4)"}
+    action: reassess_and_reprioritise
+    explanation:
+      en: "A field used by the activity became more sensitive: re-assess now; if the level rises, the review priority rises and earlier approval becomes stale."
+      ar: "أصبح حقل يستخدمه النشاط أكثر حساسية: يُعاد التقييم فوراً، وإذا ارتفع المستوى ترتفع أولوية المراجعة ويسقط الاعتماد السابق."
+  - id: REASSESS-02
+    event: risk.activity.changed
+    citation: {source_id: ir-en, article: "IR Art. 25(4)"}
+    action: reassess
+    explanation: {en: "The processing activity changed (purpose, legal basis, recipient, transfer or data): re-assess.", ar: "تغيّر نشاط المعالجة (الغرض أو الأساس النظامي أو المستلم أو النقل أو البيانات): يُعاد التقييم."}
+  - id: REASSESS-03
+    event: risk.mitigation.changed
+    citation: platform_proposed
+    action: reassess_and_explain_difference
+    explanation: {en: "A safeguard was added, removed or its evidence expired: re-assess and show the before/after difference.", ar: "أُضيف إجراء وقائي أو أُزيل أو انتهى دليله: يُعاد التقييم ويُعرض الفرق قبل وبعد."}
+  - id: REASSESS-05
+    event: schedule.periodic
+    period_days: 365
+    citation: platform_proposed
+    action: reassess
+    explanation: {en: "Yearly re-assessment even without changes.", ar: "إعادة تقييم سنوية حتى دون تغييرات."}
+
+explanation_templates:
+  inherent:
+    en: "Inherent risk {level}: severity {severity} x likelihood {likelihood} ({points} points)."
+    ar: "المخاطر الأصلية {level}: الجسامة {severity} × الاحتمال {likelihood} ({points} نقاط)."
+  residual:
+    en: "Residual risk {level} after {count} evidenced safeguard(s): severity {severity} x likelihood {likelihood} ({points} points)."
+    ar: "المخاطر المتبقية {level} بعد {count} إجراء وقائي موثق: الجسامة {severity} × الاحتمال {likelihood} ({points} نقاط)."
+  difference:
+    en: "Change: {before} -> {after}. {details}"
+    ar: "التغير: {before} ← {after}. {details}"
+  assumption:
+    en: "Assumed present until answered: {factor}."
+    ar: "يُفترض قائماً حتى الإجابة: {factor}."
+  blocked:
+    en: "Final assessment blocked: missing {fields}."
+    ar: "التقييم النهائي موقوف: ينقص {fields}."

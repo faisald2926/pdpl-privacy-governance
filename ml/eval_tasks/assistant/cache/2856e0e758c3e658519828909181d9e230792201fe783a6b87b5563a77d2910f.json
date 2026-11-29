@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "genetic", "category": "sensitive"}}], "seconds": 0.976, "prompt_tokens": 2121, "output_tokens": 28}

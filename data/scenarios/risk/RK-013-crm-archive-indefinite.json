@@ -1,0 +1,84 @@
+{
+  "id": "RK-013",
+  "title": "Former-customer archive kept indefinitely",
+  "description_en": "CRM archive of 120,000 former customers kept with no end date.",
+  "description_ar": "أرشيف لـ120,000 عميل سابق في نظام إدارة العملاء يُحفظ دون تاريخ انتهاء.",
+  "facts": {
+    "activity_id": "act-archive",
+    "activity_name": "CRM archive",
+    "purpose": "Keep history",
+    "purpose_category": "service_delivery",
+    "legal_basis": "previous_agreement",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "email",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "phone",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "purchase_history",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 120000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "CRM SaaS (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "indefinite",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "need_to_know",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-RETENTION-AUTOMATION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 2,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-ENCRYPTION"
+  ],
+  "expected_priority": "P3",
+  "notes": "Large 1 + base 1 = severity 2. Processor 1 + indefinite retention 1 = 2 -> 2. 2x2 = medium. Retention automation is not relevant while retention is indefinite (ignored); encryption -> 1 point -> 1; 2x1 = low."
+}

@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تقييمات الأداء",
+    "field": "performance_or_discipline"
+   },
+   {
+    "quote": "تقييمات الأداء في أداة سحابية للموارد البشرية",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "للموارد البشرية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "أداة سحابية للموارد البشرية",
+    "field": "recipients"
+   },
+   {
+    "quote": "ولم تُحدد مدة الحفظ",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "recipients": [
+   {
+    "name": "مزود أداة سحابية للموارد البشرية",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "retention_period": "indefinite",
+  "data_types": [
+   "performance_or_discipline"
+  ]
+ },
+ "frontier_request": "r0045"
+}

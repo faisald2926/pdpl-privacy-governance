@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.67,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات الجمهور من نظام 'Rawabi Retail'.",
+  "about_en": "This table contains audience data from the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "بيانات حساسة: لا توجد بيانات حساسة في الجدول.",
+   "عمليات الربط: يحتوي الجدول على مفتاح خارجي واحد إلى جدول 'campaigns'.",
+   "مراجعات معلقة: 7 أعمدة في الجدول معلقة المراجعة.",
+   "أسس الموافقة: استخدام التسويق في الجدول يفتقر إلى أساس موافقة."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: No sensitive data in the table.",
+   "Joins: The table has one foreign key to the 'campaigns' table.",
+   "Pending reviews: 7 columns in the table are pending review.",
+   "Consent basis: Marketing use in the table lacks consent basis."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'audience_members'؟",
+   "ما هي سياسة الاحتفاظ بالبيانات في الجدول؟",
+   "ما هي البيانات التي لم يتم ذكرها في وصف الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'audience_members' table?",
+   "What is the retention policy for the table data?",
+   "What data is not mentioned in the table description?"
+  ]
+ }
+}

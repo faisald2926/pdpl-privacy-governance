@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.31,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "members of the public",
+    "value": "public"
+   },
+   {
+    "quote": "minor children (16 and older)",
+    "value": "students"
+   },
+   {
+    "quote": "foreign citizens",
+    "value": "public"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "U.S citizens",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "Permit DPSS staff to upload documents",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "PII is collected from members of the public",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.59,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "background check",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "Permit DPSS staff to upload documents",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "Defense Counterintelligence and Security Agency",
+   "value": "public_entity"
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "كيف يعمل الحكم ودرجة اليقين في التصنيف؟"}}], "seconds": 1.076, "prompt_tokens": 3448, "output_tokens": 33}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.13,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "تُربط القراءات ببيانات الفوترة",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "تُربط القراءات ببيانات الفوترة",
+   "value": true
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.15,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "full name",
+    "value": "full_name"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "gender",
+    "value": "gender"
+   },
+   {
+    "quote": "marital status",
+    "value": "marital_status"
+   },
+   {
+    "quote": "health condition",
+    "value": "health_condition"
+   },
+   {
+    "quote": "medical record number",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "email address",
+    "value": "email"
+   },
+   {
+    "quote": "phone number",
+    "value": "phone"
+   },
+   {
+    "quote": "national address",
+    "value": "national_address"
+   },
+   {
+    "quote": "city / region / district",
+    "value": "city_region"
+   },
+   {
+    "quote": "postal code",
+    "value": "postal_code"
+   },
+   {
+    "quote": "IP address",
+    "value": "ip_address"
+   },
+   {
+    "quote": "device / advertising ID",
+    "value": "device_id"
+   },
+   {
+    "quote": "online behavior",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "username / customer account ID",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "password hash / secret / token",
+    "value": "credential_secret"
+   },
+   {
+    "quote": "salary / income",
+    "value": "salary_income"
+   },
+   {
+    "quote": "job title / department / grade",
+    "value": "job_info"
+   },
+   {
+    "quote": "education / qualification",
+    "value": "education"
+   },
+   {
+    "quote": "minor / child indicator or child record",
+    "value": "minor_indicator"
+   }
+  ]
+ }
+}

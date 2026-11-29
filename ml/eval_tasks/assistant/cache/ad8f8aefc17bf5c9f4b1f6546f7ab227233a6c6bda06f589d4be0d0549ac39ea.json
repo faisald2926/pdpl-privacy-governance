@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "loyalty analytics"}}], "seconds": 19.218, "prompt_tokens": 2151, "output_tokens": 22}

@@ -1,0 +1,61 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Fingerprint time attendance",
+    "field": "biometric"
+   },
+   {
+    "quote": "Fingerprint",
+    "field": "new_technology"
+   },
+   {
+    "quote": "time attendance",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "for 1,200 employees",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "1,200 employees",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "a local device vendor's cloud",
+    "field": "recipients"
+   },
+   {
+    "quote": "local device vendor's cloud",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "time attendance for 1,200 employees",
+    "field": "timestamp"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_subjects_count": 1200,
+  "recipients": [
+   {
+    "name": "Local device vendor (cloud)",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "new_technology": true,
+  "data_types": [
+   "biometric",
+   "timestamp"
+  ]
+ },
+ "frontier_request": "r0046"
+}

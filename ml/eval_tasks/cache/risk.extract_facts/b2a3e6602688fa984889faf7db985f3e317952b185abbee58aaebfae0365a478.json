@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.14,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "HR keeps employees' religion for leave planning",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "everyone in HR and management can see it",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 7.56,
+ "ok": true,
+ "output": {
+  "meaning_en": "A person's money: bank accounts, cards, salaries and credit.",
+  "meaning_ar": "مال الشخص: حسابات بنكية، بطاقات، رواتب وائتمان.",
+  "contents_en": "31 elements in 9 tables (sales.payments, hr.payroll, legacy.pos_card_log, hr.employees, delivery.drivers (+4)): internal key / reference / status code (7), iban / bank account (6), salary / income (6), timestamp / audit date (4), card token / last 4 digits (4), unknown (needs review) (2).",
+  "contents_ar": "31 عنصرًا في 9 جداول (sales.payments، hr.payroll، legacy.pos_card_log، hr.employees، delivery.drivers (+4)): مفتاح داخلي / مرجع / كود حالة (7)، iban / حساب بنكي (6)، راتب / دخل (6)، توقيت / تاريخ المراجعة (4)، توكين بطاقة / أرقام آخر 4 (4)، غير معروف (تحت المراجعة) (2).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 19 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوعه في هذا المجال؛ مفاتيح، كودات، توقيتات جداول البيانات التي تضم بيانات شخصية معظمها من هذا المجال. 19 عنصر شخصي، 0 عناصر حساسة.",
+  "relations_en": "Linked to Identity (in 7 shared tables); Contact (in 5 shared tables); Employment (in 4 shared tables); Orders & commerce (in 5 shared tables).",
+  "relations_ar": "مرتبطة بالهوية (في 7 جداول مشتركة)؛ الاتصال (في 5 جداول مشتركة)؛ العمل (في 4 جداول مشتركة)؛ الطلبات والتجارة (في 5 جداول مشتركة)."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.59,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "connect with and use participating third-party apps and services",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "grant permissions when first accessing the service",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "My Health Account",
+   "value": "private_entity"
+  }
+ }
+}

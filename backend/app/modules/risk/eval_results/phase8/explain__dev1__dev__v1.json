@@ -1,0 +1,604 @@
+{
+ "task": "risk.explain",
+ "pipeline": "v1",
+ "set": "dev",
+ "generated_at": "2026-11-29T02:25:46+00:00",
+ "scenarios": 57,
+ "cache": {
+  "hits": 4,
+  "misses": 53,
+  "changed": 0
+ },
+ "results": {
+  "qwen3:8b": {
+   "counts": {
+    "answers": 57,
+    "points_written": 342,
+    "points_shown": 338,
+    "summary_replaced": 5,
+    "points_with_foreign_ids": 4
+   },
+   "examples": [
+    {
+     "id": "ar-001",
+     "summary": {
+      "en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+      "ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات."
+     },
+     "points": [
+      {
+       "en": "The data includes sensitive information, health data, and data of minors or people lacking legal capacity, which significantly increases the risk.",
+       "ar": "تشمل البيانات معلومات حساسة وبيانات صحية وبيانات أشخاص غير البالغين أو غير القادرين على التصرف، مما يزيد بشكل كبير من الخطر."
+      },
+      {
+       "en": "The data has no defined retention period, may be continuously monitored, and could be used for marketing or profiling, which increases the likelihood of risk.",
+       "ar": "لا توجد فترة احتفاظ محددة للبيانات، وقد يتم مراقبتها بشكل مستمر، وقد تُستخدم للتسويق أو التصنيف، مما يزيد من احتمال الخطر."
+      },
+      {
+       "en": "The processing involves sensitive data, linking datasets, and possibly data of people lacking legal capacity, which are all triggers for a DPIA.",
+       "ar": "تتضمن المعالجة بيانات حساسة وربط قواعد بيانات، وربما بيانات أشخاص غير القادرين على التصرف، وهي جميعها محفزات لإجراء تقييم تأثير خاص."
+      }
+     ],
+     "cited": [
+      "SEV-01",
+      "SEV-04",
+      "SEV-06",
+      "LIK-04",
+      "LIK-05",
+      "LIK-06",
+      "LIK-09",
+      "DPIA-T01",
+      "DPIA-T02",
+      "DPIA-T03",
+      "DPIA-T04",
+      "LIK-07",
+      "LIK-10",
+      "LIK-03",
+      "LIK-01",
+      "LIK-02",
+      "DPIA-T05",
+      "DPIA-T06",
+      "DPIA-T07"
+     ]
+    },
+    {
+     "id": "ar-002",
+     "summary": {
+      "en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+      "ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات."
+     },
+     "points": [
+      {
+       "en": "Official identity numbers or documents increase the risk of identity fraud.",
+       "ar": "الأرقام أو الوثائق الرسمية الخاصة بالهوية تزيد من خطر الاحتيال على الهوية."
+      },
+      {
+       "en": "No defined retention period means data might be kept indefinitely, increasing risk.",
+       "ar": "عدم وجود فترة احتفاظ محددة يعني أن البيانات قد تُحتفظ بها إلى الأبد، مما يزيد من الخطر."
+      },
+      {
+       "en": "Continuous monitoring of individuals is assumed, which increases the risk.",
+       "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد من الخطر."
+      }
+     ],
+     "cited": [
+      "SEV-07",
+      "LIK-04",
+      "LIK-05",
+      "LIK-06",
+      "LIK-07",
+      "LIK-09"
+     ]
+    },
+    {
+     "id": "ar-003",
+     "summary": {
+      "en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+      "ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات."
+     },
+     "points": [
+      {
+       "en": "The DPIA triggers are assumed to be true, which means the processing may involve sensitive data, linking datasets, or processing people with limited legal capacity, and requires continuous monitoring.",
+       "ar": "المحفزات الخاصة بتحليل الخطر (DPIA) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تتضمن بيانات حساسة أو ربط قواعد بيانات من مصادر مختلفة أو معالجة أشخاص يفتقر بعضهم إلى القدرة القانونية الكاملة، ويتطلب مراقبة مستمرة."
+      },
+      {
+       "en": "The DPIA triggers are assumed to be true, which means the processing may involve new technologies, automated decisions, or likely serious harm to privacy.",
+       "ar": "المحفزات الخاصة بتحليل الخطر (DPIA) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تتضمن استخدام تقنيات جديدة أو اتخاذ قرارات تلقائية أو قد تؤدي إلى ضرر خاص بالخصوصية."
+      },
+      {
+       "en": "The severity factors are assumed to be true, which means the processing may involve sensitive data, biometric or genetic data, security/criminal data, or health data, all of which can cause severe harm.",
+       "ar": "عوامل الخطورة (الحدّية) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تتضمن بيانات حساسة أو بيانات بصريّة أو جينية أو بيانات الأمن/الجرائم أو بيانات الصحة، جميعها قد تؤدي إلى ضرر كبير."
+      }
+     ],
+     "cited": [
+      "DPIA-T01",
+      "DPIA-T02",
+      "DPIA-T03",
+      "DPIA-T04",
+      "DPIA-T05",
+      "DPIA-T06",
+      "DPIA-T07",
+      "SEV-01",
+      "SEV-02",
+      "SEV-03",
+      "SEV-04",
+      "SEV-05",
+      "SEV-06",
+      "SEV-07",
+      "SEV-08",
+      "LIK-03",
+      "LIK-04",
+      "LIK-05",
+      "LIK-06",
+      "LIK-07",
+      "LIK-08",
+      "LIK-09",
+      "LIK-10"
+     ]
+    }
+   ],
+   "cases": [
+    {
+     "id": "ar-001",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.1
+    },
+    {
+     "id": "ar-002",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 6.95
+    },
+    {
+     "id": "ar-003",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 15.06
+    },
+    {
+     "id": "ar-004",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.75
+    },
+    {
+     "id": "ar-005",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.3
+    },
+    {
+     "id": "ar-006",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 6.95
+    },
+    {
+     "id": "ar-025",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.99
+    },
+    {
+     "id": "ar-026",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.88
+    },
+    {
+     "id": "ar-027",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 12.18
+    },
+    {
+     "id": "ar-029",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.41
+    },
+    {
+     "id": "ar-030",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.14
+    },
+    {
+     "id": "ar-031",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 9.87
+    },
+    {
+     "id": "ar-032",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.5
+    },
+    {
+     "id": "en1-003",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.86
+    },
+    {
+     "id": "en1-004",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 13.65
+    },
+    {
+     "id": "en1-010",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.16
+    },
+    {
+     "id": "en1-013",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.64
+    },
+    {
+     "id": "en1-014",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.47
+    },
+    {
+     "id": "en1-015",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.97
+    },
+    {
+     "id": "en1-018",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.03
+    },
+    {
+     "id": "en1-023",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.06
+    },
+    {
+     "id": "en1-026",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.23
+    },
+    {
+     "id": "en1-027",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.1
+    },
+    {
+     "id": "en1-028",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.07
+    },
+    {
+     "id": "en1-029",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 13.65
+    },
+    {
+     "id": "en1-030",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.43
+    },
+    {
+     "id": "en1-031",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.53
+    },
+    {
+     "id": "en2-017",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.34
+    },
+    {
+     "id": "en2-018",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.4
+    },
+    {
+     "id": "en2-019",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 8.55
+    },
+    {
+     "id": "en2-020",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.39
+    },
+    {
+     "id": "en2-021",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.45
+    },
+    {
+     "id": "en2-022",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.07
+    },
+    {
+     "id": "en2-026",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 9.59
+    },
+    {
+     "id": "en2-027",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 10.59
+    },
+    {
+     "id": "en2-034",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.61
+    },
+    {
+     "id": "en2-035",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.73
+    },
+    {
+     "id": "sd-01",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.22
+    },
+    {
+     "id": "sd-02",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.37
+    },
+    {
+     "id": "sd-03",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.83
+    },
+    {
+     "id": "sd-04",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 8.0
+    },
+    {
+     "id": "sd-05",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.73
+    },
+    {
+     "id": "sd-06",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 7.4
+    },
+    {
+     "id": "sd-07",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.55
+    },
+    {
+     "id": "sd-08",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 12.5
+    },
+    {
+     "id": "sd-09",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.53
+    },
+    {
+     "id": "sd-10",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 12.08
+    },
+    {
+     "id": "sd-11",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 10.01
+    },
+    {
+     "id": "sd-12",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.14
+    },
+    {
+     "id": "sd-13",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": true,
+     "seconds": 7.71
+    },
+    {
+     "id": "sd-14",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 12.69
+    },
+    {
+     "id": "sd-15",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.78
+    },
+    {
+     "id": "sd-16",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.61
+    },
+    {
+     "id": "sd-17",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.2
+    },
+    {
+     "id": "sd-18",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.4
+    },
+    {
+     "id": "sd-19",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 10.81
+    },
+    {
+     "id": "sd-20",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 11.37
+    }
+   ],
+   "latency_s": {
+    "median": 9.4,
+    "max": 15.06
+   }
+  }
+ }
+}

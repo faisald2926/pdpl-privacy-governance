@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.4,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "HR performance reviews in a SaaS tool",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "HR performance reviews in a SaaS tool",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "HR performance reviews in a SaaS tool",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "HR performance reviews in a SaaS tool",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "HR performance reviews in a SaaS tool",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "HR performance reviews in a SaaS tool",
+   "value": false
+  }
+ }
+}

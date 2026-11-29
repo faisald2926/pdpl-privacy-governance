@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.05,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "نظام إدارة العملاء",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "120,000 عميل سابق",
+    "value": "employee_id"
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.11,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "website visitors",
+    "value": "website_visitors"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "you visit our website",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

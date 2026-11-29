@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.34,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "those permissions will be displayed to you as part of the Account services",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "If the details are not necessary for operation of the application, they will not be supplied",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Your documented identity attributes",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "Attributes will only be shared with digital health services as necessary for that service",
+   "value": false
+  }
+ }
+}

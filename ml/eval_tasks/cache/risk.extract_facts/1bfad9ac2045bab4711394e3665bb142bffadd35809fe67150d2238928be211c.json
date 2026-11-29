@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لفحص الأعراض تدعم الأطباء",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "لفحص الأعراض",
+    "field": "health_condition"
+   },
+   {
+    "quote": "لـ120,000 مريض",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "120,000 مريض",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "أداة ذكية جديدة",
+    "field": "new_technology"
+   },
+   {
+    "quote": "تدعم الأطباء",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "ويعمل النموذج لدى مورد أمريكي",
+    "field": "recipients"
+   },
+   {
+    "quote": "النموذج لدى مورد أمريكي",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "مورد أمريكي",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_subjects_count": 120000,
+  "recipients": [
+   {
+    "name": "مورد أمريكي (تشغيل النموذج)",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "automated_decisions": "assistive",
+  "new_technology": true,
+  "data_types": [
+   "health_condition"
+  ]
+ },
+ "frontier_request": "r0059"
+}

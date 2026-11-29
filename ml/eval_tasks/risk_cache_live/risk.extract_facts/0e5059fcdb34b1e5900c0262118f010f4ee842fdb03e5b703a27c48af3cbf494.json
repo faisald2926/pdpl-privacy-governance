@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.85,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "data_types"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "recipients"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "retention_period"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "profiling"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "data_types"
+   }
+  ],
+  "data_subjects_count": 1500000,
+  "data_types": [
+   "online_behavior"
+  ]
+ }
+}

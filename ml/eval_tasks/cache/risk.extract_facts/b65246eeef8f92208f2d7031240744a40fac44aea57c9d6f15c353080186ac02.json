@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.82,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "مطالبات 600,000 مؤمَّن",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "600,000",
+   "value": 600000
+  },
+  "collection_sources": [
+   {
+    "quote": "مطالبات 600,000 مؤمَّن",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

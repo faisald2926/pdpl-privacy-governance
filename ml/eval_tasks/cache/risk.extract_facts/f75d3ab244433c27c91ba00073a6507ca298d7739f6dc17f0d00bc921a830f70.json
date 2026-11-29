@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.7,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "personal data",
+    "value": "full_name"
+   },
+   {
+    "quote": "income-related information",
+    "value": "salary_income"
+   },
+   {
+    "quote": "deceased persons",
+    "value": "family_member"
+   },
+   {
+    "quote": "adverse fraud databases",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "credit reference agency data",
+    "value": "credit_info"
+   }
+  ]
+ }
+}

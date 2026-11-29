@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.24,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the safeguards significantly reduced the risk, even though the data is processed by third parties and transferred outside the Kingdom.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الإجراءات الأمنية خفّضت المخاطر بشكل كبير، حتى مع معالجة البيانات من قبل طرف ثالث ونقلها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects many people, which increases the severity of the risk.",
+    "ar": "المعالجة الضخمة تؤثر على عدد كبير من الأشخاص، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "The data is processed by third parties and transferred outside the Kingdom, increasing the likelihood of a breach.",
+    "ar": "البيانات معالجة من قبل طرف ثالث ونقلت خارج المملكة، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers reduces the risk by making data less identifiable.",
+    "ar": "تشفير الهويات المباشرة يقلل من المخاطر من خلال جعل البيانات أقل قابلية للتحديد."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards, such as standard contractual clauses, were approved by the specialist to protect data during transfer.",
+    "ar": "تم توثيق إجراءات حماية النقل، مثل بنود العقود القياسية، وتمت الموافقة عليها من قبل المتخصص لحماية البيانات أثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Assumed that the data is not retained longer than necessary, which is a common practice but not explicitly stated.",
+    "ar": "تم افتراض أن البيانات لا تُحتفظ بها لأكثر من اللازم، وهي ممارسة شائعة لكنها غير مذكورة صراحة."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Assumed that the data is not used for purposes beyond what was originally intended, which is a common practice but not explicitly stated.",
+    "ar": "تم افتراض أن البيانات لا تُستخدم لأغراض تتجاوز الغرض الأصلي، وهي ممارسة شائعة لكنها غير مذكورة صراحة."
+   }
+  ]
+ }
+}

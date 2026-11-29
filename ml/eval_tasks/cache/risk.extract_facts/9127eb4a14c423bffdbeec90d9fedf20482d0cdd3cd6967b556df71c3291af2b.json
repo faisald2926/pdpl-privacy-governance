@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.05,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Customer analytics",
+   "value": "analytics"
+  },
+  "controller_type": {
+   "quote": "data warehouse hosted in Ireland",
+   "value": "private_entity"
+  }
+ }
+}

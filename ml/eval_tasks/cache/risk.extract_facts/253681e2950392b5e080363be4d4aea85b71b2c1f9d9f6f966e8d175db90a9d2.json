@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.7,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "قرارات ائتمانية آلية بالكامل",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "500,000 متقدم",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "استخدام بيانات شركة المعلومات الائتمانية",
+    "field": "collection_sources"
+   }
+  ],
+  "automated_decisions": "solely_automated",
+  "data_types": [
+   "credit_info",
+   "company_identifier",
+   "full_name",
+   "phone",
+   "email",
+   "national_id",
+   "nationality",
+   "date_of_birth",
+   "gender",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic",
+   "health_condition",
+   "medical_record_number"
+  ]
+ }
+}

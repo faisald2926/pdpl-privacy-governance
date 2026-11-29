@@ -1,0 +1,73 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.23,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "collect records with your personal information",
+    "field": "data_types"
+   },
+   {
+    "quote": "collect your personal information to process and manage your claims",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "use and disclose your information for these purposes",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "store information on your device",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "we’ll collect records with your personal information",
+    "field": "data_types"
+   },
+   {
+    "quote": "we may use your personal information with automated decision-making systems",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "we collect your personal information to process and manage your claims",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "we may use your personal information with automated decision-making systems and tools",
+    "field": "automated_decisions"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "consent",
+  "data_subjects_count": 0,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "assistive",
+  "profiling": true,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "username_or_account",
+   "iban",
+   "card_number",
+   "salary_income",
+   "credit_info",
+   "transaction_amount"
+  ]
+ }
+}

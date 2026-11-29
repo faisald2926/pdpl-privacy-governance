@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.94,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "consumption of one million households",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "readings are linked with billing data",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

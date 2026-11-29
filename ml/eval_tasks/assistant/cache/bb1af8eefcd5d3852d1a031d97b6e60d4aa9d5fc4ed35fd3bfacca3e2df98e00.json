@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "كاميرات المراقبة"}}], "seconds": 0.886, "prompt_tokens": 3792, "output_tokens": 26}

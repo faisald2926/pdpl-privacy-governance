@@ -1,0 +1,58 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.35,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر جسيم للخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data (DPIA-T01) and sensitive data as defined in PDPL Art. 1(11) (SEV-01) contribute to the high severity.",
+    "ar": "معالجة البيانات الحساسة (DPIA-T01) والبيانات الحساسة وفقاً لنص PDPL المادة 1(11) (SEV-01) تساهم في الارتفاع في مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "Likely serious harm to privacy (DPIA-T07) is declared, which contributes to the high likelihood.",
+    "ar": "الضرر الجسيم المحتمل للخصوصية (DPIA-T07) معلَّن، مما يسهم في الارتفاع في احتمال الحدوث."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom (LIK-03), which increases the likelihood of privacy risks.",
+    "ar": "البيانات تُنقل أو تُستخدَم خارج المملكة (LIK-03)، مما يزيد من احتمال حدوث خطر خصوصي."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely (LIK-04), which increases the likelihood of privacy risks.",
+    "ar": "عدم وجود فترة احتفاظ محددة، أو حفظ البيانات إلى الأبد (LIK-04)، مما يزيد من احتمال حدوث خطر خصوصي."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data (LIK-09), which increases the likelihood of privacy risks.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف (LIK-09)، مما يزيد من احتمال حدوث خطر خصوصي."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "data_subjects_count",
+     "legal_basis",
+     "purpose"
+    ],
+    "en": "Missing facts such as purpose, legal basis, number of individuals, and internal access scope are assumed, which may affect the assessment.",
+    "ar": "الحقائق المفقودة مثل الغرض، والأساس القانوني، وعدد الأفراد، ونطاق الوصول الداخلي مُفترض، وقد تؤثر على التقييم."
+   }
+  ]
+ }
+}

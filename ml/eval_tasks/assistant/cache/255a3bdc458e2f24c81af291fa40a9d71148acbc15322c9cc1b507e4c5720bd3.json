@@ -1,0 +1,1 @@
+{"content": "Three activities need re-review or have a stale approval:\n\n- **App personalisation**: Needs re-review, residual risk is low.\n- **Customer support tickets**: Has a stale approval, residual risk is medium.\n- **Loyalty analytics**: Incomplete and needs re-review, residual risk is high.", "tool_calls": [], "seconds": 1.511, "prompt_tokens": 3843, "output_tokens": 62}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.47,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لن يكون لـ NCCD أي تأثير مباشر على طفلكم",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "تحظى جميع المعلومات بحماية قوانين الخصوصية",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "لن يخضع طفلكم لأي عملية فحص",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "لا تكشف عن هوية أي تلميذ",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "تُقدِّم المدرسة البيانات إلى الحكومة الأسترالية",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "تحظى جميع المعلومات بحماية قوانين الخصوصية",
+   "value": false
+  }
+ }
+}

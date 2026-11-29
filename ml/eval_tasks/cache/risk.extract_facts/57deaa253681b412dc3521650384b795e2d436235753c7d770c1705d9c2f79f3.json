@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.16,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "السير الذاتية للمتقدمين للوظائف",
+   "value": "employment_hr"
+  },
+  "controller_type": {
+   "quote": "قسم الموارد البشرية",
+   "value": "public_entity"
+  }
+ }
+}

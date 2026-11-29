@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.88,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "type of browser or operating system used",
+    "value": "device_id"
+   },
+   {
+    "quote": "screen resolution of your PC",
+    "value": "device_id"
+   },
+   {
+    "quote": "date and time our site was accessed",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "pages accessed and the documents downloaded",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "internet address from which our site was accessed",
+    "value": "ip_address"
+   },
+   {
+    "quote": "location (city) the site was accessed from",
+    "value": "geolocation"
+   },
+   {
+    "quote": "search terms used to find content on our website",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "last site visited before you accessed any Inland Revenue website",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

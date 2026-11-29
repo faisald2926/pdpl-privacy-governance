@@ -1,0 +1,29 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.89,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نحن نقوم بإزالة كافة المعلومات الشخصية",
+    "field": "data_types"
+   },
+   {
+    "quote": "قبل أن ننشر أي بيانات للإحصاء السكاني",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تظل بيانات الإحصاء السكاني غير منشورة لمدة 100 عام",
+    "field": "retention_period"
+   },
+   {
+    "quote": "تُلزم الحكومة بضمان بقاء الأشخاص الذين يمكنهم الوصول إليها عند الحد الأدنى",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "retention_period": "P100Y",
+  "access_scope": "need_to_know"
+ }
+}

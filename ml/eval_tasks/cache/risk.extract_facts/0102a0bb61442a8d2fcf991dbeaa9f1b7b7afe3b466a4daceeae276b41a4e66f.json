@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.58,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Event sign-ups",
+    "value": "website_visitors"
+   }
+  ],
+  "large_scale": {
+   "quote": "no data leaves the Kingdom",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "through a local ticketing processor",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

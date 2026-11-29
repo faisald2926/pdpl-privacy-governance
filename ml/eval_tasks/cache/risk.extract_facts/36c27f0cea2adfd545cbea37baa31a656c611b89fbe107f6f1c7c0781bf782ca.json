@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.55,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "طالما كان ذلك ضروريًا لتحقيق الغرض الذي تم جمعها من أجله",
+   "value": "حتى نهاية الغرض من جمعها"
+  },
+  "access_scope": {
+   "quote": "يجوز للوزارة الاحتفاظ بتلك البيانات",
+   "value": "team"
+  }
+ }
+}

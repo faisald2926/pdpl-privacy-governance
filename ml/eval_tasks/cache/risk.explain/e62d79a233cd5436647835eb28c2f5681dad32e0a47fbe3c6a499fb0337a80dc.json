@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.3,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period means data might be kept indefinitely, increasing risk.",
+    "ar": "عدم وجود فترة احتفاظ محددة يعني أن البيانات قد تُحتفظ بها إلى الأبد، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of data increases the risk of privacy violations.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف يزيد من مخاطر انتهاك الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Broad internal access means more people can see the data, increasing risk.",
+    "ar": "الوصول الداخلي الواسع يعني أن المزيد من الأشخاص يمكنهم رؤية البيانات، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is a key factor in high risk.",
+    "ar": "مراقبة الأفراد بشكل مستمر هي عامل رئيسي في المخاطر المرتفعة."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the risk of privacy breaches.",
+    "ar": "ربط قواعد البيانات من مصادر مختلفة يزيد من مخاطر اختراق الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with unknown failure modes increases the risk.",
+    "ar": "التقنيات الجديدة ذات الأعطال غير المعروفة تزيد من المخاطر."
+   }
+  ]
+ }
+}

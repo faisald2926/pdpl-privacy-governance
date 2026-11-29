@@ -1,0 +1,97 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 13.25,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يتم استخدام البيانات الشخصية للمتبرع من خلال تعبئة متطلبات إنشاء الحساب الاسم ، البريد الالكتروني ورقم الجوال",
+    "field": "data_types"
+   },
+   {
+    "quote": "يتم تخزين البيانات في قواعد بيانات إحسان في سجلات مشفرة",
+    "field": "data_types"
+   },
+   {
+    "quote": "ويتم تخزين البيانات الشخصية داخل المملكة العربية السعودية في خوادم مركز المعلومات الوطني",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "سنقوم بعد ذلك بإتلاف البيانات خلال (خمس سنوات) بطريقة آمنة لا يمكن من خلالها الاطلاع عليها أو استعادتها مرة أخرى",
+    "field": "retention_period"
+   },
+   {
+    "quote": "ويتم ربطها بإرسال رسائل نصية مباشرة للمتبرع محددة بحسب فرص التبرع لغرض تحسين تجربة المستفيد",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ومشاركة تقارير الأثر الخاصة ببعض الفرص إلى أن يتم حذفها بحسب الطريقة المتبعة في مركز المعلومات الوطني لإتلاف البيانات",
+    "field": "retention_period"
+   },
+   {
+    "quote": "ويتم تخزين البيانات الشخصية داخل المملكة العربية السعودية في خوادم مركز المعلومات الوطني",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "وحتى يتم حذفها بحسب الطريقة المتبعة في مركز المعلومات الوطني لإتلاف البيانات",
+    "field": "retention_period"
+   },
+   {
+    "quote": "ويتم ربطها بإرسال رسائل نصية مباشرة للمتبرع محددة بحسب فرص التبرع لغرض تحسين تجربة المستفيد",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "وإشعار المتبرع عن حالة الطلب في برامج محددة (الحملات، الأضاحي، الهدية)",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ويتم تخزين البيانات الشخصية داخل المملكة العربية السعودية في خوادم مركز المعلومات الوطني",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "وحتى يتم حذفها بحسب الطريقة المتبعة في مركز المعلومات الوطني لإتلاف البيانات",
+    "field": "retention_period"
+   },
+   {
+    "quote": "ويتم تخزين البيانات الشخصية داخل المملكة العربية السعودية في خوادم مركز المعلومات الوطني",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "وحتى يتم حذفها بحسب الطريقة المتبعة في مركز المعلومات الوطني لإتلاف البيانات",
+    "field": "retention_period"
+   },
+   {
+    "quote": "ويتم ربطها بإرسال رسائل نصية مباشرة للمتبرع محددة بحسب فرص التبرع لغرض تحسين تجربة المستفيد",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "وإشعار المتبرع عن حالة الطلب في برامج محددة (الحملات، الأضاحي، الهدية)",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "full_name",
+   "email",
+   "phone",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "border_number",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "card_token_or_last4"
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.93,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is High because the likelihood and severity remain high even after safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع لأن الاحتمال والشدة ما زالا مرتفعين حتى بعد تطبيق الإجراءات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing is assumed to be happening, which increases severity.",
+    "ar": "يُفترض أن يتم معالجة بيانات كبيرة الحجم، مما يزيد من الشدة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities, which increases likelihood.",
+    "ar": "تُ Disclosed البيانات إلى مُسيطرين آخرين أو جهات، مما يزيد من الاحتمال."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases likelihood.",
+    "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المُسيطرين، مما يزيد من الاحتمال."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which increases likelihood.",
+    "ar": "البيانات تُنقل أو تُوصَّل خارج المملكة، مما يزيد من الاحتمال."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely, which increases likelihood.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو يتم الاحتفاظ بالبيانات إلى الأبد، مما يزيد من الاحتمال."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data, which increases severity.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف، مما يزيد من الشدة."
+   }
+  ]
+ }
+}

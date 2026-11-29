@@ -1,0 +1,1 @@
+{"content": "There is no confirmed join path between `legacy.customers_2015` and `crm.customers` within 4 hops in the catalog.", "tool_calls": [], "seconds": 0.817, "prompt_tokens": 2224, "output_tokens": 32}

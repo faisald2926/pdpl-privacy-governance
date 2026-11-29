@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 5.52,
+ "ok": true,
+ "output": {
+  "about_ar": "تحتوي المُعالجة على تحليل بيانات الأعضاء لتقسيمهم وتحديد العروض المناسبة لهم.",
+  "about_en": "The processing activity contains analysis of member data to segment them and target appropriate offers.",
+  "privacy_points_ar": [
+   "تتضمن البيانات الشخصية مثل البريد الإلكتروني والهاتف والنقاط والمستوى.",
+   "لا توجد إجراءات أمان مُعلنة.",
+   "لا توجد مراجعة مُعلنة من قبل أصحاب البيانات.",
+   "لا توجد معلومات عن مدة الاحتفاظ بالبيانات."
+  ],
+  "privacy_points_en": [
+   "Includes personal data such as email, phone, points, and tier level.",
+   "No security measures are declared.",
+   "No data subject review is declared.",
+   "No information on data retention period is provided."
+  ],
+  "open_questions_ar": [
+   "ما هي الأساس القانوني للمعالجة؟",
+   "ما هو عدد أصحاب البيانات المُعلنة؟",
+   "ما هي مدة الاحتفاظ بالبيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the legal basis for the processing?",
+   "What is the number of declared data subjects?",
+   "What is the data retention period?"
+  ]
+ }
+}

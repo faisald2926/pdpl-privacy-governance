@@ -1,0 +1,60 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.72,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تحترم البوابة خصوصية مستخدميها",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "لا تجمع أي معلومات شخصية إلا إذا تم تقديمها طوعًا",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "تُستخدم هذه البيانات فقط لتسهيل وصولك إلى الخدمات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تحسين تجربة المستخدم",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تشمل البيانات الشخصية أي معلومات يمكن من خلالها تحديد هوية المستخدم",
+    "field": "data_types"
+   },
+   {
+    "quote": "مثل الاسم أو العنوان أو رقم الهاتف",
+    "field": "data_types"
+   },
+   {
+    "quote": "تجمع البوابة بيانات غير شخصية لأغراض إحصائية",
+    "field": "data_types"
+   },
+   {
+    "quote": "نوع الجهاز، والمتصفح، وتاريخ الزيارة، والصفحات التي زرتها",
+    "field": "data_types"
+   },
+   {
+    "quote": "لن يؤثر عدم مشاركتك على خصائص الموقع الإلكتروني وامتيازاته",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_types": [
+   "full_name",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "phone",
+   "device_id",
+   "online_behavior"
+  ]
+ }
+}

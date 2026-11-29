@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 24.33,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"loyalty.points_ledger\" في النظام \"Rawabi Retail\" يحتوي على سجلات تتعلق بنقاط الولاء، ويُعتبر من البيانات الشخصية والسرية.",
+  "about_en": "The table \"loyalty.points_ledger\" in the system \"Rawabi Retail\" contains records related to loyalty points, and is considered personal and confidential data.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل member_id.",
+   "يوجد ارتباط مع جدول members عبر member_id، مما قد يزيد من مسؤولية الحماية.",
+   "يحتوي الجدول على بيانات تُعتبر سرية (NDMO confidential) دون وجود إجراءات حماية واضحة.",
+   "يوجد 1.0% من order_id غير موجودة، مما قد يؤثر على دقة البيانات."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as member_id.",
+   "There is a relationship with the members table via member_id, which may increase protection responsibilities.",
+   "The table contains confidential data (NDMO confidential) without clear protection measures.",
+   "1.0% of order_id are missing, which may affect data accuracy."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول loyalty.points_ledger؟",
+   "من لديه الوصول إلى البيانات في هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the loyalty.points_ledger table?",
+   "Who has access to the data in this table?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

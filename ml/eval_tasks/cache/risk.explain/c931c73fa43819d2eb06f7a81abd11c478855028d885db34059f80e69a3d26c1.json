@@ -1,0 +1,50 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.46,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level after safeguards is Medium (severity 3, likelihood 1) with a review priority of P3.",
+  "summary_ar": "مستوى المخاطر المتبقي بعد تطبيق الإجراءات الأمنية هو متوسط (خطورة 3 من 4، احتمال 1 من 4) مع أولوية مراجعة P3.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07",
+     "SEV-A1"
+    ],
+    "en": "The risk of identity fraud and the number of people affected increase.",
+    "ar": "زيادة خطر الاحتيال باستخدام الهوية وعدد الأشخاص المتأثرين."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02"
+    ],
+    "en": "Data is disclosed to other controllers or entities and processors handle the data on behalf of the controller.",
+    "ar": "كشف البيانات لمراقبين أو كيانات أخرى ومعالجة البيانات نيابة عن المراقب."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Encryption and role-based access control with logging and periodic review are applied.",
+    "ar": "تطبيق التشفير والتحكم في الوصول بناءً على الأدوار مع تسجيل الدخول والمراجعة الدورية."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "DPIA is not triggered.",
+    "ar": "عدم تفعيل تقييم تأثير حماية البيانات."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Written DPIA is not required.",
+    "ar": "عدم الحاجة إلى تقييم تأثير حماية البيانات المكتوب."
+   }
+  ]
+ }
+}

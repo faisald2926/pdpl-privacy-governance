@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.21,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "أرقام الآيبان",
+    "value": "iban"
+   },
+   {
+    "quote": "الهويات الوطنية",
+    "value": "national_id"
+   },
+   {
+    "quote": "الرواتب",
+    "value": "salary_income"
+   }
+  ]
+ }
+}

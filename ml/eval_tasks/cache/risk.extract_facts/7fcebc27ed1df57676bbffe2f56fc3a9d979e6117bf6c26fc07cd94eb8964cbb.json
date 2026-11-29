@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.01,
+ "ok": true,
+ "output": {
+  "new_technology": {
+   "quote": "Face recognition at mall entrances",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "declared likely to cause serious harm",
+   "value": true
+  }
+ }
+}

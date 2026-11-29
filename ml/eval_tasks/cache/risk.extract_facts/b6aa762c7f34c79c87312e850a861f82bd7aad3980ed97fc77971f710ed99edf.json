@@ -1,0 +1,33 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "ترسل الاستهلاك لمليون منزل باستمرار",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "لمليون منزل",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "الاستهلاك لمليون منزل",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "وتُربط القراءات ببيانات الفوترة",
+    "field": "links_datasets_from_different_sources"
+   }
+  ],
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 1000000,
+  "continuous_monitoring": true,
+  "links_datasets_from_different_sources": true
+ },
+ "frontier_request": "r0020"
+}

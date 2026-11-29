@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 9.23,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The product owner did not say who receives the data",
+    "field": "recipients"
+   },
+   {
+    "quote": "how many customers are involved",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "whether data leaves the Kingdom",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "the legal basis is undetermined",
+    "field": "legal_basis"
+   }
+  ],
+  "large_scale": true,
+  "recipients": [
+   {
+    "name": "unknown",
+    "role": "processor"
+   }
+  ],
+  "retention_period": "none",
+  "automated_decisions": "none",
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": true,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability"
+  ]
+ }
+}

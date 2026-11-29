@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.79,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the safeguards significantly reduced the likelihood of data breaches, even though the data processed is highly sensitive.",
+  "summary_ar": "الخطر الخصوصي المتبقي متوسط لأن الإجراءات الأمنية خفّضت بشكل كبير احتمال اختراق البيانات، رغم أن البيانات المعالجة عالية الحساسية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "The data processed includes sensitive information like health data, official identity numbers, and financial data, which increases the severity of the risk.",
+    "ar": "تشمل البيانات المعالجة معلومات حساسة مثل بيانات الصحة، ورقم الهوية الرسمية، وبيانات المدفوعات، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "The data is shared with other entities, processed by third parties, and transferred outside the Kingdom, which increases the likelihood of a breach.",
+    "ar": "تُشارك البيانات مع جهات أخرى، تُعالج بواسطة طرف ثالث، وتُنقل خارج المملكة، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Data is encrypted both at rest and in transit, and access is restricted to authorized personnel with logging and regular reviews.",
+    "ar": "تُشفّر البيانات أثناء الراحة وخلال النقل، وتم تقييد الوصول إلى موظفين مُخولين مع تسجيل الأنشطة وتحديثات دورية."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Transfers to other countries are protected by documented safeguards, and processors are required to follow strict contractual obligations.",
+    "ar": "تُحمي النقلات إلى دول أخرى بواسطة إجراءات أمان موثقة، ويتوجب على المُعالجين الالتزام ببنود عقود صارمة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T07"
+    ],
+    "en": "A Data Protection Impact Assessment (DPIA) is required because the data is sensitive and there is a risk of serious harm to individuals.",
+    "ar": "يجب إجراء تقييم تأثير الخصوصية (DPIA) لأن البيانات حساسة وتحتوي على خطر كبير على الأفراد."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Some factors were assumed due to lack of information, such as the exact nature of data sharing and the scale of processing.",
+    "ar": "تم افتراض بعض العوامل بسبب عدم توفر المعلومات، مثل طبيعة مشاركة البيانات وحجم المعالجة."
+   }
+  ]
+ }
+}

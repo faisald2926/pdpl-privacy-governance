@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.88,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "مكالمات العملاء",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "التسجيلات",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

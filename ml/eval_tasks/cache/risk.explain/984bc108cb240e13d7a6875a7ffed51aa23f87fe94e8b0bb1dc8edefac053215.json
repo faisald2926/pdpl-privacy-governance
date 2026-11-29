@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.35,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the processing involves continuous monitoring of individuals and data is transferred outside the Kingdom, but safeguards have reduced the risk.",
+  "summary_ar": "الخطر الخفي هو متوسط لأن المعالجة تتضمن مراقبة مستمرة للأفراد ونقل البيانات خارج المملكة، ولكن الإجراءات الأمنية خفّضت هذا الخطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "The processing involves continuous monitoring of people, which is a key factor in the risk level.",
+    "ar": "المعالجة تتضمن مراقبة مستمرة للأفراد، وهي عامل رئيسي في مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, increasing the likelihood of risk.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals contributes to the likelihood of risk.",
+    "ar": "مراقبة الأفراد بشكل مستمر تضيف إلى احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards have been applied to reduce the risk.",
+    "ar": "تم تطبيق إجراءات أمان موثقة لخفض الخطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "A processor agreement with IR Art. 17 clauses and compliance checks has been implemented.",
+    "ar": "تم تطبيق اتفاق مع المُعالج يشمل بنود المادة 17 من IR وفروض التحقق."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which is assumed to increase the risk.",
+    "ar": "المُعالج يتعامل مع البيانات نيابة عن المُسيطر، وهو مُفترض أن يزيد من الخطر."
+   }
+  ]
+ }
+}

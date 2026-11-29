@@ -1,0 +1,52 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.04,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing of sensitive and health data remains with no safeguards applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات الحساسة والصحية لا تزال قائمة دون وجود إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the risk level.",
+    "ar": "تم معالجة البيانات الحساسة، مما يزيد من مستوى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is being processed, which requires extra controls and increases the risk.",
+    "ar": "تم معالجة البيانات الصحية، والتي تتطلب إجراءات إضافية وتزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data is being processed, which reveals movements and habits, increasing the risk.",
+    "ar": "تم معالجة بيانات الموقع الدقيقة، والتي تكشف عن الحركات والعادات، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing, which is required to complete the assessment.",
+    "ar": "غائب هدف المعالجة، وهو ضروري لإكمال التقييم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "A Data Protection Impact Assessment (DPIA) is required because sensitive data is being processed.",
+    "ar": "يجب إجراء تقييم تأثير المعالجة (DPIA) لأن البيانات الحساسة يتم معالجتها."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards have been applied, so the risk remains at the inherent level.",
+    "ar": "لم تُستخدم أي إجراءات وقائية، لذا تبقى المخاطر في مستوى الوضع الأصلي."
+   }
+  ]
+ }
+}

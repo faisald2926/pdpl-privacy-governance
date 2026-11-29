@@ -1,0 +1,66 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.22,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Linking datasets from different sources increases the risk because it can lead to more detailed personal profiles.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد المخاطر لأنه يمكن أن يؤدي إلى إنشاء صور شخصية أكثر تفصيلًا."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05",
+     "continuous_monitoring"
+    ],
+    "en": "Continuous monitoring of individuals is a key factor that increases the risk of privacy breaches.",
+    "ar": "مراقبة الأفراد بشكل مستمر هي عامل رئيسي يزيد من مخاطر اختراق الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07",
+     "new_technology"
+    ],
+    "en": "Using new technology introduces unknown risks due to less-known failure modes.",
+    "ar": "استخدام التكنولوجيا الجديدة يُحدث مخاطر غير معروفة بسبب نقص الفهم حول الأعطال المحتملة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2",
+     "automated_decisions"
+    ],
+    "en": "Automated decisions without human review can lead to serious privacy issues.",
+    "ar": "القرارات الآلية دون مراجعة بشرية قد تؤدي إلى مشاكل خطيرة في الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-03",
+     "serious_harm_likely",
+     "transfers_outside_ksa"
+    ],
+    "en": "The risk is very high because there is a likelihood of serious harm and data may be transferred outside the Kingdom.",
+    "ar": "المخاطر مرتفعة جداً لأن هناك احتمال لضرر خطير وربما يتم نقل البيانات خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "data_subjects_count"
+    ],
+    "en": "No defined retention period and a large number of individuals increase the risk of data exposure.",
+    "ar": "عدم وجود فترة احتفاظ محددة وعدد كبير من الأفراد يزيدان من مخاطر تسرب البيانات."
+   }
+  ]
+ }
+}

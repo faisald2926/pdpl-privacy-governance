@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.38,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the safeguards reduce the likelihood and severity of data breaches.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية تقلل من احتمال وشدة اختراق البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-04"
+    ],
+    "en": "The data is sensitive, includes biometric or genetic data, and health data, which increases the severity of the risk.",
+    "ar": "البيانات حساسة وتتضمن بيانات بصريّة أو جينيّة وبيانات صحية، مما يزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "The data is processed by third parties and transferred or accessed outside the Kingdom, increasing the likelihood of a breach.",
+    "ar": "البيانات تُعالج من قبل طرف ثالث وتُنقل أو تُوصَّل خارج المملكة، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers is applied, which reduces the risk of identifying individuals.",
+    "ar": "تم تطبيق تحوير الأسماء الحقيقية، مما يقلل من خطر تحديد هويات الأفراد."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards are in place, which helps reduce the risk of data being accessed outside the Kingdom.",
+    "ar": "تم وضع إجراءات أمان للنقل وثيقة، مما يساعد في تقليل خطر الوصول إلى البيانات خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "The retention period is assumed to be in line with legal requirements, but this is not confirmed.",
+    "ar": "تم افتراض أن فترة الاحتفاظ بالبيانات تتوافق مع المتطلبات القانونية، ولكن هذا غير مؤكَّد."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "The data processing is assumed to be necessary for a legitimate purpose, but this is not confirmed.",
+    "ar": "تم افتراض أن معالجة البيانات ضرورية لأغراض مشروعة، ولكن هذا غير مؤكَّد."
+   }
+  ]
+ }
+}

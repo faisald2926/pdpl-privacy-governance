@@ -1,0 +1,71 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.51,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تقوم الجهة بمطابقة بيانات المستفيدين",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "مع سجلات وزارة الموارد البشرية",
+    "field": "recipients"
+   },
+   {
+    "quote": "للتحقق من أهليتهم للدعم",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يتخذ النظام القرار تلقائياً دون تدخل بشري",
+    "field": "automated_decisions"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "وزارة الموارد البشرية",
+    "role": "public_entity"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "solely_automated",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "nationality",
+   "gender",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo",
+   "genetic",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability"
+  ]
+ }
+}

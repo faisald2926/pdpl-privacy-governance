@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.52,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 3232 rows of personal data on individuals in the 'loyalty.members' table of the 'Rawabi Retail' system. The highest level of personal data protection is personal, and the highest level of non-disclosure of military or official information is secret. The table has 9 columns, 8 of which are personal data, and all columns are pending review.",
+  "about_en": "This table contains 3232 rows of personal data on individuals in the 'loyalty.members' table of the 'Rawabi Retail' system. The highest level of personal data protection is personal, and the highest level of non-disclosure of military or official information is secret. The table has 9 columns, 8 of which are personal data, and all columns are pending review.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على بيانات حساسة مثل أرقام الهوية الوطنية (cust_nid) التي تصنف على أنها سرية NDMO.",
+   "2. يحتوي الجدول على بيانات شخصية مثل رقم الهوية الوطنية (cust_nid) التي تصنف على أنها شخصية PDPL.",
+   "3. يحتوي الجدول على بيانات حساسة مثل رقم البطاقة (card_no) التي تصنف على أنها سرية NDMO."
+  ],
+  "privacy_points_en": [
+   "1. The table contains sensitive data such as national ID numbers (cust_nid) that are classified as confidential NDMO.",
+   "2. The table contains personal data such as the national ID number (cust_nid) that is classified as personal PDPL.",
+   "3. The table contains sensitive data such as the card number (card_no) that is classified as confidential NDMO."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من جدول 'loyalty.members'؟",
+   "2. من لديه حق الوصول إلى البيانات في جدول 'loyalty.members'؟",
+   "3. ما هي سياسة الاحتفاظ بالبيانات في جدول 'loyalty.members'؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of the 'loyalty.members' table?",
+   "2. Who has access to the data in the 'loyalty.members' table?",
+   "3. What is the retention policy for the data in the 'loyalty.members' table?"
+  ]
+ }
+}

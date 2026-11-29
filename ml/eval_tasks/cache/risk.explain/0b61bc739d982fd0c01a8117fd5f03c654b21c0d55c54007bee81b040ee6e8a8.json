@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.76,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي مرتفع جداً والخطر المتبقي مرتفع جداً لأن لا يوجد أي إجراءات وقائية تم تطبيقها.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Processing that requires continuous monitoring of people and continuous monitoring of individuals contribute to the high risk.",
+    "ar": "المعالجة التي تتطلب مراقبة مستمرة للأفراد ومراقبة الأفراد بشكل مستمر تضيف إلى مستوى الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "LIK-06",
+     "DPIA-T02"
+    ],
+    "en": "Linking datasets from different sources and collecting, comparing or linking two or more datasets from different sources are factors in the high risk.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة وجمع، مقارنة أو ربط قواعد بيانات من مصادر مختلفة هي عوامل في مستوى الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "New technology with unknown failure modes, data obtained from third parties, marketing or profiling use, and broad internal access increase the risk.",
+    "ar": "التقنيات الجديدة ذات الأعطال غير المعروفة، وبيانات تم الحصول عليها من طرف ثالث، واستخدام البيانات للتسويق أو التصنيف، والوصول الداخلي الواسع تزيد من مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "SEV-A2",
+     "SEV-06"
+    ],
+    "en": "Large-scale processing, decisions made solely by automated processing without human review, and data of minors or people lacking legal capacity contribute to the high risk.",
+    "ar": "المعالجة الضخمة، واتخاذ القرارات بالكامل بواسطة المعالجة الآلية دون مراجعة بشرية، وبيانات الأحداث أو الأشخاص الذين لا يمتلكون قدرة قانونية تضيف إلى مستوى الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "transfers_outside_ksa"
+    ],
+    "en": "Data transferred or accessed outside the Kingdom is a missing fact that could increase the risk.",
+    "ar": "البيانات التي تم نقلها أو الوصول إليها خارج المملكة هي معلومة مفقودة قد تزيد من مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "DPIA-T07",
+     "serious_harm_likely"
+    ],
+    "en": "Automated decisions, likely serious harm to privacy, and declared serious harm are missing facts that could affect the risk level.",
+    "ar": "القرارات الآلية، والخطر المحتمل على الخصوصية، والخطر المحتمل على الخصوصية المعلنة هي معلومات مفقودة قد تؤثر على مستوى الخطر."
+   }
+  ]
+ }
+}

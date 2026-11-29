@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.26,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Non-match images and biometric templates are deleted immediately",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "Cameras will be used only to operate the LFR system",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "All data held is derived from Home Office systems",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "No camera footage will be retained by IE following the deployment",
+   "value": false
+  }
+ }
+}

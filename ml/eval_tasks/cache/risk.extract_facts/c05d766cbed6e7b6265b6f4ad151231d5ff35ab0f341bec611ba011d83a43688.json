@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.36,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Solely automated credit decisions",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "500,000 applicants",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "using credit-bureau data",
+    "field": "data_types"
+   }
+  ],
+  "automated_decisions": "solely_automated",
+  "data_types": [
+   "credit_info"
+  ]
+ }
+}

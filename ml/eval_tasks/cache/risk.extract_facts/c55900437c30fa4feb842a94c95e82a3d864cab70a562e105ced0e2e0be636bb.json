@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.69,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "prevent, deter or manage possible threats to order and security",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "In accordance with Article 10 of Regulation",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "DG SAFE",
+   "value": "public_entity"
+  }
+ }
+}

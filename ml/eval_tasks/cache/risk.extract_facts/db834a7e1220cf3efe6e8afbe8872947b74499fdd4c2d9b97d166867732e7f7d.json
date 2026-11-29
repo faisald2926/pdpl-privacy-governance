@@ -1,0 +1,63 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "بلاغات عن مخالفات مزعومة",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "مخالفات مزعومة",
+    "field": "performance_or_discipline"
+   },
+   {
+    "quote": "بلاغات عن مخالفات",
+    "field": "free_text_personal"
+   },
+   {
+    "quote": "لـ5,000 موظف",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "5,000 موظف",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "يديرها مزود خط ساخن",
+    "field": "recipients"
+   },
+   {
+    "quote": "في المملكة المتحدة",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "مزود خط ساخن في المملكة المتحدة",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "legal_compliance",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_subjects_count": 5000,
+  "recipients": [
+   {
+    "name": "مزود خط ساخن",
+    "role": "processor",
+    "country": "GB"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB"
+  ],
+  "data_types": [
+   "performance_or_discipline",
+   "free_text_personal"
+  ]
+ },
+ "frontier_request": "r0016"
+}

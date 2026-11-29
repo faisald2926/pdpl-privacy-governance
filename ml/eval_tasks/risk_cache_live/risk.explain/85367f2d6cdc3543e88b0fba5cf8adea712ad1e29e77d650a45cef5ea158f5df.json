@@ -1,0 +1,50 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.7,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing of sensitive data remains a high-severity risk even after encryption safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات الحساسة ما تزال تشكل مخاطر عالية حتى مع استخدام تشفير البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is processed, which is a high-severity factor because it can cause significant harm if exposed.",
+    "ar": "البيانات الحساسة تُعالج، وهي عامل ذو مستوى خطورة عالي لأنها قد تسبب ضررًا كبيرًا إذا تم تسريبها."
+   },
+   {
+    "factor_ids": [
+     "SEV-02"
+    ],
+    "en": "Biometric or genetic data is processed, which cannot be changed or undone if harmed.",
+    "ar": "البيانات البيومترية أو الجينية تُعالج، وهي لا يمكن تعديلها أو إصلاحها إذا تعرضت للضرر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, increasing the likelihood of a breach.",
+    "ar": "الجهات المعالجة تُعالج البيانات نيابة عن المُسيطر، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit is applied, which reduces the risk but does not eliminate it.",
+    "ar": "تم تطبيق تشفير البيانات في الراحة والنقل، مما يقلل المخاطر لكنه لا يزيلها تمامًا."
+   },
+   {
+    "factor_ids": [],
+    "en": "Retention period is assumed to be in line with legal requirements, but this is not confirmed.",
+    "ar": "فترة الاحتفاظ بالبيانات مُفترض أنها تتوافق مع المتطلبات القانونية، لكن هذا غير مؤكَّد."
+   },
+   {
+    "factor_ids": [],
+    "en": "A written DPIA is required because the processing involves sensitive data.",
+    "ar": "يتطلب إعداد تقرير DPIA كتابيًا لأن معالجة البيانات تشمل بيانات حساسة."
+   }
+  ]
+ }
+}

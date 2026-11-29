@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.21,
+ "ok": true,
+ "output": {
+  "about_ar": "يحتوي هذا الكائن على نشاط معالجة بيانات الكاميرات في الفروع لمنع السرقة وحماية الموظفين والعملاء.",
+  "about_en": "This object contains a processing activity of store CCTV cameras to prevent theft and protect staff and customers.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية غير حساسة مثل مقاطع الفيديو والسجلات الحوادث.",
+   "يتم توصيل البيانات إلى مُعالج أمني خارجي.",
+   "لا توجد تدابير محددة لتحديد فترة الاحتفاظ بالبيانات.",
+   "الوصول محدود إلى فريق الأمن فقط."
+  ],
+  "privacy_points_en": [
+   "Contains non-sensitive personal data such as CCTV footage and incident reports.",
+   "The data is linked to an external security processor.",
+   "No specific measures are declared for data retention period.",
+   "Access is limited to the Loss Prevention team only."
+  ],
+  "open_questions_ar": [
+   "ما هي فترة الاحتفاظ بالبيانات؟",
+   "هل يتم مراقبة استخدام البيانات بشكل مستمر؟",
+   "هل توجد سياسات واضحة لتحديد الغرض من معالجة البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the data retention period?",
+   "Is the use of data continuously monitored?",
+   "Are there clear policies defining the purpose of data processing?"
+  ]
+ }
+}

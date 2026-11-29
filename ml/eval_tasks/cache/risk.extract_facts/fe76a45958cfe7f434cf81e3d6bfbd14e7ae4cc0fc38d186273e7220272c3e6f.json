@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.59,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "We’ll use and store your biometric data for up to 7 years if we do not hear from you before",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "We’ll ask you to consider and refresh your consent when you call us 3 years after your original recording",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "We store your data in a UK data centre",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "converts them into biometric data",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "The customer is also compared to a generic model voice print compiled from the data held in the HMRC database of customers",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "HMRC treat the security of your biometric data very seriously",
+   "value": false
+  }
+ }
+}

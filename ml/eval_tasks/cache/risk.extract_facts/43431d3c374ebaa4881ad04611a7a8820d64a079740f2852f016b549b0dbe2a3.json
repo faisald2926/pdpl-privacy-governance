@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.33,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "البيانات الشخصية التي تغطي جميع جوانب الحياة في المملكة العربية السعودية",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "لا يمكن للتطبيق تتبع مكانك أو مراقبتك",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "الطرق المباشرة للحصول على البيانات الشخصية",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "البيانات الشخصية والحصول عليها بشكل مباشر أو غير مباشر",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "لا يمكن من خلالها الاطلاع عليها أو استعادتها مرة أخرى",
+   "value": false
+  }
+ }
+}

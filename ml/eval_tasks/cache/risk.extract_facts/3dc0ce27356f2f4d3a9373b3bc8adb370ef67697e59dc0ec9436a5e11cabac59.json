@@ -1,0 +1,13 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 2.31,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "large_scale": true,
+  "recipients": [],
+  "transfers_outside_ksa": true,
+  "data_types": []
+ }
+}

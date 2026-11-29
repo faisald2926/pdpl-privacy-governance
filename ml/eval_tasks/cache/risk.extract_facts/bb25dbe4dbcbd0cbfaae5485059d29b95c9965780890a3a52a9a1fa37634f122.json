@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.43,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "التي تنتهي عند انتهاء الت triển",
+   "value": "until the deployment ends"
+  },
+  "access_scope": {
+   "quote": "التي تنتهي عند انتهاء الت triển",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.83,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "Processing that by its nature requires continuous monitoring of people is a trigger for a DPIA.",
+    "ar": "المعالجة التي تتطلب بشكل طبيعي مراقبة الأفراد بشكل مستمر هي محفز لإجراء تقييم تأثير خاص."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood of privacy risks.",
+    "ar": "مراقبة الأفراد بشكل مستمر تزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the likelihood of privacy risks.",
+    "ar": "ربط قواعد البيانات من مصادر مختلفة يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "Using new technology with less-known failure modes increases the likelihood of privacy risks.",
+    "ar": "استخدام تقنيات جديدة ذات عيوب غير معروفة يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject increases the likelihood of privacy risks.",
+    "ar": "الحصول على بيانات من شخص غير مُستفيد البيانات يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Broad internal access (organisation-wide) instead of need-to-know increases the likelihood of privacy risks.",
+    "ar": "الوصول الداخلي الواسع (على مستوى المؤسسة) بدل من الحاجة إلى المعرفة يزيد من احتمال مخاطر الخصوصية."
+   }
+  ]
+ }
+}

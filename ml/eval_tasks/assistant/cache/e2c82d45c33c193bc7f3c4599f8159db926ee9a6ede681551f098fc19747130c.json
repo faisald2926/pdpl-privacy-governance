@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "home delivery with live tracking", "needs_attention": true}}], "seconds": 0.98, "prompt_tokens": 2130, "output_tokens": 30}

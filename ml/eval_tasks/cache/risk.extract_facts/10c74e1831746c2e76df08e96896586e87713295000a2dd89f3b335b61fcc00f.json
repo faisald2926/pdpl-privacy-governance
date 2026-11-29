@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.74,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a hotline provider in the UK",
+    "name": "hotline provider",
+    "role": "processor",
+    "country": "UK"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "in the UK",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "in the UK",
+    "value": "UK"
+   }
+  ],
+  "access_scope": {
+   "quote": "run by a hotline provider in the UK",
+   "value": "organisation_wide"
+  }
+ }
+}

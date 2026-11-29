@@ -1,0 +1,21 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.23,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "another public entity",
+    "name": "another public entity",
+    "role": "public_entity",
+    "country": "Saudi Arabia"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "shared with another public entity",
+   "value": false
+  },
+  "transfer_countries": []
+ }
+}

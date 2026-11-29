@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.25,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر المتبقي للخصوصية مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data is assumed, which could lead to serious harm if not handled properly.",
+    "ar": "التعامل مع البيانات الحساسة مُفترض، وقد يؤدي إلى ضرر كبير إذا لم يتم التعامل معه بشكل صحيح."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review are a key factor in the high risk.",
+    "ar": "القرارات الآلية دون مراجعة بشرية هي عامل رئيسي في الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-05"
+    ],
+    "en": "The inherent risk is already very high, and continuous monitoring increases the risk further.",
+    "ar": "الخطر الأصلي مرتفع جداً، والرصد المستمر يزيد الخطر أكثر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technology with unknown failure modes adds to the risk.",
+    "ar": "استخدام التكنولوجيا الجديدة مع عيوب غير معروفة تضيف إلى الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which increases the risk of data exposure.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة مُفترض، مما يزيد من خطر تسرب البيانات."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which contributes to the high risk.",
+    "ar": "الرصد المستمر للأفراد مُفترض، مما يسهم في الخطر المرتفع."
+   }
+  ]
+ }
+}

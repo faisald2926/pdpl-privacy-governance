@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.74,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "retention_period",
+    "stated": true,
+    "quote": "All personal data will be deleted from the EDCC databases at the latest 3 (three) years from the date of submission of an enquiry."
+   },
+   {
+    "key": "access_scope",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

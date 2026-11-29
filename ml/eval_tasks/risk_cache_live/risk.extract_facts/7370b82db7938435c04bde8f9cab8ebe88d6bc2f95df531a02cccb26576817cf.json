@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.9,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "مسير الرواتب مع أرقام الآيبان",
+    "field": "data_types"
+   },
+   {
+    "quote": "الهويات الوطنية",
+    "field": "data_types"
+   },
+   {
+    "quote": "يُصرف عبر بنك وجهة معالجة للرواتب",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "iban",
+   "national_id",
+   "salary_income"
+  ]
+ }
+}

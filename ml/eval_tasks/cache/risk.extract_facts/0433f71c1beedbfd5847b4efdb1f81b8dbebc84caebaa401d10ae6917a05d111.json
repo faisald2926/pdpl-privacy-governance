@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.5,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "ICE uses commercial databases and analytical products to help search, monitor, and process publicly available data",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "ICE uses commercial databases and analytical products to help search, monitor, and process publicly available data",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "ICE uses commercial databases and analytical products to help search, monitor, and process publicly available data",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "pursuant to ongoing investigations",
+   "value": false
+  }
+ }
+}

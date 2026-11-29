@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 6.72,
+ "ok": true,
+ "output": {
+  "meaning_en": "A person's physical or mental health, care and treatment (sensitive data).",
+  "meaning_ar": "الصحة الجسدية أو العقلية للشخص، والرعاية والعلاج (بيانات حساسة).",
+  "contents_en": "9 elements in 3 tables (hr.sick_leaves, hr.dependants, hr.employees): sick leave / medical reason (4), timestamp / audit date (2), insurance policy / member number (1), blood type (1), internal key / reference / status code (1).",
+  "contents_ar": "9 عناصر في 3 جداول (hr.sick_leaves, hr.dependants, hr.employees): إجازة مرضية / سبب طبي (4)، توقيت / تاريخ المراجعة (2)، سياسة التأمين / رقم العضوية (1)، نوع الدم (1)، مفتاح داخلي / مرجع / رمز الحالة (1).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 6 elements are personal, 5 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوعه الذي ينتمي إلى هذا المجال؛ مفاتيح، رموز، وتوقيتات الجداول التي تضم بيانات شخصية معظمها من هذا المجال. 6 عناصر شخصية، 5 حساسة.",
+  "relations_en": "Linked to Identity (in 2 shared tables); Employment (in 3 shared tables); Family (in 2 shared tables); Contact (in 1 shared tables).",
+  "relations_ar": "مرتبطة بالهوية (في 2 جداول مشتركة)؛ العمل (في 3 جداول مشتركة)؛ العائلة (في 2 جداول مشتركة)؛ الاتصال (في جدول واحد مشترك)."
+ }
+}

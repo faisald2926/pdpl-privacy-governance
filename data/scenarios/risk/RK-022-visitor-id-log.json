@@ -1,0 +1,69 @@
+{
+  "id": "RK-022",
+  "title": "Reception visitor log with ID numbers",
+  "description_en": "Visitors' ID numbers, names and photos kept for 90 days at reception; no recipients.",
+  "description_ar": "أرقام هويات الزوار وأسماؤهم وصورهم تُحفظ 90 يوماً في الاستقبال دون جهات مستلمة.",
+  "facts": {
+    "activity_id": "act-visitors",
+    "activity_name": "Visitor log",
+    "purpose": "Building security",
+    "purpose_category": "security_fraud_prevention",
+    "legal_basis": "legitimate_interest",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "national_id",
+        "pdpl_category": "personal",
+        "flags": [
+          "official_id"
+        ]
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "photo",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "phone",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "public"
+    ],
+    "data_subjects_count": 20000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P90D",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 2,
+  "expected_likelihood": 1,
+  "expected_inherent_level": "low",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [],
+  "expected_priority": "P4",
+  "notes": "Official ID 2. No likelihood factor -> 1. 2x1 = low."
+}

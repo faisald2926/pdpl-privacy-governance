@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 20.05,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"loyalty.members\" في النظام \"Rawabi Retail\" يحتوي على بيانات أعضاء برنامج الولاء، بما في ذلك معلومات شخصية مثل الهوية الوطنية، ورقم البطاقة، وبيانات الاتصال.",
+  "about_en": "The table 'loyalty.members' in the system 'Rawabi Retail' contains data about loyalty program members, including personal information such as national ID, card number, and contact details.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية منخفضة القيمة بسبب فشل 5.5% من قيم الهوية الوطنية في التحقق.",
+   "يحتوي الجدول على 8 أعمدة شخصية وجميعها تحتاج إلى مراجعة.",
+   "يحتوي الجدول على مفاتيح رئيسية وثانوية قد تُستخدم لتحديد الأفراد.",
+   "يحتوي الجدول على معلومات تُعتبر مباشرة أو غير مباشرة مُعرفة."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data with reduced value due to 5.5% of national ID values failing the checksum.",
+   "The table contains 8 personal columns, all of which require review.",
+   "The table contains primary and foreign keys that may be used to identify individuals.",
+   "The table contains information that is considered directly or indirectly identifying."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول \"loyalty.members\"؟",
+   "من لديه الوصول إلى بيانات الأعضاء في الجدول؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table 'loyalty.members'?",
+   "Who has access to the member data in the table?",
+   "What is the retention period for the data in the table?"
+  ]
+ }
+}

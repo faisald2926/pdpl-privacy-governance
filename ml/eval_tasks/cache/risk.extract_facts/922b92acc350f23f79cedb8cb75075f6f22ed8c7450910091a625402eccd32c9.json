@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.39,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "retains certain CCTV footage for 30 days",
+   "value": "30 days"
+  },
+  "access_scope": {
+   "quote": "only authorised staff who need it, role-based",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.06,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "مواقع التسليم الدقيقة",
+    "field": "data_types"
+   },
+   {
+    "quote": "150,000 عميل",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "تُرسل إلى واجهة خرائط أمريكية",
+    "field": "recipients"
+   }
+  ],
+  "data_types": [
+   "geolocation"
+  ]
+ }
+}

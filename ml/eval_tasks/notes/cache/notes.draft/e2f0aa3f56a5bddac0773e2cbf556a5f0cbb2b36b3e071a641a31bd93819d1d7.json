@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.64,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'legacy.tmp_import_2019' في نظام 'Rawabi Retail' يحتوي على 1236 صفًا من بيانات موضوع حساس.",
+  "about_en": "The 'legacy.tmp_import_2019' table in the 'Rawabi Retail' system contains 1,236 rows of sensitive data subject.",
+  "privacy_points_ar": [
+   "لا يوجد غرض أو مالك موثق.",
+   "19% من col_08 بصيغة غير موحدة.",
+   "4.9% من col_04 فارغة.",
+   "1.4% من col_03 بصيغة غير موحدة."
+  ],
+  "privacy_points_en": [
+   "No documented purpose or owner.",
+   "19% of col_08 is in a non-standard format.",
+   "4.9% of col_04 is empty.",
+   "1.4% of col_03 is in a non-standard format."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "من يملك هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "Who owns this table?",
+   "What is the data retention policy for this table?"
+  ]
+ }
+}

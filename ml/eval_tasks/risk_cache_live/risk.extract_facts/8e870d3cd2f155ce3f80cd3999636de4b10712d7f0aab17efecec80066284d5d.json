@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.6,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "بلاغات عن مخالفات مزعومة لـ5,000 موظف",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يديرها مزود خط ساخن في المملكة المتحدة",
+    "field": "controller_type"
+   }
+  ],
+  "controller_type": "private_entity",
+  "data_subjects_count": 5000,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "مزود خط ساخن",
+    "role": "processor",
+    "country": "GB"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB"
+  ],
+  "data_types": [
+   "full_name",
+   "phone",
+   "email",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.76,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity are both low, and encryption is applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن الاحتمال والخطورة منخفضة، ولقد تم تطبيق التشفير.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The likelihood is low because the processors handle the data on the controller's behalf, which reduces the risk of data exposure.",
+    "ar": "الاحتمال منخفض لأن المُعالجين يتعاملون مع البيانات نيابة عن المُسيطر، مما يقلل من مخاطر تسرب البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit is applied, which reduces the risk of unauthorized access to the data.",
+    "ar": "تم تطبيق التشفير أثناء الراحة وخلال النقل، مما يقلل من مخاطر الوصول غير المصرح به إلى البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards are not applied, which is assumed to have no impact on the current risk level.",
+    "ar": "لم يتم تطبيق ضمانات نقل موثقة، وهذا مُفترض أنه لا يؤثر على مستوى المخاطر الحالي."
+   }
+  ]
+ }
+}

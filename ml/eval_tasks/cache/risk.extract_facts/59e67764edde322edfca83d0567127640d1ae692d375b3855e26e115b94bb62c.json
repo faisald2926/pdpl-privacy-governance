@@ -1,0 +1,84 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 9.15,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نقوم بجمع المعلومات الصحية منك مباشرة كلما أمكن ذلك",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "وإذا تعذّر ذلك أو في الحالات الطارئة، فإننا قد نحصل عليها من سجلاتك الصحية السابقة",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "ومن الجهة التي قدمت لك الرعاية الصحية سابقاً",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "و My Health Record (سجلّي الصحي)",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "وقد نحتاج أيضاً إلى جمع المعلومات من فرد من العائلة أو صديق أو مقدم رعاية أو شخص آخر",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "قد تشمل معلومات عن صحتك ونتائج الفحوصات المخبرية والتشخيصية التي أجريتها",
+    "field": "data_types"
+   },
+   {
+    "quote": "وصور أشعة وغيرها من فحوصات التصوير التي تعود لك",
+    "field": "data_types"
+   },
+   {
+    "quote": "و informações عن أدويتك",
+    "field": "data_types"
+   },
+   {
+    "quote": "نقوم بجمع المعلومات الصحية منك مباشرة كلما أمكن ذلك",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "وإذا تعذّر ذلك أو في الحالات الطارئة، فإننا قد نحصل عليها من سجلاتك الصحية السابقة",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "ومن الجهة التي قدمت لك الرعايا الصحية سابقاً",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "و My Health Record (سجلّي الصحي)",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "وقد نحتاج أيضاً إلى جمع المعلومات من فرد من العائلة أو صديق أو مقدم رعاية أو شخص آخر",
+    "field": "data_subjects_count"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "collection_sources": [
+   "data_subject",
+   "third_party",
+   "publicly_available"
+  ],
+  "data_types": [
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "insurance_policy",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "photo"
+  ]
+ }
+}

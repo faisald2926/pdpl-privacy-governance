@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.08,
+ "ok": true,
+ "output": {
+  "about_ar": "النشاط يتعامل مع توصيل الطلبات وعرض موقع السائق المباشر للعميل.",
+  "about_en": "The processing activity involves delivering orders and showing customers the driver's live location.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية مثل رقم الإقامة، الموقع الجغرافي، ورقم الهاتف.",
+   "يتم تجميع البيانات من الأفراد مباشرة.",
+   "يحتوي على روابط مع بيانات من مصادر مختلفة.",
+   "لا توجد إجراءات وقائية موثقة حتى الآن."
+  ],
+  "privacy_points_en": [
+   "Contains personal data such as iqama number, geolocation, and phone number.",
+   "Data is collected directly from data subjects.",
+   "Includes links to data from different sources.",
+   "No documented safeguards are in place yet."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض الدقيق من مشاركة الموقع الجغرافي للسائق؟",
+   "هل يتم التحقق من هوية السائقين قبل منحهم الوصول إلى البيانات؟",
+   "هل توجد سياسة واضحة لحذف البيانات بعد انتهاء فترة الاحتفاظ؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of sharing the driver's geolocation?",
+   "Is there verification of drivers' identities before granting access to data?",
+   "Is there a clear policy for deleting data after the retention period ends?"
+  ]
+ }
+}

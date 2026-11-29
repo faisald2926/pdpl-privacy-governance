@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.31,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "To achieve its mission, ICE personnel collect information from a variety of sources, including publicly available information on the internet and on social media platforms.",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "ICE personnel use publicly available information found on the internet, including on social media platforms, in support of ICE’s law enforcement mission.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ICE may only access information online from open source sites (e.g., blogs, news sites, public record repositories) and on social media platforms that is publicly available.",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "This includes any public messages, posts, and media (e.g., photos, documents, geolocation information).",
+    "field": "data_types"
+   },
+   {
+    "quote": "ICE uses commercial databases and analytical products to help search, monitor, and process publicly available data from online, public records data sources, and social media platforms pursuant toongo",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "collection_sources": [
+   "publicly_available"
+  ],
+  "data_types": [
+   "geolocation",
+   "photo",
+   "full_name",
+   "email",
+   "phone",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "public_info"
+  ]
+ }
+}

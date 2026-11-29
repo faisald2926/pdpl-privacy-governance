@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.91,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "telephone number",
+    "value": "phone"
+   },
+   {
+    "quote": "instant messaging account name and technical account ID",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "recordings of phone conversations",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "IP address of the device",
+    "value": "ip_address"
+   },
+   {
+    "quote": "EU programme you take part in",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "personal information",
+    "value": "full_name"
+   },
+   {
+    "quote": "personal information",
+    "value": "phone"
+   },
+   {
+    "quote": "personal information",
+    "value": "email"
+   },
+   {
+    "quote": "personal information",
+    "value": "ip_address"
+   },
+   {
+    "quote": "personal information",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

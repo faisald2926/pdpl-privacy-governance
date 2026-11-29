@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.59,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "جهة تذاكر محلية",
+    "name": "جهة تذاكر محلية",
+    "role": "processor",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "البيانات لا تخرج من المملكة",
+   "value": false
+  }
+ }
+}

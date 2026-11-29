@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.72,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "معلومات غير محددة الهوية",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

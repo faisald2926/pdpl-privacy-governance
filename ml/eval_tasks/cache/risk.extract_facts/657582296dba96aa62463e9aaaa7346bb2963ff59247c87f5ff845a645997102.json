@@ -1,0 +1,74 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.42,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "استيفاء البيانات المطلوبة لتقديم الخدمات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "السماح للمستفيدين بالوصول إلى الخدمات الحكومية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "فهم احتياجات المستفيد لتحسين المنتجات والخدمات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "حل ومعالجة الاستفسارات أو الشكاوى",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "جمع البيانات الشخصية ومعالجتها لتلبية المتطلبات القانونية والتنظيمية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تحليل البيانات وإصدار التقارير الداخلية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تخصيص تجربة المستفيد والخدمات المقدمة له",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يتم تخزين البيانات الشخصية ومعالجتها بشكل آمن داخل الحدود الجغرافية للمملكة",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "بعد ذلك يتم التخلص من البيانات الشخصية وإتلافها بطريقة آمنة",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "profiling": true,
+  "access_scope": "need_to_know",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "email",
+   "phone",
+   "national_address",
+   "geolocation",
+   "ip_address",
+   "username_or_account",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "timestamp"
+  ]
+ }
+}

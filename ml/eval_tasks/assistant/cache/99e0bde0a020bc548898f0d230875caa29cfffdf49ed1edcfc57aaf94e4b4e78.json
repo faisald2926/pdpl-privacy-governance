@@ -1,0 +1,1 @@
+{"content": "The local AI model can suggest a different classification for a column, but it cannot change the sensitivity classification without the privacy officer's confirmation. The final classification must be approved or reviewed by the privacy officer.", "tool_calls": [], "seconds": 1.122, "prompt_tokens": 2503, "output_tokens": 41}

@@ -1,0 +1,47 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.54,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Low because the severity is low and the likelihood is low, mainly due to encryption safeguards.",
+  "summary_ar": "مستوى المخاطر الخطرة منخفض لأن مستوى الخطورة منخفض واحتمال حدوثها منخفض، وذلك بشكل رئيسي بسبب إجراءات التشفير.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of data being processed without direct control.",
+    "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المُسيطر، مما يزيد من احتمال معالجة البيانات دون سيطرة مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, or data is kept indefinitely, which increases the likelihood of data being retained longer than necessary.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو يتم الاحتفاظ بالبيانات بشكل غير محدود، مما يزيد من احتمال الاحتفاظ بالبيانات لفترة أطول من اللازم."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit is applied, which reduces the severity of potential data breaches.",
+    "ar": "تم تطبيق التشفير أثناء الاحتفاظ بالبيانات وخلال نقلها، مما يقلل من خطورة اختراق البيانات المحتمل."
+   },
+   {
+    "factor_ids": [
+     "MIT-RETENTION-AUTOMATION"
+    ],
+    "en": "Automatic deletion enforcing the retention schedule is not applied, which is assumed to be a safeguard that was not implemented.",
+    "ar": "لم يتم تطبيق الحذف التلقائي الذي يضمن تنفيذ جدول الاحتفاظ بالبيانات، وهو ما تم اعتباره إجراءً وقائيًا لم يتم تطبيقه."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects more people, which increases the severity of the risk.",
+    "ar": "المعالجة على نطاق واسع تؤثر على عدد أكبر من الأشخاص، مما يزيد من خطورة المخاطر."
+   }
+  ]
+ }
+}

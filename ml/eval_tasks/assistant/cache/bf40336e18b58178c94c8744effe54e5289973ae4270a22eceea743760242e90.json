@@ -1,0 +1,1 @@
+{"content": "There are **353 classifications** waiting for review in the catalog. Of these, **263** require a specialist's review, and **82** have high certainty. The tables with the most pending reviews include `hr.employees`, `sales.orders`, `catalog.products`, and `finance.supplier_invoices`.", "tool_calls": [], "seconds": 7.809, "prompt_tokens": 5176, "output_tokens": 68}

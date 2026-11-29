@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نظام توظيف",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يرفض المرشحين",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "يرفض المرشحين آلياً",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "تحت درجة معينة",
+    "field": "profiling"
+   },
+   {
+    "quote": "نموذج تعلم آلي جديد",
+    "field": "new_technology"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "job_applicants"
+  ],
+  "automated_decisions": "solely_automated",
+  "profiling": true,
+  "new_technology": true
+ },
+ "frontier_request": "r0017"
+}

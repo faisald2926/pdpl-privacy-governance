@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.43,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لن تكون قادرة على الوصول إلى المزيد من البيانات الشخصية",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "من يستطيع الوصول إلى بياناتك الشخصية؟",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "قد يتم نقل بياناتك، وفقًا لشروط صارمة، إلى بلد آخر",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "لن تكون شركات النقل قادرة إلا على التحقق",
+   "value": false
+  }
+ }
+}

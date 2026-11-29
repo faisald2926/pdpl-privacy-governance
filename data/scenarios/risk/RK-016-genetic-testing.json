@@ -1,0 +1,94 @@
+{
+  "id": "RK-016",
+  "title": "Consumer genetic testing",
+  "description_en": "DNA test results for 8,000 customers analysed by a laboratory in the US.",
+  "description_ar": "نتائج فحوص الحمض النووي لـ8,000 عميل يحللها مختبر في الولايات المتحدة.",
+  "facts": {
+    "activity_id": "act-dna",
+    "activity_name": "Genetic testing",
+    "purpose": "Provide test results",
+    "purpose_category": "health_care",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "genetic",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "genetic",
+          "health"
+        ]
+      },
+      {
+        "type": "health_condition",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "health"
+        ]
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "date_of_birth",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 8000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Laboratory (fictional)",
+        "role": "processor",
+        "country": "US"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "US"
+    ],
+    "retention_period": "P10Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "need_to_know",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-PSEUDONYMISATION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "high",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-PSEUDONYMISATION",
+    "MIT-TRANSFER-SAFEGUARDS"
+  ],
+  "expected_priority": "P2",
+  "notes": "Genetic floor 4. Processor 1 + cross-border 2 = 3 -> 2. 4x2 = high. Pseudonymisation -> 3; safeguards -> 2 points -> 2. 3x2 = medium."
+}

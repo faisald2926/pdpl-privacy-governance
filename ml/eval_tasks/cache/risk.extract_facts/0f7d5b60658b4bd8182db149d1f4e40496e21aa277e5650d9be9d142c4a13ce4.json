@@ -1,0 +1,29 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.69,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "منصة تعليمية",
+    "name": "منصة تعليمية",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "لا يوجد",
+   "value": false
+  },
+  "transfer_countries": [],
+  "retention_period": {
+   "quote": "لا يوجد",
+   "value": "indefinitely"
+  },
+  "access_scope": {
+   "quote": "لا يوجد",
+   "value": "organisation_wide"
+  }
+ }
+}

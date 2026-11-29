@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"status": "planned,in_progress", "limit": 25, "activity": "home delivery with live tracking"}}], "seconds": 0.904, "prompt_tokens": 3472, "output_tokens": 35}

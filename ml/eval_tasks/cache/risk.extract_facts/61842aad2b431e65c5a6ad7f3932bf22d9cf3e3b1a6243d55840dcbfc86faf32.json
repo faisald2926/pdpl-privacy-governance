@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.63,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "We will use the information to determine eligibility for the Flight Analog Project",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "An analog mission is an activity conducted on earth with characteristics that resemble the challenges of a space mission such as isolation and confinement",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "The information will also be used in conjunction with additional information collected via other downstream processes",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "to ensure that crews remain healthy and productive during long-duration missions beyond low Earth orbit",
+   "value": false
+  }
+ }
+}

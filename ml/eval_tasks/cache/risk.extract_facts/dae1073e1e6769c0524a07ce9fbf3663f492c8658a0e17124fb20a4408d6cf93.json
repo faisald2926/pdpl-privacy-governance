@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.92,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الأطباء",
+    "value": "job_info"
+   },
+   {
+    "quote": "120,000 مريض",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

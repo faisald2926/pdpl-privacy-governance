@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.92,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "various IRS business operating divisions",
+    "name": "IRS business operating divisions",
+    "role": "other",
+    "country": "United States"
+   },
+   {
+    "quote": "Criminal Investigations (CI)",
+    "name": "Criminal Investigations",
+    "role": "other",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "inside the IRS organization",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "IRS business operating divisions and Criminal Investigations (CI)",
+   "value": "organisation_wide"
+  }
+ }
+}

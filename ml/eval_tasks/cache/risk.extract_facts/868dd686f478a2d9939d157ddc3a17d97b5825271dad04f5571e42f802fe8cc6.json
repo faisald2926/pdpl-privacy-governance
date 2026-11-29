@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.69,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بريد 4,000 موظف",
+    "value": "email"
+   }
+  ]
+ }
+}

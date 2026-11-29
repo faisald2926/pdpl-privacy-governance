@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.1,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "identification",
+    "value": "national_id"
+   },
+   {
+    "quote": "demographic",
+    "value": "full_name"
+   },
+   {
+    "quote": "military history",
+    "value": "job_info"
+   },
+   {
+    "quote": "medical data",
+    "value": "health_condition"
+   },
+   {
+    "quote": "statistical reports",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "suicide prevention efforts",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "education and research",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "suicide to VA officials",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "congressional members",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "public",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "VA’s internal Suicide Data Repository",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

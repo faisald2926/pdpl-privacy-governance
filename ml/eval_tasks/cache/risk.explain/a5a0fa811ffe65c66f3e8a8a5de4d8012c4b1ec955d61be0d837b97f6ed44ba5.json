@@ -1,0 +1,59 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.16,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may collect, compare, or link datasets from different sources, and datasets from different sources may be linked.",
+    "ar": "قد يقوم النظام بجمع أو مقارنة أو ربط بيانات من مصادر مختلفة، وقد يتم ربط بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "The system may require continuous monitoring of people, and continuous monitoring of individuals may be happening.",
+    "ar": "قد يتطلب النظام مراقبة مستمرة للأفراد، وقد يتم مراقبة الأفراد بشكل مستمر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "The system may use new technologies, and new technology with less-known failure modes may be involved.",
+    "ar": "قد يستخدم النظام تقنيات جديدة، وقد تكون هناك تقنيات جديدة ذات عيوب غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "The system may make decisions based on automated processing, and decisions made solely by automated processing may affect people without human review.",
+    "ar": "قد يقوم النظام باتخاذ قرارات بناءً على معالجة تلقائية، وقد تؤثر قرارات تُتخذ فقط بواسطة معالجة تلقائية على الأفراد دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-04"
+    ],
+    "en": "The system may cause serious harm to privacy, and data may be kept indefinitely without a defined retention period.",
+    "ar": "قد يؤدي النظام إلى إلحاق ضرر خطير بالخصوصية، وقد يتم الاحتفاظ بالبيانات بشكل غير محدود دون فترة احتفاظ محددة."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "The internal access scope is missing, so it is assumed to be broad instead of need-to-know.",
+    "ar": "النطاق الداخلي للوصول غير متوفر، لذلك يتم افتراض أنه واسع بدلًا من الحاجة إلى المعرفة."
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.96,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the processing involves sensitive data and new technologies, which could lead to serious harm if not properly managed.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن المعالجة تشمل بيانات حساسة وتقنيات جديدة، والتي قد تؤدي إلى ضرر جسيم إذا لم تُدار بشكل صحيح.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing sensitive data, such as personal information that could cause serious harm if exposed.",
+    "ar": "المعالجة البيانات الحساسة، مثل المعلومات الشخصية التي قد تؤدي إلى ضرر جسيم إذا تم تسريبها."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technologies with unknown failure modes increases the likelihood of privacy risks.",
+    "ar": "استخدام تقنيات جديدة ذات نماذج فشل غير معروفة يزيد من احتمال خطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-02"
+    ],
+    "en": "Biometric or genetic data cannot be changed once exposed, leading to serious and irreversible harm.",
+    "ar": "بيانات بصريّة أو جينيّة لا يمكن تغييرها بعد التسريب، مما يؤدي إلى ضرر جسيم وغير قابل للعكس."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is needed to fully assess the risk.",
+    "ar": "غائب هدف المعالجة، وهو ضروري لتحليل الخطر بشكل كامل."
+   }
+  ]
+ }
+}

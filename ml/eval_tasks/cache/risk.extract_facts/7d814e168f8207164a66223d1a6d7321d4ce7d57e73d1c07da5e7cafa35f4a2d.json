@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.48,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "customers describe their illnesses",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "customers describe their illnesses",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "customers describe their illnesses",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "customers describe their illnesses",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "what": "Frontier reference: a cloud frontier model answering exactly the requests Athar sends its local models, scored offline with the unchanged scorers. A reference upper bound, not a deployable configuration.",
+ "model_name_in_harness": "frontier-reference",
+ "model_reported_by_answerers": "claude-opus-5-5 (all 22 answerer agents reported this model id)",
+ "model_size": "not published by the vendor; never given a parameter count here",
+ "answerer_agents": {
+  "count": 22,
+  "discovery": 16,
+  "risk_extract_facts": 6,
+  "kind": "Claude Code general-purpose subagents, fresh context (not forks of the orchestrating agent)",
+  "requests_per_agent": "10 (the last Discovery file 7)",
+  "instructions": "read only the one prompt file named; write one raw JSON object per request to its answer file; answer each request independently; no other file, directory, shell or internet; no labels exist to look for; reply with the count and the model id",
+  "tool_calls_observed": "every agent made 11 tool calls for 10 requests (8 for 7): one read plus one write per request, consistent with the rule (the call count is what the harness reports; the individual calls were not inspected)",
+  "relaunched": "5 Risk agents were refused at launch by the 20-concurrent-subagent limit and launched again after the others finished; they had not started, so no request was answered twice",
+  "wall_time_per_agent_s": "57-168 (agent overhead included; not a latency measurement)"
+ },
+ "timestamps": {
+  "prompts_exported": "2026-11-28T23:53:47 (Discovery), 2026-11-28T23:53:54 (Risk)",
+  "answers_imported": "2026-11-29T00:02:45 (Discovery), 2026-11-29T00:02:51 (Risk)"
+ },
+ "requests": {
+  "discovery": "157 requests, 677 columns: the selective (`run`) and every-column (`diagnose`) batches of gold_test, shifa_clinic and masar_fintech, and the selective batches of the dev sets gold_dev and qafila_logistics (for the calibration fit)",
+  "risk_extract_facts": "60 requests: the 30 risk scenarios, description_en and description_ar"
+ },
+ "prompt_identity_check": "every exported Discovery test and dev request has the same prompt hash (messages + schema + contract version) as an answer already in the local models' caches (Qwen3-4B fine-tuned, qwen3:8b, ALLaM-7B fine-tuned): the frontier model was sent byte-for-byte what the local models were sent",
+ "malformed_answers": {
+  "discovery": "0 of 157 (0 missing, 0 not a JSON object, 0 without a valid column item; 677 of 677 columns answered)",
+  "risk_extract_facts": "0 of 60 (0 missing, 0 not a JSON object, 0 failing the task schema)",
+  "rule": "checked exactly as a local model's answer (JSON object, then parse_response / the task's pydantic schema), never repaired; a missing or malformed answer would be cached as invalid and count as wrong (Discovery: the safe default alone, rules only with the referee; Risk: the heuristic fallback)"
+ },
+ "scoring": {
+  "model_alone": "diagnostics.model_alone + diagnostics.block (what `diagnose` runs), offline",
+  "rules_plus_model": "runner.score (what `run` runs), offline, selective invocation, agreement band off; AI strength 0.6, category policy `stated` and the isotonic calibrator fitted on gold_dev + qafila_logistics with fit.fit_model (the fine-tuned models' dev sets), saved as calibrator.json here and never in the product's calibrators directory",
+  "local_models": "compared on their committed rows (eval_results/rules*.json, eval_results/diagnostics/model_alone.json); paired deltas on the same columns with the harness's bootstrap (2000 resamples, seed 20261124)",
+  "cache_misses": 0,
+  "reproducible": "`run_frontier.py restore` rebuilds the cache from ml/eval/frontier_answers/discovery.jsonl; re-scoring gave a byte-identical comparison"
+ },
+ "differences_from_the_local_runs": [
+  "no constrained decoding: Ollama enforces the JSON schema on local models; the frontier answers had to be valid without it (all were)",
+  "no temperature control and no second sample: one answer per request",
+  "the request reaches the model inside an agent (its own system prompt plus our instructions), not as a bare API call",
+  "one agent answered up to 10 requests in sequence, so later requests were answered with earlier ones in context despite the instruction to treat them independently; requests were shuffled across sets and tables (seed 20261128) to limit this",
+  "compliance with the file-access rule is by instruction, consistent with the tool-call counts, not enforced by a sandbox"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.83,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "HR performance reviews",
+   "value": "employment_hr"
+  },
+  "controller_type": {
+   "quote": "SaaS tool",
+   "value": "private_entity"
+  }
+ }
+}

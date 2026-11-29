@@ -1,0 +1,76 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.12,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "to facilitate the operation and management of the EUROPE DIRECT Contact Centre (EDCC)",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "provide you with direct, personalised answers",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "process your personal information",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "personal information in order to provide you with direct, personalised answers",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "more specific personal data may be requested or processed",
+    "field": "data_types"
+   },
+   {
+    "quote": "telephone number, instant messaging account name and technical account ID",
+    "field": "data_types"
+   },
+   {
+    "quote": "recordings of phone conversations made for operational purposes",
+    "field": "data_types"
+   },
+   {
+    "quote": "IP address of the device used to submit an enquiry via the webform",
+    "field": "data_types"
+   },
+   {
+    "quote": "facts related to your question",
+    "field": "data_types"
+   },
+   {
+    "quote": "an EU programme you take part in",
+    "field": "data_types"
+   },
+   {
+    "quote": "Personal data provided to the EDCC will be stored for as long as follow-up actions to the enquiries are necessary",
+    "field": "retention_period"
+   },
+   {
+    "quote": "All personal data will be deleted from the EDCC databases at the latest 3 (three) years from the date of submission of an enquiry",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "phone",
+   "email",
+   "ip_address",
+   "username_or_account",
+   "device_id",
+   "online_behavior",
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "geolocation",
+   "free_text_personal",
+   "company_identifier"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.14,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "وصف العملاء أمراضهم",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "وحدة الاستكشاف",
+   "value": "public_entity"
+  }
+ }
+}

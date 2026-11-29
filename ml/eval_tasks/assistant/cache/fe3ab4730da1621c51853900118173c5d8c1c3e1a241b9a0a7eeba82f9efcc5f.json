@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "الموقع الجغرافي"}}], "seconds": 0.957, "prompt_tokens": 3447, "output_tokens": 24}

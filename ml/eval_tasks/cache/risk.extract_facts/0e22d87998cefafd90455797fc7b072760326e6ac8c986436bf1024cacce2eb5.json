@@ -1,0 +1,61 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.97,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تم جمع أنواع مختلفة من البيانات والمعلومات الشخصية",
+    "field": "data_types"
+   },
+   {
+    "quote": "الاسم الكامل، والعمر، وتاريخ الميلاد، والجنس، والعنوان، وبيانات الاتصال",
+    "field": "data_types"
+   },
+   {
+    "quote": "رقم الهوية، والحالة الاجتماعية، ومعلومات الوظيفة الحالية، ومعلومات الوظيفة السابقة",
+    "field": "data_types"
+   },
+   {
+    "quote": "ومنها: الاسم الكامل، والعمر، وتاريخ الميلاد، والجنس، والعنوان، وبيانات الاتصال",
+    "field": "data_types"
+   },
+   {
+    "quote": "العنوان، وبيانات الاتصال (مثل: عنوان البريد الإلكتروني وأرقام الهواتف)",
+    "field": "data_types"
+   },
+   {
+    "quote": "الهيئة والمستضافة داخل المملكة العربية السعودية",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "نحتفظ ببياناتك الشخصية لفترة وسنقوم بعد ذلك بالتخلص من هذه البيانات بطريقة آمنة",
+    "field": "retention_period"
+   },
+   {
+    "quote": "التخلص من هذه البيانات بطريقة آمنة لا يمكن من خلالها الاطلاع عليها أو استعادتها مرة أخرى",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "data_subjects_count": 0,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "full_name",
+   "age",
+   "date_of_birth",
+   "gender",
+   "national_address",
+   "email",
+   "phone",
+   "national_id",
+   "marital_status",
+   "job_info"
+  ]
+ }
+}

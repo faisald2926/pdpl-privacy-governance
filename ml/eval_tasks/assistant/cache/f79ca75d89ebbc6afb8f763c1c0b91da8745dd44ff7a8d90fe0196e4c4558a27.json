@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"min_residual_level": "medium"}}], "seconds": 0.776, "prompt_tokens": 2131, "output_tokens": 22}

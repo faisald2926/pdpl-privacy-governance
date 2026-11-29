@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.93,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "سجلات المرضى",
+    "value": "patients"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "300,000 مريض",
+   "value": 300000
+  },
+  "large_scale": {
+   "quote": "300,000 مريض",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "مستضافة لدى جهة معالجة",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

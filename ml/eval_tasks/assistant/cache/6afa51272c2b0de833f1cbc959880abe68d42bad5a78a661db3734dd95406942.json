@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "fingerprint templates"}}], "seconds": 0.701, "prompt_tokens": 3517, "output_tokens": 21}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 14.67,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"catalog.products\" في النظام \"Rawabi Retail\" يحتوي على معلومات مرجعية تجارية تتعلق بالمنتجات، بما في ذلك معرف المنتج، ورقم SKU، واسم المنتج باللغتين الإنجليزية والعربية، وسعر الوحدة، ونوع الضريبة، وغيرها.",
+  "about_en": "The table \"catalog.products\" in the system \"Rawabi Retail\" contains business reference data related to products, including product ID, SKU, product name in English and Arabic, unit price, tax rate, and others.",
+  "privacy_points_ar": [
+   "جميع الأعمدة تُصنف كـ non_personal، لكن بعضها مثل launched_on وis_active تُصنف كـ confidential، مما يستدعي مراجعة معمقة.",
+   "جميع الأعمدة مُعلقة بـ review pending، مما يشير إلى أن لا توجد إجراءات أمان أو سياسات واضحة مُعلنة.",
+   "الجدول يحتوي على مفاتيح خارجية تربطه بجدولين آخرين (categories وorder_items)، مما قد يزيد من مسؤولية الحماية.",
+   "العمود specs من نوع jsonb، مما قد يحتوي على بيانات غير مُعلنة أو غير مُصنفة."
+  ],
+  "privacy_points_en": [
+   "All columns are classified as non_personal, but some like launched_on and is_active are classified as confidential, requiring further review.",
+   "All columns are marked as review pending, indicating no clear security measures or policies are announced.",
+   "The table contains foreign keys linking it to two other tables (categories and order_items), which may increase protection responsibility.",
+   "The specs column is of type jsonb, which may contain unannounced or unclassified data."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تعيين بعض الأعمدة كـ confidential؟",
+   "هل توجد سياسات واضحة للوصول والاحتفاظ بالبيانات في هذا الجدول؟",
+   "هل تم تقييم العمود specs بشكل كافٍ لتحديد ما إذا كان يحتوي على بيانات غير مُصنفة؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of classifying some columns as confidential?",
+   "Are there clear policies for access and retention of data in this table?",
+   "Has the specs column been adequately assessed to determine if it contains unclassified data?"
+  ]
+ }
+}

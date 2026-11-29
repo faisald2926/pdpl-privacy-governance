@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.54,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "إحصاء السكاني",
+   "value": "research_statistics"
+  },
+  "legal_basis": {
+   "quote": "تُلزم الحكومة بضمان",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "نحن نقوم بإزالة",
+   "value": "private_entity"
+  }
+ }
+}

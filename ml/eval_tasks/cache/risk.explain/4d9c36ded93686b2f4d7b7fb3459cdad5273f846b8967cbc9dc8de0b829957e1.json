@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.43,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf. This increases the risk because the controller has less control over how the data is handled.",
+    "ar": "الجهات التي تُعالج البيانات على حساب المُسيطر عليها تزيد من المخاطر لأن المُسيطر عليه لا يملك سيطرة كافية على كيفية معالجة البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom. This increases the risk because data outside the Kingdom may not be protected as well.",
+    "ar": "البيانات تُنقل أو تُصلح خارج المملكة. هذا يزيد من المخاطر لأن البيانات خارج المملكة قد لا تكون محمية بشكل جيد."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely. This increases the risk because data that is kept longer is more likely to be exposed.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو البيانات تُحتفظ بها إلى الأبد. هذا يزيد من المخاطر لأن البيانات التي تُحتفظ بها لفترة أطول أكثر عرضة للتعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals. This increases the risk because continuous monitoring can lead to more data being collected and used.",
+    "ar": "مراقبة المستخدمين بشكل مستمر. هذا يزيد من المخاطر لأن المراقبة المستمرة قد تؤدي إلى جمع وتحليل بيانات أكثر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Datasets from different sources are linked. This increases the risk because linking datasets can reveal more about individuals.",
+    "ar": "البيانات من مصادر مختلفة مُرتبطة. هذا يزيد من المخاطر لأن ربط البيانات يمكن أن يكشف المزيد عن الأفراد."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with less-known failure modes. This increases the risk because new technology may have unknown vulnerabilities.",
+    "ar": "تقنية جديدة مع نماذج فشل غير معروفة. هذا يزيد من المخاطر لأن التقنية الجديدة قد تحتوي على ثغرات غير معروفة."
+   }
+  ]
+ }
+}

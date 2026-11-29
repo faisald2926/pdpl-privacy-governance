@@ -1,0 +1,1 @@
+{"content": "يرجى التأكد من اسم جدول المدفوعات. يبدو أن \"sales.invoices\" غير موجود. إليك أسماء الجداول القريبة: finance.supplier_invoices, sales.daily_store_sales, sales.order_items, sales.orders, sales.payments. هل كنت تقصد أحد هذه الجداول؟", "tool_calls": [], "seconds": 1.513, "prompt_tokens": 3561, "output_tokens": 69}

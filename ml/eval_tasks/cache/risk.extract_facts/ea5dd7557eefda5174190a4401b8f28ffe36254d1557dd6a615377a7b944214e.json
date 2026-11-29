@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.95,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "سيتم إنشاء قوالب بيومترية وتخزينها في خدمة المطابقة البيومترية المشتركة",
+   "value": "solely_automated"
+  },
+  "profiling": {
+   "quote": "اعتمادًا على وضعك الخاص",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "سيجمع النظام أيضًا معلوماتك الشخصية من: نظام معلومات التأشيرة (الذي يحتوي على معلومات شخصية إضافية)؛ نظام معلومات وتصاريح السفر الأوروبي (ETIAS)",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "none",
+   "value": false
+  }
+ }
+}

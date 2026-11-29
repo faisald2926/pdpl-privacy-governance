@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.03,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "مطالبات 600,000 مؤمَّن",
+    "value": "insurance_policy"
+   },
+   {
+    "quote": "المستشفيات",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

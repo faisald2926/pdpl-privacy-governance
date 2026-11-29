@@ -1,0 +1,106 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 12.26,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The Department for Work and Pensions conducts data matching exercises to assist in the prevention and detection of fraud.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We also use this data to create “priority lists” so that the most likely cases of fraud are dealt with first, and data quality is enhanced, ensuring accurate and effective matching.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We will share records containing personal data with a number of third parties for them to undertake matching on behalf of the Department for Work and Pensions.",
+    "field": "recipients"
+   },
+   {
+    "quote": "Specifically, these are: HMRC. These will be matched against HMRC records and additional HMRC information, appended and fed back to the NFI securely.",
+    "field": "recipients"
+   },
+   {
+    "quote": "Other parts of the DWP. These will be matched against DWP records, additional DWP information appended, and fed back to the NFI securely.",
+    "field": "recipients"
+   },
+   {
+    "quote": "Synectics Solutions Limited SIRA. These will be matched against the SIRA adverse fraud databases and additional information fed back to the NFI.",
+    "field": "recipients"
+   },
+   {
+    "quote": "Credit Reference Agencies (CRA). These will be matched against credit reference agency data and additional information appended and fed back to the NFI.",
+    "field": "recipients"
+   },
+   {
+    "quote": "The HMRC matching will seek to identify persons at the address provided and relevant income-related information.",
+    "field": "data_types"
+   },
+   {
+    "quote": "The DWP matching will seek to identify deceased persons.",
+    "field": "data_types"
+   },
+   {
+    "quote": "These will be matched against the SIRA adverse fraud databases and additional information fed back to the NFI.",
+    "field": "data_types"
+   },
+   {
+    "quote": "These will be matched against credit reference agency data and additional information appended and fed back to the NFI.",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "public_entity_security_judicial",
+  "controller_type": "public_entity",
+  "data_subjects_count": 0,
+  "large_scale": true,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "HMRC",
+    "role": "independent_controller",
+    "country": "GB"
+   },
+   {
+    "name": "Other parts of the DWP",
+    "role": "public_entity",
+    "country": "GB"
+   },
+   {
+    "name": "Synectics Solutions Limited SIRA",
+    "role": "independent_controller",
+    "country": "GB"
+   },
+   {
+    "name": "Credit Reference Agencies (CRA)",
+    "role": "independent_controller",
+    "country": "GB"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": true,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_address",
+   "national_id",
+   "passport_number",
+   "iban",
+   "credit_info",
+   "salary_income",
+   "geolocation",
+   "phone"
+  ]
+ }
+}

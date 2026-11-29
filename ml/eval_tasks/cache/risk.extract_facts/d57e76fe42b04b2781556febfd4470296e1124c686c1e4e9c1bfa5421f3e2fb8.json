@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "مواقع التسليم",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "مواقع التسليم الدقيقة",
+    "field": "geolocation"
+   },
+   {
+    "quote": "لـ150,000 عميل",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "التسليم الدقيقة لـ150,000 عميل",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "تُرسل إلى واجهة خرائط أمريكية",
+    "field": "recipients"
+   },
+   {
+    "quote": "واجهة خرائط أمريكية",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "خرائط أمريكية",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "geolocation"
+  ],
+  "data_subjects_count": 150000,
+  "data_subject_categories": [
+   "customers"
+  ],
+  "recipients": [
+   {
+    "name": "واجهة خرائط أمريكية",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ]
+ },
+ "frontier_request": "r0002"
+}

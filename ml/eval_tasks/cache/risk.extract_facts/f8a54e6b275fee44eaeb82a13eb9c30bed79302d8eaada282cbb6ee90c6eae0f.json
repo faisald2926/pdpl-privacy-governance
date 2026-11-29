@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.51,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "retention_period",
+    "stated": true,
+    "quote": "25 years after a decision to grant settlement or naturalisation"
+   },
+   {
+    "key": "access_scope",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

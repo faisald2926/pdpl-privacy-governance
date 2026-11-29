@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.32,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "full_name"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "passport_number"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "nationality"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "gender"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "national_id"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "email"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "phone"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "national_address"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "geolocation"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "job_info"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

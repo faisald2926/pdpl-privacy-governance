@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "ديانة الموظفين",
+    "field": "religion_or_belief"
+   },
+   {
+    "quote": "تحفظ الموارد البشرية ديانة الموظفين",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "لتخطيط الإجازات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ويراها كل موظفي الموارد البشرية والإدارة",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "access_scope": "team",
+  "data_types": [
+   "religion_or_belief"
+  ]
+ },
+ "frontier_request": "r0047"
+}

@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.75,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [],
+  "data_subjects_count": null,
+  "large_scale": null,
+  "collection_sources": []
+ }
+}

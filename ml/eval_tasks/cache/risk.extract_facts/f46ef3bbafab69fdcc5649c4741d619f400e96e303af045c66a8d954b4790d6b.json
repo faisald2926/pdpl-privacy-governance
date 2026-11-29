@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.89,
+ "ok": true,
+ "output": {
+  "transfers_outside_ksa": {
+   "quote": "no data leaves the Kingdom",
+   "value": false
+  },
+  "access_scope": {
+   "quote": "the team",
+   "value": "team"
+  }
+ }
+}

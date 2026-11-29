@@ -1,0 +1,40 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.25,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity of potential harm are both low, even though some personal data is processed.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال وخطورة الضرر المحتمل منخفضان، حتى مع معالجة بعض البيانات الشخصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents (PDPL Art. 28) pose a risk of identity fraud, but the severity is low because the data is not widely shared.",
+    "ar": "أرقام الهويات الرسمية أو الوثائق (المادة 28 من PDPL) تشكل خطرًا على سرقة الهوية، لكنها منخفضة لأن البيانات غير مشاركة على نطاق واسع."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, but this is considered a low severity due to limited exposure.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، لكنها تُعتبر منخفضة الخطورة بسبب الحد من التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject may not be known to the individuals involved, increasing uncertainty.",
+    "ar": "البيانات المستمدة من شخص غير مُستفيد البيانات قد لا تكون معروفة للأشخاص المعنيين، مما يزيد من عدم اليقين."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is missing, which is required to determine the risk level accurately.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لتحديد مستوى المخاطر بدقة."
+   }
+  ]
+ }
+}

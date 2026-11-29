@@ -1,0 +1,47 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "for email marketing",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Customer profiles",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "a data broker's dataset",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "Customer profiles linked with a data broker's dataset",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "Customer profiles linked",
+    "field": "profiling"
+   },
+   {
+    "quote": "email marketing",
+    "field": "email"
+   }
+  ],
+  "purpose_category": "marketing",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "profiling": true,
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "email"
+  ]
+ },
+ "frontier_request": "r0027"
+}

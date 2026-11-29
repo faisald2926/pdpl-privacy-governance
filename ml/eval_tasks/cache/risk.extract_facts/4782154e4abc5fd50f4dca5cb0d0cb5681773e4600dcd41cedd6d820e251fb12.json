@@ -1,0 +1,144 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 10.55,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "full name and title",
+    "field": "data_types"
+   },
+   {
+    "quote": "address, telephone number and email address",
+    "field": "data_types"
+   },
+   {
+    "quote": "date of birth",
+    "field": "data_types"
+   },
+   {
+    "quote": "disability, health conditions and learning difficulties",
+    "field": "data_types"
+   },
+   {
+    "quote": "driving licence number and entitlement details",
+    "field": "data_types"
+   },
+   {
+    "quote": "disqualification dates",
+    "field": "data_types"
+   },
+   {
+    "quote": "vehicle registration number",
+    "field": "data_types"
+   },
+   {
+    "quote": "type of test",
+    "field": "data_types"
+   },
+   {
+    "quote": "personal reference number",
+    "field": "data_types"
+   },
+   {
+    "quote": "language you’ve asked to use",
+    "field": "data_types"
+   },
+   {
+    "quote": "driving instructor’s personal reference number",
+    "field": "data_types"
+   },
+   {
+    "quote": "theory test certificate pass number",
+    "field": "data_types"
+   },
+   {
+    "quote": "payment details - including card number",
+    "field": "data_types"
+   },
+   {
+    "quote": "IT infrastructure and technology has been checked",
+    "field": "security_fraud_prevention"
+   },
+   {
+    "quote": "All your data is held on DVSA servers based in the UK",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "hosted within cloud servers (Amazon Web Services) in Ireland",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "card number (numbers are encrypted and access is restricted)",
+    "field": "data_types"
+   },
+   {
+    "quote": "supporting contracts that help us run the service are compliant with data protection law",
+    "field": "legal_basis"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "customers",
+   "employees",
+   "job_applicants",
+   "public"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject",
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "DVSA",
+    "role": "public_entity",
+    "country": "GB"
+   },
+   {
+    "name": "Amazon Web Services",
+    "role": "processor",
+    "country": "IE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB",
+   "IE"
+  ],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "national_address",
+   "phone",
+   "email",
+   "date_of_birth",
+   "disability",
+   "health_condition",
+   "national_id",
+   "passport_number",
+   "card_number",
+   "card_token_or_last4",
+   "nationality",
+   "gender",
+   "marital_status",
+   "job_info",
+   "employee_id",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference"
+  ]
+ }
+}

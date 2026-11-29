@@ -1,0 +1,1 @@
+{"content": "The table `support.tickets` is directly connected to `crm.customers` through a declared foreign key relationship. The connection is made via a declared foreign key in the source database. This is a single-hop connection with no intermediate tables.", "tool_calls": [], "seconds": 1.266, "prompt_tokens": 1070, "output_tokens": 49}

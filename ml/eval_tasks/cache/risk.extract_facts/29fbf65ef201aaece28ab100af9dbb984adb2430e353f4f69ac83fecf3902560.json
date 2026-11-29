@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.76,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "employees' religion",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "everyone in HR and management can see it",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "everyone in HR and management can see it",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "HR keeps employees' religion",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

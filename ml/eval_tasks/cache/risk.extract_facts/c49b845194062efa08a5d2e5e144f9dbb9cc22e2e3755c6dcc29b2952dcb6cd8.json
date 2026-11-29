@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.53,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "self-photograph of the user",
+    "value": "photo"
+   },
+   {
+    "quote": "state-issued ID portrait",
+    "value": "photo"
+   },
+   {
+    "quote": "picture of the applicant’s face",
+    "value": "biometric"
+   },
+   {
+    "quote": "portrait on their ID card",
+    "value": "photo"
+   },
+   {
+    "quote": "document authentication",
+    "value": "photo"
+   },
+   {
+    "quote": "liveness detection",
+    "value": "biometric"
+   },
+   {
+    "quote": "risk scoring",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "applicant is the person they are claiming to be",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

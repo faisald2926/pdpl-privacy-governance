@@ -1,0 +1,1 @@
+{"content": "Tables that store IBANs are:\n\n- `delivery.drivers`\n- `hr.employees`\n- `hr.payroll`\n- `legacy.tmp_import_2019`\n- `sales.returns`", "tool_calls": [], "seconds": 1.176, "prompt_tokens": 3687, "output_tokens": 44}

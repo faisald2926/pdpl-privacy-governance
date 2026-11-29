@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.01,
+ "ok": true,
+ "output": {
+  "summary_en": "High inherent level (severity 4, likelihood 2, 3 likelihood points) reduces to medium residual level (severity 3, likelihood 2) after safeguards.",
+  "summary_ar": "مستوى الخطر الأساسي المرتفع (شدة 4 من 4، احتمال 2 من 4، 3 نقاط احتمال) ينخفض إلى مستوى الخطر المتبقي المتوسط (شدة 3، احتمال 2) بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-04",
+     "LIK-02"
+    ],
+    "en": "Sensitive data, biometric or genetic data, health data, and processors handling data on behalf of the controller.",
+    "ar": "بيانات حساسة، بيانات بيومترية أو جينية، بيانات صحية، والمعالجون الذين يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is likely to be transmitted or accessed outside the Kingdom.",
+    "ar": "احتمال نقل أو الوصول إلى البيانات خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers, with keys kept separately.",
+    "ar": "إخفاء الهوية المباشرة، مع الاحتفاظ بالمفاتيح بشكل منفصل."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented safeguards for data transmission or access outside the Kingdom.",
+    "ar": "إجراءات موثقة لنقل أو الوصول إلى البيانات خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Unknown safeguard for data retention period.",
+    "ar": "لم يتم معرفة إجراء وقائي لفترة الاحتفاظ بالبيانات."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Unknown safeguard for data breach notification.",
+    "ar": "لم يتم معرفة إجراء وقائي لإخطار خرق البيانات."
+   }
+  ]
+ }
+}

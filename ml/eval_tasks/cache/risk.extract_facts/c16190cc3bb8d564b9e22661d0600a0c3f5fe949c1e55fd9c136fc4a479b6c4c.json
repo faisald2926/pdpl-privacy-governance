@@ -1,0 +1,74 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.29,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Job Corps Applicant Check System (JACS) is an application that electronically accepts prospective student data",
+    "field": "data_types"
+   },
+   {
+    "quote": "prospective student data from the Job Corps Outreach & Admissions Student Input System (OASIS) system",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "provides that data to the Defense Counterintelligence and Security Agency (DCSA) for the background check",
+    "field": "recipients"
+   },
+   {
+    "quote": "Permit DPSS staff to upload documents, record relevant data, and add a color-code signifying the risk of accepting a student",
+    "field": "profiling"
+   },
+   {
+    "quote": "Permit Job Corps staff to review the risk assessment and make an admission decision",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "PII is collected from members of the public (U.S citizens), minor children (16 and older), and foreign citizens",
+    "field": "data_subject_categories"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "public_entity_security_judicial",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public",
+   "minors"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "Defense Counterintelligence and Security Agency (DCSA)",
+    "role": "independent_controller",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "national_id",
+   "passport_number",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "salary_income",
+   "credit_info"
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.99,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تستخدم الشركة تطبيقاً لتتبع مواقع 450 مندوب توصيل بشكل مستمر أثناء ساعات العمل",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "تُخزن البيانات على خوادم داخل المملكة",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "continuous_monitoring": true,
+  "data_types": [
+   "geolocation",
+   "employee_id",
+   "timestamp",
+   "phone",
+   "national_id",
+   "full_name",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "device_id",
+   "ip_address",
+   "online_behavior",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "unknown",
+   "free_text_personal",
+   "email",
+   "national_address"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+# generated datasets (rebuild with: uv run python -m mizan_synth build --seed 42 --out output)
+output/
+.venv/
+.pytest_cache/
+__pycache__/

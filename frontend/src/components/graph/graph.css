@@ -1,0 +1,191 @@
+/* Graph canvas theme: React Flow's base.css plus the design tokens (light and dark follow html.dark). */
+
+.graph-canvas {
+  --graph-edge: var(--c-fg-subtle);
+  background: var(--c-surface-2);
+}
+
+.graph-canvas .react-flow__background-pattern {
+  fill: var(--c-line-strong);
+}
+
+.graph-canvas .react-flow__pane {
+  cursor: grab;
+}
+
+.graph-canvas .react-flow__pane.dragging {
+  cursor: grabbing;
+}
+
+.graph-canvas .react-flow__node {
+  border-radius: 8px;
+}
+
+.graph-canvas .react-flow__node:focus-visible {
+  outline: 2px solid var(--c-focus);
+  outline-offset: 3px;
+}
+
+.graph-canvas .react-flow__node-group,
+.graph-canvas .react-flow__node.graph-node-group {
+  pointer-events: none;
+}
+
+/* Edges */
+.graph-edge {
+  fill: none;
+  stroke: var(--graph-edge);
+  stroke-width: 1.4;
+  transition: opacity 160ms ease, stroke-width 160ms ease;
+}
+
+.graph-edge--dashed {
+  stroke-dasharray: 6 4;
+}
+
+.graph-edge--highlight {
+  stroke: var(--c-primary);
+  stroke-width: 2.6;
+}
+
+.graph-edge--highlight.graph-edge--tone-danger {
+  stroke: var(--c-sev3-dot);
+}
+
+.graph-edge--highlight.graph-edge--tone-warning {
+  stroke: var(--c-warning);
+}
+
+.graph-edge--highlight.graph-edge--tone-info {
+  stroke: var(--c-info);
+}
+
+.graph-edge--dim {
+  opacity: 0.1;
+}
+
+.graph-edge--selected,
+.react-flow__edge:hover .graph-edge:not(.graph-edge--dim) {
+  stroke-width: 3;
+}
+
+.graph-markers {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.graph-marker {
+  fill: var(--graph-edge);
+}
+
+.graph-marker--strong {
+  fill: var(--c-primary);
+}
+
+.graph-marker--dim {
+  fill: var(--c-line);
+}
+
+.graph-edge-label {
+  position: absolute;
+  pointer-events: none;
+  padding: 0 4px;
+  border: 1px solid var(--c-line);
+  border-radius: 3px;
+  background: var(--c-surface);
+  color: var(--c-fg-muted);
+  font-size: 10px;
+  line-height: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.graph-edge-label--strong {
+  border-color: var(--c-primary-line);
+  color: var(--c-primary-strong);
+  font-weight: 600;
+}
+
+.graph-canvas[data-zoom='far'] .graph-edge-label--lod,
+.graph-canvas[data-zoom='mid'] .graph-edge-label--lod {
+  display: none;
+}
+
+/* Level of detail inside cards */
+.graph-canvas[data-zoom='far'] .graph-lod-mid,
+.graph-canvas[data-zoom='far'] .graph-lod-near,
+.graph-canvas[data-zoom='mid'] .graph-lod-near {
+  display: none;
+}
+
+/* Minimap */
+.graph-minimap {
+  border: 1px solid var(--c-line);
+  border-radius: 8px;
+  background: var(--c-surface);
+  overflow: hidden;
+}
+
+.graph-minimap .react-flow__minimap-mask {
+  fill: var(--c-fg);
+  fill-opacity: 0.06;
+}
+
+.graph-minimap .react-flow__minimap-node {
+  fill: var(--c-line-strong);
+  stroke: none;
+}
+
+.graph-minimap .react-flow__minimap-node.graph-mm--group {
+  fill: var(--c-surface-3);
+  stroke: var(--c-line);
+  stroke-width: 2;
+}
+
+.graph-minimap .react-flow__minimap-node.graph-mm--neutral {
+  fill: var(--c-sev0-dot);
+}
+
+.graph-minimap .react-flow__minimap-node.graph-mm--info {
+  fill: var(--c-info);
+}
+
+.graph-minimap .react-flow__minimap-node.graph-mm--danger {
+  fill: var(--c-sev3-dot);
+}
+
+.graph-minimap .react-flow__minimap-node.graph-mm--dim {
+  fill-opacity: 0.25;
+}
+
+/* Overlays */
+.graph-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.graph-panel-top {
+  max-width: calc(100% - 24px);
+}
+
+.graph-panel-bottom {
+  max-width: calc(100% - 260px);
+}
+
+.graph-canvas .react-flow__attribution {
+  background: transparent;
+  color: var(--c-fg-subtle);
+  font-size: 9px;
+}
+
+.graph-canvas .react-flow__attribution a {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .graph-edge {
+    transition: none;
+  }
+}

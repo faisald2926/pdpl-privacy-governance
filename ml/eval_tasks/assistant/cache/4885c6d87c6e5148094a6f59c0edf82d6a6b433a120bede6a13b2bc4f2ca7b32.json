@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_tables", "arguments": {"query": "customers"}}], "seconds": 0.891, "prompt_tokens": 4336, "output_tokens": 19}

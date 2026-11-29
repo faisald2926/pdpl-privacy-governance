@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.75,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "لم يحدد مالك المنتج الجهات المستلمة",
+   "value": false
+  }
+ }
+}

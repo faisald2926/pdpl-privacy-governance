@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.56,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "other government bodies, including government departments",
+    "name": "government departments",
+    "role": "public_entity",
+    "country": "Saudi Arabia"
+   },
+   {
+    "quote": "data processors who provide email, document management and storage",
+    "name": "data processors",
+    "role": "processor",
+    "country": "Saudi Arabia"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "stored on our IT infrastructure",
+   "value": false
+  },
+  "access_scope": {
+   "quote": "our data processors who provide email",
+   "value": "organisation_wide"
+  }
+ }
+}

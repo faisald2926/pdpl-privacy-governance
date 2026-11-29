@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "SMS marketing"}}], "seconds": 0.701, "prompt_tokens": 3599, "output_tokens": 21}

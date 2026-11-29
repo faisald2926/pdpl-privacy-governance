@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.9,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نظام ذكي لمنع تسرب البيانات",
+    "field": "controller_type"
+   },
+   {
+    "quote": "يفحص بريد 4,000 موظف باستمرار",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "يُعلّم الرسائل للمراجعة",
+    "field": "purpose_category"
+   }
+  ],
+  "controller_type": "private_entity",
+  "continuous_monitoring": true,
+  "data_types": [
+   "email",
+   "full_name",
+   "phone",
+   "national_id",
+   "national_address",
+   "job_info",
+   "employee_id",
+   "timestamp",
+   "unknown"
+  ]
+ }
+}

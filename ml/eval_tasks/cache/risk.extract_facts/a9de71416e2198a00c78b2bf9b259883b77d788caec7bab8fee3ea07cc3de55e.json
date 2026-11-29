@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.67,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "to comply with employment and other laws",
+   "value": "legal_compliance"
+  },
+  "legal_basis": {
+   "quote": "to comply with employment law obligations",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "We will use your particularly sensitive personal information",
+   "value": "private_entity"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.57,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "مواقع التسليم الدقيقة لـ150,000 عميل تُرسل إلى واجهة خرائط أمريكية",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "أحد الإجراءات مدّعى فقط",
+   "value": false
+  }
+ }
+}

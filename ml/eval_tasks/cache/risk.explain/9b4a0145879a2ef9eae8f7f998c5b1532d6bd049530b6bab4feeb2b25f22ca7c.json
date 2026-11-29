@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.24,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "الخطر المتبقي للخصوصية مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر جسيم للخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, triggers high severity factors.",
+    "ar": "معالجة البيانات الحساسة، بما في ذلك بيانات الصحة، تُعتبر عوامل ل mức خطورة مرتفع."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means serious harm to privacy is likely.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن الضرر الجسيم للخصوصية ممكن."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the likelihood of privacy harm.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد من احتمال ضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Use of new technology and unknown failure modes increases the likelihood of privacy harm.",
+    "ar": "استخدام التكنولوجيا الجديدة والمخاطر غير المعروفة تزيد من احتمال ضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review increase both severity and likelihood of harm.",
+    "ar": "القرارات الآلية دون مراجعة بشرية تزيد من خطورة الضرر واحتمال حدوثه."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "LIK-10"
+    ],
+    "en": "Broad internal access is assumed, which increases the likelihood of privacy harm.",
+    "ar": "الوصول الداخلي الواسع مُفترض، مما يزيد من احتمال ضرر الخصوصية."
+   }
+  ]
+ }
+}

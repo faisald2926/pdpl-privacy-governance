@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.41,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Patient records",
+    "value": "health_condition"
+   },
+   {
+    "quote": "diagnoses",
+    "value": "health_condition"
+   },
+   {
+    "quote": "medication",
+    "value": "medication"
+   },
+   {
+    "quote": "every staff member can open them",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

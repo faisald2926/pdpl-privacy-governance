@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 12.01,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood of a privacy incident was reduced by implementing safeguards for marketing and profiling activities.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال وقوع حادث خصوصي تراجع بفضل تطبيق إجراءات الحماية المتعلقة بالتسويق والتحليل.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which slightly increases the likelihood of a privacy incident.",
+    "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المُسيطر، مما يزيد قليلاً من احتمال وقوع حادث خصوصي."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data increases the likelihood of a privacy incident.",
+    "ar": "استخدام البيانات للتسويق أو التحليل يزيد من احتمال وقوع حادث خصوصي."
+   },
+   {
+    "factor_ids": [
+     "MIT-CONSENT-OPTOUT"
+    ],
+    "en": "Per-purpose consent and easy opt-out for marketing or profiling reduces the likelihood of a privacy incident.",
+    "ar": "الموافقة بالغرض وسهولة الانسحاب من التسويق أو التحليل يقلل من احتمال وقوع حادث خصوصي."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "AI-based DLP continuously scans",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "AI-based DLP",
+    "field": "new_technology"
+   },
+   {
+    "quote": "continuously scans 4,000 employees' emails",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "4,000 employees' emails",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "4,000 employees",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "scans 4,000 employees' emails",
+    "field": "free_text_personal"
+   },
+   {
+    "quote": "flags messages for review",
+    "field": "automated_decisions"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "new_technology": true,
+  "continuous_monitoring": true,
+  "data_subjects_count": 4000,
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_types": [
+   "free_text_personal"
+  ],
+  "automated_decisions": "assistive"
+ },
+ "frontier_request": "r0003"
+}

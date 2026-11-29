@@ -1,0 +1,52 @@
+{
+  "module_status": {
+    "ready": "جاهزة",
+    "needs_setup": "تحتاج إلى تهيئة",
+    "degraded": "تعمل جزئياً",
+    "disabled": "متوقفة",
+    "unknown": "الحالة غير معروفة"
+  },
+  "pdpl": {
+    "non_personal": "غير شخصية",
+    "personal": "بيانات شخصية",
+    "sensitive": "بيانات شخصية حساسة"
+  },
+  "ndmo": {
+    "public": "عام",
+    "confidential": "مقيد",
+    "secret": "سري",
+    "top_secret": "سري للغاية"
+  },
+  "risk": {
+    "low": "منخفض",
+    "medium": "متوسط",
+    "high": "مرتفع",
+    "very_high": "مرتفع جداً"
+  },
+  "result": {
+    "met": "مستوفى",
+    "not_met": "غير مستوفى",
+    "not_applicable": "لا ينطبق",
+    "evidence_missing": "الدليل ناقص",
+    "refer_to_specialist": "يُحال إلى المختص"
+  },
+  "basis": {
+    "observed": "ملاحَظ",
+    "declared": "مُصرَّح به",
+    "rule": "قاعدة",
+    "ai_suggested": "اقتراح الذكاء الاصطناعي",
+    "specialist_confirmed": "أكّده المختص"
+  },
+  "band": {
+    "high": "مرتفعة",
+    "review": "تحتاج مراجعة",
+    "safe_default": "الافتراض الآمن"
+  },
+  "job_status": {
+    "queued": "في الانتظار",
+    "running": "قيد التنفيذ",
+    "succeeded": "نجحت",
+    "failed": "فشلت",
+    "retrying": "إعادة المحاولة"
+  }
+}

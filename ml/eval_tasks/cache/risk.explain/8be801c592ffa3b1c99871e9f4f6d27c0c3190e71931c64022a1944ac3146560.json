@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.95,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the safeguards significantly reduced the risk from High to Medium.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن الإجراءات الأمنية خفضت المخاطر من مرتفع إلى متوسط.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "The data is sensitive as defined by the PDPL, which increases the severity of the risk.",
+    "ar": "البيانات حساسة وفقًا للتعريف في PDPL، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "The data includes security or criminal information, which could cause severe social harm.",
+    "ar": "تشمل البيانات معلومات أمنية أو جنائية، والتي قد تؤدي إلى ضرر اجتماعي خطير."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The processors handle the data on behalf of the controller, increasing the likelihood of risk.",
+    "ar": "المنشئون يتعاملون مع البيانات نيابة عن المسيطر، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "The data is transferred or accessed outside the Kingdom, increasing the likelihood of risk.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards were applied, which reduced the risk.",
+    "ar": "تم تطبيق إجراءات أمان للنقل المستندية، مما خفض المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Encryption and pseudonymisation were applied, which reduced the risk.",
+    "ar": "تم تطبيق التشفير والتعابير المزيفة، مما خفض المخاطر."
+   }
+  ]
+ }
+}

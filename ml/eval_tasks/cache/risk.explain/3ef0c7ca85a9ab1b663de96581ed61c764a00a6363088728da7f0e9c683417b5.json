@@ -1,0 +1,52 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.02,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the data processed is sensitive and could cause serious harm.",
+  "summary_ar": "المخاطر الخفية للخصوصية مرتفعة جداً لأن البيانات المعالجة حساسة وقد تؤدي إلى ضرر جسيم.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T07"
+    ],
+    "en": "Processing of sensitive data and the risk of serious harm to privacy are both factors that contribute to the very high residual risk.",
+    "ar": "معالجة البيانات الحساسة والمخاطر المرتبطة بضرر جسيم للخصوصية هما عوامل تساهم في المخاطر الخفية المرتفعة جداً."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-03",
+     "SEV-06"
+    ],
+    "en": "The data is sensitive, could show security/criminal information, or belong to minors or people lacking legal capacity, which increases the risk.",
+    "ar": "البيانات حساسة، وقد تظهر معلومات أمنية/جنائية، أو تخص أشخاصاً أحداثاً أو غير قادرين قانونياً، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "The data may be shared with others, obtained without the data subject's knowledge, or used for marketing/profiling, which increases the likelihood of harm.",
+    "ar": "قد تُشارك البيانات مع أطراف أخرى، أو تُحصل عليها دون علم مالكي البيانات، أو تُستخدم في التسويق أو التصنيف، مما يزيد من احتمال الضرر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data may be accessed or transferred outside the Kingdom, which is assumed to increase the risk.",
+    "ar": "قد تُستخدَم البيانات أو تُنقل خارج المملكة، وهو أمر مفترض يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing the data is missing, which is a required fact for the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو حقيقة ضرورية للتحقيق."
+   }
+  ]
+ }
+}

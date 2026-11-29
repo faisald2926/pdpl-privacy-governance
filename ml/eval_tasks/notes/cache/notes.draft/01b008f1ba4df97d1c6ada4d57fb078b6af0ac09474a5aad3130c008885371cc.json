@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 20.98,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"marketing.audience_members\" في النظام \"Rawabi Retail\" يحتوي على بيانات أفراد تُستخدم في الحملات التسويقية.",
+  "about_en": "The table \"marketing.audience_members\" in the system \"Rawabi Retail\" contains data of individuals used in marketing campaigns.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل customer_id، email، وmobile.",
+   "يوجد 4.6% من البيانات في mobile بصيغة غير موحدة.",
+   "1.0% من customer_id تشير إلى سجلات غير موجودة.",
+   "جميع الأعمدة مُعلقة للتدقيق."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal identifiers such as customer_id, email, and mobile.",
+   "4.6% of the mobile data is in a non-standard format.",
+   "1.0% of customer_id point to missing records.",
+   "All columns are pending review."
+  ],
+  "open_questions_ar": [
+   "ما هو الهدف من استخدام هذه البيانات في الحملات التسويقية؟",
+   "من لديه الوصول إلى هذه البيانات؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using this data in marketing campaigns?",
+   "Who has access to this data?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.67,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "قد تحتفظ البوابة بالرسائل الإلكترونية",
+    "field": "data_types"
+   },
+   {
+    "quote": "أو تشاركها مع الجهات الحكومية ذات الصلة",
+    "field": "recipients"
+   },
+   {
+    "quote": "مخرجات الاستطلاعات للأغراض المحددة لها",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "بما لا يتعارض مع خصوصيتك",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "يتم تخزين المعلومات في أنظمة متقدمة",
+    "field": "storage"
+   },
+   {
+    "quote": "الاحتفاظ بها فقط للمدة اللازمة",
+    "field": "retention_period"
+   },
+   {
+    "quote": "يتم الاحتفاظ بها فقط للمدة اللازمة وفقًا للمتطلبات القانونية والإدارية",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "recipients": [
+   {
+    "name": "الجهات الحكومية",
+    "role": "public_entity",
+    "country": "SA"
+   }
+  ],
+  "data_types": [
+   "email",
+   "online_behavior"
+  ]
+ }
+}

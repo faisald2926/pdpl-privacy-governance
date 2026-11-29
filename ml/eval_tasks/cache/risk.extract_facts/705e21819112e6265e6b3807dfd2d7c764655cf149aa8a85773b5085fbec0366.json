@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.28,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "الجهات الحكومية ذات الصلة",
+    "name": "الجهات الحكومية ذات الصلة",
+    "role": "public_entity",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "no_recipients": {
+   "quote": "لا تشاركها مع أي طرف ثالث خارج نطاق الجهات الحكومية إلا بموافقة مسبقة منك",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "الجهات الحكومية ذات الصلة",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "الاحتفاظ بها فقط للمدة اللازمة وفقًا للمتطلبات القانونية والإدارية",
+   "value": "المدة اللازمة وفقًا للمتطلبات القانونية والإدارية"
+  },
+  "access_scope": {
+   "quote": "الجهات الحكومية ذات الصلة",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,130 @@
+card_number	card_number	h	-	Payment card number of a customer card.
+other_card_details	free_text_personal	l	-	Vague column name; free-form card detail text that may contain holder information.
+transaction_amount	transaction_amount	h	-	Amount of a financial transaction on a card.
+transaction_id	internal_reference	h	-	Transaction row key.
+address_id	internal_reference	h	-	Address key.
+dept_store_chain_id	internal_reference	h	-	Store chain key.
+department_name	public_info	h	-	Name of a store department.
+order_item_id	internal_reference	h	-	Order line key.
+product_name	product_catalog	h	-	Product name.
+product_price	product_catalog	h	-	List price of a product from the catalogue.
+staff_name	full_name	h	-	Name of a staff member.
+charge_id	internal_reference	h	-	Charge key.
+breed_code	public_info	h	-	Dog breed code; reference data about animals, not people.
+city	city_region	h	-	City of a dog owner.
+city	city_region	h	-	City of a service professional (person).
+street	street_address	h	-	Street address of a professional.
+zip_code	postal_code	h	-	Postal code of a professional.
+dog_id	internal_reference	h	-	Dog key on a treatment.
+state_province_county	city_region	h	-	Region part of an address.
+amount_payment	transaction_amount	h	-	Payment amount of a driving-school customer.
+cell_mobile_phone_number	phone	h	-	Mobile phone of a customer.
+lesson_date	timestamp	h	-	Date of a lesson.
+lesson_status_code	internal_reference	h	-	Status code of a lesson.
+date_of_birth	date_of_birth	h	-	Staff member date of birth.
+staff_address_id	internal_reference	h	-	Foreign key to a staff address row.
+form_description	public_info	h	-	Description of a government form.
+individual_first_name	name_part	h	-	First name of an individual.
+date_contact_to	timestamp	h	-	End date of an organisation contact relationship.
+uk_vat_number	company_identifier	h	-	VAT number of an organisation (company tax id), not a person; look-alike of a national identifier.
+payment_method_code	internal_reference	h	-	Payment method code of a party.
+date_fully_completed	timestamp	h	-	Completion date of a form.
+booking_id	internal_reference	h	-	Service booking key.
+family_name	name_part	h	-	Family name of a course author or tutor.
+password	credential_secret	h	-	Password of a course author or tutor.
+course_name	public_info	h	-	Course title.
+registration_id	internal_reference	h	-	Enrolment key.
+date_test_taken	timestamp	h	-	Date a student took a test.
+family_name	name_part	h	-	Family name of a student.
+login_name	username_or_account	h	-	Login name of a student.
+Date	timestamp	h	-	Election date.
+Representative_ID	internal_reference	m	-	Key of a public elected representative on a result row.
+Vote_Percent	business_metric	h	-	Aggregate vote share.
+Votes	business_metric	h	-	Aggregate vote count.
+Name	full_name	h	-	Name of an elected representative; a natural person even if public.
+Party	political_opinion	m	-	Party affiliation of a person indicates political opinion (public role of a politician, still a Art. 1(11) category).
+State	city_region	m	-	State of a representative.
+Floor_Exercise_Points	performance_or_discipline	m	ndmo=confidential	Competition score of a named gymnast.
+Parallel_Bars_Points	performance_or_discipline	m	ndmo=confidential	Competition score of a named gymnast.
+Total_Points	performance_or_discipline	m	ndmo=confidential	Competition total of a named gymnast.
+Vault_Points	performance_or_discipline	m	ndmo=confidential	Competition score of a named gymnast.
+Age	age	h	-	Age of a person.
+Name	full_name	h	-	Name of a person.
+People_ID	internal_reference	m	-	Key of a public athlete in a people table.
+Name	public_info	h	-	Hospital department name.
+Name	full_name	h	-	Name of a physician (a natural person, staff).
+Date	medication	m	-	Date of a prescription issued to a patient; reveals treatment event.
+Code	public_info	m	-	Medical procedure code in a procedure catalogue table, not tied to a patient.
+Cost	business_metric	h	-	Price of a procedure from the price list.
+BlockCode	internal_reference	h	-	Hospital block code.
+BlockFloor	public_info	h	-	Floor number of a hospital block.
+EMAIL	email	h	-	Employee email address.
+SALARY	salary_income	h	-	Salary of an employee.
+MIN_SALARY	business_metric	h	-	Misleading: minimum salary of a job band, not a person's pay.
+LOCATION_ID	internal_reference	h	-	Office location key.
+POSTAL_CODE	public_info	m	-	Postal code of a company office location.
+STATE_PROVINCE	public_info	h	-	Region of a company office.
+STREET_ADDRESS	public_info	m	-	Street address of a company office (organisation address), not a residence.
+Claim_Type_Code	internal_reference	h	-	Claim type code.
+Created_by_Staff_ID	employee_id	h	-	Staff member who created a document.
+Claim_ID	internal_reference	h	-	Claim key.
+Staff_ID	employee_id	h	-	Staff member id.
+Claim_Status_Description	public_info	h	-	Description of a process stage; workflow reference data.
+Claim_Status_Name	public_info	h	-	Name of a claim process stage.
+Next_Claim_Stage_ID	internal_reference	h	-	Workflow key.
+Customer_Phone	phone	h	-	Customer phone stored in a policy table; misleading table context but still a phone number.
+policy_type_code	internal_reference	h	-	Policy type code.
+Claim_ID	internal_reference	h	-	Claim key.
+Customer_name	full_name	h	-	Customer name.
+Policy_ID	insurance_policy	m	-	Policy identifier tied to a customer; cryptic key that identifies the customer's policy.
+Service_ID	internal_reference	h	-	Service key.
+Service_name	public_info	h	-	Name of a service offered.
+Date_Claim_Settled	timestamp	h	-	Date a claim was settled.
+Policy_ID	insurance_policy	m	-	Policy identifier tied to a customer.
+Customer_Details	free_text_personal	m	-	Generic details column about customers; likely names and contact text.
+Date_Payment_Made	timestamp	h	-	Payment date.
+Amount_Settled	transaction_amount	h	-	Settlement amount of a claim.
+Claim_ID	internal_reference	h	-	Claim key.
+Date_Claim_Settled	timestamp	h	-	Settlement date.
+bname	company_identifier	h	-	Name of a bank (organisation).
+city	public_info	h	-	City of a bank branch.
+branch_ID	internal_reference	h	-	Branch key.
+credit_score	credit_info	h	-	Credit score of a customer.
+cust_name	full_name	h	-	Customer name.
+amount	credit_info	m	-	Loan amount requested or granted; credit data under PDPL.
+branch_ID	internal_reference	h	-	Branch key stored as text.
+Home Town	city_region	h	-	Home town of a person.
+Name	full_name	h	-	Name of a person in a crime-related schema.
+Country	criminal_record	l	-	Country where an offence happened; in a perpetrator table this row is a crime record.
+Injured	criminal_record	m	-	Number injured in an attack by a perpetrator; offence fact.
+Killed	criminal_record	m	-	Number killed in an attack by a perpetrator; offence fact.
+Location	criminal_record	m	-	Place of an offence by a perpetrator.
+Year	criminal_record	l	-	Year of an offence; only sensitive through table context.
+pet_age	business_metric	m	-	Age of a pet, not a person; look-alike of age.
+Advisor	employee_id	m	-	No description; id of the faculty advisor.
+Age	age	h	-	Age of a student.
+LName	name_part	h	-	Last name of a student.
+Sex	gender	h	-	Sex of a student.
+StuID	username_or_account	m	-	Student identifier.
+city_code	city_region	h	-	City code of a student.
+address2	street_address	h	-	Second address line of a customer address.
+phone	phone	h	-	Phone number of an address.
+last_name	name_part	h	-	Last name of a customer.
+rental_duration	product_catalog	h	-	Rental duration of a film.
+description	product_catalog	h	-	Film description.
+film_id	internal_reference	h	-	Film key in inventory.
+language_id	internal_reference	h	-	Language key.
+authorName	full_name	m	-	Name of a paper author; a real person.
+datasetId	internal_reference	h	-	Dataset key.
+datasetName	public_info	h	-	Name of a research dataset.
+journalName	public_info	h	-	Journal title.
+keyphraseName	public_info	h	-	Keyphrase text.
+title	public_info	h	-	Paper title.
+venueName	public_info	h	-	Conference or venue name.
+Age	age	h	-	Age of a driver.
+Home_city	city_region	h	-	Home city of a driver.
+Name	full_name	h	-	Name of a driver.
+Party	political_opinion	m	-	Political party of a driver.
+Grade	public_info	h	-	Grade levels of a school.
+Location	public_info	h	-	Location of a school.
+School_ID	internal_reference	h	-	School key.

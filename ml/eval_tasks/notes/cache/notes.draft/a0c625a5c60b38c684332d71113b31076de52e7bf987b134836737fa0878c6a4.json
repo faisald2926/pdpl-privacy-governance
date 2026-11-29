@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.13,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'delivery.shipments' في نظام 'Rawabi Retail' يحتوي على 25643 صفًا من بيانات موضوع.",
+  "about_en": "The 'delivery.shipments' table in the 'Rawabi Retail' system contains 25643 rows of data about a subject.",
+  "privacy_points_ar": [
+   "بيانات حساسة: استخدام مقيد بالغرض فقط.",
+   "النص الحر يحتوي بيانات شخصية: يُخفى قبل التحليل.",
+   "تتبع موقع الموظفين: لأغراض التشغيل فقط."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: Purpose-limited use only.",
+   "Free text contains personal data: Masked before analytics.",
+   "Employee location tracking: Operational use only."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "من لديه حق الوصول إلى هذه البيانات؟",
+   "متى سيتم حذف هذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "Who has access to this data?",
+   "When will this data be deleted?"
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"needs_attention": true, "workflow_status": "draft", "min_residual_level": "low"}}], "seconds": 1.197, "prompt_tokens": 3435, "output_tokens": 35}

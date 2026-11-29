@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.07,
+ "ok": true,
+ "output": {
+  "meaning_en": "Where a person lives or is: addresses, cities and precise coordinates.",
+  "meaning_ar": "أين يعيش الشخص أو يكون: العناوين والمدن والإحداثيات الدقيقة.",
+  "contents_en": "35 elements in 8 tables (crm.customer_addresses, delivery.shipments, delivery.tracking_points, crm.customers, app.events (+3)): internal key / reference / status code (9), precise geolocation (lat/long) (7), city / region / district (7), street address (4), national address / short address (4), timestamp / audit date (3)",
+  "contents_ar": "35 عنصرًا في 8 جداول (crm.customer_addresses, delivery.shipments, delivery.tracking_points, crm.customers, app.events (+3)): مفتاح / مرجع / رمز الحالة (9), إحداثيات دقيقة (lat/long) (7), مدينة / منطقة / حي (7), عنوان الشارع (4), عنوان وطني / قصير (4), الطابع الزمني / تاريخ المراجعة (3)",
+  "boundaries_en": "يشمل كل عنصر من هذا المجال؛ المفاتيح، الأكواد والطوابع الزمنية للجداول التي تحتوي على بيانات شخصية من هذا المجال. 23 عنصرًا شخصيًا، 0 حساس.",
+  "boundaries_ar": "يشمل كل عنصر من هذا المجال؛ المفاتيح، الأكواد والطوابع الزمنية للجداول التي تحتوي على بيانات شخصية من هذا المجال. 23 عنصرًا شخصيًا، 0 حساس.",
+  "relations_en": "مرتبط بالهوية (في 4 جداول مشتركة); عبر الإنترنت والجهاز (في 5 جداول مشتركة); الطلبات والتجارة (في 2 جداول مشتركة); الاتصال (في 4 جداول مشتركة).",
+  "relations_ar": "مرتبط بالهوية (في 4 جداول مشتركة); عبر الإنترنت والجهاز (في 5 جداول مشتركة); الطلبات والتجارة (في 2 جداول مشتركة); الاتصال (في 4 جداول مشتركة)."
+ }
+}

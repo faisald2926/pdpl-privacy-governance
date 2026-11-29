@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.1,
+ "ok": true,
+ "output": {
+  "evidence": [],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "actual_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_subjects_count": 1000,
+  "large_scale": false,
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "retention_period": "indefinite",
+  "automated_decisions": "assistive",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "team",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "email",
+   "phone",
+   "salary_income",
+   "credit_info"
+  ]
+ }
+}

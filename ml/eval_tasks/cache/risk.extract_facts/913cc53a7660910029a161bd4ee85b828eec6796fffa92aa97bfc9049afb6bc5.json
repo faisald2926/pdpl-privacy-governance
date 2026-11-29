@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.57,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "perform counter fraud checks",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "to perform counter fraud checks",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "we are processing your personal data",
+   "value": "private_entity"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "DNA test results",
+    "field": "genetic"
+   },
+   {
+    "quote": "8,000 customers",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "8,000 customers",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "analysed by a laboratory in the US",
+    "field": "recipients"
+   },
+   {
+    "quote": "a laboratory in the US",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "in the US",
+    "field": "transfer_countries"
+   }
+  ],
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 8000,
+  "recipients": [
+   {
+    "name": "Laboratory",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "data_types": [
+   "genetic"
+  ]
+ },
+ "frontier_request": "r0036"
+}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.29,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "event type and session",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "timestamps",
+    "value": "geolocation"
+   },
+   {
+    "quote": "type of device being used",
+    "value": "device_id"
+   },
+   {
+    "quote": "NHI number",
+    "value": "national_id"
+   },
+   {
+    "quote": "age",
+    "value": "age"
+   },
+   {
+    "quote": "address (suburb, town, and postcode and relevant Health New Zealand district)",
+    "value": "street_address"
+   },
+   {
+    "quote": "ethnicity",
+    "value": "tribe_or_ethnicity"
+   },
+   {
+    "quote": "gender",
+    "value": "gender"
+   },
+   {
+    "quote": "New Zealand citizenship / residency status",
+    "value": "nationality"
+   },
+   {
+    "quote": "interactions with integrating applications",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "session cookies",
+    "value": "device_id"
+   }
+  ]
+ }
+}

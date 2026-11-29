@@ -1,0 +1,47 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.97,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the severity is moderate and the likelihood is low, due to the safeguards applied.",
+  "summary_ar": "مستوى المخاطر الخطرة هو متوسط لأن الشدة معتدلة والاحتمال منخفض بسبب الإجراءات الأمنية المطبقة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "Processing of sensitive data is a serious risk factor because it involves data that requires special protection.",
+    "ar": "معالجة البيانات الحساسة هي عامل خطر جسيم لأنها تتضمن بيانات تتطلب حماية خاصة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handling data on the controller's behalf increases the likelihood of data exposure.",
+    "ar": "العملاء الذين يعالجون البيانات نيابة عن المُسيطر يزيد من احتمال تسرب البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Broad internal access across the organisation increases the likelihood of data being accessed by more people than necessary.",
+    "ar": "الوصول الداخلي الواسع عبر المنظمة يزيد من احتمال الوصول إلى البيانات من قبل أشخاص أكثر من اللازم."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with need-to-know and logging reduces the likelihood of data being accessed without authorization.",
+    "ar": "الوصول بناءً على الأدوار مع مبدأ الضرورة والتسجيل يقلل من احتمال الوصول إلى البيانات دون إذن."
+   },
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data as defined in PDPL Art. 1(11) is a serious risk factor due to its potential impact on individuals' privacy.",
+    "ar": "البيانات الحساسة كما تُعرّف في المادة 1(11) من PDPL هي عامل خطر جسيم بسبب تأثيرها المحتمل على خصوصية الأفراد."
+   }
+  ]
+ }
+}

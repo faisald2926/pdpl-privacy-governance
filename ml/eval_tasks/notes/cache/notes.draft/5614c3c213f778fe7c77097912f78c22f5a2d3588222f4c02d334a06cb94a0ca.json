@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.99,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"delivery.shipments\" في النظام \"Rawabi Retail\" يحتوي على بيانات متعلقة بعمليات التوصيل، بما في ذلك معلومات عن السائقين والمستلمين ومواقع التسليم.",
+  "about_en": "The table \"delivery.shipments\" in the system \"Rawabi Retail\" contains data related to delivery operations, including information about drivers, recipients, and delivery locations.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة وحساسة، مثل أسماء المستلمين ورقم الهاتف وبيانات الموقع.",
+   "يوجد ترابط مع جداول أخرى قد تؤدي إلى تجميع بيانات شخصية.",
+   "يحتوي الجدول على بيانات غير منظمة (free text) قد تشمل بيانات شخصية.",
+   "يوجد 4.4% من بيانات رقم الهاتف بصيغة غير موحدة."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal and sensitive data, such as recipient names, phone numbers, and location data.",
+   "There are links to other tables that may lead to the aggregation of personal data.",
+   "The table contains unstructured data (free text) that may include personal information.",
+   "4.4% of the recipient_mobile data is in a non-standard format."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات تتبع موقع الموظفين في هذا الجدول؟",
+   "هل توجد سياسات واضحة للوصول إلى بيانات المستلمين الشخصية؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات وفقًا للسياسات الحالية؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing employee location tracking data in this table?",
+   "Are there clear policies for access to recipients' personal data?",
+   "What is the retention period for this data according to current policies?"
+  ]
+ }
+}

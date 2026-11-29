@@ -1,0 +1,69 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.99,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "المخاطر الخصوصية المتبقية ما زالت مرتفعة جداً لأن المخاطر الأصلية كانت مرتفعة جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-06"
+    ],
+    "en": "The data includes sensitive information, health data, and data of minors or people lacking legal capacity, which increases the severity of the risk.",
+    "ar": "تشمل البيانات معلومات حساسة، وبيانات صحية، وبيانات أفراد غير البالغين أو الذين يفتقدون للقدرة القانونية، مما يزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-04",
+     "LIK-05"
+    ],
+    "en": "The data may be shared with other entities, transferred outside the Kingdom, retained indefinitely, or continuously monitored, which increases the likelihood of a privacy breach.",
+    "ar": "قد تُشارك البيانات مع جهات أخرى، أو تُنقل خارج المملكة، أو تُحتفظ بها إلى الأبد، أو تُراقب بشكل مستمر، مما يزيد من احتمال اختراق الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, or processing data of people lacking full legal capacity, which are triggers for a Data Protection Impact Assessment (DPIA).",
+    "ar": "المعالجة تشمل بيانات حساسة، أو ربط قواعد بيانات من مصادر مختلفة، أو معالجة بيانات أفراد يفتقدون للقدرة القانونية، وهي محفزات لإجراء تقييم تأثير الخصوصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The use of new technology, marketing, or broad internal access increases the likelihood of privacy risks.",
+    "ar": "استخدام تقنيات جديدة، أو الاستخدام التسويقي، أو الوصول الداخلي الواسع نطاقه يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "The processing may involve new technologies, automated decisions, or likely serious harm to privacy, which are all triggers for a DPIA.",
+    "ar": "المعالجة قد تشمل تقنيات جديدة، أو قرارات تلقائية، أو مخاطر محتملة خطيرة على الخصوصية، وهي جميعها محفزات لإجراء تقييم تأثير الخصوصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "data_subjects_count",
+     "transfers_outside_ksa"
+    ],
+    "en": "Missing facts such as purpose, legal basis, number of individuals, and transfers outside the Kingdom are required to finalize the assessment.",
+    "ar": "العوامل المفقودة مثل الغرض، والأساس القانوني، وعدد الأفراد، والنقل خارج المملكة مطلوبة لتحديد التقييم النهائي."
+   }
+  ]
+ }
+}

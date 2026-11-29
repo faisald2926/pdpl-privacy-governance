@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "mobile number of employee 1001"}}], "seconds": 0.927, "prompt_tokens": 3509, "output_tokens": 27}

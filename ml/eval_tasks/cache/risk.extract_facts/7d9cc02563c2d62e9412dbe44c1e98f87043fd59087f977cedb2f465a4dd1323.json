@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.96,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "supports doctors for 120,000 patients",
+    "value": "patients"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "120,000 patients",
+   "value": 120000
+  },
+  "large_scale": {
+   "quote": "120,000 patients",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "the model runs at a US vendor",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

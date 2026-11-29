@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.5,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الشخص الذي كنت على اتصال به",
+    "value": "patients"
+   },
+   {
+    "quote": "المكان الذي كنت فيه",
+    "value": "patients"
+   },
+   {
+    "quote": "الأشخاص الذين خالطتهم",
+    "value": "patients"
+   }
+  ],
+  "large_scale": {
+   "quote": "سيتصل مُتتبع المخالطين بالأشخاص",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "سيُطلب منك تزويدنا بمعلومات",
+    "value": "data_subject"
+   },
+   {
+    "quote": "سيتصل مُتتبع المخالطين بالأشخاص",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

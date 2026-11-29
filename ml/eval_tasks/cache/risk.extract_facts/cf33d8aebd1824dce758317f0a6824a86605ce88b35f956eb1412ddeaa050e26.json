@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.88,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "500,000 applicants",
+    "value": "job_applicants"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "500,000 applicants",
+   "value": 500000
+  },
+  "large_scale": {
+   "quote": "500,000 applicants",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "using credit-bureau data",
+    "value": "third_party"
+   }
+  ]
+ }
+}

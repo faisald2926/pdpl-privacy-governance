@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.79,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر جسيم للخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, which is a key factor in the high risk.",
+    "ar": "معالجة بيانات حساسة، بما في ذلك بيانات الصحة، وهي عامل رئيسي في ارتفاع مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which contributes to the residual risk level.",
+    "ar": "الخطر المتأصل هو مرتفع جداً، وهو ما يسهم في مستوى الخطر المتبقي."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the risk, but this is assumed due to missing information.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد من الخطر، لكن هذا مفترض بسبب نقص المعلومات."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed to be part of the processing, which raises the risk.",
+    "ar": "مراقبة الأفراد بشكل مستمر مفترض أن تكون جزءاً من المعالجة، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Use of new technology is assumed, which increases the likelihood of unknown risks.",
+    "ar": "استخدام تقنيات جديدة مفترض، مما يزيد من احتمال مخاطر غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review are assumed, which contributes to the high risk.",
+    "ar": "القرارات الآلية دون مراجعة بشرية مفترض، وهو ما يسهم في ارتفاع مستوى الخطر."
+   }
+  ]
+ }
+}

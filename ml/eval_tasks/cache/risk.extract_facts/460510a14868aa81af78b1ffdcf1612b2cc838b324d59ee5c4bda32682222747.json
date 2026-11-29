@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا يمكن للتطبيق تتبع مكانك أو مراقبتك",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "لا يمكن للتطبيق تتبع مكانك أو مراقبتك",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "بلاغات عن مخالفات مزعومة لـ5,000 موظف يديرها مزود خط ساخن في المملكة المتحدة",
+   "value": true
+  }
+ }
+}

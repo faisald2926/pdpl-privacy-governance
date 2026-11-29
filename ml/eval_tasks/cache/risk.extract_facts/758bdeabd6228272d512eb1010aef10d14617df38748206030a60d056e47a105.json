@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.71,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "NSWEduChat هي أداة ذكاء اصطناعي توليدية",
+   "value": "solely_automated"
+  },
+  "new_technology": {
+   "quote": "NSWEduChat هي أداة ذكاء اصطناعي توليدية",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "بيانات NSWEduChat محميّة، وجميع البيانات تبقى داخل ’الدائرة‘",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "بيانات NSWEduChat محميّة",
+   "value": false
+  }
+ }
+}

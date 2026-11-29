@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.38,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'sales.returns' في النظام 'Rawabi Retail' يحتوي على بيانات متعلقة بالreturns (الاستبدالات) ويشمل بيانات شخصية وحساسة.",
+  "about_en": "The table 'sales.returns' in the system 'Rawabi Retail' contains data related to returns and includes personal and sensitive data.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية وحساسة مثل رقم الآيبان والحساب البنكي والهوية الوطنية.",
+   "يوجد بيانات غير موحدة وتحتاج إلى معالجة قبل التحليل.",
+   "يوجد بيانات حساسة تُستخدم فقط لأغراض محددة.",
+   "يوجد بيانات غير منظمة قد تحتوي على معلومات شخصية."
+  ],
+  "privacy_points_en": [
+   "The table contains personal and sensitive data such as IBAN, bank account, and national ID.",
+   "There are data in non-standard formats that require processing before analysis.",
+   "There is sensitive data that is limited to specific purposes.",
+   "There are unstructured data that may contain personal information."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الآيبان والحساب البنكي في هذا الجدول؟",
+   "هل يتم التحقق من صحة بيانات الآيبان والحساب البنكي قبل تخزينها؟",
+   "هل توجد سياسات واضحة لحماية البيانات الشخصية والحساسة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing IBAN and bank account data in this table?",
+   "Is there a validation process for IBAN and bank account data before storage?",
+   "Are there clear policies in place to protect personal and sensitive data in this table?"
+  ]
+ }
+}

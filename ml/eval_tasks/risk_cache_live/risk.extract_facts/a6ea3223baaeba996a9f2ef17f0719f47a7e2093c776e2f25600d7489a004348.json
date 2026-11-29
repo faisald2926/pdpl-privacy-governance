@@ -1,0 +1,27 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.08,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Customer profiles linked with a data broker's dataset",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "for email marketing",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Customer profiles linked with a data broker's dataset",
+    "field": "data_subjects_count"
+   }
+  ],
+  "purpose_category": "marketing",
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "email"
+  ]
+ }
+}

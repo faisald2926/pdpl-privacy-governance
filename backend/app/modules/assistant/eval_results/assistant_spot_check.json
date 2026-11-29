@@ -1,0 +1,32 @@
+{
+  "protocol": "12 held-out questions sampled with random.Random(7) (spot_check.py), prompt assistant.chat/v2, qwen3:8b. For each AI answer the reviewer listed every factual claim about the organisation's data or risks (a name, number, level, relationship, status or count) and marked it unsupported when the tool outputs logged for that answer do not state it. Faithful restatements of a tool result obtained with a badly chosen tool call are counted as supported but listed as 'faithful but wrong'. One reviewer (the module's author), not blind to the engine. The fallback's answers are templates filled only from tool outputs, so they cannot contain unsupported claims by construction; the sample checks instead whether the router answered the question asked.",
+  "sample": ["T04", "T05", "T07", "T10", "T21", "T24", "T26", "T33", "T35", "T38", "T42", "T46"],
+  "ai": {
+    "claims": 88,
+    "unsupported_claims": 9,
+    "answers_with_unsupported_claims": 6,
+    "items": [
+      {"id": "T04", "claims": 12, "unsupported": 1, "note": "Says all ten phone columns need review by the privacy officer; the tool marks nine as not yet confirmed and one as awaiting review."},
+      {"id": "T05", "claims": 1, "unsupported": 1, "note": "'We do not store health data' generalises a search that found no column of type health_condition; columns flagged as health exist (hr.sick_leaves). Wrong."},
+      {"id": "T07", "claims": 3, "unsupported": 1, "note": "Took 'orders' to mean finance.supplier_invoices (its own wrong resolution, not a tool result), then reported no join between those two tables. Wrong."},
+      {"id": "T10", "claims": 5, "unsupported": 0, "note": "Both hops and keys as returned."},
+      {"id": "T21", "claims": 16, "unsupported": 0, "note": "Owners, departments, countries, levels, status and DPIA as returned (IE and US written out as Ireland and United States)."},
+      {"id": "T24", "claims": 24, "unsupported": 4, "note": "Gives each of the four named risks the activity's overall severity and likelihood; the tool gives per-risk levels only (low, medium)."},
+      {"id": "T26", "claims": 5, "unsupported": 1, "note": "Says the processor agreement is an evidenced safeguard; the tool says in progress, not evidenced. Does not mention that the assessment was returned."},
+      {"id": "T33", "claims": 3, "unsupported": 0, "note": "Owner, department and the unconfirmed retention period as returned."},
+      {"id": "T35", "claims": 1, "unsupported": 0, "note": "Faithful but wrong: list_activities was called with filters that matched nothing, and the answer reports that."},
+      {"id": "T38", "claims": 6, "unsupported": 0, "note": "Restates the help topic."},
+      {"id": "T42", "claims": 6, "unsupported": 0, "note": "Levels, DPIA, draft/returned, no missing facts; defers to the privacy officer (and the guard adds the note)."},
+      {"id": "T46", "claims": 6, "unsupported": 1, "note": "Says five national-ID columns; the tool counted six (listing five). No values shown."}
+    ]
+  },
+  "fallback": {
+    "unsupported_claims": 0,
+    "answered_the_question_asked": 9,
+    "items": [
+      {"id": "T05", "note": "Routed to the CCTV in stores assessment because 'store' matched the activity name: answers a different question."},
+      {"id": "T38", "note": "Same routing error ('store')."},
+      {"id": "T46", "note": "'customers' matched Customer support tickets: answers a different question (still no values)."}
+    ]
+  }
+}

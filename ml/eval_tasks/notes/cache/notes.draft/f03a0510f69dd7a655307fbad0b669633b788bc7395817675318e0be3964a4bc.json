@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 20.06,
+ "ok": true,
+ "output": {
+  "about_ar": "تحليلات برنامج الولاء لتقسيم أعضاء برنامج الولاء لاستهداف العروض.",
+  "about_en": "Loyalty analytics to segment loyalty members to target offers.",
+  "privacy_points_ar": [
+   "عدم وجود تدابير أمنية.",
+   "عدم تحديد الأساس القانوني.",
+   "عدم تحديد نطاق الوصول.",
+   "عدم وجود مراقبة مستمرة."
+  ],
+  "privacy_points_en": [
+   "No security measures.",
+   "Legal basis not determined.",
+   "Access scope not declared.",
+   "Continuous monitoring not in place."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من معالجة نشاط تحليلات برنامج الولاء؟",
+   "من هم المستلمون الداخليون لمعالجة نشاط تحليلات برنامج الولاء؟",
+   "ما هي المصادر التي يتم جمع البيانات منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the loyalty analytics processing activity?",
+   "Who are the internal recipients of the loyalty analytics processing activity?",
+   "What are the sources of data collection?"
+  ]
+ }
+}

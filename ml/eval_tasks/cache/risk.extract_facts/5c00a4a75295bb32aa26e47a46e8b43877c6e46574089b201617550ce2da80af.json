@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.3,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "for a maximum period of 10 years",
+   "value": "10 years"
+  },
+  "access_scope": {
+   "quote": "only registered vehicles of ECB staff members",
+   "value": "need_to_know"
+  }
+ }
+}

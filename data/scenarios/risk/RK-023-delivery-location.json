@@ -1,0 +1,88 @@
+{
+  "id": "RK-023",
+  "title": "Delivery location sharing",
+  "description_en": "Precise delivery locations of 150,000 customers sent to a US maps API; one safeguard is only claimed.",
+  "description_ar": "مواقع التسليم الدقيقة لـ150,000 عميل تُرسل إلى واجهة خرائط أمريكية؛ وأحد الإجراءات مدّعى فقط.",
+  "facts": {
+    "activity_id": "act-delivery",
+    "activity_name": "Delivery routing",
+    "purpose": "Route couriers",
+    "purpose_category": "service_delivery",
+    "legal_basis": "previous_agreement",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "geolocation",
+        "pdpl_category": "personal",
+        "flags": [
+          "location"
+        ]
+      },
+      {
+        "type": "phone",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "street_address",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 150000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Maps API (fictional)",
+        "role": "processor",
+        "country": "US"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "US"
+    ],
+    "retention_period": "P30D",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": false
+    },
+    {
+      "id": "MIT-RETENTION-AUTOMATION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 3,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-RETENTION-AUTOMATION"
+  ],
+  "expected_priority": "P3",
+  "notes": "Location 2 + large 1 = 3. Processor 1 + cross-border 2 = 3 -> 2. 3x2 = medium. Retention automation -> 2 points (still 2); unevidenced transfer safeguards ignored. Residual medium."
+}

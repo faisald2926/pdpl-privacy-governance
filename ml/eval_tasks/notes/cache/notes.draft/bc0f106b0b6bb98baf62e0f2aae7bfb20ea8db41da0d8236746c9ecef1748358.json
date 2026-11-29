@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.04,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'sales.orders' في نظام 'Rawabi Retail' يحتوي على 50000 صف من بيانات العملاء.",
+  "about_en": "The 'sales.orders' table in the 'Rawabi Retail' system contains 50,000 rows of customer data.",
+  "privacy_points_ar": [
+   "بيانات حساسة: يحتوي الجدول على بيانات شخصية مثل customer_id و subtotal و discount_amount و vat_amount و total_amount و payment_method و shipping_address_id و coupon_code و gift_message.",
+   "بيانات غير حساسة: لا يحتوي الجدول على بيانات حساسة.",
+   "عمليات الربط: يحتوي الجدول على علاقات مع جداول أخرى مثل shipments و order_items و orders و store_id و payments و returns."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: The table contains personal data such as customer_id, subtotal, discount_amount, vat_amount, total_amount, payment_method, shipping_address_id, coupon_code, gift_message.",
+   "Non-sensitive data: The table does not contain sensitive data.",
+   "Joins: The table has relationships with other tables such as shipments, order_items, orders, store_id, payments, and returns."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'sales.orders'؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لجدول 'sales.orders'؟",
+   "ما هي الإجراءات الأمنية المفقودة في جدول 'sales.orders'؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'sales.orders' table?",
+   "What is the data retention policy for the 'sales.orders' table?",
+   "What are the missing safeguards in the 'sales.orders' table?"
+  ]
+ }
+}

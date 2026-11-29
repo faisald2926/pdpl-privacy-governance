@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.3,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "أعادت وحدة الاستكشاف تصنيف حقل النص الحر",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "أصبحت بيانات النشاط حساسة",
+   "value": false
+  }
+ }
+}

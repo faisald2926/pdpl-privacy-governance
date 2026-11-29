@@ -1,0 +1,41 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.61,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the data processed includes financial information, and there is broad internal access to the data.",
+  "summary_ar": "المستوى المتبقي للمخاطر الخصوصية هو متوسط لأن البيانات المعالجة تشمل معلومات مالية، وهناك وصول واسع داخلية إلى البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "The data includes financial account or card details, which could lead to direct financial loss.",
+    "ar": "تشمل البيانات معلومات حسابات مالية أو بطاقات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "The data is processed by third-party processors, and there is broad internal access across the organisation instead of need-to-know access.",
+    "ar": "البيانات معالجة بواسطة مُعالجين خارجيين، وهناك وصول واسع داخلية عبر المنظمة بدلًا من وصول بناءً على الحاجة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit is assumed to be missing, which could increase the risk of data exposure.",
+    "ar": "الإغلاق بال 암호 hóa في الراحة والنقل مُفترض أن يكون مفقودًا، مما قد يزيد من مخاطر تسرب البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based, need-to-know access with logging and periodic review is assumed to be missing, which could increase the risk of data misuse.",
+    "ar": "الوصول بناءً على الأدوار والاحتياج مع تسجيل الأنشطة وفترة مراجعة مُفترض أن يكون مفقودًا، مما قد يزيد من مخاطر الاستخدام غير المشروع للبيانات."
+   }
+  ]
+ }
+}

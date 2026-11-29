@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.2,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "Security staff review CCTV footage from the warehouse cameras",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "recordings are not shared with anyone outside the company",
+   "value": false
+  }
+ }
+}

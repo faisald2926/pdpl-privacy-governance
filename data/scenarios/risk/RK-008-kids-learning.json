@@ -1,0 +1,94 @@
+{
+  "id": "RK-008",
+  "title": "Children's learning platform",
+  "description_en": "Learning data of 250,000 pupils registered by their parents, hosted by a learning platform.",
+  "description_ar": "بيانات تعلم 250,000 طالب يسجلهم أولياء أمورهم، مستضافة لدى منصة تعليمية.",
+  "facts": {
+    "activity_id": "act-kids",
+    "activity_name": "Learning",
+    "purpose": "Deliver lessons",
+    "purpose_category": "service_delivery",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "name_part",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "date_of_birth",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "minor_indicator",
+        "pdpl_category": "personal",
+        "flags": [
+          "children"
+        ]
+      },
+      {
+        "type": "education",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "online_behavior",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "minors"
+    ],
+    "data_subjects_count": 250000,
+    "large_scale": false,
+    "collection_sources": [
+      "legal_guardian"
+    ],
+    "recipients": [
+      {
+        "name": "LMS host (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P3Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T03"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "high",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-ACCESS-CONTROL",
+    "MIT-ENCRYPTION"
+  ],
+  "expected_priority": "P2",
+  "notes": "Minors floor 3 + large 1 = 4. Processor 1 + indirect (guardian) 1 = 2 -> 2. 4x2 = high. Safeguards -> 0 points; 4x1 = medium."
+}

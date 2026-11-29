@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Goddard Child Development Center",
+    "name": "Goddard Child Development Center",
+    "role": "independent_controller",
+    "country": "United States"
+   },
+   {
+    "quote": "State of Maryland",
+    "name": "State of Maryland",
+    "role": "public_entity",
+    "country": "United States"
+   }
+  ],
+  "access_scope": {
+   "quote": "required State of Maryland child registration requirements",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.96,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Data within the Procare system contain information about children",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "Data within the Procare system contain information about children",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "This system collects and maintains records",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "This system collects and maintains records",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Data within the Procare system contain information about children",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "This data is used for required State of Maryland child registration requirements",
+   "value": false
+  }
+ }
+}

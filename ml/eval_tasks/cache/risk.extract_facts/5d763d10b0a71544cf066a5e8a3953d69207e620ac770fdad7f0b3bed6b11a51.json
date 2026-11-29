@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.78,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "دعم التلاميذ ذوي الإعاقة",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "بموجب قانون مكافحة التمييز ضد ذوي الإعاقة",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "NCCD",
+   "value": "public_entity"
+  }
+ }
+}

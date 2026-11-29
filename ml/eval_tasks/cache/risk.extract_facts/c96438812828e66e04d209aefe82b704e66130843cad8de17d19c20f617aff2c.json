@@ -1,0 +1,116 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 13.46,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The personal data we collect from you through the use of CCTV will include: still images; video recording.",
+    "field": "data_types"
+   },
+   {
+    "quote": "The personal data we collect from you through the use of activated body-worn video will include: video recording; audio recording.",
+    "field": "data_types"
+   },
+   {
+    "quote": "The personal data we collect from you through the use of ANPR will include: still images of vehicle registration number; location and movement data.",
+    "field": "data_types"
+   },
+   {
+    "quote": "Where images or recordings show evidence of an offence, it may be combined with other personal data we hold about you.",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "That data may include: your name and address; vehicle registration number; driving licence number; any other data deemed necessary.",
+    "field": "data_types"
+   },
+   {
+    "quote": "The lawful basis for processing this data is either to comply with our legal obligations under The Health and Safety at Work Act 1974, or our legitimate interests of prevention and detection of crime.",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "We use external companies called Mitie, Marlowe and some sub-contractors to install, maintain and, in some cases, monitor our CCTV.",
+    "field": "recipients"
+   },
+   {
+    "quote": "Where CCTV images show evidence of a crime, we will share this with the police.",
+    "field": "recipients"
+   },
+   {
+    "quote": "Data collected by ANPR is uploaded into the National ANPR Data Centre, where it is stored with data from police forces.",
+    "field": "recipients"
+   },
+   {
+    "quote": "Other agencies have access to this data for legitimate law enforcement purposes.",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subjects_count": 0,
+  "large_scale": true,
+  "collection_sources": [
+   "publicly_available"
+  ],
+  "recipients": [
+   {
+    "name": "Mitie",
+    "role": "processor",
+    "country": "GB"
+   },
+   {
+    "name": "Marlowe",
+    "role": "processor",
+    "country": "GB"
+   },
+   {
+    "name": "police",
+    "role": "public_entity"
+   },
+   {
+    "name": "National ANPR Data Centre",
+    "role": "public_entity"
+   },
+   {
+    "name": "Other agencies",
+    "role": "public_entity"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB"
+  ],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": true,
+  "new_technology": false,
+  "links_datasets_from_different_sources": true,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "geolocation",
+   "photo",
+   "online_behavior",
+   "full_name",
+   "national_address",
+   "phone",
+   "national_id",
+   "passport_number",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "biometric",
+   "medical_record_number",
+   "blood_type"
+  ]
+ }
+}

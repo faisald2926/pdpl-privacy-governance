@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.15,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood of data being linked or obtained from third parties is considered low, even though some factors suggest a moderate risk.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال ربط البيانات أو الحصول عليها من مصادر أخرى مُعتبر منخفض، حتى مع وجود عوامل تشير إلى مخاطر متوسطة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "The likelihood of linking datasets from different sources is considered moderate, which contributes to the risk level.",
+    "ar": "احتمال ربط مجموعات بيانات من مصادر مختلفة مُعتبر متوسطًا، مما يسهم في مستوى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject may not be known to the data subject, increasing the risk.",
+    "ar": "البيانات المستمدة من شخص غير مُوضوع البيانات قد لا تكون معروفة للموضوع، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is required to fully assess the risk.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لإجراء تقييم كامل للمخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "The data processing involves collecting, comparing, or linking datasets from different sources, which is a trigger for a DPIA.",
+    "ar": "تتضمن معالجة البيانات جمع أو مقارنة أو ربط مجموعات بيانات من مصادر مختلفة، وهو ما يُعتبر محفزًا لإجراء تقييم DPIA."
+   },
+   {
+    "factor_ids": [
+     "severity_factors"
+    ],
+    "en": "There are no severity factors listed, which means the severity of the risk is not increased.",
+    "ar": "لا توجد عوامل تؤثر على شدة المخاطر، مما يعني أن شدة المخاطر لم تزداد."
+   },
+   {
+    "factor_ids": [
+     "safeguards_applied"
+    ],
+    "en": "No safeguards have been applied, which means the risk remains at the inherent level.",
+    "ar": "لم تُستخدم أي ضمانات، مما يعني أن المخاطر تبقى في مستوى المخاطر الأصلية."
+   }
+  ]
+ }
+}

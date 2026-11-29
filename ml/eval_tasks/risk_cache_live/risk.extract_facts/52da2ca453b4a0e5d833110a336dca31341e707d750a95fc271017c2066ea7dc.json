@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.6,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "HR performance reviews",
+    "field": "data_types"
+   },
+   {
+    "quote": "retention period has not been decided",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "data_types": [
+   "free_text_personal",
+   "employee_id",
+   "job_info",
+   "performance_or_discipline"
+  ]
+ }
+}

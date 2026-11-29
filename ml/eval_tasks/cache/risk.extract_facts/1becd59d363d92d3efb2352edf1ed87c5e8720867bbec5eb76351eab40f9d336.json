@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.69,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "ديانة الموظفين",
+    "value": "religion_or_belief"
+   }
+  ]
+ }
+}

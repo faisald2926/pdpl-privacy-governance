@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.5,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the safeguards reduced the likelihood of a data breach from 2 to 1, but the sensitivity of the data remains high.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن الإجراءات الأمنية خفضت احتمال اختراق البيانات من 2 إلى 1، لكن حساسية البيانات ما زالت مرتفعة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "The data is considered sensitive under the PDPL, which increases the severity of the risk.",
+    "ar": "البيانات تُعتبر حساسة وفقًا للقانون، مما يزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "The data is processed by third-party processors and has broad internal access, which increases the likelihood of a breach.",
+    "ar": "البيانات تُعالج بواسطة مُعالجين خارجيين ولها وصول داخلي واسع، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Access is restricted to roles that need it, with logging and regular reviews, which reduces the likelihood of a breach.",
+    "ar": "الوصول محدود إلى الأدوار التي تحتاجه، مع تسجيل الأنشطة وتحليلها بشكل دوري، مما يقلل من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "A Data Protection Impact Assessment (DPIA) is required because the data is sensitive.",
+    "ar": "يجب إجراء تقييم تأثير الخصوصية (DPIA) لأن البيانات حساسة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-TRIGGERS"
+    ],
+    "en": "The processing of sensitive data triggers the requirement for a written DPIA.",
+    "ar": "معالجة البيانات الحساسة تُعتبر سببًا لإجراء تقييم تأثير الخصوصية كتابيًا."
+   },
+   {
+    "factor_ids": [
+     "Review_priority"
+    ],
+    "en": "The risk is reviewed with medium priority (P3), indicating it requires attention but not immediate action.",
+    "ar": "المخاطر تُراجع بدرجة أولوية متوسطة (P3)، مما يعني أنها تتطلب اهتمامًا لكنها لا تتطلب إجراءات فورية."
+   }
+  ]
+ }
+}

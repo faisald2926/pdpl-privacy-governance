@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "We will not use your personal data for automated decision-making",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "including profiling",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "launched",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "launched",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "data transfer",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "serious harm is likely",
+   "value": false
+  }
+ }
+}

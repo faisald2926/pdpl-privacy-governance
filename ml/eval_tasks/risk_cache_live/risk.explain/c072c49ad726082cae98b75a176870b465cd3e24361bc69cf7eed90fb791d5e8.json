@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.91,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because safeguards like human review and encryption have reduced the risk, but some high-severity factors remain.",
+  "summary_ar": "الخطر الخفي هو متوسط لأنه تم تقليله بفضل الإجراءات مثل المراجعة البشرية والشفير، ولكن بعض العوامل ذات الخطورة العالية ما زالت موجودة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05"
+    ],
+    "en": "Credit data is processed, which is a high-severity factor because it involves personal financial information and requires explicit consent.",
+    "ar": "تم معالجة بيانات الائتمان، وهي عامل خطورة عالي لأنها تتعلق بمعلومات مالية شخصية وتتطلب موافقة صريحة."
+   },
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents are processed, increasing the risk of identity fraud.",
+    "ar": "تم معالجة أرقام الهوية الرسمية أو الوثائق، مما يزيد من خطر الاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data is processed, which could lead to direct financial loss.",
+    "ar": "تم معالجة بيانات الحسابات المالية أو البطاقات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing is involved, which affects more people and increases the risk.",
+    "ar": "تم معالجة بيانات على نطاق واسع، مما يؤثر على عدد أكبر من الأشخاص ويزيدها الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions are made without human review, which is a high-severity factor.",
+    "ar": "تم اتخاذ قرارات تلقائية دون مراجعة بشرية، وهي عامل خطورة عالي."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-09"
+    ],
+    "en": "Data is disclosed to other entities and used for marketing, increasing the likelihood of a privacy breach.",
+    "ar": "تم إفصاح البيانات إلى جهات أخرى وتم استخدامها للتسويق، مما يزيد من احتمال اختراق الخصوصية."
+   }
+  ]
+ }
+}

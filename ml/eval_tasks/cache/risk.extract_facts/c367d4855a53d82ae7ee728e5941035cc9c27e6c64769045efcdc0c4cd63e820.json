@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.17,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "طلبات الزيارة",
+    "value": "customers"
+   },
+   {
+    "quote": "شخص موجود في مرفق احتجاز",
+    "value": "patients"
+   },
+   {
+    "quote": "الدائرة",
+    "value": "business_contacts"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "موظفي شركة لتقديم الخدمات بالتعاقد",
+    "value": "third_party"
+   },
+   {
+    "quote": "يتم عموماً جمع المعلومات منك مباشرةً",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

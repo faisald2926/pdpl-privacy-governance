@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.72,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'finance.supplier_invoices' في نظام 'Rawabi Retail' يحتوي على 3000 صف من البيانات المتعلقة بالمنظمة.",
+  "about_en": "The 'finance.supplier_invoices' table in the 'Rawabi Retail' system contains 3000 rows of data related to the organization.",
+  "privacy_points_ar": [
+   "11% من قيم posted_date_txt بصيغة غير قياسية",
+   "3.1% من قيم supplier_vat فارغة",
+   "0.2% من قيم vat_amount خارج النطاق المعقول"
+  ],
+  "privacy_points_en": [
+   "11% of posted_date_txt values are in a non-standard format",
+   "3.1% of supplier_vat values are empty",
+   "0.2% of vat_amount values are out of range"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'finance.supplier_invoices'؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لجدول 'finance.supplier_invoices'؟",
+   "ما هي البيانات المفقودة أو غير المكتملة في جدول 'finance.supplier_invoices'؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'finance.supplier_invoices' table?",
+   "What is the retention policy for the 'finance.supplier_invoices' table?",
+   "What data is missing or incomplete in the 'finance.supplier_invoices' table?"
+  ]
+ }
+}

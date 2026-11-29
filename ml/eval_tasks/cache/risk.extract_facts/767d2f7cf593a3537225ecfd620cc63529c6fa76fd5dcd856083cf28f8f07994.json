@@ -1,0 +1,15 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.52,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "purpose_category",
+    "stated": true,
+    "quote": "الصحة أو رفاهيته؛ للتقيّد بمذكرة تقديم معلومات أو مذكرة تفتيش إذا كانت المعلومات الصحية الخاصة بك مطلوبة كأدلة في المحكمة."
+   }
+  ]
+ }
+}

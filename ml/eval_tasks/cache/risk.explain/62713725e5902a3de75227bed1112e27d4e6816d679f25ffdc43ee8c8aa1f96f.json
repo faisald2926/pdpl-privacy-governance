@@ -1,0 +1,47 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.0,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Low because the safeguards significantly reduce the likelihood and severity of the risks.",
+  "summary_ar": "مستوى المخاطر الخطرة منخفض لأن الإجراءات الأمنية تقلل بشكل كبير من احتمال وخطورة المخاطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of risks.",
+    "ar": "المنشئون يتعاملون مع البيانات نيابة عن المسيطر، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which increases the likelihood of risks.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects more people, which increases the severity of risks.",
+    "ar": "المعالجة الضخمة تؤثر على عدد أكبر من الأشخاص، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers reduces the severity of risks.",
+    "ar": "تشفير الهويات المباشرة يقلل من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards reduce the likelihood of risks.",
+    "ar": "الإجراءات الأمنية الموثقة تقلل من احتمال المخاطر."
+   }
+  ]
+ }
+}

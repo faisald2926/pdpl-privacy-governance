@@ -1,0 +1,130 @@
+CDSCode	company_identifier	h	-	County-District-School code identifies a school (organisation), not a person.
+Educational Option Type	public_info	h	-	School programme category; institutional reference data.
+Enrollment (K-12)	business_metric	h	-	Aggregate head count per school; no individual is identifiable.
+NSLP Provision Status	public_info	m	-	School-level programme status code; sounds like welfare data but describes the school.
+AvgScrWrite	business_metric	h	-	Aggregate average score per school.
+enroll12	business_metric	h	-	Aggregate enrolment count.
+AdmFName2	name_part	m	-	Cryptic name: description "SAME as 1" but this is the first name of a second school administrator (a person).
+AdmLName2	name_part	m	-	Empty description; last name of the second administrator, a natural person.
+CharterNum	company_identifier	h	-	Charter number of a school; organisation identifier.
+ClosedDate	timestamp	h	-	Closure date of a school; event date of an organisation.
+EILName	public_info	h	-	Instructional level label for a school; public reference value.
+GSoffered	public_info	h	-	Grade span offered by a school; public descriptive attribute.
+Latitude	public_info	m	-	Coordinates of a school or district, an organisation location rather than a person's; look-alike of geolocation.
+MailStrAbr	public_info	m	-	Mailing street address of a school/district office; organisation address, not a residence.
+NCESDist	company_identifier	h	-	National district identification number; identifies an institution.
+Phone	public_info	m	-	Published switchboard number of a school/district; organisation contact, not a person's.
+SOCType	public_info	h	-	School ownership type label; public reference data.
+School	public_info	h	-	Name of a school; public institution name.
+State	public_info	h	-	State of a school; institutional location at coarse level.
+artist	full_name	m	-	Name of the real illustrator credited on a card; a natural person's name even though published.
+colorIndicator	product_catalog	h	-	Game card attribute; product data.
+colors	product_catalog	h	-	Game card attribute; product data.
+flavorName	product_catalog	h	-	Promotional card title; product data.
+flavorText	product_catalog	h	-	Printed card text; product data.
+hasContentWarning	product_catalog	h	-	Misleading "sensitive content" flag; it marks card artwork/text, not personal data.
+promoTypes	product_catalog	h	-	Promotion categories of a product.
+purchaseUrls	product_catalog	h	-	Public product purchase links.
+scryfallId	internal_reference	h	-	Third-party catalogue id for a card; described as not useful.
+text	product_catalog	h	-	Rules text of a card; product content.
+type	product_catalog	h	-	Card type line; product data.
+variations	internal_reference	h	-	Empty description; list of card uuids, technical cross-references.
+format	public_info	h	-	Game format name used in legality rules; public rule data.
+uuid	internal_reference	h	-	Technical identifier of a ruling row; no person.
+id	internal_reference	h	-	Surrogate id of a set translation.
+setCode	internal_reference	h	-	Code of a card set; product reference.
+isNonFoilOnly	product_catalog	h	-	Product availability flag for a set.
+name	product_catalog	h	-	Name of a card set; product data.
+tcgplayerGroupId	internal_reference	h	-	External marketplace group id; technical reference.
+Id	internal_reference	h	-	Badge row identifier.
+UserId	username_or_account	h	-	Id of the user who wrote a comment; account identifier of a natural person.
+LinkTypeId	internal_reference	h	-	Lookup id of a link type.
+PostId	internal_reference	h	-	Post identifier.
+CommentCount	business_metric	h	-	Aggregate comment counter of a post.
+CommunityOwnedDate	timestamp	h	-	Date a post became community-owned; system event date.
+FavoriteCount	business_metric	h	-	Aggregate favourite counter of a post.
+LasActivityDate	timestamp	h	-	Misspelled column name; last activity date of a post.
+LastEditorUserId	username_or_account	h	-	Id of the last editing user, an account identifier.
+OwnerUserId	username_or_account	h	-	Id of the post owner, an account identifier of a natural person.
+ParentId	internal_reference	h	-	Post-to-post reference.
+Score	business_metric	h	-	Vote score of a post.
+Title	public_info	m	-	Title of a public forum post; short public content, free text could in theory hold personal data.
+Count	business_metric	h	-	Number of posts using a tag.
+Id	internal_reference	h	-	Tag row identifier.
+WikiPostId	internal_reference	h	-	Reference to the tag wiki post.
+AboutMe	free_text_personal	h	-	Self-introduction typed by the user; unstructured and likely to contain personal details.
+Views	online_behavior	m	-	Number of views of a user profile; behavioural counter attached to an account.
+WebsiteUrl	username_or_account	m	-	Personal website address of a user account; online identity of a person.
+Currency	public_info	m	-	Account currency code of a (business) customer; low-information reference value.
+CustomerID	username_or_account	l	-	Customer identifier; customers may be individuals or businesses, the metadata does not say.
+Segment	business_metric	m	-	Customer segment class (e.g. size tier), a classification attribute.
+ChainID	internal_reference	h	-	Fuel station chain id.
+GasStationID	internal_reference	h	-	Station id.
+Segment	business_metric	h	-	Chain segment of a gas station; organisation classification.
+Description	product_catalog	h	-	Description of a product.
+ProductID	internal_reference	h	-	Product key.
+Amount	purchase_history	m	-	Misleading name: quantity bought in a card transaction (price x amount), not a money amount.
+CardID	card_token_or_last4	m	-	Surrogate id of a debit card; not a card number.
+Date	timestamp	h	-	Transaction date.
+GasStationID	internal_reference	h	-	Station id on a transaction.
+Price	transaction_amount	h	-	Unit price paid in a transaction.
+ProductID	internal_reference	h	-	Product key on a transaction.
+Time	timestamp	h	-	Transaction time of day.
+TransactionID	internal_reference	h	-	Transaction row key.
+Consumption	purchase_history	m	-	Monthly consumption of a customer, usage history.
+CustomerID	username_or_account	l	-	Customer identifier on a monthly summary table.
+Date	timestamp	h	-	Year-month text of a summary row.
+name	public_info	h	-	Country name; public reference data.
+BWD	business_metric	m	-	No description; betting odds column of a match (cryptic name), not personal.
+away_player_4	internal_reference	m	-	No description; reference to the 4th away player of a match, a public athlete key.
+away_player_Y8	business_metric	m	-	Cryptic name; pitch Y coordinate of a player in a match, not a location of a person in real life.
+away_player_Y9	business_metric	m	-	Cryptic name; pitch Y coordinate of a player in a match.
+away_team_api_id	internal_reference	h	-	Team API id.
+possession	business_metric	h	-	Possession statistic of a match.
+weight	health_condition	l	-	Body weight of a player; taxonomy has no body-measurement type, health is the safer nearest fit (gap).
+agility	performance_or_discipline	m	ndmo=confidential	Skill rating of a named player; performance data about a person, public sports context so confidential not secret.
+finishing	performance_or_discipline	m	ndmo=confidential	Skill rating of a named player.
+gk_kicking	performance_or_discipline	m	ndmo=confidential	Skill rating of a named player (goalkeeper kicking).
+interceptions	performance_or_discipline	m	ndmo=confidential	Skill rating of a named player.
+overall_rating	performance_or_discipline	m	ndmo=confidential	Overall rating of a named player.
+positioning	performance_or_discipline	m	ndmo=confidential	Skill rating of a named player.
+short_passing	performance_or_discipline	m	ndmo=confidential	Skill rating of a named player.
+stamina	performance_or_discipline	m	ndmo=confidential	Physical rating of a player; performance data, not a medical measure.
+strength	performance_or_discipline	m	ndmo=confidential	Physical rating of a player; performance data, not a medical measure.
+vision	performance_or_discipline	m	ndmo=confidential	Game skill rating (not eyesight) of a player.
+buildUpPlayPositioningClass	business_metric	h	-	Tactical class of a team; team-level, not personal.
+date	timestamp	h	-	Account creation date.
+frequency	consent_or_preference	l	-	Statement issuance frequency of an account, an account-holder setting.
+card_id	card_token_or_last4	m	-	Surrogate id of a credit card; not a PAN.
+issued	timestamp	h	-	Card issue date.
+type	minor_indicator	m	-	Card class where "junior" denotes a card for young holders; hints at minors.
+birth_date	date_of_birth	h	-	Client birth date.
+client_id	username_or_account	h	-	Client identifier of a bank customer.
+gender	gender	h	-	Gender of a client.
+type	internal_reference	m	-	Role code of the person on an account (owner/user/disponent); relationship type, low information.
+A14	business_metric	h	-	Cryptic name; district-level entrepreneur ratio per 1000 inhabitants (aggregate).
+A15	business_metric	h	-	Misleading: crimes committed in a district in 1995 is an aggregate count, not a criminal record of a person.
+A2	public_info	h	-	Cryptic name; district name, public geography.
+A3	public_info	h	-	Cryptic name; region name, public geography.
+A5	public_info	m	-	Cryptic name; municipality grouping count/label for a district.
+A9	internal_reference	l	-	Cryptic name; described as not useful; a district statistic.
+account_id	username_or_account	m	-	Bank account identifier linked to a loan.
+date	timestamp	h	-	Loan approval date.
+amount	transaction_amount	h	-	Transaction amount in a bank account.
+bank	company_identifier	h	-	Two-letter code of the counterparty bank; organisation code.
+circuitId	internal_reference	h	-	Circuit key.
+circuitRef	public_info	h	-	Public circuit reference name.
+lng	public_info	h	-	Longitude of a racing circuit; place coordinates, not a person.
+constructorId	internal_reference	h	-	Team key.
+nationality	public_info	m	-	Misleading: nationality of a constructor (a racing team, a company), not of a person.
+position	business_metric	h	-	Championship standing.
+positionText	business_metric	h	-	Text form of the standing; described as not useful.
+raceId	internal_reference	h	-	Race key.
+nationality	nationality	h	-	Nationality of a driver (a person).
+url	public_info	m	-	Public encyclopedia page about the driver; published web link.
+driverId	internal_reference	m	-	Key of a public racing driver on a lap-time row.
+stop	business_metric	h	-	Pit-stop sequence number.
+q2	business_metric	h	-	Qualifying session lap time, a sports timing statistic.
+url	public_info	h	-	Public page about a race.
+milliseconds	business_metric	h	-	Finish time of a race result.
+positionOrder	business_metric	h	-	Finishing order in a race.

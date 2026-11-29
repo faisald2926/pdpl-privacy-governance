@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.48,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Wallet card tokens and IBANs",
+    "field": "data_types"
+   },
+   {
+    "quote": "organisation-wide access",
+    "field": "access_scope"
+   }
+  ],
+  "data_types": [
+   "card_token_or_last4",
+   "iban"
+  ]
+ }
+}

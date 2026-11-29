@@ -1,0 +1,49 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.53,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level is high because the data is sensitive and may be disclosed to other entities or accessed outside the Kingdom.",
+  "summary_ar": "النiveau المتبقي مرتفع لأن البيانات حساسة وقد تُكشف إلى جهات أخرى أو تُستخدَم خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "The data is sensitive and includes health information, which increases the severity of the risk.",
+    "ar": "البيانات حساسة وتتضمن بيانات صحية، مما يزيد من مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "The data may be shared with other controllers or entities, increasing the likelihood of exposure.",
+    "ar": "قد تُشارك البيانات مع جهات أخرى أو مُستخدمين، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "The data may be accessed or transferred outside the Kingdom, which raises the likelihood of risk.",
+    "ar": "قد تُستخدَم البيانات أو تُنقل خارج المملكة، مما يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "The data is obtained from third parties, which may lead to people not knowing they are being processed.",
+    "ar": "البيانات تُستخدَم من طرف ثالث، مما قد يؤدي إلى عدم معرفة الأشخاص بأنهم يتم معالجتهم."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing the data is missing, which is a required fact for the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو حقيقة مطلوبة لإجراء التقييم."
+   }
+  ]
+ }
+}

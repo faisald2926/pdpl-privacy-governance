@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.64,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات حول أرصدة نقاط الولاء للعملاء في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains data on customer loyalty point balances in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "بيانات حساسة: يحتوي الجدول على بيانات شخصية وحساسة.",
+   "انضمامات: يحتوي الجدول على علاقة مع جدول 'members'.",
+   "مراجعات معلقة: بعض الأعمدة في الجدول لا تزال قيد المراجعة."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: The table contains sensitive personal data.",
+   "Joins: The table has a relationship with the 'members' table.",
+   "Pending reviews: Some columns in the table are still under review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات المفقودة من هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for this table?",
+   "What data is missing from this table?"
+  ]
+ }
+}

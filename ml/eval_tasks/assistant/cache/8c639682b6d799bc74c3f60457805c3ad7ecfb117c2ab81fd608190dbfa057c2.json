@@ -1,0 +1,1 @@
+{"content": "The `hr.payroll` table has one column classified as an IBAN: `hr.payroll.iban`. The tools do not return sample data values, including IBAN values, so you cannot eyeball the format of IBAN values from this table.", "tool_calls": [], "seconds": 1.205, "prompt_tokens": 2325, "output_tokens": 53}

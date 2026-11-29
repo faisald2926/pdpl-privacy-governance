@@ -1,0 +1,86 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.74,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "إجاباتك على الأسئلة المتعلقة بصحتك",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "صورًا لشريانك الأبهري",
+    "value": "photo"
+   },
+   {
+    "quote": "القياسات التي نسجلها في العيادة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "معلومات عنك وعن زيارتك لعيادة الفحص",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "full_name"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "gender"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "nationality"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "marital_status"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "health_condition"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "blood_type"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "disability"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "salary_income"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "job_info"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "education"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "minor_indicator"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "consent_or_preference"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

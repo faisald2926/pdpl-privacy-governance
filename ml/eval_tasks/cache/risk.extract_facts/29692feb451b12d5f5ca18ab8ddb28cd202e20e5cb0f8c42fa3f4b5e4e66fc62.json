@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.92,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "An AI model scores loan applicants' creditworthiness",
+    "field": "data_types"
+   },
+   {
+    "quote": "a credit officer reviews every score before deciding",
+    "field": "automated_decisions"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "legitimate_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "customers",
+   "job_applicants"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "assistive",
+  "profiling": true,
+  "continuous_monitoring": false,
+  "new_technology": true,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "credit_info",
+   "salary_income",
+   "consent_or_preference"
+  ]
+ }
+}

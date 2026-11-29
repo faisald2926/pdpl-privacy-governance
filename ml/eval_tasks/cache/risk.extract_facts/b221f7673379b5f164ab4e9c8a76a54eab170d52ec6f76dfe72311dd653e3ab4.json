@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.59,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "قد نجمع أنواع مختلفة من البيانات الشخصية",
+    "field": "data_types"
+   },
+   {
+    "quote": "بيانات التعريف الشخصية مثل الاسم وتاريخ الميلاد والجنس والجنسية وتفاصيل الهوية",
+    "field": "data_types"
+   },
+   {
+    "quote": "بيانات التواصل الخاصة بك مثل رقم الهاتف ورقم الجوال والبريد الإلكتروني والفاكس والعنوان الوطني",
+    "field": "data_types"
+   },
+   {
+    "quote": "النشاط الرقمي مثل أنشطة الحساب",
+    "field": "data_types"
+   },
+   {
+    "quote": "سجلات التواصل مثل سجلات المكالمات الهاتفية بينك وبين الوزارة",
+    "field": "data_types"
+   },
+   {
+    "quote": "المعرفات الداخلية المخصصة لك مثل رقم تعريف المستخدم",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "phone",
+   "email",
+   "national_address",
+   "online_behavior",
+   "username_or_account"
+  ]
+ }
+}

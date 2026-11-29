@@ -1,0 +1,33 @@
+# Ollama model: mizan-allam-ft:7b-q4km (Phase 5, discovery.classify_column)
+# ALLaM-7B-Instruct-preview + a QLoRA adapter trained on synthetic and public-schema data,
+# merged and quantised to Q4_K_M. Build (Windows host, from the folder holding the GGUF):
+#   ollama create mizan-allam-ft:7b-q4km -f Modelfile
+# The weights are not in git; see docs/finetuning.md to rebuild them.
+FROM ./mizan-allam-ft-7b-q4_k_m.gguf
+
+# ALLaM's own chat template (tokenizer_config.json of ALLaM-7B-Instruct-preview), as text:
+#   <s> [INST] <<SYS>>\n{system}\n<</SYS>>\n\n{user} [/INST] {assistant} </s>
+# The system prompt goes into the first user turn only. Verified token for token against
+# the HF template by ml/finetune/template_roundtrip.py.
+TEMPLATE """{{- $system := "" }}
+{{- range $i, $m := .Messages }}
+{{- if eq $m.Role "system" }}{{ $system = $m.Content }}
+{{- else if eq $m.Role "user" }}<s> [INST] {{ if $system }}<<SYS>>
+{{ $system }}
+<</SYS>>
+
+{{ $system = "" }}{{ end }}{{ $m.Content }} [/INST]
+{{- else if eq $m.Role "assistant" }} {{ $m.Content }} </s>
+{{- end }}
+{{- end }}"""
+
+PARAMETER temperature 0
+PARAMETER num_ctx 4096
+PARAMETER num_predict 1536
+PARAMETER stop "</s>"
+PARAMETER stop "[INST]"
+
+LICENSE """Base model: ALLaM-7B-Instruct-preview (SDAIA), Apache License 2.0 (per its model card).
+Fine-tuned for Mizan Privacy's column classifier on fictional synthetic databases and public
+schema metadata (BIRD dev and Spider: CC BY-SA 4.0; Synthea data dictionary: Apache-2.0).
+No real personal data."""

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 5.79,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.departments\" في النظام \"Rawabi Retail\" يحتوي على معلومات مرجعية تخص الأقسام داخل الشركة.",
+  "about_en": "The table \"hr.departments\" in the system \"Rawabi Retail\" contains reference information about departments within the company.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على معلومات شخصية مباشرة مثل \"head_emp_id\".",
+   "يوجد تواصل مع جدول \"hr.employees\" قد يؤدي إلى تجميع بيانات شخصية.",
+   "جميع الأعمدة معلقة للتدقيق ولم تُراجع بعد.",
+   "البيانات تُصنف كمُحتملة ضمن مستوى \"NDMO\" المُعلق."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal information such as \"head_emp_id\".",
+   "There is a relationship with the \"hr.employees\" table that could lead to personal data aggregation.",
+   "All columns are pending review and have not been assessed yet.",
+   "The data is classified as potentially confidential under the \"NDMO\" level pending review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول \"hr.departments\"؟",
+   "من لديه الوصول إلى بيانات الأقسام والمسؤولين؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the \"hr.departments\" table?",
+   "Who has access to department and head information?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.44,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مركز المعلومات الوطني",
+    "name": "مركز المعلومات الوطني",
+    "role": "public_entity",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "داخل المملكة العربية السعودية",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "خلال (خمس سنوات)",
+   "value": "خمس سنوات"
+  },
+  "access_scope": {
+   "quote": "بحسب طريقة المتبعة في مركز المعلومات الوطني",
+   "value": "need_to_know"
+  }
+ }
+}

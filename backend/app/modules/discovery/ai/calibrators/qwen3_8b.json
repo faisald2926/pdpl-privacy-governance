@@ -1,0 +1,194 @@
+{
+  "kind": "isotonic",
+  "model": "qwen3:8b",
+  "task": "discovery.classify_column",
+  "x": [
+    0.0,
+    0.55,
+    0.56087,
+    0.564098,
+    0.578065,
+    0.585,
+    0.618182,
+    0.619231,
+    0.8,
+    0.81,
+    0.925,
+    0.99
+  ],
+  "y": [
+    0.35514018691588783,
+    0.6923076923076923,
+    0.692308,
+    0.777778,
+    0.777778,
+    0.833333,
+    0.833333,
+    0.87234,
+    0.9090909090909091,
+    0.9830508474576272,
+    0.9878787878787879,
+    1.0
+  ],
+  "n_samples": 941,
+  "ai_strength": 0.6,
+  "category_policy": "stated",
+  "prompt_version": "discovery.classify_column/v1",
+  "fitted_on": [
+    "gold_train",
+    "gold_dev",
+    "rawabi_retail",
+    "nawras_telecom",
+    "manara_schools",
+    "qafila_logistics"
+  ],
+  "fitted_at": "2026-11-24T22:58:59",
+  "selection": {
+    "criterion": "train/dev PDPL accuracy, then type accuracy, then fewer over-flags, then the earlier entry",
+    "chosen": {
+      "policy": "stated",
+      "strength": 0.6,
+      "pdpl_accuracy": 0.847,
+      "type_accuracy": 0.7673,
+      "over_flag_rate": 0.2573,
+      "sensitive_recall": 0.8776,
+      "personal_or_sensitive_recall": 0.9696,
+      "review_share": 0.8406,
+      "ece_train_dev": 0.0592
+    },
+    "grid": [
+      {
+        "policy": "stated",
+        "strength": 0.4,
+        "pdpl_accuracy": 0.847,
+        "type_accuracy": 0.7662,
+        "over_flag_rate": 0.2573,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9696,
+        "review_share": 0.8395,
+        "ece_train_dev": 0.0635
+      },
+      {
+        "policy": "stated",
+        "strength": 0.5,
+        "pdpl_accuracy": 0.847,
+        "type_accuracy": 0.7662,
+        "over_flag_rate": 0.2573,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9696,
+        "review_share": 0.8395,
+        "ece_train_dev": 0.0388
+      },
+      {
+        "policy": "stated",
+        "strength": 0.6,
+        "pdpl_accuracy": 0.847,
+        "type_accuracy": 0.7673,
+        "over_flag_rate": 0.2573,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9696,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0592
+      },
+      {
+        "policy": "stated",
+        "strength": 0.7,
+        "pdpl_accuracy": 0.847,
+        "type_accuracy": 0.7513,
+        "over_flag_rate": 0.2573,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9696,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0503
+      },
+      {
+        "policy": "type",
+        "strength": 0.4,
+        "pdpl_accuracy": 0.8108,
+        "type_accuracy": 0.7322,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9737,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.065
+      },
+      {
+        "policy": "type",
+        "strength": 0.5,
+        "pdpl_accuracy": 0.8108,
+        "type_accuracy": 0.7322,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9737,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.024
+      },
+      {
+        "policy": "type",
+        "strength": 0.6,
+        "pdpl_accuracy": 0.8108,
+        "type_accuracy": 0.7333,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9737,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0584
+      },
+      {
+        "policy": "type",
+        "strength": 0.7,
+        "pdpl_accuracy": 0.8108,
+        "type_accuracy": 0.7173,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9737,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0478
+      },
+      {
+        "policy": "max",
+        "strength": 0.4,
+        "pdpl_accuracy": 0.8077,
+        "type_accuracy": 0.7301,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9757,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0602
+      },
+      {
+        "policy": "max",
+        "strength": 0.5,
+        "pdpl_accuracy": 0.8077,
+        "type_accuracy": 0.7301,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9757,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0242
+      },
+      {
+        "policy": "max",
+        "strength": 0.6,
+        "pdpl_accuracy": 0.8077,
+        "type_accuracy": 0.7311,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9757,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0816
+      },
+      {
+        "policy": "max",
+        "strength": 0.7,
+        "pdpl_accuracy": 0.8077,
+        "type_accuracy": 0.7152,
+        "over_flag_rate": 0.3468,
+        "sensitive_recall": 0.8776,
+        "personal_or_sensitive_recall": 0.9757,
+        "review_share": 0.8406,
+        "ece_train_dev": 0.0448
+      }
+    ]
+  }
+}

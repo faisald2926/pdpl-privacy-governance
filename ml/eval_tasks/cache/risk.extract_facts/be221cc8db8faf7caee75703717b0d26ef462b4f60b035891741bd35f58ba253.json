@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.85,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "450 مندوب توصيل",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "450 مندوب توصيل",
+   "value": 450
+  },
+  "large_scale": {
+   "quote": "450 مندوب توصيل",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "الشركة",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

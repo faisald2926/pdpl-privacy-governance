@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.31,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The Return Review Program (RRP) is an Internal Revenue Service (IRS) automated system",
+    "field": "controller_type"
+   },
+   {
+    "quote": "data is used by various IRS business operating divisions and Criminal Investigations (CI)",
+    "field": "recipients"
+   },
+   {
+    "quote": "to detect, resolve, and prevent criminal and civil noncompliance and identity theft",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to prevent lost revenues associated with fraudulent tax returns",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Each data item is required for the business purpose of the system by assisting in determining fraudulent and identity theft returns",
+    "field": "data_types"
+   },
+   {
+    "quote": "All data items compiled by the RRP are used to verify information that relates to potentially fraudulent tax returns",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "email",
+   "phone",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban"
+  ]
+ }
+}

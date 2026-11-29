@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 22.24,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'sales.payments' في النظام 'Rawabi Retail' يحتوي على بيانات مالية تتعلق بعمليات الدفع، ويحتوي على 10 أعمدة، منها 3 شخصية، وجميعها تنتظر مراجعة.",
+  "about_en": "The table 'sales.payments' in the system 'Rawabi Retail' contains financial data related to payment transactions, with 10 columns, 3 of which are personal, and all are pending review.",
+  "privacy_points_ar": [
+   "تحتوي الأعمدة 'card_last4' و'card_token' على بيانات شخصية تُعتبر مُعرّفة غير مباشرة.",
+   "الجدول يحتوي على مراجع إلى جدول 'orders' عبر 'order_id'، مما قد يؤدي إلى تجميع بيانات شخصية.",
+   "جميع الأعمدة تنتظر مراجعة من فريق الخصوصية قبل تحديد مستوى الحماية المناسب.",
+   "البيانات الشخصية مثل 'amount' و'paid_at' قد تتطلب إجراءات حماية إضافية."
+  ],
+  "privacy_points_en": [
+   "The columns 'card_last4' and 'card_token' contain personal data that is considered an indirect identifier.",
+   "The table references the 'orders' table via 'order_id', which may lead to the aggregation of personal data.",
+   "All columns are pending review by the privacy team before determining the appropriate level of protection.",
+   "Personal data such as 'amount' and 'paid_at' may require additional protective measures."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين بيانات الدفع في هذا الجدول؟",
+   "من لديه الوصول إلى بيانات الدفع، وما هي الإجراءات المتخذة لضمان سرية هذه البيانات؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات، وما هي سياسة التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing payment data in this table?",
+   "Who has access to payment data, and what measures have been taken to ensure its confidentiality?",
+   "What is the retention period for this data, and what is the policy for its disposal?"
+  ]
+ }
+}

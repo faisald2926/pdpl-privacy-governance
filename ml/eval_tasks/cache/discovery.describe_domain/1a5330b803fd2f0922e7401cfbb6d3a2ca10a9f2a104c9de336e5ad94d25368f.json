@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 7.1,
+ "ok": true,
+ "output": {
+  "meaning_en": "A person's work: employee numbers, jobs, grades and performance.",
+  "meaning_ar": "عمل الشخص: أرقام الموظفين والوظائف والدرجات والأداء.",
+  "contents_en": "35 elements in 13 tables (hr.employees, hr.performance_reviews, marketing.campaigns, catalog.stores, hr.departments (+8)): employee number (17), internal key / reference / status code (9), timestamp / audit date (4), job title / department / grade (3), performance / disciplinary record (2).",
+  "contents_ar": "35 عنصرًا في 13 جدول (hr.employees، hr.performance_reviews، marketing.campaigns، catalog.stores، hr.departments (+8)): رقم الموظف (17)، مفتاح داخلي / مرجع / كود الحالة (9)، توقيت / تاريخ المراجعة (4)، عنوان الوظيفة / القسم / الدرجة (3)، الأداء / سجل التحقيق (2).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 22 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوعه ضمن هذا المجال؛ مفاتيح الجداول، الكودات، وتوقيتات الجداول التي تضم بيانات شخصية رئيسية من هذا المجال. 22 عنصر شخصي، 0 عناصر حساسة.",
+  "relations_en": "Linked to Identity (in 5 shared tables); Financial (in 4 shared tables); Location (in 2 shared tables); Business reference (in 3 shared tables).",
+  "relations_ar": "مرتبطة بالهوية (في 5 جداول مشتركة)؛ المالية (في 4 جداول مشتركة)؛ الموقع (في 2 جداول مشتركة)؛ المرجعية التجارية (في 3 جداول مشتركة)."
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "hr.employees", "to_table": "finance.payroll", "max_hops": 3}}], "seconds": 1.213, "prompt_tokens": 3435, "output_tokens": 41}

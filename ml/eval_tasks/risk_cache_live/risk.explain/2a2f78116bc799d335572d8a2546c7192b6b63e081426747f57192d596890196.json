@@ -1,0 +1,56 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.18,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the severity was reduced by pseudonymisation, but the data still involves sensitive information.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن المخاطر كانت تراجعت بفضل تشفير البيانات، ولكن البيانات لا تزال تشمل معلومات حساسة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-03",
+     "SEV-06"
+    ],
+    "en": "The data involves sensitive information, which causes severe social harm and affects minors or people lacking legal capacity.",
+    "ar": "تشمل البيانات معلومات حساسة، مما يؤدي إلى ضرر اجتماعي خطير وتؤثر على الأطفال أو الأشخاص الذين لا يملكون قدرة قانونية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "The data is shared with other controllers or entities, increasing the likelihood of exposure.",
+    "ar": "تُشارك البيانات مع مسؤولين آخرين أو جهات أخرى، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation was applied to reduce the severity of the risk, but it does not fully eliminate it.",
+    "ar": "تم تطبيق التشفير لخفض مستوى المخاطر، لكنه لا يزيلها تمامًا."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "A Data Protection Impact Assessment (DPIA) is required because the data is sensitive.",
+    "ar": "يجب إجراء تقييم تأثير الخصوصية (DPIA) لأن البيانات حساسة."
+   },
+   {
+    "factor_ids": [
+     "Inherent level"
+    ],
+    "en": "The inherent risk level was Medium due to the severity of the data and the likelihood of exposure.",
+    "ar": "كان مستوى المخاطر الأصلية متوسطًا بسبب خطورة البيانات واحتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "Residual level"
+    ],
+    "en": "The residual risk level remains Medium after applying safeguards, but the severity was reduced.",
+    "ar": "ظل مستوى المخاطر المتبقي متوسطًا بعد تطبيق الإجراءات، لكن الخطورة تراجعت."
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.84,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "سجلات المرضى بالتشخيص والأدوية",
+    "field": "data_types"
+   },
+   {
+    "quote": "لـ300,000 مريض",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "مستضافة لدى جهة معالجة",
+    "field": "recipients"
+   },
+   {
+    "quote": "مشاركة مع شركات التأمين",
+    "field": "recipients"
+   },
+   {
+    "quote": "يمكن لكل الموظفين فتحها",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_types": [
+   "medical_record_number",
+   "health_condition",
+   "medication",
+   "full_name",
+   "national_id",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "email",
+   "phone",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban"
+  ]
+ }
+}

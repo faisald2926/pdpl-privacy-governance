@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "من يملك صلاحية اعتماد تقييمات المخاطر أو إعادتها؟"}}], "seconds": 1.036, "prompt_tokens": 3564, "output_tokens": 41}

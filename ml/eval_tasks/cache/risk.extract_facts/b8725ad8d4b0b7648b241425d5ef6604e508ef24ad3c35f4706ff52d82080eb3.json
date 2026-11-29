@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.62,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "the death or serious bodily injury of a person",
+    "value": "patients"
+   },
+   {
+    "quote": "the officers involved in the use of force incidents",
+    "value": "employees"
+   }
+  ],
+  "large_scale": {
+   "quote": "State, local, tribal, and territorial law enforcement agencies",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "State, local, tribal, and territorial law enforcement agencies",
+    "value": "third_party"
+   },
+   {
+    "quote": "the FBI compiles and publishes statistical data",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

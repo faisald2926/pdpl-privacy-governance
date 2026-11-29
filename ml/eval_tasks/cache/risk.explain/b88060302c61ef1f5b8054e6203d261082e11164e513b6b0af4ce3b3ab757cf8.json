@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.2,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial data is processed, which could lead to direct financial loss.",
+    "ar": "تم معالجة بيانات الماليات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is shared with other organizations, increasing the risk of exposure.",
+    "ar": "تم مشاركة البيانات مع جهات أخرى، مما يزيد من خطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-06",
+     "LIK-08"
+    ],
+    "en": "Data may be transferred outside the Kingdom, kept indefinitely, or linked with other datasets, which increases risk.",
+    "ar": "قد يتم نقل البيانات خارج المملكة، أو حفظها إلى الأبد، أو ربطها ببيانات أخرى، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-09"
+    ],
+    "en": "Continuous monitoring and marketing use of data are assumed, which increases risk.",
+    "ar": "تم افتراض مراقبة مستمرة واستخدام البيانات للتسويق، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09"
+    ],
+    "en": "New technology with unknown risks and marketing use are assumed, which increases risk.",
+    "ar": "تم افتراض استخدام تقنيات جديدة ذات مخاطر غير معروفة واستخدام البيانات للتسويق، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "DPIA triggers are assumed, which means the assessment is incomplete until these facts are answered.",
+    "ar": "تم افتراض محفزات DPIA، مما يعني أن التقييم غير كامل حتى يتم الإجابة على هذه الحقائق."
+   }
+  ]
+ }
+}

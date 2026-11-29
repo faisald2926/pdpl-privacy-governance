@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.53,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "البيانات الشخصية",
+    "value": "customers"
+   }
+  ],
+  "large_scale": {
+   "quote": "البيانات الشخصية",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "الوزارة",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

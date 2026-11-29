@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.02,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "applicants are who they say they are",
+    "value": "job_applicants"
+   },
+   {
+    "quote": "survivor personally identifiable information",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "several commercial sources",
+    "value": "third_party"
+   },
+   {
+    "quote": "publicly available information",
+    "value": "publicly_available"
+   },
+   {
+    "quote": "information that is not publicly available",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

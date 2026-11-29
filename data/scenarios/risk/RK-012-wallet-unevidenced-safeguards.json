@@ -1,0 +1,84 @@
+{
+  "id": "RK-012",
+  "title": "E-wallet with safeguards claimed but not evidenced",
+  "description_en": "Wallet card tokens and IBANs, organisation-wide access. The team claims encryption and access control but attaches no evidence, so nothing is lowered.",
+  "description_ar": "محفظة إلكترونية برموز البطاقات والآيبان ووصول على مستوى الجهة. يدّعي الفريق التشفير وضبط الصلاحيات دون أدلة، فلا يُخفض شيء.",
+  "facts": {
+    "activity_id": "act-wallet",
+    "activity_name": "E-wallet",
+    "purpose": "Hold balances",
+    "purpose_category": "service_delivery",
+    "legal_basis": "previous_agreement",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "iban",
+        "pdpl_category": "personal",
+        "flags": [
+          "financial"
+        ]
+      },
+      {
+        "type": "card_token_or_last4",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "phone",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 90000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Payment processor (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P5Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "organisation_wide",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": false
+    },
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": false
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 2,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [],
+  "expected_priority": "P3",
+  "notes": "Financial 2. Processor 1 + organisation-wide 1 = 2 -> 2. 2x2 = medium. Unevidenced safeguards are ignored (RISK-P-003)."
+}

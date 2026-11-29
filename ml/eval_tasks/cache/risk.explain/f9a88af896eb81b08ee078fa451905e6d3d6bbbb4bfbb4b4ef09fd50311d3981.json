@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.46,
+ "ok": true,
+ "output": {
+  "summary_en": "High inherent level (severity 3, likelihood 3, 4 likelihood points) reduces to low residual level (severity 2, 1 likelihood point) after applying safeguards.",
+  "summary_ar": "مستوى الخطر الأساسي المرتفع (شدة 3 من 4، احتمال 3 من 4، 4 نقاط احتمال) ينخفض إلى مستوى الخطر المتبقي المنخفض (شدة 2، 1 احتمال) بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09",
+     "SEV-A1"
+    ],
+    "en": "Precise location reveals movements and habits (platform factor) and Large-scale processing affects more people (threshold is a platform parameter).",
+    "ar": "الموقع الدقيق يكشف عن الحركات والعادات (عامل المنصة) ومعالجة البيانات على نطاق واسع تؤثر على المزيد من الأشخاص (العتبة هي معلمة المنصة)."
+   },
+   {
+    "factor_ids": [
+     "LIKE-02",
+     "LIKE-03",
+     "LIKE-09"
+    ],
+    "en": "Processors handle the data on behalf of the controller, data is transmitted or accessed outside the Kingdom, and marketing or profiling use of the data.",
+    "ar": "معالجة البيانات تتم نيابة عن المتحكم، البيانات تُنقل أو تُستدعى خارج المملكة، واستخدام التسويق أو التنميط للبيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PSEUDONYMISATION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Encryption at rest and in transit, documented safeguards for data transmission, pseudonymisation of direct identifiers, and role-based, need-to-know access with logging and periodic review.",
+    "ar": "التشفير أثناء الراحة وأثناء النقل، إجراءات نقل موثقة، تحويل المعرفات المباشرة إلى أسماء مستعارة، والوصول بناءً على الأدوار مع تسجيل دوري ومراجعة."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "DPIA triggers: none.",
+    "ar": "تشغيل DPIA: لا شيء."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Written DPIA required: no.",
+    "ar": "متطلب DPIA مكتوب: لا شيء."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Review priority: P2.",
+    "ar": "أولوية المراجعة: P2."
+   }
+  ]
+ }
+}

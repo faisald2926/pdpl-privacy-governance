@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.16,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "مطالبات السداد",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "نرسل بيانات المرضى المؤمَّن عليهم",
+   "value": "private_entity"
+  }
+ }
+}

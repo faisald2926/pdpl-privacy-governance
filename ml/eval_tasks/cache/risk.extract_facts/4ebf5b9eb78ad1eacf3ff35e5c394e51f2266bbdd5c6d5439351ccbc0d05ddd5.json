@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.84,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "250,000 طالب",
+    "value": "students"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "250,000 طالب",
+   "value": 250000
+  },
+  "collection_sources": [
+   {
+    "quote": "أولياء أمورهم",
+    "value": "legal_guardian"
+   }
+  ]
+ }
+}

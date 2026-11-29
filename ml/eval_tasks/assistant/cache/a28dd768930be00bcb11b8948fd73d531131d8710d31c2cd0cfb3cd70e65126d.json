@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "sending driver locations", "transfers_outside_ksa": true}}], "seconds": 0.927, "prompt_tokens": 2281, "output_tokens": 33}

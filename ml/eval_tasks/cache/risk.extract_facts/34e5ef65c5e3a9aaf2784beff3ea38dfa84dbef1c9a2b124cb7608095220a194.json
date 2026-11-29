@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.65,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "معلومات عن صحتك",
+    "value": "patients"
+   },
+   {
+    "quote": "معلومات عن أدويتك",
+    "value": "patients"
+   },
+   {
+    "quote": "من فرد من العائلة أو صديق أو مقدم رعاية أو شخص آخر",
+    "value": "patients"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "نقوم بجمع المعلومات الصحية منك مباشرة",
+    "value": "data_subject"
+   },
+   {
+    "quote": "من سجلاتك الصحية السابقة والجهات التي قدمت لك الرعاية الصحية سابقاً",
+    "value": "third_party"
+   },
+   {
+    "quote": "My Health Record (سجلّي الصحي)",
+    "value": "third_party"
+   }
+  ]
+ }
+}

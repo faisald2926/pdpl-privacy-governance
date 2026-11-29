@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.17,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Security staff review CCTV footage",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "Security staff review CCTV footage from the warehouse cameras",
+   "value": "private_entity"
+  }
+ }
+}

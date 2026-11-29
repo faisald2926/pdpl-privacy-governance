@@ -1,0 +1,87 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 9.53,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "automating the identity verification portion of the Travel Document Checker (TDC) process using facial recognition technology",
+    "field": "data_types"
+   },
+   {
+    "quote": "facial images of aviation passengers who are e-Passport holders",
+    "field": "data_types"
+   },
+   {
+    "quote": "compare the facial images of aviation passengers who are e-Passport holders",
+    "field": "data_types"
+   },
+   {
+    "quote": "e-Gate device will capture an image of the passenger’s face",
+    "field": "data_types"
+   },
+   {
+    "quote": "The e-Gate will attempt to replicate the function of the TDC and authenticate the passenger’s e-Passport and boarding pass",
+    "field": "data_types"
+   },
+   {
+    "quote": "TSA will only collect personally identifiable information (PII) from e-Passport holders who volunteer to help test the technology",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "All facial image data will reside only momentarily on the e-Gate non-networked computer",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "TSA will only maintain statistical data regarding the operation of the e-Gate and its components",
+    "field": "retention_period"
+   },
+   {
+    "quote": "e-Gates will be stand-alone devices and not connected to any TSA information technology system or airport network",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "legitimate_interest",
+  "controller_type": "public_entity",
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": true,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "biometric",
+   "photo",
+   "full_name",
+   "passport_number",
+   "national_id",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "username_or_account",
+   "credential_secret",
+   "iban"
+  ]
+ }
+}

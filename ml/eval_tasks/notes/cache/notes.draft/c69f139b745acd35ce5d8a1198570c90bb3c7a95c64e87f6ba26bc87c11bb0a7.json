@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.03,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.departments\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتعلق بالتوظيف، ويحتوي على 6 أعمدة، منها عمود واحد شخصي، وجميع الأعمدة معلقة للتدقيق.",
+  "about_en": "The table \"hr.departments\" in the system \"Rawabi Retail\" contains information related to employment, and has 6 columns, one of which is personal, and all columns are pending review.",
+  "privacy_points_ar": [
+   "يحتوي العمود head_emp_id على معلومات شخصية مباشرة ومرتبطة بموظفين، مما يستدعي مراجعة إضافية.",
+   "جميع الأعمدة معلقة للتدقيق، مما يشير إلى الحاجة إلى تقييم شامل لتحديد مستوى الحماية المناسب.",
+   "الجدول مرتبط بجدول employees عبر dept_id، مما قد يزيد من مسؤولية الحماية.",
+   "التصنيف PDPL والNDMO غير مكتمل، مما قد يؤثر على التقييم القانوني."
+  ],
+  "privacy_points_en": [
+   "The column head_emp_id contains direct personal information linked to employees, requiring additional review.",
+   "All columns are pending review, indicating the need for a comprehensive assessment to determine appropriate protection levels.",
+   "The table is linked to the employees table via dept_id, which may increase protection responsibilities.",
+   "The PDPL and NDMO classifications are incomplete, which may affect the legal assessment."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول hr.departments؟",
+   "من لديه الوصول إلى بيانات الموظفين في هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بالبيانات في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the hr.departments table?",
+   "Who has access to employee data in this table?",
+   "What is the retention period for data in this table?"
+  ]
+ }
+}

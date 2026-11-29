@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.72,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains information about dependants of employees in the Rawabi Retail system. It includes personal data of minors and is considered to have a low value.",
+  "about_en": "This table contains information about dependants of employees in the Rawabi Retail system. It includes personal data of minors and is considered to have a low value.",
+  "privacy_points_ar": [
+   "Data about minors is present in the table.",
+   "There are 8 personal data columns in the table, all of which are pending review.",
+   "The table has a foreign key relationship with the hr.employees table.",
+   "The table contains sensitive data (minors_data)."
+  ],
+  "privacy_points_en": [
+   "Data about minors is present in the table.",
+   "There are 8 personal data columns in the table, all of which are pending review.",
+   "The table has a foreign key relationship with the hr.employees table.",
+   "The table contains sensitive data (minors_data)."
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this table?",
+   "What access controls are in place for this table?",
+   "What is the retention period for this table?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What access controls are in place for this table?",
+   "What is the retention period for this table?"
+  ]
+ }
+}

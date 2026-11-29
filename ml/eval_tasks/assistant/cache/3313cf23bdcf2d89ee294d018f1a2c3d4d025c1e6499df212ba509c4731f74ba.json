@@ -1,0 +1,1 @@
+{"content": "العمود **loyalty.members.ext_id** يحتوي على بيانات من نوع **البريد الإلكتروني**، ويصنف ضمن الفئة **personal** (شخصية)، ومستوى الندمو **confidential** (سرية). لا يزال في حالة **pending** (تحت الانتظار) للتأكيد.", "tool_calls": [], "seconds": 1.589, "prompt_tokens": 2256, "output_tokens": 70}

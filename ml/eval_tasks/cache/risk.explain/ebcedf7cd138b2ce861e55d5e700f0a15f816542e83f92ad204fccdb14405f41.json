@@ -1,0 +1,59 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.55,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Sensitive data (such as health data) is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة (مثل بيانات الصحة) تُعالج، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Data from different sources is being linked, which increases the likelihood of the risk.",
+    "ar": "البيانات من مصادر مختلفة تُربط، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-04"
+    ],
+    "en": "Continuous monitoring of individuals and the use of new technology with unknown failure modes are assumed, which increases the likelihood of the risk.",
+    "ar": "الرصد المستمر للأفراد واستخدام تقنيات جديدة ذات عيوب غير معروفة مُفترض، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data is obtained from third parties, which increases the likelihood of the risk.",
+    "ar": "البيانات تُحصل من طرف ثالث، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Internal access to data is broad (organisation-wide), which increases the likelihood of the risk.",
+    "ar": "الوصول الداخلي للبيانات واسع (على مستوى المؤسسة)، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "recipients",
+     "data_subjects_count"
+    ],
+    "en": "Missing facts such as purpose, legal basis, recipients, and number of individuals are required to complete the assessment.",
+    "ar": "البيانات المفقودة مثل الغرض، والأساس القانوني، والمستلمين، وعدد الأفراد مطلوبة لإكمال التقييم."
+   }
+  ]
+ }
+}

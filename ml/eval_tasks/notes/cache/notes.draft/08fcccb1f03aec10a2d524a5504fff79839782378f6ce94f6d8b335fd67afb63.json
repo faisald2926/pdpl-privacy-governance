@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.48,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'catalog.products' في نظام 'Rawabi Retail' يحتوي على 1224 صفًا من بيانات غير شخصية تتعلق بالمنتجات. البيانات غير حساسة، ولكن 13 عمودًا لا تزال قيد المراجعة.",
+  "about_en": "The 'catalog.products' table in the 'Rawabi Retail' system contains 1,224 rows of non-personal data related to products. The data is non-sensitive, but 13 columns are still under review.",
+  "privacy_points_ar": [
+   "13 عمودًا لا تزال قيد المراجعة",
+   "لا توجد بيانات حساسة",
+   "لا توجد بيانات شخصية",
+   "لا توجد ضوابط أمان مفقودة"
+  ],
+  "privacy_points_en": [
+   "13 columns are still under review",
+   "No sensitive data",
+   "No personal data",
+   "No missing security safeguards"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'catalog.products'؟",
+   "ما هي سياسة الوصول إلى البيانات في الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'catalog.products' table?",
+   "What is the access policy for the table?",
+   "What is the retention policy for the table?"
+  ]
+ }
+}

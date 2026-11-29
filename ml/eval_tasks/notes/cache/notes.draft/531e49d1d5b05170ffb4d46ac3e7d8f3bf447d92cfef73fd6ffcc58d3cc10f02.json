@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.41,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على معلومات حول أعضاء برنامج الولاء في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains information about loyalty program members in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على بيانات حساسة مثل أرقام الهوية الوطنية (NDMO secret).",
+   "2. يحتوي الجدول على بيانات شخصية مثل تاريخ الميلاد (PDPL personal).",
+   "3. يحتوي الجدول على بيانات حساسة محتملة مثل قيم رقم التحقق (PDPL personal)."
+  ],
+  "privacy_points_en": [
+   "1. The table contains sensitive data such as national identity numbers (NDMO secret).",
+   "2. The table contains personal data such as date of birth (PDPL personal).",
+   "3. The table contains potentially sensitive data such as checksum values (PDPL personal)."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. من لديه حق الوصول إلى هذه البيانات؟",
+   "3. ما هي سياسة الاحتفاظ بهذه البيانات؟ (متى يتم حذفها؟)"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. Who has access to this data?",
+   "3. What is the retention policy for this data? (When is it deleted?)"
+  ]
+ }
+}

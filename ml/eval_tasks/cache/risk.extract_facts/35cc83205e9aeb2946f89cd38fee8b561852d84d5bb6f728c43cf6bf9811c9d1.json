@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.17,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "An ATS automatically rejects candidates below a score",
+   "value": "solely_automated"
+  },
+  "new_technology": {
+   "quote": "a new machine-learning model",
+   "value": true
+  }
+ }
+}

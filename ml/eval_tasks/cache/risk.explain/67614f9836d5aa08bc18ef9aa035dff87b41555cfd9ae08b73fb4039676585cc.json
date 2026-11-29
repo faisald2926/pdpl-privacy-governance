@@ -1,0 +1,52 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.44,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the severity and likelihood of the identified risks remain at a moderate level after safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن مستوى الخطورة والاحتمال يبقى معتدلًا بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05"
+    ],
+    "en": "Credit data is processed, which increases the severity of the risk due to potential for financial loss.",
+    "ar": "تُعالج بيانات الائتمان، مما يزيد من خطورة المخاطر بسبب احتمال فقدان الموارد المالية."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data is processed, which could lead to direct financial loss.",
+    "ar": "تُعالج بيانات الحسابات المالية أو البطاقات، والتي قد تؤدي إلى فقدان مالي مباشر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology is used, which has less-known failure modes and increases the likelihood of risks.",
+    "ar": "تُستخدم تقنيات جديدة، والتي لها نماذج فشل غير معروفة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Data is used for marketing or profiling, which increases the likelihood of risks.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is missing, which is a required fact to finalize the assessment.",
+    "ar": "غرض معالجة البيانات غير متوفر، وهو حقيقة ضرورية لتحديد المخاطر بشكل نهائي."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, so the inherent and residual levels are the same.",
+    "ar": "لم تُستخدم أي إجراءات وقائية، لذلك تبقى مستويات الخطورة المتأصلة والمتبقيّة كما هي."
+   }
+  ]
+ }
+}

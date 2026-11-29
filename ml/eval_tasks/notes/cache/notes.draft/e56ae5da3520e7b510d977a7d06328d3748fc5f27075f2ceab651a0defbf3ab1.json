@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.55,
+ "ok": true,
+ "output": {
+  "about_ar": "نشاط معالجة التوصيل المنزلي مع التتبع المباشر يهدف إلى توصيل الطلبات وعرض موقع السائق المباشر للعميل.",
+  "about_en": "The Home delivery with live tracking activity aims to deliver orders and show the driver's live location to the customer.",
+  "privacy_points_ar": [
+   "بيانات حساسة: 0",
+   "بيانات شخصية: 5",
+   "بيانات شخصية حساسة: 0",
+   "بيانات شخصية غير حساسة: 5"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: 0",
+   "Personal data: 5",
+   "Sensitive personal data: 0",
+   "Non-sensitive personal data: 5"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من نشاط معالجة التوصيل المنزلي مع التتبع المباشر؟",
+   "ما هي الإجراءات الأمنية التي يتطلبها تطبيق السائق؟",
+   "ما هي فترة الاحتفاظ بالبيانات؟ (P1Y)"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the Home delivery with live tracking activity?",
+   "What security measures does the driver app require?",
+   "What is the retention period for the data? (P1Y)"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.52,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "بعد ذلك يتم التخلص من البيانات الشخصية",
+   "value": "حتى يتم التخلص منها"
+  },
+  "access_scope": {
+   "quote": "لضمان المحافظة على السيادة الوطنية الرقمية لهذه البيانات",
+   "value": "organisation_wide"
+  }
+ }
+}

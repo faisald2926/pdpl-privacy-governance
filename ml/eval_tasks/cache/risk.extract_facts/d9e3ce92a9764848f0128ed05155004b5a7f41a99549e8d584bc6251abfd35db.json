@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.3,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "وصول على مستوى الجهة",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "محفظة إلكترونية برموز البطاقات والآيبان",
+   "value": "private_entity"
+  }
+ }
+}

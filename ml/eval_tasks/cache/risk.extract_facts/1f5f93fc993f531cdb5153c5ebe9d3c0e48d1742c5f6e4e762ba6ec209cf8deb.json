@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.62,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "تظل بيانات الإحصاء السكاني غير منشورة لمدة 100 عام",
+   "value": "100 عام"
+  },
+  "access_scope": {
+   "quote": "تُلزم الحكومة بضمان بقاء الأشخاص الذين يمكنهم الوصول إليها عند الحد الأدنى",
+   "value": "need_to_know"
+  }
+ }
+}

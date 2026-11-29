@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.52,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"crm.customer_contacts\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتعلق بالاتصالات الشخصية للعملاء، بما في ذلك الأسماء والأنواع المختلفة للاتصالات والملاحظات.",
+  "about_en": "The table \"crm.customer_contacts\" in the system \"Rawabi Retail\" contains information related to customer contacts, including names, types of contacts, and notes.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل أسماء الاتصالات وتفاصيل الملاحظات.",
+   "يحتوي الجدول على معلومات تُعتبر سرية (NDMO confidential) وتحتاج إلى مراجعة.",
+   "يحتوي الجدول على ملاحظات غير موحدة بنسبة 11% مما قد يؤثر على جودة البيانات.",
+   "يحتوي الجدول على مفاتيح رئيسية وثانوية قد تُستخدم لربط البيانات مع جداول أخرى."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal data such as contact names and notes.",
+   "The table contains confidential data (NDMO confidential) that requires review.",
+   "The table has 11% of notes in non-standard format, which may affect data quality.",
+   "The table contains primary and foreign keys that may be used to link data with other tables."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول \"crm.customer_contacts\"؟",
+   "من لديه الوصول إلى البيانات في الجدول؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table \"crm.customer_contacts\"?",
+   "Who has access to the data in the table?",
+   "What is the retention period for the data in the table?"
+  ]
+ }
+}

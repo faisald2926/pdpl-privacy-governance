@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "120,000 عميل سابق",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "لـ120,000 عميل سابق",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يُحفظ دون تاريخ انتهاء",
+    "field": "retention_period"
+   }
+  ],
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 120000,
+  "retention_period": "indefinite"
+ },
+ "frontier_request": "r0033"
+}

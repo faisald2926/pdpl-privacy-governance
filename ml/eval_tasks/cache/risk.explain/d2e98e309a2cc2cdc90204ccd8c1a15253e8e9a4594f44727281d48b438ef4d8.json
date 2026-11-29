@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.75,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر جسيم للخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-03"
+    ],
+    "en": "Processing of sensitive data, which includes security/criminal data or data showing that parents are unknown, leads to a very high inherent risk.",
+    "ar": "معالجة البيانات الحساسة، بما في ذلك البيانات الأمنية/الجنائية أو البيانات التي تظهر أن الأباء غير معروفين، تؤدي إلى خطر خصوصي متبقي مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means the residual risk remains very high even without additional factors.",
+    "ar": "الخطر الخصوصي الأصلي مرتفع جداً، مما يعني أن الخطر المتبقي يبقى مرتفع جداً حتى بدون عوامل إضافية."
+   },
+   {
+    "factor_ids": [
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "Data obtained from third parties and used for marketing or profiling increases the likelihood of serious harm.",
+    "ar": "البيانات المستمدة من طرف ثالث وتُستخدم في التسويق أو التصنيف تزيد من احتمال حدوث ضرر جسيم."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-10"
+    ],
+    "en": "No defined retention period and broad internal access increase the likelihood of data being kept indefinitely and accessed widely.",
+    "ar": "عدم وجود فترة احتفاظ محددة ووصول واسع داخل المنظمة يزيد من احتمال احتفاظ البيانات لفترة غير محددة ووصولها على نطاق واسع."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "data_subjects_count",
+     "legal_basis",
+     "purpose"
+    ],
+    "en": "Missing facts like access scope, number of individuals, legal basis, and purpose are assumed, which could affect the risk assessment.",
+    "ar": "العوامل المفقودة مثل نطاق الوصول وعدد الأفراد وأساس القانون والغرض مُفترض أنها موجودة، وقد تؤثر على تقييم الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-06",
+     "LIK-05",
+     "LIK-07"
+    ],
+    "en": "Data transfers outside the Kingdom, linking datasets, continuous monitoring, and new technology all increase the likelihood of serious harm.",
+    "ar": "نقل البيانات خارج المملكة، ربط مجموعات بيانات، مراقبة مستمرة، وتقنية جديدة جميعها تزيد من احتمال حدوث ضرر جسيم."
+   }
+  ]
+ }
+}

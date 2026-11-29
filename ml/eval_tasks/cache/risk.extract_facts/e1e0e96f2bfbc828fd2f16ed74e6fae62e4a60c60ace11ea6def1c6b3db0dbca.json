@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.99,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الاسم",
+    "value": "customers"
+   },
+   {
+    "quote": "البريد الالكتروني",
+    "value": "customers"
+   },
+   {
+    "quote": "رقم جوال",
+    "value": "customers"
+   },
+   {
+    "quote": "العمر",
+    "value": "customers"
+   },
+   {
+    "quote": "الجنس",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "الاسم، البريد الالكتروني لغرض إتمام عملية التسجيل",
+    "value": "data_subject"
+   },
+   {
+    "quote": "رقم جوال لغرض ضمان وصول رسائل التبرع",
+    "value": "data_subject"
+   },
+   {
+    "quote": "العمر والجنس بيانات اختيارية حسب رغبة المتبرع بإضافتها",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

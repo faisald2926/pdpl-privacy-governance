@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.8,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "the case files are used only in order to carry out analysis for the purposes of monitoring",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "Nationality or statelessness status",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "the case files are fully anonymised",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "the case files are transmitted by the Member State competent authority/ies to the EUAA",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "the case files are securely deleted from any media and data carrier used",
+   "value": false
+  }
+ }
+}

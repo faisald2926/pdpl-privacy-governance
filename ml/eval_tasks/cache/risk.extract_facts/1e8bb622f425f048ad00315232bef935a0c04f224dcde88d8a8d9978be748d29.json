@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 9.96,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يستهدف المسح صغار السن والشباب الذين تتراوح أعمارهم بين 5 الى19 عامًا",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "الخبرات التعليمية والتفضيلات، والنتائج، والبيئة المنزلية، والمشاركة",
+    "field": "data_types"
+   },
+   {
+    "quote": "التغيب عن المدرسة، بيئة التعلم المنزلية، الوقت المستغرق في الواجبات المنزلية",
+    "field": "data_types"
+   },
+   {
+    "quote": "الاستمارة؟ حالة الإعاقة، اللغات المستخدمة، الالتحاق، جودة التدريس والبيئة المدرسية",
+    "field": "data_types"
+   },
+   {
+    "quote": "الاستمارة؟ ... السلوكيات غير الصحيحة، أهداف الحياة",
+    "field": "data_types"
+   },
+   {
+    "quote": "التغيب عن المدرسة، بيئة التعلم المنزلية، الوقت المستغرق في الواجبات المنزلية",
+    "field": "data_types"
+   },
+   {
+    "quote": "الاستمارة؟ حالة الإعاقة، اللغات المستخدمة، الالتحاق، جودة التدريس والبيئة المدرسية",
+    "field": "data_types"
+   },
+   {
+    "quote": "الاستمارة؟ ... السلوكيات غير الصحيحة، أهداف الحياة",
+    "field": "data_types"
+   }
+  ],
+  "data_subject_categories": [
+   "students"
+  ],
+  "data_types": [
+   "education",
+   "free_text_personal",
+   "minor_indicator",
+   "performance_or_discipline",
+   "health_condition",
+   "online_behavior",
+   "geolocation",
+   "political_opinion",
+   "public_info",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "timestamp",
+   "unknown"
+  ]
+ }
+}

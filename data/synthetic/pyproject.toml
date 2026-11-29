@@ -1,0 +1,31 @@
+[project]
+name = "mizan_synth"
+version = "0.1.0"
+description = "Deterministic generator of fictional Saudi company databases with ground-truth column labels (Mizan Privacy)."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "psycopg[binary]>=3.2",
+    "hijridate>=2.5",
+]
+
+[project.scripts]
+mizan-synth = "mizan_synth.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "mizan_synth"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "db: needs a running Postgres (set MIZAN_SYNTH_TEST_DSN)",
+]

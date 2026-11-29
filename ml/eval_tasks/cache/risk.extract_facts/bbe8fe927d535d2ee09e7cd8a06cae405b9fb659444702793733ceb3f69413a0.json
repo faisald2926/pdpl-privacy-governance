@@ -1,0 +1,54 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.93,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "personal information",
+    "value": "full_name"
+   },
+   {
+    "quote": "personal information",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "personal information",
+    "value": "gender"
+   },
+   {
+    "quote": "personal information",
+    "value": "nationality"
+   },
+   {
+    "quote": "personal, information",
+    "value": "marital_status"
+   },
+   {
+    "quote": "personal information",
+    "value": "family_member"
+   },
+   {
+    "quote": "personal information",
+    "value": "health_condition"
+   },
+   {
+    "quote": "personal information",
+    "value": "salary_income"
+   },
+   {
+    "quote": "personal information",
+    "value": "job_info"
+   },
+   {
+    "quote": "personal information",
+    "value": "education"
+   },
+   {
+    "quote": "personal information",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

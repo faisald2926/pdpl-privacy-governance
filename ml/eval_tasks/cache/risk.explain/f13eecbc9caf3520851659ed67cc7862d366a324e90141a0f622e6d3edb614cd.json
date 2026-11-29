@@ -1,0 +1,77 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 21.74,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level of privacy risk is very high, and the residual level remains very high even after applying safeguards. Review priority is P1 and a DPIA is required.",
+  "summary_ar": "مستوى المخاطر المتعلقة بالخصوصية مرتفع جدًا بشكل جوهري، ويبقى المستوى المتبقي مرتفعًا جدًا حتى بعد تطبيق الإجراءات الوقائية. الأولوية للمراجعة هي P1 ويتطلب إجراء تقييم تأثير حماية البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "DPIA triggers: Processing of sensitive data, Collecting, comparing or linking two or more datasets from different sources, Large-scale processing of data of people who lack full legal capacity, Processing that by its nature requires continuous monitoring of people.",
+    "ar": "عوامل DPIA: معالجة البيانات الحساسة، جمع أو مقارنة أو ربط مجموعتين أو أكثر من البيانات من مصادر مختلفة، معالجة واسعة النطاق لبيانات الأشخاص الذين يفتقرون إلى القدرة القانونية الكاملة، معالجة تتطلب مراقبة مستمرة للأشخاص."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "Severity factors: Sensitive data as defined in PDPL Art. 1(11), Biometric or genetic data: harm cannot be undone (identifiers cannot be changed), Severe social harm data (security/criminal data or data showing that parents are unknown), Health data (PDPL Art. 1(13); extra controls in Art. 23).",
+    "ar": "عوامل الخطورة: البيانات الحساسة كما هو معرف في المادة 1(11) من قانون حماية البيانات الشخصية، البيانات البيومترية أو الجينية: لا يمكن التراجع عن الضرر (لا يمكن تغيير المعرفات)، البيانات التي تسبب ضررًا اجتماعيًا شديدًا (بيانات أمنية أو جنائية أو بيانات تظهر أن الوالدين غير معروفين)، بيانات الصحة (المادة 1(13) من قانون حماية البيانات الشخصية؛ ضوابط إضافية في المادة 23)."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-06",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Severity factors: Credit data (PDPL Art. 1(15); explicit consent in Art. 24), Data of minors or people lacking legal capacity (guardian rules, IR Art. 13), Official identity numbers or documents (PDPL Art. 28): identity-fraud risk, Financial account or card data: direct financial loss possible (platform factor).",
+    "ar": "عوامل الخطورة: بيانات الائتمان (المادة 1(15) من قانون حماية البيانات الشخصية؛ موافقة صريحة في المادة 24)، بيانات الأطفال أو الأشخاص الذين يفتقرون إلى القدرة القانونية (قواعد الوصي، المادة 13 من قانون الهوية الشخصية)، أرقام الهوية الرسمية أو الوثائق (المادة 28 من قانون حماية البيانات الشخصية): خطر سرقة الهوية، بيانات الحسابات أو البطاقات المالية: خسارة مالية مباشرة ممكنة (عامل المنصة)."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Severity factors: Precise location: reveals movements and habits (platform factor).",
+    "ar": "عوامل الخطورة: الموقع الدقيق: يكشف عن الحركات والعادات (عامل المنصة)."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "Severity factors: Large-scale processing: more people affected (threshold is a platform parameter), Decisions made solely by automated processing affect people without human review.",
+    "ar": "عوامل الخطورة: المعالجة الواسعة النطاق: تؤثر على عدد أكبر من الأشخاص (العتبة هي معلمة للمنصة)، القرارات التي تتخذ فقط بواسطة المعالجة الآلية تؤثر على الأشخاص دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-04"
+    ],
+    "en": "Likelihood factors: Data is disclosed to other controllers or entities, Processors handle the data on the controller's behalf, Data is transmitted or accessed outside the Kingdom, No defined retention period, or data kept indefinitely, Continuous monitoring of individuals, Datasets from different sources are linked, New technology with less-known failure modes, Data obtained from someone other than the data subject (people may not know), Marketing or profiling use of the data, Broad internal use",
+    "ar": "عوامل الخطورة: الكشف عن البيانات إلى جهات تحكم أو كيانات أخرى، معالجة البيانات نيابة عن المتحكم، نقل أو الوصول إلى البيانات خارج المملكة، عدم وجود فترة احتفاظ محددة، أو الاحتفاظ بالبيانات بشكل غير محدد، مراقبة الأفراد بشكل مستمر، ربط مجموعات البيانات من مصادر مختلفة، تكنولوجيا جديدة ذات أوضاع فشل غير معروفة، الحصول على البيانات من شخص آخر غير موضوع البيانات (قد لا يعرف الناس)، استخدام البيانات للتسويق أو التنميط، نطاق داخلي واسع."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-07",
+     "LIK-08"
+    ],
+    "en": "Likelihood factors: No defined retention period, or data kept indefinitely, Data is disclosed to other controllers or entities, Processors handle the data on the controller's behalf, Data is transmitted or accessed outside the Kingdom, Continuous monitoring of individuals, Datasets from different sources are linked, New technology with less-known failure modes, Data obtained from someone other than the data subject (people may not know).",
+    "ar": "عوامل الخطورة: عدم وجود فترة احتفاظ محددة، أو الاحتفاظ بالبيانات بشكل غير محدد، الكشف عن البيانات إلى جهات تحكم أو كيانات أخرى، معالجة البيانات نيابة عن المتحكم، نقل أو الوصول إلى البيانات خارج المملكة، مراقبة الأفراد بشكل مستمر، ربط مجموعات البيانات من مصادر مختلفة، تكنولوجيا جديدة ذات أوضاع فشل غير معروفة، الحصول على البيانات من شخص آخر غير موضوع البيانات (قد لا يعرف الناس)."
+   }
+  ]
+ }
+}

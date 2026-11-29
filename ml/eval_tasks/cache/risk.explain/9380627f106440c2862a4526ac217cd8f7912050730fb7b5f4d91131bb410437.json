@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.29,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing involves continuous monitoring of individuals, which increases the likelihood and severity of risks.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن المعالجة تتضمن مراقبة مستمرة للأفراد، مما يزيد من احتمال وخطورة المخاطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which increases the severity of the risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood of privacy risks.",
+    "ar": "مراقبة الأفراد بشكل مستمر تزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing, which is a required fact to complete the assessment.",
+    "ar": "غائب هدف المعالجة، وهو معلومة ضرورية لإكمال التقييم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "A DPIA is required because the processing involves continuous monitoring of people.",
+    "ar": "يجب إجراء تقييم تأثير خاص (DPIA) لأن المعالجة تتضمن مراقبة مستمرة للأفراد."
+   },
+   {
+    "factor_ids": [
+     "Written DPIA required"
+    ],
+    "en": "A written DPIA is required as part of the assessment process.",
+    "ar": "يتطلب إعداد تقييم تأثير خاص مكتوب كجزء من عملية التقييم."
+   },
+   {
+    "factor_ids": [
+     "safeguards applied"
+    ],
+    "en": "No safeguards were applied, which means the inherent risk level remains unchanged.",
+    "ar": "لم تُستخدم أي إجراءات وقائية، مما يعني أن مستوى المخاطر الأصلية لم يتغير."
+   }
+  ]
+ }
+}

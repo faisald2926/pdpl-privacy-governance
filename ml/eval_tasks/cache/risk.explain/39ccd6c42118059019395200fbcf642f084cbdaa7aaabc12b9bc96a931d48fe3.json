@@ -1,0 +1,27 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 3.61,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is low because the likelihood is low and the severity is low.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو منخفض لأن الاحتمال منخفض والخطورة منخفضة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The data is processed by third parties on the controller's behalf, which increases the risk of data exposure.",
+    "ar": "يتم معالجة البيانات من قبل طرف ثالث نيابة عن المُسيطر، مما يزيد من خطر تسرب البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "retention_period"
+    ],
+    "en": "There is no defined retention period, and the data may be kept indefinitely, which increases the risk of prolonged data exposure.",
+    "ar": "لا يوجد فترة احتفاظ محددة، وقد يتم الاحتفاظ بالبيانات إلى الأبد، مما يزيد من خطر تسرب البيانات لفترة أطول."
+   }
+  ]
+ }
+}

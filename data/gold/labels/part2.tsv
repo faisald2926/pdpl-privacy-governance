@@ -1,0 +1,130 @@
+positionText	business_metric	h	-	Text form of a race result position; described as not useful.
+raceId	internal_reference	h	-	Race key.
+resultId	internal_reference	h	-	Result row key.
+category	business_metric	h	-	Budget category of a student club (e.g. food); organisation finance.
+event_id	internal_reference	h	-	Event key.
+approved	business_metric	h	-	Approval flag of a club expense.
+cost	business_metric	h	-	Club expense amount; organisation budget, not a person's finance.
+expense_id	internal_reference	h	-	Expense row key.
+link_to_member	username_or_account	m	-	Foreign key to the member who incurred the expense; person-level key.
+amount	business_metric	h	-	Income of a club; organisation finance.
+date_received	timestamp	h	-	Date funds were received.
+income_id	internal_reference	h	-	Income row key.
+source	business_metric	h	-	Where club funds come from (dues, allocation); organisation finance.
+department	public_info	h	-	University department name.
+major_id	internal_reference	h	-	Major key.
+major_name	public_info	h	-	Name of an academic major in a catalogue table.
+email	email	h	-	Member email address.
+position	job_info	h	-	Role a member holds in the club.
+zip	postal_code	h	-	ZIP code of a member's hometown; location of a natural person.
+city	public_info	m	-	City in a ZIP reference table; public geography, not tied to a person.
+county	public_info	m	-	County in a ZIP reference table; public geography.
+zip_code	public_info	m	-	ZIP code in a reference lookup table, not linked to individuals (contrast with member.zip).
+alignment	public_info	h	-	Moral alignment of a fictional superhero.
+attribute_name	public_info	h	-	Name of a fictional attribute.
+gender	public_info	m	-	Gender lookup value for fictional characters; reference table rather than data about persons.
+id	internal_reference	h	-	Lookup key.
+attribute_id	internal_reference	h	-	No type given; key referencing the attribute table.
+attribute_value	business_metric	h	-	Strength value of a fictional character attribute.
+power_id	internal_reference	h	-	Key referencing a superpower.
+publisher_name	public_info	h	-	Publisher (company) name.
+id	internal_reference	h	-	Lookup key.
+race	public_info	m	-	Misleading: race of fictional heroes (e.g. alien), not ethnic origin of people.
+eye_colour_id	internal_reference	h	-	Foreign key to a colour lookup for a fictional character.
+full_name	public_info	m	-	Full name of a fictional superhero; not a natural person even though shaped like a name.
+gender_id	internal_reference	h	-	Foreign key to gender lookup of a fictional character.
+height_cm	business_metric	h	-	Height of a fictional character.
+publisher_id	internal_reference	h	-	Publisher key.
+race_id	internal_reference	h	-	Foreign key to race lookup of a fictional character.
+weight_kg	business_metric	h	-	Weight of a fictional character.
+id	internal_reference	h	-	Superpower key.
+power_name	public_info	h	-	Name of a superpower.
+ANA Pattern	health_condition	h	-	Pattern of an antinuclear antibody test of a patient; clinical result.
+KCT	health_condition	h	-	Cryptic acronym; coagulation test result of a patient.
+LAC	health_condition	h	-	Cryptic acronym; lupus anticoagulant test result of a patient.
+aCL IgG	health_condition	h	-	Anti-cardiolipin antibody concentration of a patient.
+ALP	health_condition	h	-	Cryptic acronym; alkaline phosphatase lab value of a patient.
+C4	health_condition	h	-	Cryptic acronym; complement 4 lab value.
+CRE	health_condition	h	-	Cryptic acronym; creatinine lab value.
+DNA-II	health_condition	h	-	Anti-DNA antibody lab value; not genetic data despite the name.
+FG	health_condition	h	-	Cryptic acronym; fibrinogen lab value.
+GPT	health_condition	h	-	Cryptic acronym; ALT liver enzyme value.
+ID	medical_record_number	h	-	Identification of the patient in a clinical lab table; links results to a patient.
+T-BIL	health_condition	h	-	Total bilirubin lab value.
+TAT	health_condition	l	-	No description; one of the clinical laboratory test columns of a patient.
+WBC	health_condition	h	-	White blood cell count of a patient.
+Admission	health_condition	h	-	Whether the patient was admitted or followed as an outpatient.
+Birthday	date_of_birth	h	-	Date of birth of a patient.
+Diagnosis	health_condition	h	-	Disease names of a patient.
+ID	medical_record_number	h	-	Patient identification number.
+SEX	gender	h	-	Sex of a patient.
+atom_id	internal_reference	h	-	Chemistry key; no person.
+element	public_info	h	-	Chemical element of an atom; scientific facts.
+molecule_id	internal_reference	h	-	Molecule key.
+bond_id	internal_reference	h	-	Bond key.
+bond_type	public_info	h	-	Chemical bond type; scientific data.
+molecule_id	internal_reference	h	-	Molecule key.
+atom_id	internal_reference	h	-	Atom key.
+atom_id2	internal_reference	h	-	Second atom key.
+bond_id	internal_reference	h	-	Bond key.
+label	public_info	m	-	Misleading: carcinogenic yes/no of a molecule, a chemical property rather than health data of a person.
+molecule_id	internal_reference	h	-	Molecule key with carcinogenicity annotation; still a chemistry key.
+Allergy	public_info	m	-	No description; allergen catalogue name in a lookup table not linked to persons.
+Allergy	health_condition	h	-	No description; allergy of a person in the junction table linking students and allergies.
+StuID	username_or_account	m	-	Student identifier; person-level key.
+Advisor	employee_id	m	-	No description; id of the faculty advisor assigned to a student.
+Age	age	h	-	Age of a student.
+Fname	name_part	h	-	First name of a student.
+LName	name_part	h	-	Last name of a student.
+booking_status_code	internal_reference	h	-	Status code of a booking.
+building_address	public_info	m	-	Address of a rental building (property asset), not of a person.
+building_description	public_info	h	-	Description of a rental building.
+apt_id	internal_reference	h	-	Apartment key.
+bathroom_count	business_metric	h	-	Property attribute.
+gender_code	gender	h	-	Gender code of a guest.
+guest_last_name	name_part	h	-	Last name of a guest.
+country	city_region	m	-	Country in an address table of students/teachers; coarse location attribute.
+date_incident_start	timestamp	h	-	Start time of a behaviour incident; event timestamp.
+incident_summary	free_text_personal	m	flags+=children	Narrative of a student behaviour incident; free text about minors, likely contains names and behaviour details.
+detention_type_code	internal_reference	h	-	Code of a detention type.
+address_id	internal_reference	h	-	Address key.
+detention_id	internal_reference	h	-	Detention record key.
+last_name	name_part	h	-	Last name of a teacher.
+Address	street_address	h	-	Street address of a customer.
+Phone	phone	h	-	Phone number of a customer.
+BirthDate	date_of_birth	h	-	Date of birth of an employee.
+GenreId	internal_reference	h	-	Genre key.
+Name	product_catalog	h	-	Music genre name.
+InvoiceLineId	internal_reference	h	-	Invoice line key.
+Name	product_catalog	h	-	Track title; catalogue data.
+ClubDesc	public_info	h	-	Description of a club.
+ClubName	public_info	h	-	Name of a club.
+Position	job_info	h	-	Position of a student in a club.
+StuID	username_or_account	m	-	Student id in a membership table.
+Fname	name_part	h	-	First name of a student.
+Major	education	m	-	Major code of a student; education attribute.
+Sex	gender	h	-	Sex of a student.
+Headquarters	public_info	h	-	Headquarters city of a company.
+Name	company_identifier	h	-	Company name.
+Company_ID	internal_reference	h	-	Company key in employment table.
+Age	age	h	-	Age of a person.
+Graduation_College	education	h	-	College a person graduated from.
+Name	full_name	h	-	Name of a person.
+Nationality	nationality	h	-	Nationality of a person.
+City_ID	internal_reference	h	-	City key.
+County_ID	internal_reference	h	-	County key.
+Name	public_info	h	-	City name in a public safety reference table.
+County_ID	internal_reference	h	-	County key.
+Crime_rate	business_metric	h	-	Misleading: aggregate crime rate of a county, not data about individuals.
+Name	public_info	h	-	County name.
+Population	business_metric	h	-	Aggregate population number.
+address_id	internal_reference	h	-	Address key.
+address_id	internal_reference	h	-	Address key linking customer and address.
+address_type	internal_reference	h	-	Type code of an address (e.g. billing).
+date_address_from	timestamp	h	-	Start date of address validity.
+active_to_date	timestamp	h	-	End date of an active contact channel.
+payment_method	purchase_history	l	-	Payment method category chosen by a customer.
+order_id	internal_reference	h	-	Order key.
+customer_id	username_or_account	h	-	Customer identifier.
+customer_first_name	name_part	h	-	First name of a customer.
+card_id	card_token_or_last4	m	-	Surrogate id of a customer card.

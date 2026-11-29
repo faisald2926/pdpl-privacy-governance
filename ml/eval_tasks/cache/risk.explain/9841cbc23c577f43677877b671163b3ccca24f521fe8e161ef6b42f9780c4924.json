@@ -1,0 +1,68 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.16,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed to be unknown, which means we cannot confirm if they apply.",
+    "ar": "المؤشرون على تقييم DPIA مفترض أن الإجابة غير معروفة، مما يعني أنه لا يمكن التأكيد على تطبيقها."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "The triggers DPIA-T05 and DPIA-T06 are known, which means they are part of the assessment.",
+    "ar": "المؤشرون DPIA-T05 وDPIA-T06 معروفين، مما يعني أنهم جزء من التقييم."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors are assumed to be unknown, which means we cannot confirm if they apply.",
+    "ar": "عوامل الخطورة (الخطورة) مفترض أن الإجابة غير معروفة، مما يعني أنه لا يمكن التأكيد على تطبيقها."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-04"
+    ],
+    "en": "The likelihood factors are assumed to be unknown, which means we cannot confirm if they apply.",
+    "ar": "عوامل الاحتمال (الاحتمال) مفترض أن الإجابة غير معروفة، مما يعني أنه لا يمكن التأكيد على تطبيقها."
+   },
+   {
+    "factor_ids": [
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The likelihood factors LIK-09 and LIK-10 are known, which means they are part of the assessment.",
+    "ar": "عوامل الاحتمال LIK-09 وLIK-10 معروفين، مما يعني أنهم جزء من التقييم."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "data_categories",
+     "collection_sources"
+    ],
+    "en": "Missing facts such as purpose, legal basis, data categories, and data sources are required to complete the assessment.",
+    "ar": "الحقائق المفقودة مثل الغرض، والأساس القانوني، وفئات البيانات، ومصادر جمع البيانات مطلوبة لإكمال التقييم."
+   }
+  ]
+ }
+}

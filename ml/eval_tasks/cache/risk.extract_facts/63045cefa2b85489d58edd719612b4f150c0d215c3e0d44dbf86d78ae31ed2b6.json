@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.85,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "تحليل مورد أمريكي",
+    "name": "American Resource",
+    "role": "processor",
+    "country": "الولايات المتحدة"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "تحليل مورد أمريكي",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "تحليل مورد أمريكي",
+    "value": "الولايات المتحدة"
+   }
+  ]
+ }
+}

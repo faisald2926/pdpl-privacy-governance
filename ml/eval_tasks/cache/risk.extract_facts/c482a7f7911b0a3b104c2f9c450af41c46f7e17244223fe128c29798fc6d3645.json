@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.35,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "personalised offers",
+   "value": "profiling_personalisation"
+  },
+  "legal_basis": {
+   "quote": "undetermined",
+   "value": "undetermined"
+  },
+  "controller_type": {
+   "quote": "We",
+   "value": "private_entity"
+  }
+ }
+}

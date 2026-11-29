@@ -1,0 +1,70 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 16.64,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر المتبقي للخصوصية مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The processing of sensitive data, linking datasets from different sources, large-scale processing of data of people lacking legal capacity, and processing requiring continuous monitoring are all factors that contribute to the high risk. These are assumed because the answer is unknown.",
+    "ar": "معالجة البيانات الحساسة، وجمع أو مقارنة أو ربط بيانات من مصادر مختلفة، ومعالجة بيانات الأشخاص الذين لا يمتلكون قدرة قانونية كاملة على نطاق واسع، ومعالجة تتطلب مراقبة مستمرة هي عوامل تساهم في الخطر المرتفع. هذه عوامل مُفترض أن تكون لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Using new technologies, making decisions based on automated processing, and likely serious harm to privacy are also factors that contribute to the high risk. These are assumed because the answer is unknown.",
+    "ar": "استخدام التكنولوجيا الجديدة، واتخاذ قرارات بناءً على المعالجة الآلية، واحتمال حدوث ضرر جسيم للخصوصية هي عوامل أخرى تساهم في الخطر المرتفع. هذه عوامل مُفترض أن تكون لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "Sensitive data, biometric or genetic data, security/criminal data, and health data are all factors that increase the severity of the risk. These are assumed because the answer is unknown.",
+    "ar": "البيانات الحساسة، والبيانات البيومترية أو الجينية، والبيانات الأمنية أو الجنائية، والبيانات الصحية هي عوامل تزيد من شدة الخطر. هذه عوامل مُفترض أن تكون لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-06",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Credit data, data of minors or people lacking legal capacity, official identity numbers or documents, and financial account or card data are all factors that increase the severity of the risk. These are assumed because the answer is unknown.",
+    "ar": "بيانات الائتمان، وبيانات الأطفال أو الأشخاص الذين لا يمتلكون قدرة قانونية كاملة، وبيانات الأرقام أو الوثائق الرسمية للهوية، وبيانات الحسابات أو البطاقات المالية هي عوامل تزيد من شدة الخطر. هذه عوامل مُفترض أن تكون لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "SEV-09",
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "Precise location data, large-scale processing, and decisions made solely by automated processing without human review are all factors that increase the severity of the risk. These are assumed because the answer is unknown.",
+    "ar": "بيانات الموقع الدقيق، ومعالجة البيانات على نطاق واسع، واتخاذ قرارات بالكامل من خلال المعالجة الآلية دون مراجعة بشرية هي عوامل تزيد من شدة الخطر. هذه عوامل مُفترض أن تكون لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-04"
+    ],
+    "en": "Data disclosed to other controllers, processors handling data on behalf of the controller, data transferred outside the Kingdom, and data kept indefinitely are all factors that increase the likelihood of the risk. These are assumed because the answer is unknown.",
+    "ar": "بيانات تُ Disclosed إلى مُسيطرين آخرين، ومستخدمين يتعاملون مع البيانات نيابة عن المُسيطرين، وبيانات تُنقل خارج المملكة، وبيانات تُحتفظ بها إلى الأبد هي عوامل تزيد من احتمال الخطر. هذه عوامل مُفترض أن تكون لأن الإجابة غير معروفة."
+   }
+  ]
+ }
+}

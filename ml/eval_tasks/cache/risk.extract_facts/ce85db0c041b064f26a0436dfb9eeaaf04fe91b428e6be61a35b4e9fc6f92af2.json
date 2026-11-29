@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.47,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "تلاميذ المدارس من الصف 5 إلى الصف 12",
+    "value": "students"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "تلاميذ المدارس من الصف 5 إلى الصف 12",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "تلاميذ المدارس من الصف 5 إلى الصف 12",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "يمكن للتلاميذ إدخال أعمالهم والمعلومات التي تُعرّف بهُويتهم",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

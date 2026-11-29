@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.87,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "120,000 عميل سابق",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "120,000",
+   "value": 120000
+  },
+  "large_scale": {
+   "quote": "120,000",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "نظام إدارة العملاء",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

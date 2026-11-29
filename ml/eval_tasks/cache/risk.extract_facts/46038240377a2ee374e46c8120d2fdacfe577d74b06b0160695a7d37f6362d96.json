@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "persons at the address provided",
+    "value": "customers"
+   },
+   {
+    "quote": "deceased persons",
+    "value": "customers"
+   },
+   {
+    "quote": "persons at the address provided",
+    "value": "public"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "We will share records containing personal data",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.8,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "automated transcription and translation",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "provide FRA with information concerning the testing",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "video and/or audio recorded (upon consent)",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "artificial intelligence in asylum and immigration procedures",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "provide FRA with information concerning the testing",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "serious harm is likely",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.98,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "جهة معالجة",
+    "name": "جهة معالجة",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "شركات التأمين",
+    "name": "شركات التأمين",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "access_scope": {
+   "quote": "يمكن لكل الموظفين فتحها",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.61,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "we do record some non-personal information",
+    "field": "data_types"
+   },
+   {
+    "quote": "type of browser or operating system used",
+    "field": "data_types"
+   },
+   {
+    "quote": "screen resolution of your PC",
+    "field": "data_types"
+   },
+   {
+    "quote": "date and time our site was accessed",
+    "field": "data_types"
+   },
+   {
+    "quote": "pages accessed and the documents downloaded",
+    "field": "data_types"
+   },
+   {
+    "quote": "internet address from which our site was accessed",
+    "field": "data_types"
+   },
+   {
+    "quote": "location (city) the site was accessed from",
+    "field": "data_types"
+   },
+   {
+    "quote": "search terms used to find content on our website",
+    "field": "data_types"
+   },
+   {
+    "quote": "last site visited before you accessed any Inland Revenue website",
+    "field": "data_types"
+   },
+   {
+    "quote": "We use third parties such as Microsoft Clarity, Google Analytics, Coveo, Sitecore and Cloudflare to capture and track website activity",
+    "field": "recipients"
+   },
+   {
+    "quote": "We can analyse how users interact with our website through mouse movement, heatmaps and session replay",
+    "field": "profiling"
+   },
+   {
+    "quote": "We do this to improve services on the site and to market our services to you",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We do not try to identify users or their browsing activities unless they choose to give us personal information",
+    "field": "data_subjects_count"
+   }
+  ],
+  "purpose_category": "analytics",
+  "recipients": [
+   {
+    "name": "Microsoft Clarity",
+    "role": "processor",
+    "country": "US"
+   },
+   {
+    "name": "Google Analytics",
+    "role": "processor",
+    "country": "US"
+   },
+   {
+    "name": "Coveo",
+    "role": "processor",
+    "country": "US"
+   },
+   {
+    "name": "Sitecore",
+    "role": "processor",
+    "country": "US"
+   },
+   {
+    "name": "Cloudflare",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "data_types": [
+   "online_behavior",
+   "ip_address",
+   "geolocation",
+   "timestamp"
+  ]
+ }
+}

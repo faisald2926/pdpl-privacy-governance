@@ -1,0 +1,63 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.6,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and health information, which pose a high risk to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وبيانات صحية، مما يشكل خطرًا مرتفعًا على الخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data and health data, which are both high severity factors.",
+    "ar": "معالجة بيانات حساسة وبيانات صحية، وهي عوامل تُعتبر من الدرجة المرتفعة."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data that reveals movements and habits, which is a platform-specific severity factor.",
+    "ar": "بيانات الموقع الدقيقة التي تكشف عن الحركة والعادات، وهي عامل تُعتبر من الدرجة المرتفعة حسب المنصة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which triggers the need for a DPIA.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يتطلب إجراء تقييم تأثير الخصوصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-06",
+     "LIK-05",
+     "LIK-07"
+    ],
+    "en": "Uncertain factors like indefinite data retention, linking datasets, continuous monitoring, and new technology contribute to the risk.",
+    "ar": "عوامل غير مؤكدة مثل الاحتفاظ بالبيانات إلى الأبد، وربط مجموعات بيانات، ومراقبة المستخدمين بشكل مستمر، وتقنية جديدة تضيف إلى الخطر."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "data_subjects_count",
+     "legal_basis",
+     "purpose"
+    ],
+    "en": "Missing facts such as access scope, number of individuals, legal basis, and purpose are assumed to be unknown.",
+    "ar": "العوامل المفقودة مثل نطاق الوصول، عدد الأفراد، الأساس القانوني، والغرض مُفترض أنها غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Marketing or profiling use of data and broad internal access are also factors that increase the risk.",
+    "ar": "استخدام البيانات لأغراض تسويقية أو تحليل سلوكي، ونطاق الوصول الداخلي الواسع يزيدان من الخطر."
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "لا يتم مشاركة بيانات الموظفين",
+    "value": "street_address"
+   },
+   {
+    "quote": "لا تُتخذ أي قرارات آلية",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

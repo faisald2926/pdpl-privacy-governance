@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "match identifying information of aviation passengers",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "in accordance with Article 24(1) of Regulation",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "Federal Government",
+   "value": "public_entity"
+  }
+ }
+}

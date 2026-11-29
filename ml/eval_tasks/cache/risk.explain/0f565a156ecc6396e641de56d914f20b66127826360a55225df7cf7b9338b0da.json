@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.06,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05"
+    ],
+    "en": "Credit data is processed, which can lead to direct financial loss and requires explicit consent.",
+    "ar": "يتم معالجة بيانات الائتمان، والتي قد تؤدي إلى خسائر مالية مباشرة وتتطلب موافقة صريحة."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data is processed, which could result in direct financial loss.",
+    "ar": "يتم معالجة بيانات الحسابات المالية أو البطاقات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing is involved, which affects more people and increases the risk.",
+    "ar": "يتم معالجة بيانات على نطاق واسع، مما يؤثر على عدد أكبر من الأشخاص ويزيّد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Decisions are made solely by automated processing without human review, which increases the risk.",
+    "ar": "تُتخذ القرارات بشكل كامل بواسطة المعالجة الآلية دون مراجعة بشرية، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the likelihood of privacy harm.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من احتمال ضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Internal access is broad and not restricted to those who need it, increasing the risk of exposure.",
+    "ar": "يتم الوصول إلى البيانات بشكل واسع داخل المنظمة وليس محدودًا لأولئك الذين يحتاجون إليها، مما يزيد من مخاطر التعرض."
+   }
+  ]
+ }
+}

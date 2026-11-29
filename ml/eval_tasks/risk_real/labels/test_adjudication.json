@@ -1,0 +1,362 @@
+{
+ "ar-010": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:customers": true,
+   "collection_sources:data_subject": true,
+   "data_types:free_text_personal": true
+  },
+  "why": "users with accounts of the Ministry's site/services are customers; 'records of messages and email' with the Ministry read as correspondence; 'directly' = from the person"
+ },
+ "ar-013": {
+  "scalar": {
+   "purpose_category": "account_management"
+  },
+  "items": {
+   "collection_sources:data_subject": true
+  },
+  "why": "completing registration is the stated purpose for the core data (name, email); donation messages and UX are secondary; optional data added by the donor = from the person"
+ },
+ "ar-014": {
+  "scalar": {},
+  "items": {},
+  "recipients": [
+   {"name": "National Information Center (hosting servers)", "role": "processor", "country": "SA"}
+  ],
+  "why": "data stored on NIC servers inside the Kingdom: NIC holds the data as hosting provider for Ehsan"
+ },
+ "ar-016": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:website_visitors": true
+  },
+  "why": "the excerpt is about use of the portal website (visit dates, pages visited, device, browser)"
+ },
+ "ar-017": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:customers": true
+  },
+  "why": "portal users whose requests and services ('services provided to you') are handled = customers"
+ },
+ "ar-018": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:customers": true
+  },
+  "why": "users of the platform's government services (life-moment services) = customers"
+ },
+ "ar-021": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:other": false
+  },
+  "why": "the data described is the visitor's ('you', your image on CCTV); the detainee is only named as whom you visit, no data about them is stated"
+ },
+ "ar-022": {
+  "scalar": {
+   "purpose_category": "service_delivery"
+  },
+  "items": {
+   "data_types:passport_number": true,
+   "data_types:[] (the excerpt says there are none)": false
+  },
+  "why": "Department's stated use is processing the traveller's border transactions (the legal duty is the airlines'); verifying a valid travel document names travel-document data"
+ },
+ "ar-024": {
+  "scalar": {
+   "purpose_category": "legal_compliance"
+  },
+  "items": {
+   "data_subject_categories:patients": true
+  },
+  "recipients": [
+   {"name": "state and Commonwealth government agencies", "role": "public_entity", "country": null},
+   {"name": "approved researchers", "role": "independent_controller", "country": null},
+   {"name": "other health services", "role": "other", "country": null},
+   {"name": "law enforcement agencies including police", "role": "public_entity", "country": null},
+   {"name": "other agencies (child safety and welfare)", "role": "public_entity", "country": null},
+   {"name": "courts (subpoena or search warrant)", "role": "public_entity", "country": null}
+  ],
+  "why": "the excerpt is about disclosures the law requires or permits (notifiable disease reporting, subpoenas), so legal_compliance; 'other health services' may be public or private, so role other"
+ },
+ "ar-028": {
+  "scalar": {},
+  "items": {
+   "data_types:free_text_personal": true
+  },
+  "why": "all helpline calls are recorded and callers' information is kept: conversation content mapped to free_text_personal (no audio key in the taxonomy)"
+ },
+ "ar-033": {
+  "scalar": {},
+  "items": {
+   "collection_sources:other_internal_system": true,
+   "data_types:name_part": true,
+   "data_types:phone": false
+  },
+  "why": "'contact details' does not name a phone number; first name plus surname initial retained = name_part; cross-check against what the boarder told MSD uses MSD's own records"
+ },
+ "ar-034": {
+  "scalar": {
+   "purpose_category": null
+  },
+  "items": {
+   "collection_sources:other_internal_system": true,
+   "collection_sources:third_party": false
+  },
+  "why": "no purpose sentence in the excerpt; the extra sources named are other EU systems (VIS, ETIAS), not other organisations"
+ },
+ "ar-035": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:customers": true
+  },
+  "recipients": [
+   {"name": "border, visa and immigration authorities of EES countries", "role": "public_entity", "country": null},
+   {"name": "law enforcement authorities of EES countries", "role": "public_entity", "country": null},
+   {"name": "Europol", "role": "public_entity", "country": null},
+   {"name": "third countries (EU or non-EU)", "role": "public_entity", "country": null},
+   {"name": "international organisations (UN body, IOM, ICRC)", "role": "other", "country": null},
+   {"name": "carriers (check of authorised entries only)", "role": "independent_controller", "country": null}
+  ],
+  "why": "travellers/visa holders are customers per the guide; carriers (airlines) check entries for their own purpose; third countries = foreign governments"
+ },
+ "ar-036": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:other": true
+  },
+  "why": "parents' first names, EU-citizen family members and representatives applying on your behalf are named"
+ },
+ "ar-038": {
+  "scalar": {},
+  "items": {},
+  "recipients": null,
+  "why": "ABS and AIHW (and states/territories) co-create the asset; the excerpt does not say they receive or access the data"
+ },
+ "ar-039": {
+  "scalar": {},
+  "items": {
+   "data_types:disability": false
+  },
+  "recipients": [
+   {"name": "accredited researchers (de-identified data only)", "role": "independent_controller", "country": null}
+  ],
+  "why": "disability appears only in the asset's name; data named are names, addresses, employment status, health and education; researchers use the data for their own research"
+ },
+ "ar-040": {
+  "scalar": {},
+  "items": {
+   "data_types:age": false,
+   "data_types:minor_indicator": true
+  },
+  "recipients": [
+   {"name": "police", "role": "public_entity", "country": "GB"}
+  ],
+  "why": "the excerpt states under-18 status (a child record), not an age value; the police's UK remit is stated in the excerpt"
+ },
+ "ar-041": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:minors": true
+  },
+  "recipients": [
+   {"name": "Modern Slavery Victim Care Contract (MSVCC) support provider", "role": "other", "country": null}
+  ],
+  "why": "the excerpt does not say MSVCC acts on behalf of the Home Office (contact details come from a social worker with consent), so role other"
+ },
+ "en1-001": {
+  "scalar": {
+   "retention_period": "P0D",
+   "automated_decisions": "solely_automated"
+  },
+  "items": {},
+  "why": "e-Gate automates the officer's identity check with no human reviewer mentioned; PII deleted immediately after the gate process"
+ },
+ "en1-005": {
+  "scalar": {
+   "automated_decisions": "assistive"
+  },
+  "items": {
+   "data_subject_categories:public": true
+  },
+  "why": "FR software produces matches that the FACE unit uses in investigations; DMV licence/ID and passport photos searched cover the general population"
+ },
+ "en1-007": {
+  "scalar": {},
+  "items": {
+   "collection_sources:data_subject": true
+  },
+  "why": "the user's self-photograph and uploaded ID images come from the person"
+ },
+ "en1-008": {
+  "scalar": {},
+  "items": {
+   "data_types:job_info": true
+  },
+  "why": "veterans' military history mapped to job_info (service/employment record)"
+ },
+ "en1-016": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:other": true
+  },
+  "why": "collection pursuant to ongoing law-enforcement investigations implies subjects of investigation"
+ },
+ "en1-019": {
+  "scalar": {
+   "purpose_category": "legal_compliance"
+  },
+  "items": {
+   "data_types:transaction_amount": true
+  },
+  "why": "the only 'used for' sentence names the required State of Maryland child registration requirements; parents' payment information maps to transaction_amount"
+ },
+ "en1-020": {
+  "scalar": {},
+  "items": {
+   "collection_sources:data_subject": true
+  },
+  "why": "an applicant screening collection to become a study subject implies the applicants provide the data"
+ },
+ "en1-022": {
+  "scalar": {},
+  "items": {
+   "data_types:criminal_record": true,
+   "data_types:[] (the excerpt says there are none)": false
+  },
+  "recipients": [
+   {"name": "aircraft operators", "role": "independent_controller", "country": null}
+  ],
+  "why": "terrorist watch-list match status is a security record (taxonomy: criminal/security record); TSA instructs aircraft operators how to treat the individual"
+ },
+ "en1-024": {
+  "scalar": {},
+  "items": {
+   "collection_sources:other_internal_system": true
+  },
+  "why": "VBAAP processes data from VA systems and stores it 'back' in them"
+ },
+ "en1-032": {
+  "scalar": {},
+  "items": {
+   "data_types:free_text_personal": true
+  },
+  "why": "enquiry content ('facts related to your question') and phone recordings are correspondence about the person"
+ },
+ "en1-033": {
+  "scalar": {},
+  "items": {
+   "collection_sources:third_party": true
+  },
+  "recipients": [
+   {"name": "processors with access to the IT tool", "role": "processor", "country": null},
+   {"name": "National Agency", "role": "public_entity", "country": null},
+   {"name": "receiving institution", "role": "other", "country": null}
+  ],
+  "why": "data is entered by the sending institution (another organisation); National Agency read as a national public body; receiving institution's status unknown, so other"
+ },
+ "en2-003": {
+  "scalar": {
+   "legal_basis": "another_law"
+  },
+  "items": {
+   "collection_sources:data_subject": true,
+   "collection_sources:other_internal_system": true,
+   "data_types:criminal_record": true
+  },
+  "why": "two bases named (legal obligation under the 1974 Act or legitimate interests); the statutory one is chosen over 'not stated'; evidence of offences = criminal_record"
+ },
+ "en2-004": {
+  "scalar": {
+   "purpose_category": null,
+   "controller_type": "public_entity",
+   "access_scope": null
+  },
+  "items": {},
+  "why": "'authorised colleagues involved in enforcement...' describes who the AI assists, not an access restriction; purpose is general work support, not settled as security"
+ },
+ "en2-005": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:other": true,
+   "data_types:consent_or_preference": true
+  },
+  "why": "the driving instructor's reference number is another person's data; the chosen test language is a preference"
+ },
+ "en2-006": {
+  "scalar": {},
+  "items": {},
+  "recipients": [
+   {"name": "police", "role": "public_entity", "country": null},
+   {"name": "other organisations (where necessary and lawful)", "role": "other", "country": null}
+  ],
+  "why": "'other organisations' are unspecified, so a separate entry with role other"
+ },
+ "en2-007": {
+  "scalar": {
+   "automated_decisions": "assistive"
+  },
+  "items": {
+   "collection_sources:other_internal_system": true,
+   "collection_sources:third_party": true
+  },
+  "why": "matching produces priority lists of likely fraud cases that staff then deal with; data appended from other DWP records and from HMRC, SIRA and CRAs"
+ },
+ "en2-008": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:other": true,
+   "data_subject_categories:public": true
+  },
+  "why": "watchlist individuals (enforcement subjects) and people passing the cameras in live probe images"
+ },
+ "en2-009": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:other": true
+  },
+  "why": "watchlist individuals of immigration enforcement are a separate category from passers-by"
+ },
+ "en2-011": {
+  "scalar": {},
+  "items": {
+   "collection_sources:data_subject": true
+  },
+  "why": "the voice recording is captured from the caller"
+ },
+ "en2-016": {
+  "scalar": {},
+  "items": {
+   "data_subject_categories:minors": true,
+   "data_types:minor_indicator": true
+  },
+  "why": "'looked after children' and 'groups of children' are named; pupil records with a looked-after indicator are child records"
+ },
+ "en2-031": {
+  "scalar": {
+   "purpose_category": "service_delivery"
+  },
+  "items": {
+   "collection_sources:data_subject": true,
+   "data_types:free_text_personal": true,
+   "data_types:[] (the excerpt says there are none)": false
+  },
+  "why": "'to help us provide better service' fits service_delivery; call recordings mapped to free_text_personal as in ar-028"
+ },
+ "en2-032": {
+  "scalar": {
+   "controller_type": "public_entity",
+   "continuous_monitoring": true
+  },
+  "items": {},
+  "why": "third parties 'capture and track website activity' with session replay = ongoing tracking; the excerpt names Inland Revenue"
+ },
+ "en2-033": {
+  "scalar": {},
+  "items": {
+   "data_types:job_info": true
+  },
+  "why": "'to find out if you're in business' seeks the person's occupational/business status"
+ }
+}

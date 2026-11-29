@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.13,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات بطاقات الدفع المخزنة بأرقام بطاقات كاملة، مما ينتهك قوانين حماية البيانات الشخصية (PDPL) وقوانين حماية البيانات الوطنية (NDMO). لا يوجد غرض موثق أو مالك للجدول، وهناك 7 أعمدة تحتوي على بيانات شخصية و8 أعمدة معلقة للمراجعة.",
+  "about_en": "This table contains stored full payment card numbers, which violates PDPL and NDMO laws. There is no documented purpose or owner for the table, and 7 columns contain personal data and 8 columns are pending review.",
+  "privacy_points_ar": [
+   "1. تخزين أرقام بطاقات الدفع الكاملة ينتهك قوانين حماية البيانات الشخصية (PDPL) وقوانين حماية البيانات الوطنية (NDMO).",
+   "2. لا يوجد غرض موثق أو مالك للجدول.",
+   "3. 7 من 8 أعمدة تحتوي على بيانات شخصية و8 أعمدة معلقة للمراجعة."
+  ],
+  "privacy_points_en": [
+   "1. The storage of full payment card numbers violates PDPL and NDMO laws.",
+   "2. There is no documented purpose or owner for the table.",
+   "3. 7 of 8 columns contain personal data and 8 columns are pending review."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. من يملك هذا الجدول؟",
+   "3. ما هي فترة الاحتفاظ بالبيانات في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. Who owns this table?",
+   "3. What is the retention period for data in this table?"
+  ]
+ }
+}

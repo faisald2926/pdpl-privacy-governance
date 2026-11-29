@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.29,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing involves sensitive data and new technologies, but no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن المعالجة تشمل بيانات حساسة وتقنيات جديدة، ولكن لم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "The data processed is considered sensitive under the PDPL, which increases the severity of the risk.",
+    "ar": "البيانات المعالجة تُعتبر حساسة وفقًا للقانون، مما يزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-02"
+    ],
+    "en": "The data includes biometric or genetic information, which cannot be reversed if compromised.",
+    "ar": "البيانات تشمل بيانات حيوية أو وراثية، والتي لا يمكن إصلاحها إذا تعرضت للخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "The use of new technology introduces unknown failure modes, increasing the likelihood of issues.",
+    "ar": "استخدام التقنيات الجديدة يُحدث عيوبًا غير معروفة، مما يزيد من احتمال حدوث مشاكل."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is required to complete the assessment.",
+    "ar": "غائب هدف المعالجة، وهو ضروري لإكمال التقييم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "The processing involves sensitive data, which is a trigger for a DPIA.",
+    "ar": "المعالجة تشمل بيانات حساسة، وهي محفّز لإجراء تقييم تأثير خاص."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05"
+    ],
+    "en": "The use of new technologies is another trigger for a DPIA.",
+    "ar": "استخدام التقنيات الجديدة هو محفّز آخر لإجراء تقييم تأثير خاص."
+   }
+  ]
+ }
+}

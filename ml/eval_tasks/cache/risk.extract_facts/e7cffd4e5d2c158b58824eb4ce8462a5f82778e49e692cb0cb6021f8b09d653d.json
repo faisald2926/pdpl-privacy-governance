@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.05,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "سنحتفظ بالبيانات الشخصية: طوال مدة علاقتنا بك",
+    "field": "retention_period"
+   },
+   {
+    "quote": "طالما كان ذلك ضروريًا لتحقيق الغرض الذي تم جمعها من أجله",
+    "field": "retention_period"
+   },
+   {
+    "quote": "يجوز للوزارة الاحتفاظ بتلك البيانات بعد انتهاء الغرض من جمعها",
+    "field": "retention_period"
+   },
+   {
+    "quote": "إذا تمت إزالة كل ما يؤدي إلى معرفة صاحبها على وجه التحديد",
+    "field": "data_types"
+   }
+  ],
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "unknown"
+  ]
+ }
+}

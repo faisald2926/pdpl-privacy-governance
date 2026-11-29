@@ -1,0 +1,73 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 9.21,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "FEMA is publishing this Privacy Impact Assessment (PIA)",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "GMM SPARTA collects, uses, maintains, retrieves, and disseminates personally identifiable information (PII) of applicants, recipients, and sub-recipients",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "GMM SPARTA inherits the records retention schedules currently used for the disaster, non-disaster, and IA grants programs",
+    "field": "retention_period"
+   },
+   {
+    "quote": "records related to the coordination, implementation, execution, monitoring, and completion of grant and cooperative agreement programs, are temporary",
+    "field": "retention_period"
+   },
+   {
+    "quote": "These records should be destroyed six years after final action is taken on the file",
+    "field": "retention_period"
+   },
+   {
+    "quote": "longer retention is authorized if required for business use",
+    "field": "retention_period"
+   },
+   {
+    "quote": "GMM SPARTA consolidates the functionalities of FEMA’s ten legacy IT systems",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "GMM seeks to streamline grants management across the Agency’s 40-plus grant programs",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "GMM SPARTA collects, uses, maintains, retrieves, and disseminates personally identifiable information (PII) of applicants, recipients, and sub-recipients",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "GMM SPARTA collects, uses, maintains, retrieves, and disseminates personally identifiable information (PII) of applicants, recipients, and sub-recipients",
+    "field": "data_types"
+   },
+   {
+    "quote": "GMM SPARTA inherits the records retention schedules currently used for the disaster, non-disaster, and IA grants programs",
+    "field": "retention_period"
+   },
+   {
+    "quote": "records related to the coordination, implementation, execution, monitoring, and completion of grant and cooperative agreement programs, are temporary",
+    "field": "retention_period"
+   },
+   {
+    "quote": "These records should be destroyed six years after final action is taken on the file",
+    "field": "retention_period"
+   },
+   {
+    "quote": "longer retention is authorized if required for business use",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "business_contacts",
+   "customers"
+  ],
+  "retention_period": "P6M",
+  "links_datasets_from_different_sources": true
+ }
+}

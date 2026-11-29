@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.37,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "نظام توظيف يرفض المرشحين آلياً",
+   "value": "solely_automated"
+  },
+  "new_technology": {
+   "quote": "باستخدام نموذج تعلم آلي جديد",
+   "value": true
+  }
+ }
+}

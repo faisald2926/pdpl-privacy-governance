@@ -1,0 +1,50 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.36,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing involves sensitive data that can cause severe social harm, and no safeguards have been applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن المعالجة تشمل بيانات حساسة قد تسبب ضررًا اجتماعيًا خطيرًا، ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing involves sensitive data as defined in PDPL Art. 1(11).",
+    "ar": "المعالجة تشمل بيانات حساسة وفقًا لنص PDPL المادة 1(11)."
+   },
+   {
+    "factor_ids": [
+     "SEV-03"
+    ],
+    "en": "Data showing that parents are unknown is considered to cause severe social harm.",
+    "ar": "البيانات التي تظهر أن الأباء غير معروفين تُعتبر تُسبب ضررًا اجتماعيًا خطيرًا."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is processed, which requires extra controls under PDPL Art. 23.",
+    "ar": "البيانات الصحية تُعالج، والتي تتطلب إجراءات إضافية وفقًا لنص PDPL المادة 23."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing and needs to be answered to finalize the assessment.",
+    "ar": "غرض المعالجة غير متوفر ويحتاج إلى الإجابة لتحديد المراجعة النهائية."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards have been applied to reduce the risk.",
+    "ar": "لم تُستخدم أي إجراءات وقائية لتقليل المخاطر."
+   },
+   {
+    "factor_ids": [],
+    "en": "The inherent risk level was Medium due to severity factors, and it remains Medium after safeguards.",
+    "ar": "مستوى المخاطر الأصلية كان متوسطًا بسبب عوامل الخطورة، وظل متوسطًا بعد تطبيق الإجراءات."
+   }
+  ]
+ }
+}

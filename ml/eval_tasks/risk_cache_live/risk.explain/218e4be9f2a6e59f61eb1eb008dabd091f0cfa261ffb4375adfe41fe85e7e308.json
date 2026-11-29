@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.59,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the safeguards significantly reduced the risk, even though the data is processed by third parties and transferred outside the Kingdom.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الإجراءات الأمنية خفّضت المخاطر بشكل كبير، حتى مع معالجة البيانات من قبل طرف ثالث ونقلها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects many people, which increases the severity of the risk.",
+    "ar": "المعالجة الضخمة تؤثر على عدد كبير من الأشخاص، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "The data is processed by third parties and transferred outside the Kingdom, increasing the likelihood of a breach.",
+    "ar": "البيانات معالجة من قبل طرف ثالث ونقلت خارج المملكة، مما يزيد من احتمال حدوث تسريب."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers reduces the risk by making data less identifiable.",
+    "ar": "تشفير الهويات المباشرة يقلل من المخاطر من خلال جعل البيانات أقل قابلية للتحديد."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented transfer safeguards, such as standard contractual clauses, were approved by the specialist to protect data during transfer.",
+    "ar": "تم توثيق إجراءات حماية النقل مثل عقود المعايير، وتم تأكيدها من قبل المتخصص لحماية البيانات أثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "retention_period"
+    ],
+    "en": "Assumed that the data is not retained for longer than necessary, which reduces the risk.",
+    "ar": "تم افتراض أن البيانات لا تُحتفظ بها لأكثر من اللازم، مما يقلل من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA_triggers"
+    ],
+    "en": "No DPIA triggers were identified, meaning the processing does not meet the criteria for a mandatory DPIA.",
+    "ar": "لم يتم تحديد أي محفزات لإجراء تقييم تأثير الخصوصية الإلزامي، مما يعني أن المعالجة لا تتوافق مع معايير إجراء التقييم."
+   }
+  ]
+ }
+}

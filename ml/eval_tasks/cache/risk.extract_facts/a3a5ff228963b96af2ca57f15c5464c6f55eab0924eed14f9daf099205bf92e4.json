@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.16,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "The team claims encryption and access control but attaches no evidence",
+   "value": "none"
+  },
+  "serious_harm_likely": {
+   "quote": "nothing is lowered",
+   "value": false
+  }
+ }
+}

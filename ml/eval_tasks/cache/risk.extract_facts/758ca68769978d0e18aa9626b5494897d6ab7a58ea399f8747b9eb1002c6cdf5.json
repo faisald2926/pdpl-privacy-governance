@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.15,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "every staff member can open them",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "Patient records with diagnoses and medication for 300,000 patients",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "shared with insurers",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "Patient records with diagnoses and medication for 300,000 patients",
+   "value": false
+  }
+ }
+}

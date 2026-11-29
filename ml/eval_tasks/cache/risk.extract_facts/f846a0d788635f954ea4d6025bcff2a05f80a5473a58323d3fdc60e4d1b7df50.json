@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.98,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "بيانات تعلم 250,000 طالب يسجلهم أولياء أمورهم",
+   "value": true
+  }
+ }
+}

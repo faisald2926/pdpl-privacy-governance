@@ -1,0 +1,19 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 2.42,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity is low and the likelihood is low.",
+  "summary_ar": "مستوى المخاطر الخطرة هو منخفض لأن الشدة منخفضة والاحتمال منخفض.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The risk of identity fraud is present due to the use of official identity numbers or documents, which is a severity factor.",
+    "ar": "يوجد خطر احتيال الهوية بسبب استخدام أرقام الهويات الرسمية أو الوثائق، وهو عامل لشدة المخاطر."
+   }
+  ]
+ }
+}

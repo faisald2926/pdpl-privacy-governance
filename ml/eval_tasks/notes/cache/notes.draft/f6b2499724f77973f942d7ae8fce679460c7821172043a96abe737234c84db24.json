@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.25,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'app.events' في النظام 'Rawabi Retail' يحتوي على بيانات تتعلق بسلوك المستخدمين عبر الإنترنت والأجهزة.",
+  "about_en": "The table 'app.events' in the system 'Rawabi Retail' contains data related to user behavior online and devices.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل معرف العميل، ومعرف الجهاز، ومعلومات الموقع الجغرافي، وعناوين IP.",
+   "البيانات الجغرافية (lat وlng) تُعتبر من الدرجة السرية وتحتاج إلى مراجعة.",
+   "جميع الأعمدة مُعلقة بـ 'review pending' مما يشير إلى الحاجة إلى مراجعة تفصيلية.",
+   "البيانات الشخصية مثل 'props' تحتوي على معلومات مالية قد تتطلب إجراءات إضافية للحماية."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as customer ID, device ID, geolocation data, and IP addresses.",
+   "Geolocation data (lat and lng) is classified as secret and requires review.",
+   "All columns are marked with 'review pending', indicating the need for detailed review.",
+   "Personal data such as 'props' contains financial information that may require additional protection measures."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'app.events' وما نوع البيانات التي يتم تجميعها فيه؟",
+   "من يمكنه الوصول إلى البيانات في الجدول وما هي سياسات الوصول المُطبقة؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول وما هي سياسات التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'app.events' table and what type of data is being collected?",
+   "Who can access the data in the table and what are the access policies in place?",
+   "What is the retention period for the data in the table and what are the data deletion policies?"
+  ]
+ }
+}

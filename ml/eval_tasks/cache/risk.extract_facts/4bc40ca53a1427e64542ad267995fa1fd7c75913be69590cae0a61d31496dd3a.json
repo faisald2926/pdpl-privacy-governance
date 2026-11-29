@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.66,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "veterans in need",
+    "value": "customers"
+   },
+   {
+    "quote": "veterans that require immediate assistance",
+    "value": "customers"
+   },
+   {
+    "quote": "veterans who telephone the Veterans Crisis Line",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "Through its users",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

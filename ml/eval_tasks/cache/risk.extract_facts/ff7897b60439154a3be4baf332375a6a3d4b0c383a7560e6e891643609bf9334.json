@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.01,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "رقم هاتف المتصل",
+    "value": "phone"
+   },
+   {
+    "quote": "الولاية أو الإقليم",
+    "value": "city_region"
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.94,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "أرقام هويات الزوار",
+    "field": "data_types"
+   },
+   {
+    "quote": "أسماء",
+    "field": "data_types"
+   },
+   {
+    "quote": "صورهم",
+    "field": "data_types"
+   },
+   {
+    "quote": "تُحفظ 90 يوماً",
+    "field": "retention_period"
+   }
+  ],
+  "data_types": [
+   "national_id",
+   "full_name",
+   "photo",
+   "national_address",
+   "phone",
+   "email",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "timestamp",
+   "public_info",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "unknown",
+   "consent_or_preference",
+   "free_text_personal"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.1,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "لمدة لا تتجاوز 14 يومًا",
+   "value": "14 يومًا"
+  },
+  "access_scope": {
+   "quote": "للموظفين المخولين فقط",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "لتحديد سبب ارتفاع مخاطر التوصيل المنزلي، نحتاج إلى مراجعة تقييم المخاطر المرتبطة بهذا النشاط. إليك الخطوات:", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "توصيل منزلي"}}], "seconds": 1.71, "prompt_tokens": 3324, "output_tokens": 71}

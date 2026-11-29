@@ -1,0 +1,52 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.88,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing of sensitive data and linking datasets from different sources remain at a medium risk despite no safeguards being applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات الحساسة وربط مجموعات بيانات من مصادر مختلفة ما زالت تشكل مخاطر متوسطة رغم عدم وجود إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data (as defined in PDPL Art. 1(11)) increases the severity of the risk.",
+    "ar": "معالجة البيانات الحساسة (بحسب المادة 1(11) من PDPL) تزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is being processed, which requires extra controls under PDPL Art. 23.",
+    "ar": "البيانات الصحية تُعالج، والتي تتطلب إجراءات إضافية وفقًا للمادة 23 من PDPL."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the likelihood of the risk.",
+    "ar": "ربط مجموعات بيانات من مصادر مختلفة يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject may not be known to the data subject, increasing the likelihood.",
+    "ar": "البيانات المستمدة من شخص غير مُستفيد البيانات قد لا تكون معروفة للمُستفيد، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is required to complete the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لإكمال التقييم."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, so the inherent and residual levels are the same.",
+    "ar": "لم تُستخدم أي إجراءات وقائية، لذلك تكون مستويات المخاطر المتأصلة والباقية متطابقة."
+   }
+  ]
+ }
+}

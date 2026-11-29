@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.47,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'support.tickets' في نظام 'Rawabi Retail' يحتوي على 4000 صف من البيانات المتعلقة بالأفراد.",
+  "about_en": "The 'support.tickets' table in the 'Rawabi Retail' system contains 4000 rows of data about individuals.",
+  "privacy_points_ar": [
+   "بيانات حساسة: بيانات شخصية حساسة",
+   "بيانات معلقة المراجعة: 11 عمودًا معلق المراجعة",
+   "عمود 'body' يحتوي بيانات شخصية حساسة"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: personal sensitive data",
+   "Columns under review: 11 columns under review",
+   "Column 'body' contains sensitive personal data"
+  ],
+  "open_questions_ar": [
+   "الغرض: ما هو الغرض من جدول 'support.tickets'؟",
+   "الوصول: من لديه وصول إلى البيانات في جدول 'support.tickets'؟",
+   "التخزين: كم من الوقت يتم تخزين البيانات في جدول 'support.tickets'؟"
+  ],
+  "open_questions_en": [
+   "Purpose: What is the purpose of the 'support.tickets' table?",
+   "Access: Who has access to the data in the 'support.tickets' table?",
+   "Retention: How long is the data in the 'support.tickets' table stored?"
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.53,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "Processing that by its nature requires continuous monitoring of people contributes to the high risk.",
+    "ar": "المعالجة التي تتطلب مراقبة الأفراد بشكل مستمر بطبعها تضيف إلى مستوى المخاطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, increasing the risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood of the risk.",
+    "ar": "مراقبة الأفراد بشكل مستمر تزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05"
+    ],
+    "en": "Processing personal data using new technologies is assumed to contribute to the risk.",
+    "ar": "المعالجة البيانات الشخصية باستخدام تقنيات جديدة مُفترض أن تضيف إلى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "Making decisions based on automated processing is assumed to contribute to the risk.",
+    "ar": "اتخاذ قرارات بناءً على المعالجة الآلية مُفترض أن يضيف إلى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "Collecting, comparing or linking two or more datasets from different sources is assumed to contribute to the risk.",
+    "ar": "جمع، مقارنة أو ربط بيانات من مصادر مختلفة مُفترض أن يضيف إلى المخاطر."
+   }
+  ]
+ }
+}

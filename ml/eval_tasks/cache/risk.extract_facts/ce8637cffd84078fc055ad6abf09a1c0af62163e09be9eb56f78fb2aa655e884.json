@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Analytics on 1.5 million visitors",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "1.5 million visitors",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "on 1.5 million visitors",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "Analytics on 1.5 million",
+    "field": "online_behavior"
+   },
+   {
+    "quote": "with a US analytics provider",
+    "field": "recipients"
+   },
+   {
+    "quote": "a US analytics provider",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "US analytics provider",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "analytics",
+  "data_subjects_count": 1500000,
+  "data_subject_categories": [
+   "website_visitors"
+  ],
+  "data_types": [
+   "online_behavior"
+  ],
+  "recipients": [
+   {
+    "name": "US analytics provider",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ]
+ },
+ "frontier_request": "r0007"
+}

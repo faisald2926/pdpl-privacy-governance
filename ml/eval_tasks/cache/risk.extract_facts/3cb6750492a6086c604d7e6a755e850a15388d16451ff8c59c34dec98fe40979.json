@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.84,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "purpose_category",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "automated_decisions",
+    "stated": true,
+    "quote": "No automated decisions are made about people."
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "People are not continuously monitored or tracked."
+   }
+  ]
+ }
+}

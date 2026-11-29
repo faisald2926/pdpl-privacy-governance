@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.37,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is low because the likelihood of a data breach is low and the severity is moderate.",
+  "summary_ar": "مستوى المخاطر الخفية منخفض لأن احتمال تسرب البيانات منخفض والخطورة متوسطة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities, which increases the likelihood of a breach.",
+    "ar": "تُعرض البيانات لتسريبها إلى جهات أخرى أو مُستعملين، مما يزيد من احتمال وقوع خرق."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of a breach.",
+    "ar": "يُعالج المُعالجين البيانات نيابة عن الجهة المُسيطرة، مما يزيد من احتمال وقوع خرق."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit reduces the risk of data being accessed by unauthorized parties.",
+    "ar": "تشفير البيانات أثناء الراحة وخلال النقل يقلل من خطر الوصول إليها من قبل الأطراف غير المصرح لها."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based, need-to-know access with logging and periodic review helps prevent unauthorized access.",
+    "ar": "الوصول المُستندة إلى الأدوار والاحتياج إلى المعرفة مع تسجيل الأنشطة وفحص دوري يساعد في منع الوصول غير المصرح به."
+   },
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents pose a risk of identity fraud.",
+    "ar": "رقم الهوية أو الوثائق الرسمية تُعرض لخطر الاحتيال الهوياتي."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial account or card data could lead to direct financial loss.",
+    "ar": "بيانات الحسابات المالية أو البطاقات تُعرض لخسائر مالية مباشرة."
+   }
+  ]
+ }
+}

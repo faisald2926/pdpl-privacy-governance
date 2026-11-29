@@ -1,0 +1,63 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "مطالبات 600,000 مؤمَّن تعالجها",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "600,000 مؤمَّن",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "مطالبات 600,000 مؤمَّن",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "مطالبات 600,000 مؤمَّن",
+    "field": "insurance_policy"
+   },
+   {
+    "quote": "تعالجها جهة إدارة مطالبات في الإمارات وتُشارك مع المستشفيات",
+    "field": "recipients"
+   },
+   {
+    "quote": "جهة إدارة مطالبات في الإمارات",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "في الإمارات",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 600000,
+  "recipients": [
+   {
+    "name": "جهة إدارة مطالبات",
+    "role": "processor",
+    "country": "AE"
+   },
+   {
+    "name": "المستشفيات",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "AE"
+  ],
+  "data_types": [
+   "insurance_policy"
+  ]
+ },
+ "frontier_request": "r0019"
+}

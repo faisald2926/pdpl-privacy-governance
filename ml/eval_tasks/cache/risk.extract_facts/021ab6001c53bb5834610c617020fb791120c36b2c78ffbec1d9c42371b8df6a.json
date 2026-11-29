@@ -1,0 +1,15 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.23,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "retention_period",
+    "stated": true,
+    "quote": "We’ll use and store your biometric data for up to 7 years"
+   }
+  ]
+ }
+}

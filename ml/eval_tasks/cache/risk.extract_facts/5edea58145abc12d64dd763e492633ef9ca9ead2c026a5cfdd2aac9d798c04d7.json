@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.54,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Face recognition at mall entrances",
+    "field": "data_types"
+   },
+   {
+    "quote": "two million visitors",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "analysed by a US vendor",
+    "field": "recipients"
+   },
+   {
+    "quote": "declared likely to cause serious harm",
+    "field": "serious_harm_likely"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "legitimate_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "website_visitors"
+  ],
+  "data_subjects_count": 2000000,
+  "large_scale": true,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "US vendor",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": true,
+  "continuous_monitoring": false,
+  "new_technology": true,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": true,
+  "data_types": [
+   "biometric",
+   "full_name",
+   "national_address",
+   "phone",
+   "email",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "timestamp"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.09,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity of the risk are both low, and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن مستوى التحديد و mức الخطورة منخفضين، ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The likelihood factor LIK-09 (Marketing or profiling use of the data) is considered low, which contributes to the low inherent risk level.",
+    "ar": "عوامل التحديد LIK-09 (استخدام البيانات في التسويق أو التصنيف) تُعتبر منخفضة، مما يسهم في مستوى المخاطر المنخفضة."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing. This is a missing fact that blocks the final assessment until it is answered.",
+    "ar": "غرض معالجة البيانات غير متوفر. هذا هو حقيقة مفقودة تمنع التقييم النهائي حتى يتم الإجابة عنها."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, so the residual level remains the same as the inherent level.",
+    "ar": "لم تُستخدم أي ضمانات، لذلك يبقى مستوى المخاطر المتبقي كما هو في مستوى المخاطر الأصلية."
+   },
+   {
+    "factor_ids": [],
+    "en": "The severity factors list is empty, meaning there are no factors that increase the severity of the risk.",
+    "ar": "قائمة عوامل الخطورة فارغة، مما يعني عدم وجود عوامل تزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [],
+    "en": "A DPIA is not required because there are no triggers for a DPIA, and the risk level is low.",
+    "ar": "لا حاجة لإجراء تقييم تأثير الخصوصية لأن لا توجد محفزات لذلك، ومدى المخاطر منخفض."
+   },
+   {
+    "factor_ids": [],
+    "en": "The review priority is P2, which means the risk is not urgent but should still be reviewed.",
+    "ar": "مستوى الأولوية في المراجعة هو P2، مما يعني أن المخاطر ليست عاجلة ولكن يجب مراجعتها."
+   }
+  ]
+ }
+}

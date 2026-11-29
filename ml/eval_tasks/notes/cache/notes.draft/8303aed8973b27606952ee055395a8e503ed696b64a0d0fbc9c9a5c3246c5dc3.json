@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.95,
+ "ok": true,
+ "output": {
+  "about_ar": "يحتوي هذا الكائن على أحداث التطبيق والطلبات التي تُحلل في منصة تحليلات سحابية مستضافة في أيرلندا لاقتراح المنتجات بناءً على التصفح والمشتريات.",
+  "about_en": "This object contains app events and orders analyzed in a cloud analytics platform hosted in Ireland to recommend products based on browsing and purchases.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية مثل device_id، event_name، lat، email، وproduct_id.",
+   "يتم تحليل البيانات في منصة تحليلات سحابية مستضافة في أيرلندا.",
+   "يتم نقل البيانات خارج المملكة، مما يستدعي ضمانات نقل موثقة.",
+   "لا توجد بيانات حساسة، لكن البيانات تشمل معلومات تعريف شخصية."
+  ],
+  "privacy_points_en": [
+   "Contains personal data such as device_id, event_name, lat, email, and product_id.",
+   "Data is analyzed in a cloud analytics platform hosted in Ireland.",
+   "Data is transferred outside the Kingdom, requiring approved transfer safeguards.",
+   "No sensitive data, but includes personal identifiers."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض الدقيق من تخصيص تجربة التطبيق؟",
+   "من يمكنه الوصول إلى البيانات ومتى يتم مراجعة الصلاحيات؟",
+   "هل تم توثيق مدة الاحتفاظ بالبيانات بشكل كافٍ؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of app personalization?",
+   "Who can access the data and when is access reviewed?",
+   "Has the data retention period been adequately documented?"
+  ]
+ }
+}

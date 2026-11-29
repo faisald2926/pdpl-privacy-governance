@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.8,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "دائرة الشؤون الداخلية الأسترالية",
+    "name": "دائرة الشؤون الداخلية الأسترالية",
+    "role": "independent_controller",
+    "country": "أستراليا"
+   },
+   {
+    "quote": "كيانات ووكالات حكومية أخرى",
+    "name": "كيانات ووكالات حكومية أخرى",
+    "role": "public_entity",
+    "country": "أستراليا"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "داخل الحدود الجغرافية للمملكة العربية السعودية",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "التحقق من المعلومات الشخصية التي قدمتها في الوقت الذي تقدمت فيه بطلب للحصول على تأشيرة للسفر إلى أستراليا",
+   "value": "حتى تحقيق الأغراض المذكورة"
+  },
+  "access_scope": {
+   "quote": "الدائرة",
+   "value": "team"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.39,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "store the recordings securely for a minimum of 10 years",
+   "value": "10 years"
+  },
+  "access_scope": {
+   "quote": "We use call recordings to: train our staff and improve customer service",
+   "value": "organisation_wide"
+  }
+ }
+}

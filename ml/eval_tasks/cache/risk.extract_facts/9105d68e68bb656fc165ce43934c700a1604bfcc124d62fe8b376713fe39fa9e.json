@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.62,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "للمراجعة",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.07,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "المعلومات التي تُعرّف بهُويتهم",
+    "value": "full_name"
+   },
+   {
+    "quote": "المعلومات التي تُعرّف بهُويتهم",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "المعلومات التي تُعرّف بهُويتهم",
+    "value": "gender"
+   },
+   {
+    "quote": "المعلومات التي تُعرّف بهُويتهم",
+    "value": "nationality"
+   },
+   {
+    "quote": "المعلومات التي تُعرّف بهُويتهم",
+    "value": "marital_status"
+   },
+   {
+    "quote": "المعلومات التي تُعرّف بهُويتهم",
+    "value": "family_member"
+   },
+   {
+    "quote": "جميع البيانات تبقى داخل ’الدائرة‘",
+    "value": "street_address"
+   }
+  ]
+ }
+}

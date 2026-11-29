@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.35,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "مسير الرواتب مع أرقام الآيبان والرواتب والهويات الوطنية",
+    "value": "employees"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "وجهة معالجة للرواتب",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

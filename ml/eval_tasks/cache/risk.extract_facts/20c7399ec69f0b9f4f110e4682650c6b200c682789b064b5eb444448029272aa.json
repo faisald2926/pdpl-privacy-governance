@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.63,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "safeguard personal and sensitive records",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "We use LSAS to safeguard",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "We collect the information shown",
+   "value": "private_entity"
+  }
+ }
+}

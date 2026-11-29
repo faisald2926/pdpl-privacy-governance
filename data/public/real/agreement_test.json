@@ -1,0 +1,12 @@
+{
+ "rows": 438,
+ "missing_in_one": 0,
+ "pdpl_agreement": 1.0,
+ "pdpl_kappa": 1.0,
+ "type_agreement": 0.9954,
+ "type_kappa": 0.9937,
+ "disagree_pdpl": 0,
+ "disagree_type_only": 2,
+ "adjudicated": 2,
+ "rule": "type and category equal: that label; otherwise an independent adjudicator (third LLM agent) decides from the guideline"
+}

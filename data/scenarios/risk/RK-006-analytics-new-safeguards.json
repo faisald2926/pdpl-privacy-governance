@@ -1,0 +1,108 @@
+{
+  "id": "RK-006",
+  "title": "Customer analytics in a foreign data warehouse: new safeguards (acceptance scenario R3)",
+  "acceptance_case": "R3",
+  "description_en": "Customer analytics run in a data warehouse hosted in Ireland. Previously only encryption was evidenced; the team now adds transfer safeguards, pseudonymisation and access control with evidence. The assessment is re-run and explains the difference.",
+  "description_ar": "تُجرى تحليلات العملاء في مستودع بيانات مستضاف في أيرلندا. سابقاً كان التشفير وحده موثقاً؛ والآن أضاف الفريق ضمانات النقل والترميز وضبط الصلاحيات مع الأدلة. يُعاد التقييم ويُشرح الفرق.",
+  "previous_mitigations": [
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    }
+  ],
+  "facts": {
+    "activity_id": "act-dwh",
+    "activity_name": "Customer analytics",
+    "purpose": "Analyse purchases",
+    "purpose_category": "analytics",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "email",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "purchase_history",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "geolocation",
+        "pdpl_category": "personal",
+        "flags": [
+          "location"
+        ]
+      },
+      {
+        "type": "device_id",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 400000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Cloud data warehouse (fictional)",
+        "role": "processor",
+        "country": "IE"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "IE"
+    ],
+    "retention_period": "P2Y",
+    "automated_decisions": "none",
+    "profiling": true,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-PSEUDONYMISATION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 3,
+  "expected_likelihood": 3,
+  "expected_inherent_level": "high",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-ENCRYPTION",
+    "MIT-TRANSFER-SAFEGUARDS",
+    "MIT-PSEUDONYMISATION",
+    "MIT-ACCESS-CONTROL"
+  ],
+  "expected_priority": "P2",
+  "expected_previous_residual_level": "medium",
+  "expected_change": "lowered",
+  "notes": "Inherent: location 2 + large volume 1 = severity 3; processor 1 + cross-border 2 + profiling 1 = 4 points -> 3; 3x3 = high. Before: encryption -> 3 points -> 2; 3x2 = medium. After: 4 safeguards -> 1 point -> 1, pseudonymisation -> severity 2; 2x1 = low."
+}

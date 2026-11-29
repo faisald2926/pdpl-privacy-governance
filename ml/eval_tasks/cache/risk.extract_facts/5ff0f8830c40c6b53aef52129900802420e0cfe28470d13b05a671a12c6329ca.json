@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.28,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "سيتصل مُتتبع المخالطين بالأشخاص الذين خالطتهم",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "إذا كنت قد تواجدت في نطاق متر واحد من شخص لمدة دقيقة واحدة أو أكثر أو في نطاق مترين من شخص ما لمدة 15 دقيقة أو أكثر",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "لن يتم الكشف عن هويتك ما لم تُعطِ الإذن بذلك",
+   "value": false
+  }
+ }
+}

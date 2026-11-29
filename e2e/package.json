@@ -1,0 +1,17 @@
+{
+  "name": "mizan-privacy-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser checks and README screenshots for Athar, against the running stack",
+  "scripts": {
+    "install-browser": "playwright install chromium",
+    "test": "playwright test --project=ui",
+    "screenshots": "playwright test --project=screenshots && node scripts/optimise-images.mjs",
+    "samples": "playwright test --project=samples"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "sharp": "0.35.5"
+  }
+}

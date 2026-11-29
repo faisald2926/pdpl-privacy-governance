@@ -1,0 +1,66 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.75,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is High because the likelihood is 4 out of 4 and the severity is 2 out of 4, indicating a significant risk that remains even after safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع لأن احتمال المخاطر هو 4 من 4 وشدة المخاطر هي 2 من 4، مما يشير إلى مخاطر كبيرة تبقى حتى بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Linking datasets from different sources increases the risk because it can lead to more detailed personal profiles and potential misuse.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد من المخاطر لأنه يمكن أن يؤدي إلى إنشاء صور شخصية أكثر تفصيلًا وربما الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Data being accessed outside the Kingdom, used for marketing, and having broad internal access increases the risk of exposure and misuse.",
+    "ar": "البيانات التي تُستخدم في التسويق وتُصلح لداخل المملكة وتمكين الوصول الداخلي الواسع يزيد من مخاطر التعرض والاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-08",
+     "LIK-10"
+    ],
+    "en": "No defined retention period, data obtained from third parties, and broad internal access increase the risk of data being kept longer than needed or accessed without proper control.",
+    "ar": "عدم وجود فترة احتفاظ محددة، وحصول البيانات من طرف ثالث، والوصول الداخلي الواسع يزيد من مخاطر الاحتفاظ بالبيانات لفترة أطول من اللازم أو الوصول إليها دون ضوابط مناسبة."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "DPIA-T04",
+     "continuous_monitoring"
+    ],
+    "en": "Continuous monitoring of individuals and processing that requires it increases the risk of ongoing surveillance and potential misuse.",
+    "ar": "مراقبة الأفراد بشكل مستمر وعملية معالجة تتطلب ذلك تزيد من مخاطر المراقبة المستمرة واستخدام البيانات بشكل غير مقبول."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "New technology with unknown failure modes, marketing use, and broad internal access increase the risk of unexpected issues and misuse.",
+    "ar": "التقنيات الجديدة ذات الأعطال غير المعروفة، واستخدام البيانات في التسويق، والوصول الداخلي الواسع يزيد من مخاطر الأعطال غير المتوقعة واستخدام البيانات بشكل غير مقبول."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2",
+     "DPIA-T06",
+     "automated_decisions"
+    ],
+    "en": "Automated decisions without human review and decisions made solely by automated processing increase the risk of unfair or harmful outcomes.",
+    "ar": "القرارات التي تُتخذ بشكل تلقائي دون مراجعة بشرية والقرارات التي تُتخذ فقط من خلال المعالجة التلقائية تزيد من مخاطر النتائج غير العادلة أو الضارة."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "customers", "to_table": "orders", "max_hops": 3}}], "seconds": 1.984, "prompt_tokens": 3308, "output_tokens": 37}

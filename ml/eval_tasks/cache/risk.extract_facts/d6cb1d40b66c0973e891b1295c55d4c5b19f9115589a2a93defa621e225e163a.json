@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.71,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم الكامل",
+    "value": "full_name"
+   },
+   {
+    "quote": "تاريخ الميلاد",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "صوره الوجه وبصمات الأصابع",
+    "value": "biometric"
+   },
+   {
+    "quote": "البيانات البيومترية",
+    "value": "biometric"
+   },
+   {
+    "quote": "نظام معلومات التأشيرة (VIS)",
+    "value": "family_member"
+   },
+   {
+    "quote": "نظام معلومات وتصاريح السفر الأوروبي (ETIAS)",
+    "value": "family_member"
+   },
+   {
+    "quote": "حالة تصريح السفر الخاص بك من ETIAS",
+    "value": "family_member"
+   }
+  ]
+ }
+}

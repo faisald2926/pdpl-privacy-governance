@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.22,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "نظام إدارة العملاء",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "أرشيف لـ120,000 عميل سابق",
+   "value": "private_entity"
+  }
+ }
+}

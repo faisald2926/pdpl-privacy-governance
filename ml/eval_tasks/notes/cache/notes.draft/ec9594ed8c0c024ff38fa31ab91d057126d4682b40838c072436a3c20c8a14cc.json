@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.51,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"hr.sick_leaves\" في النظام \"Rawabi Retail\" يحتوي على بيانات متعلقة بفترة الإجازات المرضية للموظفين، بما في ذلك التفاصيل الصحية والموافقة عليها.",
+  "about_en": "The table \"hr.sick_leaves\" in the system \"Rawabi Retail\" contains data related to employees' sick leave periods, including health details and approval.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات حساسة مرتبطة بالصحة، مثل أيام الإجازة المرضية وسببها ورقم التقرير الطبي.",
+   "يوجد تعلقات مع جدول \"employees\" عبر مفتاح \"emp_id\"، مما قد يؤدي إلى تجميع بيانات شخصية.",
+   "البيانات الحرة (free text) تحتوي على بيانات شخصية وحساسة، وقد تحتاج إلى تغطية قبل التحليل.",
+   "جميع الأعمدة معلقة للتدقيق، مما يشير إلى الحاجة إلى مراجعة شاملة."
+  ],
+  "privacy_points_en": [
+   "The table contains sensitive health-related data, such as sick leave days, reasons, and medical report numbers.",
+   "There are relationships with the \"employees\" table via the \"emp_id\" key, which may lead to personal data aggregation.",
+   "Free text fields contain personal and sensitive data and may require masking before analysis.",
+   "All columns are pending review, indicating the need for a comprehensive audit."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الإجازات المرضية في هذا الجدول؟",
+   "من لديه الوصول إلى هذه البيانات وما هي سياسات الوصول المتبعة؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات وما هي سياسات التخلص منها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing sick leave data in this table?",
+   "Who has access to this data and what are the access policies in place?",
+   "What is the retention period for this data and what are the data disposal policies?"
+  ]
+ }
+}

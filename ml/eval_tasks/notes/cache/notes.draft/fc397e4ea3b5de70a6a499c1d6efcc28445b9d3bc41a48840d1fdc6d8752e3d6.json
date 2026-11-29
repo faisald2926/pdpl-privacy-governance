@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.63,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"delivery.tracking_points\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتبع مواقع الموظفين أثناء العمل.",
+  "about_en": "The table \"delivery.tracking_points\" in the system \"Rawabi Retail\" contains information about tracking employee locations during work.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل معرف الموظف وبيانات الموقع (الطول والعرض الجغرافي) التي قد تُستخدم لتحديد هوية الأفراد.",
+   "البيانات مرتبطة بجدول آخر (delivery.shipments) وجدول (delivery.drivers)، مما يزيد من مسؤولية الحماية.",
+   "جميع الأعمدة مُعلقة للتدقيق، مما يشير إلى الحاجة إلى مراجعة شاملة لتحديد مستوى الحماية المناسب.",
+   "البيانات تُعتبر منخفضة القيمة فقط لأغراض التشغيل، لكن هذا لا يغني عن ضرورة تقييم المخاطر المرتبطة بخصوصية الموظفين."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as employee ID and location data (latitude and longitude) that could be used to identify individuals.",
+   "The data is linked to another table (delivery.shipments) and a table (delivery.drivers), increasing the responsibility for protection.",
+   "All columns are pending review, indicating the need for a comprehensive assessment to determine the appropriate level of protection.",
+   "The data is considered low value for operational purposes only, but this does not eliminate the need to assess the risks related to employee privacy."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تتبع مواقع الموظفين في هذا الجدول؟",
+   "من لديه الوصول إلى بيانات تتبع الموقع في هذا الجدول؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of tracking employee locations in this table?",
+   "Who has access to the location tracking data in this table?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

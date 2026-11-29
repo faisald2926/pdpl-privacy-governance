@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.03,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "تُحفظ 90 يوماً",
+   "value": "90 يوماً"
+  },
+  "access_scope": {
+   "quote": "في الاستقبال",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "protocol": {
+  "sample": "every 6th object of the 42 (sorted by object id): 6 Rawabi tables and 1 processing activity; the shipped note of each approach (after guards and fallback), 21 notes; text in results/rubric_sample.md",
+  "rater": "one rater: the agent that built the feature (Claude), not blind to the approach, scoring each note against the object's fact sheet; a person should re-rate before any claim beyond this report",
+  "scales": {
+   "accuracy": "2 = every statement supported by the facts; 1 = a misleading or unsupported claim that does not invert a fact; 0 = a claim that contradicts the facts",
+   "usefulness": "2 = points and questions specific to this object that a reviewer would act on; 1 = correct but generic; 0 = nothing actionable",
+   "arabic": "2 = correct, natural Modern Standard Arabic with the platform's terms; 1 = understandable but literal, ungrammatical in places or with English left in; 0 = not Arabic or not understandable"
+  }
+ },
+ "scores": [
+  {"object": "catalog.table:app_users", "approach": "template", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "all counts and identifiers from the facts; generic questions"},
+  {"object": "catalog.table:app_users", "approach": "iKhalid/ALLaM:7b", "accuracy": 1, "usefulness": 1, "arabic": 1, "why": "calls the data sensitive although the facts say 0 sensitive columns; 'هذه الجدول' gender error; one empty point"},
+  {"object": "catalog.table:app_users", "approach": "qwen3:8b", "accuracy": 1, "usefulness": 2, "arabic": 1, "why": "lists password_hash and otp_seed as identifiers; specific on joins and stale records; 'تعلقات' for relationships, English left in"},
+  {"object": "catalog.table:customer_contacts", "approach": "template", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "facts only; generic questions"},
+  {"object": "catalog.table:customer_contacts", "approach": "iKhalid/ALLaM:7b", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "the model wrote its Arabic half in English; the language guard rejected it and the template answered (same as the template row)"},
+  {"object": "catalog.table:customer_contacts", "approach": "qwen3:8b", "accuracy": 2, "usefulness": 1, "arabic": 1, "why": "supported; renders NDMO confidential as 'سرية' instead of the platform's 'مقيد'"},
+  {"object": "catalog.table:devices", "approach": "template", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "facts only"},
+  {"object": "catalog.table:devices", "approach": "iKhalid/ALLaM:7b", "accuracy": 1, "usefulness": 1, "arabic": 1, "why": "says personal and sensitive data, facts say 0 sensitive; awkward count sentence"},
+  {"object": "catalog.table:devices", "approach": "qwen3:8b", "accuracy": 2, "usefulness": 2, "arabic": 1, "why": "supported and specific (join on user_id, stale records); 'أجهزة الأجهزة'"},
+  {"object": "catalog.table:orders", "approach": "template", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "facts only; long join list"},
+  {"object": "catalog.table:orders", "approach": "iKhalid/ALLaM:7b", "accuracy": 1, "usefulness": 1, "arabic": 1, "why": "heads a list 'sensitive data' then says none is sensitive; lists the column store_id and the table itself among joined tables"},
+  {"object": "catalog.table:orders", "approach": "qwen3:8b", "accuracy": 1, "usefulness": 1, "arabic": 1, "why": "lists money amounts as personal data without saying why; '15 عمود' agreement error"},
+  {"object": "catalog.table:products", "approach": "template", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "facts only; little to say on a non-personal table"},
+  {"object": "catalog.table:products", "approach": "iKhalid/ALLaM:7b", "accuracy": 1, "usefulness": 0, "arabic": 2, "why": "claims 'no missing security safeguards' with no such fact; points are negatives only"},
+  {"object": "catalog.table:products", "approach": "qwen3:8b", "accuracy": 1, "usefulness": 2, "arabic": 1, "why": "infers 'no security measures' from pending reviews; flags the jsonb specs column usefully; English left in Arabic"},
+  {"object": "catalog.table:suppliers", "approach": "template", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "facts only; contact and IBAN columns named"},
+  {"object": "catalog.table:suppliers", "approach": "iKhalid/ALLaM:7b", "accuracy": 2, "usefulness": 1, "arabic": 2, "why": "Arabic half in English, rejected; template note shown (same as the template row)"},
+  {"object": "catalog.table:suppliers", "approach": "qwen3:8b", "accuracy": 2, "usefulness": 2, "arabic": 2, "why": "supported, specific (contact persons, VAT and CR numbers with their null rates)"},
+  {"object": "risk.activity:CCTV in stores", "approach": "template", "accuracy": 2, "usefulness": 2, "arabic": 2, "why": "missing retention fact, DPIA required, the planned safeguard without evidence"},
+  {"object": "risk.activity:CCTV in stores", "approach": "iKhalid/ALLaM:7b", "accuracy": 1, "usefulness": 1, "arabic": 1, "why": "labels footage sensitive (facts: personal); presents a planned safeguard as in place; 'ما هو فترة'"},
+  {"object": "risk.activity:CCTV in stores", "approach": "qwen3:8b", "accuracy": 2, "usefulness": 2, "arabic": 1, "why": "processor, team-only access and missing retention all supported; 'يحتوي هذا الكائن', 'والسجلات الحوادث'"}
+ ],
+ "means": {
+  "template": {"accuracy": 2.0, "usefulness": 1.14, "arabic": 2.0},
+  "iKhalid/ALLaM:7b": {"accuracy": 1.29, "usefulness": 0.86, "arabic": 1.43, "note": "2 of the 7 are template fallbacks (Arabic half written in English)"},
+  "qwen3:8b": {"accuracy": 1.57, "usefulness": 1.71, "arabic": 1.14}
+ }
+}

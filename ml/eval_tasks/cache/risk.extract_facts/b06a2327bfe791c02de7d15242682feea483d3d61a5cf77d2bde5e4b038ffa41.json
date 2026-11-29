@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.65,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "two million visitors",
+    "value": "website_visitors"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "two million",
+   "value": 2000000
+  },
+  "large_scale": {
+   "quote": "two million",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "Face recognition at mall entrances",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

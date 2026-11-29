@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.96,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "how many customers are involved",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "the legal basis is undetermined",
+   "value": "undetermined"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.58,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الأسماء",
+    "value": "full_name"
+   },
+   {
+    "quote": "العناوين",
+    "value": "national_address"
+   },
+   {
+    "quote": "حالة التوظيف",
+    "value": "job_info"
+   },
+   {
+    "quote": "البيانات التحليلية",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

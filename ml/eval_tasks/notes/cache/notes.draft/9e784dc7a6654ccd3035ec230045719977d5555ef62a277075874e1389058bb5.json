@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.09,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'sales.orders' في النظام 'Rawabi Retail' يحتوي على بيانات الطلبات والتجارة، ويحتوي على 15 عمودًا منها 8 شخصية وواحد حساس وواحد معلق للتحليل.",
+  "about_en": "The table 'sales.orders' in the system 'Rawabi Retail' contains order and commerce data, with 15 columns, including 8 personal, 1 sensitive, and 1 pending review.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات حساسة (gift_message) مع تصنيف NDMO 'secret' وتحتاج إلى مراجعة.",
+   "يوجد تعلق مباشر مع جداول أخرى تحتوي على بيانات شخصية (crm.customers، crm.customer_addresses) مما يزيد من المخاطر.",
+   "نسبة 2.9% من customer_id فارغة، مما قد يؤثر على دقة البيانات.",
+   "بعض الأعمدة مثل order_no وcustomer_id مصنفة كمُعرّفات مباشرة، وقد تتطلب إجراءات حماية إضافية."
+  ],
+  "privacy_points_en": [
+   "The table contains sensitive data (gift_message) with NDMO 'secret' classification and requires review.",
+   "There are direct links to other tables containing personal data (crm.customers, crm.customer_addresses), increasing risks.",
+   "2.9% of customer_id is empty, which may affect data accuracy.",
+   "Some columns like order_no and customer_id are classified as direct identifiers and may require additional safeguards."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من استخدام customer_id كمُعرّف مباشر في الجدول؟",
+   "هل توجد سياسات واضحة لحماية البيانات الشخصية مثل customer_id وorder_no؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول 'sales.orders'؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using customer_id as a direct identifier in the table?",
+   "Are there clear policies in place to protect personal data such as customer_id and order_no?",
+   "What is the retention period for data in the 'sales.orders' table?"
+  ]
+ }
+}

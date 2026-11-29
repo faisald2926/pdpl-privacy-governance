@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 9.74,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "سيُطلب منك تزويدنا بمعلومات",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "سيتصل مُتتبع المخالطين بالأشخاص الذين خالطتهم",
+    "field": "recipients"
+   },
+   {
+    "quote": "لن يتم الكشف عن هويتك ما لم تُعطِ الإذن بذلك",
+    "field": "data_types"
+   },
+   {
+    "quote": "سيحتاج إلى معرفة الشخص الذي كنت على اتصال به",
+    "field": "data_types"
+   },
+   {
+    "quote": "المكان الذي كنت فيه قبل يومين من بدء الأعراض حتى الآن",
+    "field": "data_types"
+   },
+   {
+    "quote": "في نطاق متر واحد من شخص لمدة دقيقة واحدة أو أكثر",
+    "field": "data_types"
+   },
+   {
+    "quote": "في نطاق مترين من شخص ما لمدة 15 دقيقة أو أكثر",
+    "field": "data_types"
+   },
+   {
+    "quote": "سيحتاج أيضًا إلى إخبارنا بأي شخص سافرت معه في سيارة",
+    "field": "data_types"
+   },
+   {
+    "quote": "الأشخاص الذين جلسوا بالقرب منك في وسائل النقل العام",
+    "field": "data_types"
+   },
+   {
+    "quote": "سيتصل مُتتبع المخالطين بالأشخاص الذين خالطتهم",
+    "field": "recipients"
+   },
+   {
+    "quote": "سيخبرهم بأنهم خالطوا شخصًا ثبتت إصابته بفيروس كورونا",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "لن يتم الكشف عن هويتك ما لم تُعطِ الإذن بذلك",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "مُتتبع المخالطين",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "national_address",
+   "geolocation",
+   "timestamp",
+   "unknown"
+  ]
+ }
+}

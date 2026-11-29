@@ -1,0 +1,58 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.71,
+ "ok": true,
+ "output": {
+  "summary_en": "Residual level is Low (severity 1, likelihood 2) with no safeguards applied.",
+  "summary_ar": "مستوى المخاطر المتبقي منخفض (شدة 1، احتمال 2) بدون إجراءات أمان مطبقة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf.",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely. [assumed]",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو البيانات محفوظة بشكل غير محدد. [افتراضي]"
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-04"
+    ],
+    "en": "Processors handle the data on the controller's behalf. [assumed]",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم. [افتراضي]"
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-04"
+    ],
+    "en": "Processors handle the data on the controller's behalf. [assumed]",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم. [افتراضي]"
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-04"
+    ],
+    "en": "Processors handle the data on the controller's behalf. [assumed]",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم. [افتراضي]"
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-04"
+    ],
+    "en": "Processors handle the data on the controller's behalf. [assumed]",
+    "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم. [افتراضي]"
+   }
+  ]
+ }
+}

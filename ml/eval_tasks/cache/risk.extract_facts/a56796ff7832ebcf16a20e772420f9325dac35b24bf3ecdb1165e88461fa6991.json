@@ -1,0 +1,39 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.17,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "organisation-wide access",
+    "field": "access_scope"
+   },
+   {
+    "quote": "wallet card tokens and IBANs",
+    "field": "data_types"
+   }
+  ],
+  "large_scale": false,
+  "recipients": [
+   {
+    "name": "organisation-wide",
+    "role": "other"
+   }
+  ],
+  "retention_period": "indefinite",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "serious_harm_likely": false,
+  "data_types": [
+   "iban",
+   "card_number",
+   "credit_info",
+   "salary_income",
+   "company_identifier"
+  ]
+ }
+}

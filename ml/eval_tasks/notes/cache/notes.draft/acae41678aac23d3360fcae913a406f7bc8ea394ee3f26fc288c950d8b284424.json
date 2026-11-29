@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.89,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات الجمهور من نظام Rawabi Retail. يحتوي على 15000 صف من بيانات الأشخاص.",
+  "about_en": "This table contains audience data from the Rawabi Retail system. It contains 15000 rows of personal data.",
+  "privacy_points_ar": [
+   "استخدام تسويقي بدون موافقة",
+   "صيغة غير قياسية في 5.8% من mobile",
+   "1.0% من customer_id تشير إلى سجلات مفقودة",
+   "7 أعمدة قيد المراجعة"
+  ],
+  "privacy_points_en": [
+   "Marketing without consent",
+   "5.8% of mobile in non-standard format",
+   "1.0% of customer_id point to missing records",
+   "7 columns under review"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات؟",
+   "ما هي القيود الموجودة على الوصول إلى البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy?",
+   "What access controls are in place?"
+  ]
+ }
+}

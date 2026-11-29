@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.32,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "We do not tell people we are collecting information indirectly",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "We may collect information indirectly to confirm details you’ve given us",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "We sometimes collect personal information that is publicly available on open-source websites or public registers",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "to protect the integrity of the tax system",
+   "value": true
+  }
+ }
+}

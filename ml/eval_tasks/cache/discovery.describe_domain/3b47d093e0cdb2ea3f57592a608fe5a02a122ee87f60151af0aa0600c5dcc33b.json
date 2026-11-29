@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.09,
+ "ok": true,
+ "output": {
+  "meaning_en": "What a person buys: orders, amounts, purchase history and loyalty.",
+  "meaning_ar": "ما يشتريه الشخص: الطلبات، المبالغ، تاريخ الشراء ونقاط الولاء.",
+  "contents_en": "25 عنصرًا في 8 جداول (sales.orders, sales.order_items, loyalty.members, legacy.pos_card_log, legacy.tmp_import_2019 (+3)): معاملة / مبلغ الطلب (11)، مفتاح / مرجع / رمز الحالة (8)، نقاط الولاء / المستوى (3)، تاريخ الشراء / العناصر المشتراة (2)، الطابع الزمني / تاريخ المراجعة (1).",
+  "contents_ar": "25 عنصرًا في 8 جداول (sales.orders, sales.order_items, loyalty.members, legacy.pos_card_log, legacy.tmp_import_2019 (+3)): معاملة / مبلغ الطلب (11)، مفتاح / مرجع / رمز الحالة (8)، نقاط الولاء / المستوى (3)، تاريخ الشراء / العناصر المشتراة (2)، الطابع الزمني / تاريخ المراجعة (1).",
+  "boundaries_en": "يشمل كل عنصر من نوع هذا المجال؛ المفاتيح، الرموز والطوابع الزمنية للجداول التي تأتي منها البيانات الشخصية بشكل رئيسي من هذا المجال. 16 عنصرًا شخصيًا، 0 حساس.",
+  "boundaries_ar": "يشمل كل عنصر من نوع هذا المجال؛ المفاتيح، الرموز والطوابع الزمنية للجداول التي تأتي منها البيانات الشخصية بشكل رئيسي من هذا المجال. 16 عنصرًا شخصيًا، 0 حساس.",
+  "relations_en": "مرتبط بـ Financial (في 5 جداول مشتركة) ؛ Identity (في 4 جداول مشتركة) ؛ Online & device (في 3 جداول مشتركة) ؛ Contact (في 2 جداول مشتركة).",
+  "relations_ar": "مرتبط بـ Financial (في 5 جداول مشتركة) ؛ Identity (في 4 جداول مشتركة) ؛ Online & device (في 3 جداول مشتركة) ؛ Contact (في 2 جداول مشتركة)."
+ }
+}

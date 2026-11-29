@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.68,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "one million households",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "one million households",
+   "value": 1000000
+  },
+  "large_scale": {
+   "quote": "one million households",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "readings are linked with billing data",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.8,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "retention_period",
+    "stated": true,
+    "quote": "kept for one year"
+   },
+   {
+    "key": "automated_decisions",
+    "stated": true,
+    "quote": "No automated decisions are made"
+   },
+   {
+    "key": "profiling",
+    "stated": true,
+    "quote": "People are not profiled"
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "People are not continuously monitored"
+   },
+   {
+    "key": "new_technology",
+    "stated": true,
+    "quote": "No new technology (AI, biometrics) is used"
+   },
+   {
+    "key": "links_datasets_from_different_sources",
+    "stated": true,
+    "quote": "Datasets from different sources are not linked"
+   },
+   {
+    "key": "serious_harm_likely",
+    "stated": true,
+    "quote": "Serious harm is not likely"
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "utilize information from several commercial sources",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "fraud detection and prevention measures",
+   "value": false
+  }
+ }
+}

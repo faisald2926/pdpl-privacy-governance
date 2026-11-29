@@ -1,0 +1,10 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 2.36,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium and the residual level is Low after applying safeguards. The review priority is P3 and a DPIA is not required. The main risk factors are SEV-07 and SEV-08. Safeguards applied include encryption and access control.",
+  "summary_ar": "مستوى الخطورة المتوسط قبل تطبيق الإجراءات الأمنية ينخفض إلى مستوى الخطورة المنخفض بعد تطبيق الإجراءات الأمنية. الأولوية لمراجعة الخصوصية هي P3 ولا يتطلب الأمر إجراء تقييم تأثير الخصوصية. العوامل الرئيسية للمخاطر هي SEV-07 وSEV-08. الإجراءات الأمنية المطبقة تشمل التشفير والتحكم في الوصول."
+ }
+}

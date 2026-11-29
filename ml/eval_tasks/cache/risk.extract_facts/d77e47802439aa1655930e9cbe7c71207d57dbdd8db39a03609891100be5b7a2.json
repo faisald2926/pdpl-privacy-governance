@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.18,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "تاريخ الميلاد",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "الجنس",
+    "value": "gender"
+   },
+   {
+    "quote": "الجنسية",
+    "value": "nationality"
+   },
+   {
+    "quote": "تفاصيل الهوية (سواء هوية وطنية أو إقامة أو جواز السفر)",
+    "value": "national_id"
+   },
+   {
+    "quote": "رقم الهاتف",
+    "value": "phone"
+   },
+   {
+    "quote": "رقم الجوال",
+    "value": "phone"
+   },
+   {
+    "quote": "البريد الإلكتروني",
+    "value": "email"
+   },
+   {
+    "quote": "الفاكس",
+    "value": "email"
+   },
+   {
+    "quote": "العنوان الوطني",
+    "value": "national_address"
+   },
+   {
+    "quote": "النشاط الرقمي مثل أنشطة الحساب",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "تاريخ ووقت الوصول",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "اسم الملف الذي تم الوصول إليه",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "أداة الوصول",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "أداة جهازك أو متصفح الويب",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "لغة المتصفح",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "نطاق الطلب",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "عنوان الـ (IP)",
+    "value": "ip_address"
+   },
+   {
+    "quote": "استخدامك لموقعنا وخدماتنا",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "التعاملات الإلكترونية عبر قنوات مختلفة مثل البريد الإلكتروني",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

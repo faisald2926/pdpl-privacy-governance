@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.95,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"marketing.consents\" في النظام \"Rawabi Retail\" يحتوي على بيانات الموافقات المتعلقة بالعملاء، ويحتوي على 8 أعمدة، منها 6 شخصية، وجميعها تحتاج إلى مراجعة.",
+  "about_en": "The table 'marketing.consents' in the system 'Rawabi Retail' contains consent-related data about customers, with 8 columns, 6 of which are personal, and all require review.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل customer_id وpurpose وstatus وغيرها، مما يستدعي مراجعة دقيقة.",
+   "يوجد 15% من السجلات بلا موافقة مسجلة، مما قد يؤثر على الامتثال.",
+   "8% من عمود captured_at فارغة، مما قد يشير إلى مشاكل في تسجيل التواريخ.",
+   "جميع الأعمدة معلقة بـ 'review pending'، مما يدل على الحاجة إلى مراجعة شاملة."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as customer_id, purpose, status, etc., requiring detailed review.",
+   "15% of the records have no recorded consent, which may affect compliance.",
+   "8% of the captured_at column is empty, which may indicate issues with timestamp recording.",
+   "All columns are marked as 'review pending', indicating the need for a comprehensive review."
+  ],
+  "open_questions_ar": [
+   "ما هو الهدف من جدول marketing.consents؟",
+   "من لديه الوصول إلى بيانات الجدول؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the marketing.consents table?",
+   "Who has access to the data in this table?",
+   "What is the retention period for the data in this table?"
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.88,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "The system collects, compares, or links datasets from different sources (assumed).",
+    "ar": "النظام يجمع، ويقارن، أو يربط بيانات من مصادر مختلفة (مُفترض)."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "The system processes data requiring continuous monitoring of people (assumed).",
+    "ar": "النظام يقوم بمعالجة بيانات تتطلب مراقبة مستمرة للأفراد (مُفترض)."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05"
+    ],
+    "en": "The system uses new technologies for processing personal data.",
+    "ar": "النظام يستخدم تقنيات جديدة لمعالجة بيانات الأفراد."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "The system makes decisions based on automated processing (assumed).",
+    "ar": "النظام يتخذ قرارات بناءً على معالجة تلقائية (مُفترض)."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is very high, which indicates likely serious harm to privacy.",
+    "ar": "الخطر الأصلي مرتفع جداً، مما يشير إلى احتمال ضرر خطير على الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "Data is transferred outside the Kingdom, has no defined retention period, involves continuous monitoring, and links datasets from different sources (assumed).",
+    "ar": "البيانات تُنقل خارج المملكة، ولا يوجد فترة احتفاظ محددة، وتتضمن مراقبة مستمرة، وربط بيانات من مصادر مختلفة (مُفترض)."
+   }
+  ]
+ }
+}

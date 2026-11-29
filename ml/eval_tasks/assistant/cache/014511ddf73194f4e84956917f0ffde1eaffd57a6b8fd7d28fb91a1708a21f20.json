@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "loyalty.points_ledger", "to_table": "customers", "max_hops": 3}}], "seconds": 0.963, "prompt_tokens": 2140, "output_tokens": 41}

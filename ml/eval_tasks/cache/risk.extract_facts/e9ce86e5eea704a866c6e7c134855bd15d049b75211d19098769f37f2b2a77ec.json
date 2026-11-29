@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.89,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "publicly available information",
+    "value": "public"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "publicly available information on the internet",
+    "value": "publicly_available"
+   },
+   {
+    "quote": "public records data sources",
+    "value": "publicly_available"
+   },
+   {
+    "quote": "social media platforms",
+    "value": "publicly_available"
+   },
+   {
+    "quote": "commercial databases",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

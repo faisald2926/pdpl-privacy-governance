@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.4,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "ما دامت الحاجة قائمة لتقديم الخدمة",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "لا يطلع عليها إلا الموظفون المخولون",
+   "value": "need_to_know"
+  }
+ }
+}

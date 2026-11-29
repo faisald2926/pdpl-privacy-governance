@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.63,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "1,200 موظف",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "1,200 موظف",
+   "value": 1200
+  },
+  "collection_sources": [
+   {
+    "quote": "باستخدام سحابة مورد أجهزة محلي",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.2,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "operate the LFR system",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "Home Office systems",
+   "value": "public_entity"
+  }
+ }
+}

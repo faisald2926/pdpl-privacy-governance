@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.2,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Home Office Person Centric Data Platform (PCDP)",
+    "name": "Home Office Person Centric Data Platform",
+    "role": "processor",
+    "country": "UK"
+   },
+   {
+    "quote": "Immigration and Asylum Biometric Store (IABS)",
+    "name": "Immigration and Asylum Biometric Store",
+    "role": "processor",
+    "country": "UK"
+   }
+  ],
+  "no_recipients": {
+   "quote": "People who wish to share their digital immigration status",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "inside the UK",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "typically retained for 25 years after a decision to grant settlement or naturalisation and for 15 years after the last action in other cases",
+   "value": "25 years after a decision to grant settlement or naturalised"
+  },
+  "access_scope": {
+   "quote": "Underlying data inclusive of audit insight, is retained only as long as it is required for operational purposes and in line with policy",
+   "value": "need_to_know"
+  }
+ }
+}

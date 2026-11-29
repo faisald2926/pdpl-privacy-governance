@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.32,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "بيانات شركة المعلومات الائتمانية",
+    "name": "شركة المعلومات الائتمانية",
+    "role": "processor",
+    "country": "السعودية"
+   }
+  ],
+  "access_scope": {
+   "quote": "قرارات ائتمانية آلية بالكامل",
+   "value": "organisation_wide"
+  }
+ }
+}

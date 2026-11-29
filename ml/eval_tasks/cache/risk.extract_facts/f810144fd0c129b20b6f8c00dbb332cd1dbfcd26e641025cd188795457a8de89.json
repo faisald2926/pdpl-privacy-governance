@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.78,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a payment provider in Ireland",
+    "name": "payment provider",
+    "role": "processor",
+    "country": "Ireland"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "a payment provider in Ireland",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "in Ireland",
+    "value": "Ireland"
+   }
+  ],
+  "retention_period": {
+   "quote": "we only keep the last four digits of the card",
+   "value": "last four digits of the card"
+  },
+  "access_scope": {
+   "quote": "we only keep the last four digits of the card",
+   "value": "organisation_wide"
+  }
+ }
+}

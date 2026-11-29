@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 12.58,
+ "ok": true,
+ "output": {
+  "meaning_en": "The organization's own reference data: products, suppliers and figures.",
+  "meaning_ar": "بيانات الأعمال الخاصة بالمنظمة: المنتجات والموردين والأرقام.",
+  "contents_en": "52 elements in 8 tables (catalog.products, finance.supplier_invoices, catalog.stores, catalog.categories, finance.suppliers (+3)): published / public information (15), product / sku / price list (11), internal key / reference / status code (10), aggregated business figure (7), timestamp / audit date (6), company cr / vat / supplier code (3)",
+  "contents_ar": "52 عنصرًا في 8 جداول (catalog.products, finance.supplier_invoices, catalog.stores, catalog.categories, finance.suppliers (+3)): معلومات منشورة / عامة (15)، قائمة المنتجات / SKU / قائمة الأسعار (11)، مفتاح / مرجع / رمز الحالة (10)، رقم الأعمال المجمع (7)، الطابع الزمني / تاريخ المراجعة (6)، رمز الشركة CR / VAT / المورد (3)",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 0 elements are personal, 0 sensitive.",
+  "boundaries_ar": "يشمل كل عنصر ينتمي إلى هذا المجال؛ المفاتيح، الأكواد والطوابع الزمنية للجداول التي تحتوي على بيانات شخصية بشكل رئيسي من هذا المجال. 0 عناصر شخصية، 0 حساسة.",
+  "relations_en": "Linked to Employment (in 3 shared tables); Contact (in 1 shared table); Identity (in 1 shared table); Financial (in 1 shared table).",
+  "relations_ar": "مرتبط بالتوظيف (في 3 جداول مشتركة); الاتصال (في جدول مشترك واحد); الهوية (في جدول مشترك واحد); المالي (في جدول مشترك واحد)."
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.16,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "ترفع تقارير لوزارة",
+   "value": "none"
+  },
+  "serious_harm_likely": {
+   "quote": "ترفع تقارير لوزارة",
+   "value": false
+  }
+ }
+}

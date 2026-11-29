@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.0,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "academic performance",
+    "value": "performance_or_discipline"
+   },
+   {
+    "quote": "age",
+    "value": "age"
+   },
+   {
+    "quote": "distance from home to school",
+    "value": "geolocation"
+   },
+   {
+    "quote": "start/leave dates",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "ethnicity",
+    "value": "tribe_or_ethnicity"
+   },
+   {
+    "quote": "first language",
+    "value": "nationality"
+   },
+   {
+    "quote": "entitlement to free school meals",
+    "value": "salary_income"
+   },
+   {
+    "quote": "Pupil Premium indicator",
+    "value": "salary_income"
+   },
+   {
+    "quote": "looked after children",
+    "value": "family_member"
+   },
+   {
+    "quote": "special educational needs and disabilities",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

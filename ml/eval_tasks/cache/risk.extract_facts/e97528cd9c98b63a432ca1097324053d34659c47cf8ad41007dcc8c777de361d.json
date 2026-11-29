@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.97,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "التحقق من المعلومات الشخصية",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "بموجب القسمين 245L و 245LA من Migration Act 1958",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "دائرة الشؤون الداخلية الأسترالية",
+   "value": "public_entity"
+  }
+ }
+}

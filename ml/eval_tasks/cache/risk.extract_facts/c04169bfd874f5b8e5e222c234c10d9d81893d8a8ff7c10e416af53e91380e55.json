@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.02,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "يحتفظ قسم الموارد البشرية بالسير الذاتية للمتقدمين للوظائف لمدة سنتين",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "يحتفظ قسم الموارد البشرية بالسير الذاتية للمتقدمين للوظائف لمدة سنتين",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "يحتفظ قسم الموارد البشرية بالسير الذاتية للمتقدمين للوظائف لمدة سنتين",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "يحتفظ قسم الموارد البشرية بالسير الذاتية للمتقدمين للوظائف لمدة سنتين",
+   "value": false
+  }
+ }
+}

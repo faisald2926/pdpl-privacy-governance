@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.42,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'sales.order_items' في النظام 'Rawabi Retail' يحتوي على معلومات مرتبطة بالطلبات والتجارة، ويحتوي على بيانات شخصية ومستوى حماية عالٍ.",
+  "about_en": "The table 'sales.order_items' in the system 'Rawabi Retail' contains information related to orders and commerce, and includes personal data with a high protection level.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية في 5 من 7 أعمدة، مع تصنيف NDMO كـ 'سرية' وتحت مراجعة.",
+   "يحتوي الجدول على مراجع خارجية إلى جداول أخرى (sales.orders و catalog.products)، مما قد يزيد من مساحة البيانات الشخصية.",
+   "يوجد 0.2% من قيم 'line_total' خارج النطاق المعقول، مما يستدعي مراجعة دورية.",
+   "جميع الأعمدة معلنة كـ 'pending review'، مما يشير إلى الحاجة إلى مراجعة شاملة."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data in 5 out of 7 columns, with NDMO classified as 'confidential' and pending review.",
+   "The table contains foreign references to other tables (sales.orders and catalog.products), which may expand the scope of personal data.",
+   "0.2% of 'line_total' values are out of the reasonable range, requiring periodic review.",
+   "All columns are marked as 'pending review', indicating the need for a comprehensive review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'sales.order_items' وما نوع البيانات الشخصية التي يتم تخزينها فيه؟",
+   "هل يتم الوصول إلى البيانات في الجدول من خلال أدوار محددة أو من خلال مراجع خارجية غير محدودة؟",
+   "ما هي سياسة الاحتفاظ بالبيانات في الجدول وما هي مدة الاحتفاظ بها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'sales.order_items' table and what type of personal data is stored in it?",
+   "Is access to the data in the table restricted to specific roles or is it accessible through external references without limits?",
+   "What is the data retention policy for the table and what is the retention period?"
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.2,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "addresses",
+    "value": "street_address"
+   },
+   {
+    "quote": "phone numbers",
+    "value": "phone"
+   },
+   {
+    "quote": "associations",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "personally identifiable information",
+    "value": "full_name"
+   },
+   {
+    "quote": "identifying data",
+    "value": "full_name"
+   },
+   {
+    "quote": "name",
+    "value": "full_name"
+   },
+   {
+    "quote": "phone numbers",
+    "value": "phone"
+   },
+   {
+    "quote": "addresses",
+    "value": "street_address"
+   }
+  ]
+ }
+}

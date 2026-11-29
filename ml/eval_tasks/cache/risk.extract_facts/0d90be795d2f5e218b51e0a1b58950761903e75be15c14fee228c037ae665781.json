@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.36,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "will be published in 2027",
+   "value": "until 2027"
+  },
+  "access_scope": {
+   "quote": "carried out by FRANET contractors",
+   "value": "team"
+  }
+ }
+}

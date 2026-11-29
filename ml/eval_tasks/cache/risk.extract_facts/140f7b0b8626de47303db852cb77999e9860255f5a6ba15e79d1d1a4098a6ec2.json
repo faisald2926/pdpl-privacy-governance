@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.4,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "We may use personal data to train, test, fine tune or use artificial intelligence (AI) models and tools that support our work",
+    "field": "data_types"
+   },
+   {
+    "quote": "AI is used to assist authorised DVSA colleagues involved in enforcement, security, investigations and information management",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Your data is not subject to profiling as defined in data protection legislation",
+    "field": "profiling"
+   }
+  ],
+  "purpose_category": "other",
+  "data_types": [
+   "unknown"
+  ]
+ }
+}

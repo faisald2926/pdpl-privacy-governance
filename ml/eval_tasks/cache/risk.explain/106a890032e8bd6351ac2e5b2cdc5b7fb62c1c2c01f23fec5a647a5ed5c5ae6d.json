@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.59,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "المخاطر الخصوصية المتبقية ما زالت مرتفعة جداً لأن المخاطر الأصلية كانت مرتفعة جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed to be unknown, which means we cannot confirm if they apply.",
+    "ar": "المؤشرات المطلوبة لإجراء تقييم DPIA مُفترض أنها غير معروفة، مما يعني أنه لا يمكن التأكيد على تطبيقها."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Automated decision-making and likely serious harm to privacy are factors that contribute to the high risk.",
+    "ar": "اتخاذ قرارات تلقائية واحتمال حدوث ضرر خطير على الخصوصية عوامل تساهم في المخاطر العالية."
+   },
+   {
+    "factor_ids": [
+     "SEV-02",
+     "SEV-04",
+     "SEV-08",
+     "SEV-09"
+    ],
+    "en": "Sensitive data types like biometric, health, financial, and precise location data increase the severity of the risk.",
+    "ar": "أنواع البيانات الحساسة مثل البيانات البيومترية والصحية والمالية والتحديد الدقيق للموقع تزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "Data being transferred outside the Kingdom, no defined retention period, continuous monitoring, and linking datasets increase the likelihood of the risk.",
+    "ar": "نقل البيانات خارج المملكة، عدم وجود فترة احتفاظ محددة، مراقبة مستمرة، وربط البيانات بين مصادر مختلفة يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Broad internal access to data increases the likelihood of the risk.",
+    "ar": "الوصول الداخلي الواسع إلى البيانات يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "missing_facts"
+    ],
+    "en": "Missing facts like purpose, data categories, and retention period prevent a complete assessment.",
+    "ar": "غياب المعلومات مثل الغرض، ونوع البيانات، وفترة الاحتفاظ تمنع إجراء تقييم كامل."
+   }
+  ]
+ }
+}

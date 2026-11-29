@@ -1,0 +1,1 @@
+{"content": "لتحديد نطاقات البيانات لدينا، يمكننا البحث عن جميع النطاقات (Domains) المُسجلة في النظام. إليك الخطوة الأولى:", "tool_calls": [{"name": "list_domains", "arguments": {}}], "seconds": 1.323, "prompt_tokens": 3440, "output_tokens": 48}

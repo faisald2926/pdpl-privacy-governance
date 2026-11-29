@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.19,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'hr.employees' في نظام 'Rawabi Retail' يحتوي على 650 صفًا من بيانات الموظفين. البيانات حساسة وتشمل معلومات شخصية مثل الاسم الكامل، تاريخ الميلاد، والجنسية. يحتوي الجدول على 30 عمودًا، منها 27 عمودًا شخصيًا و30 عمودًا قيد المراجعة. قيمة البيانات منخفضة بنسبة 75 من 100.",
+  "about_en": "The 'hr.employees' table in the 'Rawabi Retail' system contains 650 rows of employee data. The data is sensitive and includes personal information such as full name, date of birth, and nationality. The table has 30 columns, of which 27 are personal and 30 are under review. The data value score is 75 out of 100.",
+  "privacy_points_ar": [
+   "البيانات الحساسة: استخدام مقيد بالغرض فقط",
+   "7.0% من القيم المحمولة بصيغة غير موحدة",
+   "2.2% من قيم رقم الهوية الوطنية لا تجتاز رقم التحقق",
+   "1.8% من manager_emp_id فارغة"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: Purpose-limited use only",
+   "7.0% of mobile values in a non-standard format",
+   "2.2% of national ID values fail the checksum",
+   "1.8% of manager_emp_id are empty"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'hr.employees'؟",
+   "من لديه حق الوصول إلى البيانات؟",
+   "مدة احتفاظ البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'hr.employees' table?",
+   "Who has access to the data?",
+   "How long is the data retained?"
+  ]
+ }
+}

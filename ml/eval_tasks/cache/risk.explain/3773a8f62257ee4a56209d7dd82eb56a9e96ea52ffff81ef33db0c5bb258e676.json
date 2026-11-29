@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.75,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity and likelihood are both low, and no safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن القسوة والاحتمال منخفضة، ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T05"
+    ],
+    "en": "Processing personal data using new technologies is a factor that could increase risk, but the residual level remains Low.",
+    "ar": "التعامل مع بيانات شخصية باستخدام تقنيات جديدة هو عامل قد يزيد المخاطر، ولكن مستوى المخاطر المتبقي يبقى منخفضًا."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with less-known failure modes increases the likelihood of issues, but the residual risk is still Low.",
+    "ar": "التقنيات الجديدة ذات الاحتمالات الفشل غير المعروفة تزيد من احتمال المشكلات، ولكن المخاطر المتبقيه لا تزال منخفضة."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing personal data is missing, which is a required fact to fully assess the risk.",
+    "ar": "الغرض من معالجة بيانات شخصية غير متوفر، وهو حقيقة ضرورية لتقييم المخاطر بشكل كامل."
+   }
+  ]
+ }
+}

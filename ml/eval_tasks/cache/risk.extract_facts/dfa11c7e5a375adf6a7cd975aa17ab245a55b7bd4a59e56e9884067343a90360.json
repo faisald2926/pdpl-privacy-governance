@@ -1,0 +1,39 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.95,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "prevent, deter or manage possible threats to order and security",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "video recorded images (real time and recorded sequences)",
+    "field": "data_types"
+   },
+   {
+    "quote": "time, date and location of people and vehicles",
+    "field": "data_types"
+   },
+   {
+    "quote": "In accordance with Article 10 of Regulation (EU) 2018/1725",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "When necessary, DG SAFE retains certain CCTV footage for 30 days",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the footage used for a security investigation, the images are retained for the duration of the undertaking and, when relevant, archived along with the investigation for up to 10 years",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "geolocation",
+   "photo"
+  ]
+ }
+}

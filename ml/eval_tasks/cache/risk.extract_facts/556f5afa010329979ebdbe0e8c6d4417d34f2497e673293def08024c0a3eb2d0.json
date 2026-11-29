@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.31,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The purpose of the processing of the personal data is to collect comparable data",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to support the EU in protecting the fundamental rights of persons with Roma or Travellers background",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the personal data of respondents collected in the three accession countries (Albania, North Macedonia and Serbia) by the local polling agencies will be processed in those third countries",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "In this case, in accordance with the personal data protection provisions included in the contract signed between FRA and Ipsos, adequate safeguards will be in place",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "the agency will double-check that the data set does not contain any personal data",
+    "field": "data_types"
+   },
+   {
+    "quote": "Any personal data detected as a part of this process will be deleted by the end of contract with the contractor (17 March 2025)",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the anonymised dataset will be stored indefinitely",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "legal_basis": "another_law",
+  "transfers_outside_ksa": true,
+  "retention_period": "indefinite",
+  "data_types": [
+   "free_text_personal"
+  ]
+ }
+}

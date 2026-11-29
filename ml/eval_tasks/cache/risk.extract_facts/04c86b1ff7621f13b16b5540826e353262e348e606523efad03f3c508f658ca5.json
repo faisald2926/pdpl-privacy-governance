@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.62,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "health condition",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

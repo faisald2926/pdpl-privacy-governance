@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.58,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على معلومات حول الأقسام في نظام Rawabi Retail.",
+  "about_en": "This table contains information about departments in the Rawabi Retail system.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية",
+   "يحتوي على بيانات سرية",
+   "6 أعمدة لا تزال قيد المراجعة",
+   "يحتوي على علاقات مع جداول أخرى"
+  ],
+  "privacy_points_en": [
+   "Contains personal data",
+   "Contains confidential data",
+   "6 columns are still under review",
+   "Has relationships with other tables"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات المفقودة أو غير الواضحة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for this table?",
+   "What missing or unclear data is in this table?"
+  ]
+ }
+}

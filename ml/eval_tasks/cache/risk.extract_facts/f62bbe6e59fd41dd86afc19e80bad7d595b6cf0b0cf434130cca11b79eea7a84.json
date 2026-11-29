@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.34,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Newsletter list (names and emails)",
+    "field": "data_types"
+   },
+   {
+    "quote": "sent through a local email service",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "consent-based",
+    "field": "legal_basis"
+   }
+  ],
+  "purpose_category": "marketing",
+  "legal_basis": "consent",
+  "data_types": [
+   "full_name",
+   "email"
+  ]
+ }
+}

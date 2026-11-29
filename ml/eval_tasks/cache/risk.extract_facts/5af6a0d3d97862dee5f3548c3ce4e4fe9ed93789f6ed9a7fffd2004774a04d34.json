@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.77,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "These codes can be entered into the online Check someone’s Immigration Status service",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "This data is retrieved by View and Prove from the Home Office Person Centric Data Platform (PCDP)",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "Underlying data inclusive of audit insight, is retained only as long as it is required for operational purposes",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "The View and Prove service processes identity and immigration status data",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "This data is retrieved by View and Prove from the Home Office Person Centric Data Platform (PCDP)",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "Underlying data inclusive of audit insight, is retained only as long as it is required for operational purposes",
+   "value": false
+  }
+ }
+}

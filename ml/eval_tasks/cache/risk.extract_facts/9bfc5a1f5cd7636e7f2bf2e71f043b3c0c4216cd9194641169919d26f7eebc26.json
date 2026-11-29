@@ -1,0 +1,59 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Patient records with diagnoses and medication",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "for 300,000 patients",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "300,000 patients",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "Patient records with diagnoses",
+    "field": "health_condition"
+   },
+   {
+    "quote": "diagnoses and medication",
+    "field": "medication"
+   },
+   {
+    "quote": "hosted by a processor and shared with insurers",
+    "field": "recipients"
+   },
+   {
+    "quote": "every staff member can open them",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_subjects_count": 300000,
+  "recipients": [
+   {
+    "name": "Hosting processor",
+    "role": "processor"
+   },
+   {
+    "name": "Insurers",
+    "role": "independent_controller"
+   }
+  ],
+  "access_scope": "organisation_wide",
+  "data_types": [
+   "health_condition",
+   "medication"
+  ]
+ },
+ "frontier_request": "r0026"
+}

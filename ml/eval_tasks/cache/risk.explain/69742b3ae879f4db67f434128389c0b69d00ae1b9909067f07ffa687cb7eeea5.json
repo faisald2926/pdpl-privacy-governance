@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 13.28,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر المتبقي للخصوصية مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data (DPIA-T01) and sensitive data as defined in PDPL Art. 1(11) (SEV-01) are assumed to be present.",
+    "ar": "التعامل مع البيانات الحساسة (DPIA-T01) والبيانات الحساسة وفقاً لنص PDPL المادة 1(11) (SEV-01) مُفترض أن تكون موجودة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Collecting, comparing or linking two or more datasets from different sources (DPIA-T02) and linking datasets from different sources (LIK-06) are assumed to be present.",
+    "ar": "جمع البيانات أو مقارنتها أو ربط بيانات من مصادر مختلفة (DPIA-T02) وربط بيانات من مصادر مختلفة (LIK-06) مُفترض أن تكون موجودة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Processing that by its nature requires continuous monitoring of people (DPIA-T04) and continuous monitoring of individuals (LIK-05) are assumed to be present.",
+    "ar": "التعامل الذي يتطلب مراقبة مستمرة للأفراد (DPIA-T04) ومراقبة مستمرة للأفراد (LIK-05) مُفترض أن تكون موجودة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Processing personal data using new technologies (DPIA-T05) and new technology with less-known failure modes (LIK-07) are assumed to be present.",
+    "ar": "التعامل مع البيانات الشخصية باستخدام تقنيات جديدة (DPIA-T05) وتقنيات جديدة مع عيوب غير معروفة (LIK-07) مُفترض أن تكون موجودة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "LIK-09"
+    ],
+    "en": "Making decisions based on automated processing (DPIA-T06) and marketing or profiling use of the data (LIK-09) are assumed to be present.",
+    "ar": "اتخاذ قرارات بناءً على المعالجة الآلية (DPIA-T06) واستخدام البيانات في التسويق أو التصنيف (LIK-09) مُفترض أن تكون موجودة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-01",
+     "LIK-03",
+     "LIK-04"
+    ],
+    "en": "Likely serious harm to privacy (DPIA-T07) and data being disclosed to other controllers or entities (LIK-01), data transferred outside the Kingdom (LIK-03), and no defined retention period (LIK-04) are assumed to be present.",
+    "ar": "الخطر المحتمل للخصوصية (DPIA-T07) وبيانات تُعرض للإفصاح لجهات أخرى (LIK-01) وبيانات تُنقل خارج المملكة (LIK-03) وعدم وجود فترة احتفاظ محددة (LIK-04) مُفترض أن تكون موجودة."
+   }
+  ]
+ }
+}

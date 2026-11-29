@@ -1,0 +1,66 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.8,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "بموجب القانون، يجب على جميع شركات الخطوط الجوية الدولية من وإلى أستراليا إكمال عملية عملية إنجاز المعاملات المتقدمة للركاب (APP)",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "وتقوم شركات الخطوط الجوية بجمع معلوماتك الشخصية من خلال عملية تسجيل الوصول نيابة عن دائرة الشؤون الداخلية الأسترالية (الدائرة) وتقديمها إلى الدائرة",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "وتستخدم الدائرة معلوماتك الشخصية للمساعدة في انجاز المعاملات الحدودية عند الدخول إلى أستراليا أو مغادرتها",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "وقد تقدم الدائرة معلوماتك الشخصية إلى كيانات ووكالات حكومية أخرى حسب الاقتضاء أو المسموح به بموجب القانون الأسترالي",
+    "field": "recipients"
+   },
+   {
+    "quote": "وقد يعني فشلك في تقديم معلوماتك الشخصية أنك غير قادر على السفر",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يتم التعامل مع المعلومات الشخصية من قبل الدائرة وفقا لمبادئ الخصوصية الأسترالية المدرجة في Privacy Act 1988",
+    "field": "legal_basis"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "collection_sources": [
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "public_entity",
+    "role": "independent_controller"
+   }
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "passport_number",
+   "national_id",
+   "email",
+   "phone",
+   "national_address",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "card_token_or_last4",
+   "salary_income",
+   "credit_info",
+   "transaction_amount"
+  ]
+ }
+}

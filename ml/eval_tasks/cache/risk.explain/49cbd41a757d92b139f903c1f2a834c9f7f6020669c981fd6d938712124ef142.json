@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.61,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources and linking datasets from different sources are both factors that contribute to the high risk.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة وربط قواعد بيانات من مصادر مختلفة هما عوامل تساهم في المخاطر العالية."
+   },
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The presence of official identity numbers or documents increases the risk of identity fraud.",
+    "ar": "وجود أرقام الهوية الرسمية أو الوثائق تزيد من مخاطر الاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk level is very high, which means there is a high chance of serious harm to privacy.",
+    "ar": "مستوى المخاطر الأصلية مرتفع جداً، مما يعني أن هناك احتمال كبير لحدوث ضرر جسيم للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is a factor that increases the risk level.",
+    "ar": "مراقبة الأفراد بشكل مستمر هي عامل يزيد من مستوى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "automated_decisions"
+    ],
+    "en": "Automated decisions and the lack of information on automated decisions are assumed factors that contribute to the risk.",
+    "ar": "القرارات الآلية وغياب المعلومات حول القرارات الآلية هي عوامل مُفترضَة تساهم في المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "continuous_monitoring"
+    ],
+    "en": "Continuous monitoring and the lack of information on continuous monitoring are assumed factors that contribute to the risk.",
+    "ar": "المراقبة المستمرة وغياب المعلومات حول المراقبة المستمرة هي عوامل مُفترضَة تساهم في المخاطر."
+   }
+  ]
+ }
+}

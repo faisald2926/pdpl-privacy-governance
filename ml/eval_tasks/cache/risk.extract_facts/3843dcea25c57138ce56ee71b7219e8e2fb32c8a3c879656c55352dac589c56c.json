@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.34,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "حالة الإعاقة",
+    "value": "disability"
+   },
+   {
+    "quote": "اللغات المستخدمة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "الالتحاق",
+    "value": "education"
+   },
+   {
+    "quote": "جودة التدريس والبيئة المدرسية",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "المشاعر تجاه المدرسة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "مشاركة الوالدين",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "التنمر والتغيب عن المدرسة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "بيئة التعلم المنزلية",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "الوقت المستغرق في الواجبات المنزلية",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "الأنشطة خارج المدرسة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "السلوكيات غير الصحيحة",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "أهداف الحياة",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

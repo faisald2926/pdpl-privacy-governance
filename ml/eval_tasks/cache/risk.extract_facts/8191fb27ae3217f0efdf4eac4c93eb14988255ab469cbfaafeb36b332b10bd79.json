@@ -1,0 +1,61 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "سجلات المرضى بالتشخيص والأدوية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "سجلات المرضى بالتشخيص",
+    "field": "health_condition"
+   },
+   {
+    "quote": "بالتشخيص والأدوية",
+    "field": "medication"
+   },
+   {
+    "quote": "لـ300,000 مريض",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "300,000 مريض",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "مستضافة لدى جهة معالجة ومشاركة مع شركات التأمين",
+    "field": "recipients"
+   },
+   {
+    "quote": "يمكن لكل الموظفين فتحها",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "data_subjects_count": 300000,
+  "recipients": [
+   {
+    "name": "جهة معالجة (استضافة)",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "name": "شركات التأمين",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "access_scope": "organisation_wide",
+  "data_types": [
+   "health_condition",
+   "medication"
+  ]
+ },
+ "frontier_request": "r0060"
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "iban", "type_key": "iban"}}], "seconds": 1.374, "prompt_tokens": 2096, "output_tokens": 27}

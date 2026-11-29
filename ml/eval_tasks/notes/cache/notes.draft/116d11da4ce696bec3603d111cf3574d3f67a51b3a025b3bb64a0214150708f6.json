@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.46,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 6952 rows of personal data on addresses of customers in the Rawabi Retail system. The data is categorized as personal and secret.",
+  "about_en": "This table contains 6952 rows of personal data on addresses of customers in the Rawabi Retail system. The data is categorized as personal and secret.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على 12 عمودًا من البيانات الشخصية و15 عمودًا قيد المراجعة.",
+   "2. يتطلب تحديد الموقع الدقيق موافقة.",
+   "3. 3.0% من عمود postal_code فارغة."
+  ],
+  "privacy_points_en": [
+   "1. The table contains 12 personal data columns and 15 columns under review.",
+   "2. Precise location requires consent.",
+   "3. 3.0% of the postal_code column is empty."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. ما هي سياسة الوصول إلى البيانات؟",
+   "3. ما هي سياسة الاحتفاظ بالبيانات؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. What is the access policy to the data?",
+   "3. What is the retention policy for the data?"
+  ]
+ }
+}

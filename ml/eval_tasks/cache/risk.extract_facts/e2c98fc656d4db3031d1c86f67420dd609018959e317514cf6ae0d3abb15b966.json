@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.43,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "عدادات ذكية ترسل الاستهلاك لمليون منزل باستمرار",
+    "name": "عدادات ذكية",
+    "role": "processor",
+    "country": "السعودية"
+   }
+  ],
+  "access_scope": {
+   "quote": "تُربط القراءات ببيانات الفوترة",
+   "value": "organisation_wide"
+  }
+ }
+}

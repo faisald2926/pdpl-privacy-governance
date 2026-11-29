@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.61,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the automated decision-making process lacks human review, but a DPIA is required to ensure compliance.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن اتخاذ القرار بالاعتماد على المعالجة الآلية لا يحتوي على مراجعة بشرية، ولكن يتم الطلب من إعداد تحليل تقييم تأثير البيانات (DPIA) لضمان الامتثال.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review increase the risk level, but the residual level remains Low due to the overall low severity and likelihood.",
+    "ar": "القرارات الآلية دون مراجعة بشرية تزيد من مستوى المخاطر، ولكن مستوى المخاطر المتبقي منخفض بسبب درجة الخطورة والاحتمال المنخفضة بشكل عام."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06"
+    ],
+    "en": "The system uses automated processing for decisions, which is a trigger for a DPIA.",
+    "ar": "النظام يستخدم المعالجة الآلية لاتخاذ القرارات، وهذا يُعتبر سببًا لإجراء تحليل تقييم تأثير البيانات (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is a required fact to finalize the assessment.",
+    "ar": "غرض المعالجة غير محدد، وهو معلومة ضرورية لتحديد المراجعة النهائية."
+   },
+   {
+    "factor_ids": [
+     "written DPIA required"
+    ],
+    "en": "A written DPIA is required to ensure compliance with privacy regulations.",
+    "ar": "يُطلب إعداد تحليل تقييم تأثير البيانات (DPIA) كتابيًا لضمان الامتثال للقوانين الخاصة بالخصوصية."
+   },
+   {
+    "factor_ids": [
+     "safeguards applied"
+    ],
+    "en": "No safeguards were applied, which means the inherent risk level is based on the severity and likelihood factors only.",
+    "ar": "لم تُستخدم أي ضمانات، مما يعني أن مستوى المخاطر الأصلية يعتمد فقط على عوامل الخطورة والاحتمال."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Some factors were assumed due to missing information, which may affect the final assessment.",
+    "ar": "تم افتراض بعض العوامل بسبب عدم توفر المعلومات، والتي قد تؤثر على التقييم النهائي."
+   }
+  ]
+ }
+}

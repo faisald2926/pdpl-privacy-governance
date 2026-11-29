@@ -1,0 +1,51 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "National IDs",
+    "field": "national_id"
+   },
+   {
+    "quote": "family details",
+    "field": "family_member"
+   },
+   {
+    "quote": "three million citizens",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "of three million citizens",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "shared with another public entity",
+    "field": "recipients"
+   },
+   {
+    "quote": "another public entity",
+    "field": "controller_type"
+   }
+  ],
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 3000000,
+  "recipients": [
+   {
+    "name": "another public entity",
+    "role": "public_entity",
+    "country": null
+   }
+  ],
+  "data_types": [
+   "national_id",
+   "family_member"
+  ]
+ },
+ "frontier_request": "r0011"
+}

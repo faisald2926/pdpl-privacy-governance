@@ -1,0 +1,90 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.04,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "live camera images",
+    "value": "photo"
+   },
+   {
+    "quote": "biometric templates",
+    "value": "biometric"
+   },
+   {
+    "quote": "Watchlist data",
+    "value": "national_id"
+   },
+   {
+    "quote": "data held",
+    "value": "full_name"
+   },
+   {
+    "quote": "data held",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "data held",
+    "value": "nationality"
+   },
+   {
+    "quote": "data held",
+    "value": "gender"
+   },
+   {
+    "quote": "data held",
+    "value": "marital_status"
+   },
+   {
+    "quote": "data held",
+    "value": "family_member"
+   },
+   {
+    "quote": "data held",
+    "value": "tribe_or_ethnicity"
+   },
+   {
+    "quote": "data held",
+    "value": "religion_or_belief"
+   },
+   {
+    "quote": "data held",
+    "value": "political_opinion"
+   },
+   {
+    "quote": "data held",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "data held",
+    "value": "health_condition"
+   },
+   {
+    "quote": "data held",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "data held",
+    "value": "medication"
+   },
+   {
+    "quote": "data held",
+    "value": "blood_type"
+   },
+   {
+    "quote": "data held",
+    "value": "disability"
+   },
+   {
+    "quote": "data held",
+    "value": "sick_leave"
+   },
+   {
+    "quote": "data held",
+    "value": "insurance_policy"
+   }
+  ]
+ }
+}

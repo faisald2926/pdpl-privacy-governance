@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.22,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "treatment and health outcomes of infected children",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "The personal information we collect",
+   "value": "private_entity"
+  }
+ }
+}

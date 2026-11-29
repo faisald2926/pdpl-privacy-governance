@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.56,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مركز طبيبك العام",
+    "name": "Center of Your General Practice",
+    "role": "processor",
+    "country": "England"
+   }
+  ],
+  "access_scope": {
+   "quote": "يجب أن تكون مسجلاً لدى طبيب عام",
+   "value": "organisation_wide"
+  }
+ }
+}

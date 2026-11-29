@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.87,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"catalog.categories\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتعلق بتصنيفات المنتجات، ويُستخدم كمرجع تجاري.",
+  "about_en": "The table \"catalog.categories\" in the system \"Rawabi Retail\" contains information related to product categories and is used as a business reference.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على معلومات داخلية غير شخصية، لكنه يحتوي على مراجع داخلية قد تُستخدم لتحديد معلومات شخصية.",
+   "يحتوي الجدول على مراجع إلى جداول أخرى (categories وproducts)، مما قد يزيد من مسؤولية الخصوصية.",
+   "جميع الأعمدة مُعلقة للتدقيق، مما يتطلب مراجعة شاملة قبل التأكد من الامتثال.",
+   "البيانات المُعلقة لا تزال غير مُصنفة بشكل كامل من حيث مستوى الخصوصية."
+  ],
+  "privacy_points_en": [
+   "The table contains internal non-personal data, but it includes internal references that could be used to identify personal information.",
+   "The table contains references to other tables (categories and products), which may increase privacy responsibility.",
+   "All columns are pending review, requiring a comprehensive review before confirming compliance.",
+   "The pending data is not fully classified in terms of privacy levels yet."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من الجدول \"catalog.categories\"؟",
+   "من لديه الوصول إلى الجدول \"catalog.categories\"؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول \"catalog.categories\"؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table \"catalog.categories\"?",
+   "Who has access to the table \"catalog.categories\"?",
+   "What is the retention period for data in the table \"catalog.categories\"?"
+  ]
+ }
+}

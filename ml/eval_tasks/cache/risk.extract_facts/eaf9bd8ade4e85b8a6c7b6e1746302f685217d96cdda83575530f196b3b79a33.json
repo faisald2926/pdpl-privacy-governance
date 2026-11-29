@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.23,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "PII",
+    "value": "full_name"
+   },
+   {
+    "quote": "U.S citizens",
+    "value": "nationality"
+   },
+   {
+    "quote": "minor children (16 and older)",
+    "value": "age"
+   },
+   {
+    "quote": "foreign citizens",
+    "value": "nationality"
+   },
+   {
+    "quote": "record relevant data",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "color-code signifying the risk",
+    "value": "consent_or_preference"
+   },
+   {
+    "quote": "admission decision",
+    "value": "consent_or_preference"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.23,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا يتم استخدام البيانات الشخصية لأي أهداف تتعلق بالاتخاذ أو اتخاذ قرارات تلقائية",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "العمر والجنس بيانات اختيارية حسب رغبة المتبرع بإضافتها لغرض تحسين تجربة المستخدم",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "لا يمكن للتطبيق تتبع مكانك أو مراقبتك",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "لا يوجد",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "لا يوجد",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "لا يوجد",
+   "value": false
+  }
+ }
+}

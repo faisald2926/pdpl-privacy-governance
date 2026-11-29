@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.81,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Combining data from different sources and linking datasets increases the risk because it can reveal more about individuals.",
+    "ar": "دمج البيانات من مصادر مختلفة وربط المجموعات تزيد المخاطر لأنها قد تكشف المزيد عن الأفراد."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of people and tracking individuals over time raises privacy concerns.",
+    "ar": "مراقبة الأفراد بشكل مستمر ومتابعة الأفراد على مدار الوقت تثير مخاوف خصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technologies and unfamiliar systems can lead to unexpected issues that affect privacy.",
+    "ar": "استخدام تقنيات جديدة ونظم غير مألوفة قد يؤدي إلى مشاكل غير متوقعة تؤثر على الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review can have serious impacts on individuals' privacy.",
+    "ar": "القرارات الآلية دون مراجعة بشرية قد تؤدي إلى تأثيرات خطيرة على خصوصية الأفراد."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk was already very high, which means there is a significant chance of serious harm to privacy.",
+    "ar": "مستوى المخاطر الأصلي مرتفع جداً، مما يعني أن هناك احتمال كبير لحدوث ضرر خطير على الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Data kept indefinitely, used for marketing, and shared widely within the organization increase the risk of privacy breaches.",
+    "ar": "الاحتفاظ بالبيانات إلى الأبد واستخدامها للتسويق والمشاركة الواسعة داخل المنظمة تزيد من مخاطر اختراق الخصوصية."
+   }
+  ]
+ }
+}

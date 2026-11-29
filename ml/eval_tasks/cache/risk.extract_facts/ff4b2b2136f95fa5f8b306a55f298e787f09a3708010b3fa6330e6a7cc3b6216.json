@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.46,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a laboratory in the US",
+    "name": "laboratory",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "analysed by a laboratory in the US",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "in the US",
+    "value": "US"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "SMS campaign"}}], "seconds": 0.801, "prompt_tokens": 3311, "output_tokens": 22}

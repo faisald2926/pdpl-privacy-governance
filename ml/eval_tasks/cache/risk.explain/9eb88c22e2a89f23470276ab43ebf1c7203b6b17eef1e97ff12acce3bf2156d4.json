@@ -1,0 +1,65 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.42,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of data being disclosed or used in ways that could cause serious harm.",
+  "summary_ar": "الخطر الخفي للخصوصية مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لاستخدام البيانات أو تسليطها على طريقة قد تؤدي إلى ضرر كبير.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-03",
+     "SEV-05"
+    ],
+    "en": "Processing involves sensitive data, which can cause severe social harm or financial loss.",
+    "ar": "المعالجة تشمل بيانات حساسة قد تؤدي إلى ضرر اجتماعي خطير أو خسارة مالية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Data is likely to be shared with others, used for marketing, or accessed widely within the organization.",
+    "ar": "البيانات قد تُشارك مع أطراف أخرى، تُستخدم في تسويق، أو تُستعرض بشكل واسع داخل المنظمة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-07",
+     "SEV-A2"
+    ],
+    "en": "There is a high risk of serious harm due to the nature of the processing and potential for automated decisions without human review.",
+    "ar": "هناك خطر مرتفع لضرر كبير بسبب طبيعة المعالجة واحتمال اتخاذ قرارات تلقائية دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the risk of privacy breaches.",
+    "ar": "ربط بيانات من مصادر مختلفة يزيد من خطر اختراق الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the risk of privacy violations.",
+    "ar": "الرصد المستمر للأفراد مُفترض، مما يزيد من خطر انتهاك الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Use of new technology with unknown failure modes adds to the risk.",
+    "ar": "استخدام تقنيات جديدة ذات عيوب غير معروفة يزيد من الخطر."
+   }
+  ]
+ }
+}

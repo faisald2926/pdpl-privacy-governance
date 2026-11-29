@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.42,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "commercial databases and analytical products",
+    "name": "commercial databases and analytical products",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "access_scope": {
+   "quote": "ICE personnel",
+   "value": "organisation_wide"
+  }
+ }
+}

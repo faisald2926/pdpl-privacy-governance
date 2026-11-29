@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.16,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "tax obligations",
+    "value": "salary_income"
+   },
+   {
+    "quote": "child support",
+    "value": "family_member"
+   },
+   {
+    "quote": "Working for Families",
+    "value": "family_member"
+   },
+   {
+    "quote": "Family Boost",
+    "value": "family_member"
+   },
+   {
+    "quote": "publicly available on open-source websites",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "social media",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "Trade Me search",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

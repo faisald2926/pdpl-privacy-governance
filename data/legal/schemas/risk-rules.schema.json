@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mizan.local/schemas/legal/risk-rules.schema.json",
+  "title": "Risk module rules (risk-rules.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "last_verified", "approval", "facts_schema", "parameters", "principles", "levels",
+               "required_facts", "dpia_triggers", "severity", "likelihood", "mitigations",
+               "severity_mitigation_limits", "matrix", "review_priority", "reassessment_triggers", "explanation_templates"],
+  "properties": {
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "last_verified": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "approval": {"type": "object", "required": ["status"], "properties": {"status": {"enum": ["pending_specialist_approval", "approved"]}, "note": {"type": "string"}}},
+    "facts_schema": {"type": "string"},
+    "parameters": {
+      "type": "object",
+      "required": ["large_volume_threshold"],
+      "additionalProperties": {
+        "type": "object", "required": ["value", "citation", "explanation"],
+        "properties": {"value": {"type": "number"}, "citation": {"$ref": "#/$defs/citation"}, "explanation": {"$ref": "#/$defs/localized"}}
+      }
+    },
+    "principles": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "citation", "rule", "explanation"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^RISK-P-\\d{3}$"},
+          "citation": {"$ref": "#/$defs/citation"},
+          "related_articles": {"$ref": "#/$defs/related"},
+          "rule": {"type": "string"},
+          "explanation": {"$ref": "#/$defs/localized"}
+        }
+      }
+    },
+    "levels": {
+      "type": "object", "required": ["likelihood", "severity", "risk"],
+      "properties": {
+        "likelihood": {"type": "array", "minItems": 4, "maxItems": 4},
+        "severity": {"type": "array", "minItems": 4, "maxItems": 4},
+        "risk": {"type": "array", "minItems": 4, "maxItems": 4}
+      }
+    },
+    "required_facts": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["path", "citation", "en", "ar"],
+        "properties": {
+          "path": {"type": "string"},
+          "citation": {"$ref": "#/$defs/citation"},
+          "empty_is_missing": {"type": "boolean"},
+          "undetermined_is_missing": {"type": "boolean"},
+          "en": {"type": "string"}, "ar": {"type": "string"}
+        }
+      }
+    },
+    "dpia_triggers": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/rule", "properties": {"id": {"pattern": "^DPIA-T\\d{2}$"}}}},
+    "severity": {
+      "type": "object", "additionalProperties": false, "required": ["base_level", "base_explanation", "floors", "aggravating"],
+      "properties": {
+        "base_level": {"type": "integer", "minimum": 1, "maximum": 4},
+        "base_explanation": {"$ref": "#/$defs/localized"},
+        "floors": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/rule"}, {"required": ["level"], "properties": {"id": {"pattern": "^SEV-\\d{2}$"}, "level": {"type": "integer", "minimum": 1, "maximum": 4}}}]}},
+        "aggravating": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/rule"}, {"required": ["add"], "properties": {"id": {"pattern": "^SEV-A\\d$"}, "add": {"type": "integer", "minimum": 1}}}]}}
+      }
+    },
+    "likelihood": {
+      "type": "object", "additionalProperties": false, "required": ["factors", "scale", "scale_citation"],
+      "properties": {
+        "factors": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/rule"}, {"required": ["points"], "properties": {"id": {"pattern": "^LIK-\\d{2}$"}, "points": {"type": "integer", "minimum": 1}}}]}},
+        "scale": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["min_points", "level"], "properties": {"min_points": {"type": "integer", "minimum": 0}, "level": {"type": "integer", "minimum": 1, "maximum": 4}}}},
+        "scale_citation": {"$ref": "#/$defs/citation"}
+      }
+    },
+    "mitigations": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "citation", "applies_if", "reduces", "amount", "en", "ar", "explanation"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^MIT-[A-Z-]+$"},
+          "citation": {"$ref": "#/$defs/citation"},
+          "related_articles": {"$ref": "#/$defs/related"},
+          "applies_if": {"type": ["object", "boolean"]},
+          "reduces": {"enum": ["likelihood_points", "severity_levels"]},
+          "amount": {"type": "integer", "minimum": 1},
+          "en": {"type": "string"}, "ar": {"type": "string"},
+          "explanation": {"$ref": "#/$defs/localized"}
+        }
+      }
+    },
+    "severity_mitigation_limits": {
+      "type": "object", "required": ["id", "max_total_reduction", "floor_if_sensitive", "floor_otherwise"],
+      "properties": {"id": {"type": "string"}, "max_total_reduction": {"type": "integer"}, "floor_if_sensitive": {"type": "integer"}, "floor_otherwise": {"type": "integer"}}
+    },
+    "matrix": {
+      "type": "object", "required": ["citation", "rows"],
+      "properties": {
+        "citation": {"$ref": "#/$defs/citation"},
+        "related_articles": {"$ref": "#/$defs/related"},
+        "rows": {
+          "type": "object", "required": ["1", "2", "3", "4"], "additionalProperties": false,
+          "patternProperties": {"^[1-4]$": {
+            "type": "object", "required": ["1", "2", "3", "4"], "additionalProperties": false,
+            "patternProperties": {"^[1-4]$": {"enum": ["low", "medium", "high", "very_high"]}}
+          }}
+        }
+      }
+    },
+    "review_priority": {
+      "type": "object", "required": ["citation", "levels", "blocked_priority"],
+      "properties": {
+        "citation": {"$ref": "#/$defs/citation"},
+        "levels": {"type": "object", "required": ["low", "medium", "high", "very_high"]},
+        "blocked_priority": {"type": "object", "required": ["priority"]}
+      }
+    },
+    "reassessment_triggers": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "event", "citation", "action", "explanation"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^REASSESS-\\d{2}$"},
+          "event": {"type": "string"},
+          "when": {"type": "object"},
+          "period_days": {"type": "integer"},
+          "citation": {"$ref": "#/$defs/citation"},
+          "action": {"type": "string"},
+          "explanation": {"$ref": "#/$defs/localized"}
+        }
+      }
+    },
+    "explanation_templates": {"type": "object", "additionalProperties": {"$ref": "#/$defs/localized"}}
+  },
+  "$defs": {
+    "localized": {
+      "type": "object", "additionalProperties": false, "required": ["en", "ar"],
+      "properties": {"en": {"type": "string", "minLength": 1}, "ar": {"type": "string", "minLength": 1}}
+    },
+    "citation": {
+      "oneOf": [
+        {"const": "platform_proposed"},
+        {"type": "object", "additionalProperties": false, "required": ["source_id", "article"],
+         "properties": {"source_id": {"type": "string"}, "article": {"type": "string"}}}
+      ]
+    },
+    "related": {"type": "array", "items": {"type": "string"}},
+    "rule": {
+      "type": "object",
+      "required": ["id", "citation", "condition", "explanation"],
+      "properties": {
+        "id": {"type": "string"},
+        "citation": {"$ref": "#/$defs/citation"},
+        "related_articles": {"$ref": "#/$defs/related"},
+        "phase": {"enum": ["after_inherent"]},
+        "condition": {"type": ["object", "boolean"]},
+        "level": {"type": "integer"},
+        "add": {"type": "integer"},
+        "points": {"type": "integer"},
+        "explanation": {"$ref": "#/$defs/localized"}
+      }
+    }
+  }
+}

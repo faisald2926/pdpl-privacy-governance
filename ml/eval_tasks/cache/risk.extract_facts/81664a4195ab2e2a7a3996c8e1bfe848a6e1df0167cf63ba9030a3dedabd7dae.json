@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.09,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "معلومات معروفة عن صحة طفلكم",
+    "value": "patients"
+   },
+   {
+    "quote": "طفلكم",
+    "value": "students"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "طفلكم",
+   "value": 1
+  },
+  "large_scale": {
+   "quote": "لغرض إجراء إحصاء AEDC",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "المدرسة",
+    "value": "third_party"
+   }
+  ]
+ }
+}

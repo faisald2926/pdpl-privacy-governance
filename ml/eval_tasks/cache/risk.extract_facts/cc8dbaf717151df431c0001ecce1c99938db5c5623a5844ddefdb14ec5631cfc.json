@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.99,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "يسأل عن الخبرات التعليمية والتفضيلات",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "التقاط مجموعة واسعة من الأبعاد التعليمية",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "موائمته مع الاحتياجات التنموية والاجتماعية والأكاديمية",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.5,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "المخاطر الخصوصية المتبقية ما زالت مرتفعة جداً لأن المخاطر الأصلية كانت مرتفعة جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-09"
+    ],
+    "en": "The data processed includes sensitive information, health data, and precise location data, which are all high-risk factors.",
+    "ar": "تشمل البيانات المعالجة بيانات حساسة، وبيانات صحية، وبيانات الموقع الدقيقة، وهي جميعها عوامل مرتفعة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-05",
+     "LIK-06",
+     "LIK-07"
+    ],
+    "en": "The data is not retained for a defined period, there is continuous monitoring, and datasets from different sources are linked, which increases the likelihood of risk.",
+    "ar": "لا تُحتفظ البيانات لفترة محددة، وهناك مراقبة مستمرة، وتم ربط بيانات من مصادر مختلفة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, continuous monitoring, and new technologies, which are all triggers for a Data Protection Impact Assessment (DPIA).",
+    "ar": "المعالجة تشمل بيانات حساسة، وربط بيانات من مصادر مختلفة، ومراقبة مستمرة، وتقنيات جديدة، وهي جميعها محفزات لإجراء تقييم تأثير على الخصوصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The data is used for marketing or profiling, and there is broad internal access, which increases the likelihood of risk.",
+    "ar": "تُستخدم البيانات لأغراض تسويقية أو تحليل سلوكية، وهناك وصول واسع داخل المنظمة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "The processing affects a large number of people, and decisions are made solely by automated processing without human review, which increases the severity of the risk.",
+    "ar": "المعالجة تؤثر على عدد كبير من الأشخاص، وتم اتخاذ قرارات بالكامل بواسطة معالجة تلقائية دون مراجعة بشرية، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-09"
+    ],
+    "en": "The data is disclosed to other entities, handled by processors, and may be transferred outside the Kingdom, which increases the likelihood of risk.",
+    "ar": "تُنشر البيانات إلى جهات أخرى، وتم التعامل بها من قبل مُعالجين، وقد تُنقل خارج المملكة، مما يزيد من احتمال المخاطر."
+   }
+  ]
+ }
+}

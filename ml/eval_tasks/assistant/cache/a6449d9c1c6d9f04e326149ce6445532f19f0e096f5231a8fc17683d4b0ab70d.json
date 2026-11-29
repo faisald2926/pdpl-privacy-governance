@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "email address", "category": "personal"}}], "seconds": 6.567, "prompt_tokens": 3434, "output_tokens": 27}

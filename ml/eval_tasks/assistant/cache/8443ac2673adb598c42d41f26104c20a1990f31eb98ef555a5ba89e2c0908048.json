@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_domains", "arguments": {"domain": "health"}}], "seconds": 0.679, "prompt_tokens": 3584, "output_tokens": 19}

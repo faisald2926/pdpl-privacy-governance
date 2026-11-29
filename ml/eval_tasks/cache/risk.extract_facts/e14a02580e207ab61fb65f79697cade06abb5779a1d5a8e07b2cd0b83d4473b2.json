@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.75,
+ "ok": true,
+ "output": {
+  "serious_harm_likely": {
+   "quote": "لا يُعرف إلا اسم النشاط وغرضه",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.33,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "لن تزود أحداً آخر بها",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "الدائرة المذكورة",
+   "value": "organisation_wide"
+  }
+ }
+}

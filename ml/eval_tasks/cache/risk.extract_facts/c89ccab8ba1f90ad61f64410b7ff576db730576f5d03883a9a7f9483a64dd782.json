@@ -1,0 +1,66 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.14,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "name",
+    "value": "full_name"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "sex",
+    "value": "gender"
+   },
+   {
+    "quote": "ethnic group",
+    "value": "tribe_or_ethnicity"
+   },
+   {
+    "quote": "postcode",
+    "value": "postal_code"
+   },
+   {
+    "quote": "vaccination and hepatitis infection status",
+    "value": "health_condition"
+   },
+   {
+    "quote": "results of diagnostic tests for hepatitis B and C",
+    "value": "health_condition"
+   },
+   {
+    "quote": "liver function and disease staging test results",
+    "value": "health_condition"
+   },
+   {
+    "quote": "related health conditions and risk factors",
+    "value": "health_condition"
+   },
+   {
+    "quote": "anti-viral medication prescriptions",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "vaccination history",
+    "value": "health_condition"
+   },
+   {
+    "quote": "diagnosis and treatment of cases of childhood hepatitis",
+    "value": "health_condition"
+   },
+   {
+    "quote": "health outcomes of infected children",
+    "value": "health_condition"
+   },
+   {
+    "quote": "cirrhosis or liver cancer diagnoses",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

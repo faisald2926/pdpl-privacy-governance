@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.84,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "retention_period",
+    "stated": true,
+    "quote": "six years after final action is taken on the file"
+   },
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "access_scope",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

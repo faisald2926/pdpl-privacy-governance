@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "app events", "transfers_outside_ksa": true}}], "seconds": 0.944, "prompt_tokens": 3408, "output_tokens": 32}

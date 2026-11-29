@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.27,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "retained for 24 months",
+   "value": "24 months"
+  },
+  "access_scope": {
+   "quote": "data held by FRA and contractors",
+   "value": "organisation_wide"
+  }
+ }
+}

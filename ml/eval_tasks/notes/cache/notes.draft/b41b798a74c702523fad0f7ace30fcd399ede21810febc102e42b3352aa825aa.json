@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.93,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات بطاقات الدفع المخزنة بشكل غير صحيح، ولا يوجد غرض موثق أو مالك.",
+  "about_en": "This table contains stored full payment card numbers in violation of prohibited storage, and no documented purpose or owner.",
+  "privacy_points_ar": [
+   "1. تخزين أرقام بطاقات الدفع الكاملة في انتهاك للتخزين المحظور.",
+   "2. لا يوجد غرض أو مالك موثق.",
+   "3. لا توجد قيود موثقة على تخزين البيانات."
+  ],
+  "privacy_points_en": [
+   "1. Stored full payment card numbers in violation of prohibited storage.",
+   "2. No documented purpose or owner.",
+   "3. No documented restrictions on data storage."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من هذا الجدول؟",
+   "2. من يملك هذا الجدول؟",
+   "3. ما هي القيود الموجودة على تخزين البيانات في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of this table?",
+   "2. Who owns this table?",
+   "3. What restrictions are in place on data storage in this table?"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.27,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "We generally don’t disclose your personal information to overseas recipients",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "we may use these to inform decisions regarding your payments and allowances",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "We may share information from your assessment report",
+   "value": false
+  }
+ }
+}

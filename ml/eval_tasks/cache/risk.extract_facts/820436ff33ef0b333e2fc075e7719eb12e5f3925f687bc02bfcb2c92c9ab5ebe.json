@@ -1,0 +1,72 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.71,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The purpose of the processing of the personal data is to collect information and data for a research project",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "The fieldwork will entail short scoping interviews and semi-structured qualitative interviews",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "The information from the interviews will feed into the preparation of a report to be published in 2027",
+    "field": "retention_period"
+   },
+   {
+    "quote": "As the interviews will be video and/or audio recorded (upon consent) for quality assurance purposes and automated transcription and translation",
+    "field": "data_types"
+   },
+   {
+    "quote": "voice and/or image of the participant may be processed",
+    "field": "data_types"
+   },
+   {
+    "quote": "This project intends to provide FRA with information concerning the testing, piloting or deployment of AI-supported systems in asylum and immigration procedures in twelve EU Member States",
+    "field": "recipients"
+   },
+   {
+    "quote": "carried out by FRANET contractors across the aforementioned twelve Member States",
+    "field": "recipients"
+   },
+   {
+    "quote": "The interviews will be video and/or audio recorded (upon consent) for quality assurance purposes",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "automated transcription and translation",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "The purpose of the processing of the personal data is to collect information and data for a research project on the ‘Use of artificial intelligence in asylum and immigration procedures’",
+    "field": "new_technology"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "data_subject_categories": [
+   "business_contacts"
+  ],
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "national_id",
+   "email",
+   "phone",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "biometric",
+   "photo",
+   "timestamp",
+   "public_info"
+  ]
+ }
+}

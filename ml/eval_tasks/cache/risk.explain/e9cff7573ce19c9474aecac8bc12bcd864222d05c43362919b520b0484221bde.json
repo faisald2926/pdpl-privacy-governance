@@ -1,0 +1,48 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.79,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is very high and the residual level after safeguards is medium. The review priority is P1 and a DPIA is required. DPIA triggers include processing of sensitive data and likely serious harm to privacy. Severity factors include sensitive data, health data, official identity numbers, financial account data, and large-scale processing. Likelihood factors include data disclosure, processor handling, and data access outside the Kingdom. Safeguards applied include encryption, access-",
+  "summary_ar": "المستوى الجوهري عالي جدًا والمستوى المتبقي بعد الإجراءات الوقائية متوسط. أولوية المراجعة P1 ويتطلب إجراء تقييم تأثير حماية البيانات. عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة والأضرار الجدية المحتملة للخصوصية. عوامل الخطورة تشمل البيانات الحساسة، البيانات الصحية، أرقام الهوية الرسمية، بيانات الحسابات المالية، والمعالجة على نطاق واسع. عوامل الاحتمالية تشمل الكشف عن البيانات، معالجة البيانات نيابة عن المعالج، والوصول إلى البيانات خارج المملكة. الإجراءات الوقائية المطبقة ",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Sensitive data, health data, official identity numbers, and financial account data.",
+    "ar": "البيانات الحساسة، البيانات الصحية، أرقام الهوية الرسمية، وبيانات الحسابات المالية."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing.",
+    "ar": "المعالجة على نطاق واسع."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Data disclosure to other controllers or entities, processors handling data on behalf of the controller, and data access outside the Kingdom.",
+    "ar": "الكشف عن البيانات إلى جهات تحكم أخرى أو كيانات، معالجة البيانات نيابة عن المعالج، والوصول إلى البيانات خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL",
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Encryption, access control, documented safeguards for data transmission, and processor contract.",
+    "ar": "التشفير، التحكم في الوصول، إجراءات آمنة لنقل البيانات، واتفاقية المعالج."
+   }
+  ]
+ }
+}

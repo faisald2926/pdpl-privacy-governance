@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.81,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بيانات كالاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "الجنس",
+    "value": "gender"
+   },
+   {
+    "quote": "الحالة الاجتماعية",
+    "value": "marital_status"
+   },
+   {
+    "quote": "الصور الشخصية",
+    "value": "photo"
+   },
+   {
+    "quote": "بصمة الوجه",
+    "value": "biometric"
+   }
+  ]
+ }
+}

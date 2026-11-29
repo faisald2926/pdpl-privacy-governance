@@ -1,0 +1,71 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 13.65,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed to be true, which means the processing may involve sensitive data, linking datasets, or monitoring people. These factors are unknown but could increase the risk.",
+    "ar": "المحفزات الخاصة بتحليل الخصوصية (DPIA) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تشمل بيانات حساسة أو ربط قواعد بيانات أو مراقبة الأفراد. هذه العوامل غير معروفة ولكنها قد تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors are assumed to be true, which means the data may include sensitive, biometric, or health information, which can cause serious harm.",
+    "ar": "عوامل الخطورة (Severity) مُفترض أنها صحيحة، مما يعني أن البيانات قد تشمل بيانات حساسة أو بيانات بصريّة أو بيانات صحية، والتي يمكن أن تسبب ضررًا جسيمًا."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-05",
+     "LIK-06",
+     "LIK-07"
+    ],
+    "en": "The likelihood factors are assumed to be true, which means the data may be transferred outside the Kingdom, continuously monitored, or linked from different sources, increasing the risk.",
+    "ar": "عوامل الاحتمال (Likelihood) مُفترض أنها صحيحة، مما يعني أن البيانات قد تُنقل خارج المملكة أو تُراقب بشكل مستمر أو تُربط من مصادر مختلفة، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "The DPIA triggers are assumed to be true, which means the processing may involve new technologies, automated decisions, or likely serious harm to privacy, all of which increase the risk.",
+    "ar": "المحفزات الخاصة بتحليل الخصوصية (DPIA) مُفترض أنها صحيحة، مما يعني أن المعالجة قد تشمل تقنيات جديدة أو قرارات تلقائية أو خطر جسيم على الخصوصية، جميعها تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-08",
+     "SEV-09",
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "The severity factors are assumed to be true, which means the data may include financial information, precise location, or large-scale processing, which can lead to serious harm.",
+    "ar": "عوامل الخطورة (Severity) مُفترض أنها صحيحة، مما يعني أن البيانات قد تشمل معلومات مالية أو مواقع دقيقة أو معالجة على نطاق واسع، والتي يمكن أن تؤدي إلى ضرر جسيم."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "The likelihood factors are assumed to be true, which means the data may be disclosed to others, handled by processors, or used for marketing, increasing the risk of exposure.",
+    "ar": "عوامل الاحتمال (Likelihood) مُفترض أنها صحيحة، مما يعني أن البيانات قد تُكشف لغيرها أو تُعالج من قبل مُعالجين أو تُستخدم في تسويق، مما يزيد من خطر التعرض."
+   }
+  ]
+ }
+}

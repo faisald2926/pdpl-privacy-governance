@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.54,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Veterans",
+    "value": "full_name"
+   },
+   {
+    "quote": "dependents",
+    "value": "family_member"
+   },
+   {
+    "quote": "VA employees",
+    "value": "employee_id"
+   },
+   {
+    "quote": "veterans’ claims for compensation",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

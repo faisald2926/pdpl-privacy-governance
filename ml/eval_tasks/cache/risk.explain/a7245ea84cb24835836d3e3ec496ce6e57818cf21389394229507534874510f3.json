@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.46,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is high and the residual level is medium after applying safeguards.",
+  "summary_ar": "المستوى الجوهري عالي والمستوى المتبقي متوسط بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04",
+     "SEV-07"
+    ],
+    "en": "DPIA triggers and severity factors are related to sensitive data, health data, official identity numbers, and identity fraud risk.",
+    "ar": "عوامل DPIA وعوامل الخطورة مرتبطة بالبيانات الحساسة، البيانات الصحية، أرقام الهوية الرسمية، ومخاطر الاحتيال بالهوية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-10"
+    ],
+    "en": "Likelihood factors are related to data disclosure to other controllers or entities, processors handling data on behalf of the controller, and broad internal access.",
+    "ar": "عوامل الاحتمالية مرتبطة بالكشف عن البيانات إلى جهات تحكم أخرى أو كيانات، المعالجين الذين يتعاملون مع البيانات نيابة عن المتحكم، والوصول الواسع الداخلي."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Safeguards applied include role-based, need-to-know access with logging and periodic review, and encryption at rest and in transit.",
+    "ar": "الإجراءات الوقائية المطبقة تشمل الوصول بناءً على الأدوار، مع تسجيل ومراجعة دورية، والتشفير في حالة الراحة وأثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is a sensitive data category that requires extra controls.",
+    "ar": "البيانات الصحية هي فئة حساسة تتطلب إجراءات إضافية."
+   },
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents are a sensitive data category that requires special controls.",
+    "ar": "أرقام الهوية الرسمية أو الوثائق هي فئة حساسة تتطلب إجراءات خاصة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing triggers additional controls.",
+    "ar": "معالجة واسعة النطاق تستدعي إجراءات إضافية."
+   }
+  ]
+ }
+}

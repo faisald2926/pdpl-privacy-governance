@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.39,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data could lead to serious harm, which is a key reason for the high risk.",
+    "ar": "معالجة البيانات الحساسة قد تؤدي إلى ضرر كبير، وهي سبب رئيسي للمخاطر المرتفعة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the risk of exposing personal information.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد من مخاطر إظهار معلومات شخصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is a factor that contributes to the high risk.",
+    "ar": "مراقبة الأفراد بشكل مستمر هي عامل يسهم في المخاطر المرتفعة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technologies increases the risk due to unknown failure modes.",
+    "ar": "استخدام التكنولوجيا الجديدة يزيد المخاطر بسبب عدم معرفة الطرق الفاشلة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review can lead to serious privacy issues.",
+    "ar": "القرارات الآلية دون مراجعة بشرية قد تؤدي إلى مشاكل كبيرة في الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "SEV-09"
+    ],
+    "en": "Likely serious harm to privacy and precise location data contribute to the high risk.",
+    "ar": "الضرر الكبير المحتمل للخصوصية ومعلومات الموقع الدقيقة تسهم في المخاطر المرتفعة."
+   }
+  ]
+ }
+}

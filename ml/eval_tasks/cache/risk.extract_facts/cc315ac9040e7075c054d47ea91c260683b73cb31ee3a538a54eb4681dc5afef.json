@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.87,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "دائرة التربية والتعليم في NSW",
+    "name": "NSW Department of Education",
+    "role": "independent_controller",
+    "country": "السعودية العربية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "جميع البيانات تبقى داخل ’الدائرة‘",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "البيانات تبقى داخل ’الدائرة‘",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "يمكن للتلاميذ إدخال أعمالهم والمعلومات التي تُعرّف بهُويتهم بأمان في NSWEduChat",
+   "value": "need_to_know"
+  }
+ }
+}

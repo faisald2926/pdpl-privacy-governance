@@ -1,0 +1,75 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.06,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "match identifying information of aviation passengers",
+    "field": "data_types"
+   },
+   {
+    "quote": "consolidated and integrated terrorist watch list",
+    "field": "data_types"
+   },
+   {
+    "quote": "minimizing false matches and protecting personally identifiable information",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "TSA would instruct an aircraft operator to process the individual in the normal manner",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "identify the individual for enhanced screening at a security checkpoint",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "deny the individual transport or authorization to enter the airport sterile area",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Records for individuals who are not identified as potential matches by the automated matching tool",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "Records for individuals who are potential or confirmed matches would be retained for no less than seven years",
+    "field": "retention_period"
+   },
+   {
+    "quote": "retained for seven (7) days after the completion of the individual’s directional travel",
+    "field": "retention_period"
+   },
+   {
+    "quote": "retained for no less than seven years after the completion of the individual’s directional travel",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "public_entity_security_judicial",
+  "controller_type": "public_entity",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "passport_number",
+   "nationality",
+   "biometric",
+   "geolocation",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "salary_income"
+  ]
+ }
+}

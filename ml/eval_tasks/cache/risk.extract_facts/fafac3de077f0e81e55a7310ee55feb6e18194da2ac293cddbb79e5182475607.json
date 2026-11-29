@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "fraudulent tax returns",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "fraudulent tax returns",
+    "value": "health_condition"
+   },
+   {
+    "quote": "fraudulent tax returns",
+    "value": "biometric"
+   },
+   {
+    "quote": "fraud, identity theft",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "fraudulent activity",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "fraudulent tax returns",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.39,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and likely serious harm to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وربما تؤدي إلى ضرر خطير على الخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T07"
+    ],
+    "en": "The processing involves sensitive data and likely serious harm to privacy, which are both high-risk factors.",
+    "ar": "تتضمن المعالجة بيانات حساسة وربما تؤدي إلى ضرر خطير على الخصوصية، وهي عوامل خطر عالية."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "Sensitive data, biometric or genetic data, security/criminal data, and health data are all factors that increase the risk.",
+    "ar": "بيانات حساسة، وبيانات بصريّة أو جينيّة، وبيانات الأمن/الجرائم، وبيانات الصحة جميعها عوامل تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-05",
+     "LIK-06",
+     "LIK-07"
+    ],
+    "en": "Data is transferred outside the Kingdom, continuous monitoring is involved, datasets are linked, and new technology is used, all of which increase the risk.",
+    "ar": "تُنقل البيانات خارج المملكة، وتُستخدم مراقبة مستمرة، وتم ربط قواعد بيانات من مصادر مختلفة، وتم استخدام تقنيات جديدة، كلها عوامل تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "continuous_monitoring",
+     "new_technology",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Missing facts include internal access scope, continuous monitoring, new technology, and linking datasets from different sources, which are assumed to be high-risk.",
+    "ar": "الحقائق المفقودة تشمل نطاق الوصول الداخلي، ومراقبة مستمرة، وتقنيات جديدة، وربط قواعد بيانات من مصادر مختلفة، وهي مُفترض أنها عوامل خطر عالية."
+   },
+   {
+    "factor_ids": [
+     "automated_decisions",
+     "serious_harm_likely"
+    ],
+    "en": "Automated decisions and likely serious harm to privacy are missing facts but are assumed to be high-risk.",
+    "ar": "القرارات الآلية والضرر الخطير المحتمل على الخصوصية هي حقائق مفقودة لكنها مُفترض أنها عوامل خطر عالية."
+   },
+   {
+    "factor_ids": [
+     "data_subjects_count",
+     "purpose",
+     "legal_basis",
+     "data_categories"
+    ],
+    "en": "Missing facts include the number of individuals, purpose, legal basis, and data categories, which are assumed to be high-risk.",
+    "ar": "الحقائق المفقودة تشمل عدد الأفراد والغرض والأساس القانوني ونوع البيانات، وهي مُفترض أنها عوامل خطر عالية."
+   }
+  ]
+ }
+}

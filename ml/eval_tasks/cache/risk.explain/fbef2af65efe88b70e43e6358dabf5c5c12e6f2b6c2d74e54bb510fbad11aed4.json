@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.08,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Linking datasets from different sources increases the risk because it can lead to more detailed personal profiles.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد المخاطر لأنه يمكن أن يؤدي إلى إنشاء صور شخصية أكثر تفصيلًا."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Processing financial data can lead to direct financial loss for individuals.",
+    "ar": "معالجة بيانات المدفوعات المالية يمكن أن يؤدي إلى خسائر مالية مباشرة للأشخاص."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "Data being shared with others, transferred outside the country, or used for marketing increases the risk of exposure.",
+    "ar": "البيانات التي تُشارك مع الآخرين أو تُنقل خارج البلاد أو تُستخدم في التسويق تزيد من مخاطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-05",
+     "continuous_monitoring"
+    ],
+    "en": "No defined retention period and continuous monitoring mean data could be kept indefinitely and used for tracking.",
+    "ar": "عدم وجود فترة احتفاظ محددة ورصد مستمر يعني أن البيانات قد تُحتفظ بها إلى الأبد وتُستخدم لتعقب الأفراد."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "serious_harm_likely"
+    ],
+    "en": "The risk is very high because there is a likelihood of serious harm to privacy, even without knowing the exact details.",
+    "ar": "المخاطر مرتفعة جداً لأن هناك احتمال كبير لضرر كبير للخصوصية حتى دون معرفة التفاصيل الدقيقة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05",
+     "continuous_monitoring"
+    ],
+    "en": "Continuous monitoring of individuals is a key factor in the high risk level.",
+    "ar": "رصد الأفراد بشكل مستمر هو أحد العوامل الرئيسية في مستوى المخاطر المرتفع."
+   }
+  ]
+ }
+}

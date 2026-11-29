@@ -1,0 +1,44 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.66,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the inherent risk was already Low and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن مستوى المخاطر الأصلية كان منخفضًا ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The severity factor SEV-07 (identity-fraud risk) is present due to the use of official identity numbers or documents, which is a known risk under PDPL Article 28.",
+    "ar": "عوامل الخطورة في التصنيف (SEV-07) موجودة بسبب استخدام أرقام الهويات الرسمية أو الوثائق، وهي خطورة معروفة بموجب المادة 28 من PDPL."
+   },
+   {
+    "factor_ids": [],
+    "en": "No likelihood factors were identified, meaning there is no data on how likely the identified risk is to occur.",
+    "ar": "لم يتم تحديد أي عوامل لاحتمال حدوث المخاطر، مما يعني عدم وجود بيانات حول مدى احتمال حدوث المخاطر."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, so the residual risk level remains the same as the inherent risk level.",
+    "ar": "لم تُستخدم أي ضمانات، لذلك يبقى مستوى المخاطر المتبقي كما هو في مستوى المخاطر الأصلية."
+   },
+   {
+    "factor_ids": [],
+    "en": "The inherent risk level was Low due to the severity being 2 of 4 and likelihood 1 of 4, resulting in 0 likelihood points.",
+    "ar": "كان مستوى المخاطر الأصلية منخفضًا بسبب أن الخطورة كانت 2 من 4 والاحتمال 1 من 4، مما أدى إلى 0 نقاط احتمال."
+   },
+   {
+    "factor_ids": [],
+    "en": "A DPIA is not required because there are no triggers for a DPIA, and the risk level is Low.",
+    "ar": "لا يتطلب إجراء تقييم تأثير الخصوصية (DPIA) لأن لا توجد محفزات لإجراء DPIA، ولأن مستوى المخاطر منخفض."
+   },
+   {
+    "factor_ids": [],
+    "en": "The review priority is P4, which means it is not urgent and can be addressed at a later time.",
+    "ar": "مستوى الأولوية في المراجعة هو P4، مما يعني أنه غير عاجل ويمكن معالجته في وقت لاحق."
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.16,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "local polling agencies",
+    "name": "local polling agencies",
+    "role": "processor",
+    "country": "Albania, North Macedonia and Serbia"
+   },
+   {
+    "quote": "the agency",
+    "name": "the agency",
+    "role": "processor",
+    "country": "the organisation's country"
+   },
+   {
+    "quote": "FRA and Ipsos",
+    "name": "FRA and Ipsos",
+    "role": "processor",
+    "country": "the organisation's country"
+   }
+  ],
+  "no_recipients": {
+   "quote": "the personal data of respondents collected in the three accession countries",
+   "value": false
+  },
+  "transfers_outside_ksa": {
+   "quote": "processed in those third countries",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "Albania, North Macedonia and Serbia",
+    "value": "Albania, North Macedonia and Serbia"
+   }
+  ],
+  "retention_period": {
+   "quote": "stored indefinitely",
+   "value": "indefinitely"
+  },
+  "access_scope": {
+   "quote": "the agency will double-check",
+   "value": "organisation_wide"
+  }
+ }
+}

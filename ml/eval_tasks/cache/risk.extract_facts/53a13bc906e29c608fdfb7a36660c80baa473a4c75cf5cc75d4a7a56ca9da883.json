@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.48,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "data_subject_categories",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "People are not continuously monitored or tracked."
+   }
+  ]
+ }
+}

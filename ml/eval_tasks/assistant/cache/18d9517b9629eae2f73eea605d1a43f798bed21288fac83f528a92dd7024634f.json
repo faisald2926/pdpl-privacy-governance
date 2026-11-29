@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_sources", "arguments": {"owner": "روابي للتجزئة"}}], "seconds": 0.757, "prompt_tokens": 2328, "output_tokens": 25}

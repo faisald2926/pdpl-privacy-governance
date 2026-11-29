@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.17,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "تحليلات العملاء",
+   "value": "analytics"
+  },
+  "controller_type": {
+   "quote": "مستودع بيانات مستضاف في أيرلندا",
+   "value": "private_entity"
+  }
+ }
+}

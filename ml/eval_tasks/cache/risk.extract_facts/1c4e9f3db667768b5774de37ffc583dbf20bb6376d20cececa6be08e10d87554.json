@@ -1,0 +1,61 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.13,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "select subjects for the Analog missions for analog studies",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "determine eligibility for the Flight Analog Project",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "assess compatibility with research protocol requirements",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "information to determine eligibility for the Flight Analog Project",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "information will be used in conjunction with additional information collected via other downstream processes",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "select subjects for the Analog missions for analog studies",
+    "field": "data_subjects_count"
+   }
+  ],
+  "data_subject_categories": [
+   "other"
+  ],
+  "data_subjects_count": 0,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "username_or_account",
+   "consent_or_preference"
+  ]
+ }
+}

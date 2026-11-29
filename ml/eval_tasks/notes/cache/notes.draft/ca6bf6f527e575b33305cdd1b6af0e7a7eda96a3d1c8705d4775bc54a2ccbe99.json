@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.19,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول 'app.events' في نظام 'Rawabi Retail' يحتوي على 80,000 صف من البيانات الشخصية (PDPL) والبيانات السرية (NDMO) من فئة 'الموقع الدقيق' (precise_location). يحتوي الجدول على 10 أعمدة، 8 منها بيانات شخصية و10 منها قيد المراجعة. قيمة البيانات منخفضة (95 من 100) بسبب الحاجة إلى موافقة على الموقع الدقيق.",
+  "about_en": "This 'app.events' table in the 'Rawabi Retail' system contains 80,000 rows of personal data (PDPL) and secret data (NDMO) from the 'precise location' (precise_location) category. The table has 10 columns, 8 of which are personal data and 10 of which are under review. The data value is low (95 out of 100) due to the need for consent for precise location.",
+  "privacy_points_ar": [
+   "حجم البيانات الشخصية كبير (80,000 صف).",
+   "البيانات السرية (NDMO) موجودة.",
+   "البيانات الشخصية (PDPL) موجودة."
+  ],
+  "privacy_points_en": [
+   "The size of personal data is large (80,000 rows).",
+   "Secret data (NDMO) is present.",
+   "Personal data (PDPL) is present."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات؟",
+   "ما هي البيانات التي لم يتم توضيحها بعد؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy?",
+   "What data is still missing?"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.4,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات تتبع موقع الموظفين في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains employee location tracking data in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "بيانات حساسة: يحتوي الجدول على بيانات الموقع التي تصنف على أنها سرية.",
+   "عمليات الربط: يحتوي الجدول على علاقات مع جداول أخرى مثل 'delivery.shipments' و 'delivery.drivers'.",
+   "مراجعات معلقة: بعض الأعمدة في الجدول لا تزال قيد المراجعة."
+  ],
+  "privacy_points_en": [
+   "Sensitive data: The table contains location data classified as secret.",
+   "Joins to other tables: The table has relationships with other tables like 'delivery.shipments' and 'delivery.drivers'.",
+   "Pending reviews: Some columns in the table are still under review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذه البيانات؟",
+   "ما هي سياسة الاحتفاظ بهذه البيانات؟",
+   "ما هي الإجراءات الأمنية المفقودة لحماية البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "What is the retention policy for this data?",
+   "What are the missing safeguards to protect the data?"
+  ]
+ }
+}

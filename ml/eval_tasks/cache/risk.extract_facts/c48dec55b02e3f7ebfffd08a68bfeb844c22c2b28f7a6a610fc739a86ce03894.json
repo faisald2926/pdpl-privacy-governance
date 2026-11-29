@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.74,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any supporting contracts that help us run the service are compliant with data protection law",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "Our IT infrastructure and technology has been checked to make sure it’s safe and secure",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "disqualification dates (if you’ve been disqualified) and previous driving licence numbers (if you have any)",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "All your data is held on DVSA servers based in the UK or hosted within cloud servers (Amazon Web Services) in Ireland",
+   "value": false
+  }
+ }
+}

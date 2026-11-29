@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.99,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity are both low, even though continuous monitoring is involved.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الاحتمال والخطورة منخفضة، حتى مع وجود مراقبة مستمرة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals increases the likelihood of privacy risks, which is why the likelihood is rated as 2 out of 4.",
+    "ar": "التحقيق المستمر في الأفراد يزيد من احتمال مخاطر الخصوصية، ولذلك تم تقييم الاحتمال بـ 2 من 4."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is a required fact to finalize the assessment.",
+    "ar": "غائب هدف المعالجة، وهو حقيقة ضرورية لتحديد المراجعة النهائية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04"
+    ],
+    "en": "The processing involves continuous monitoring, which is a trigger for a Data Protection Impact Assessment (DPIA).",
+    "ar": "المعالجة تتضمن مراقبة مستمرة، وهي سبب لإجراء تقييم تأثير المعالجة للبيانات (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "Written DPIA required"
+    ],
+    "en": "A written DPIA is required because the processing involves continuous monitoring.",
+    "ar": "يجب إعداد تقييم تأثير المعالجة للبيانات (DPIA) كتابيًا لأن المعالجة تتضمن مراقبة مستمرة."
+   },
+   {
+    "factor_ids": [
+     "Inherent level"
+    ],
+    "en": "The inherent risk level is Low because the severity is 1 out of 4 and the likelihood is 2 out of 4.",
+    "ar": "مستوى المخاطر الأصلية منخفض لأن الخطورة 1 من 4 والاحتمال 2 من 4."
+   },
+   {
+    "factor_ids": [
+     "Residual level"
+    ],
+    "en": "The residual risk level remains Low because no safeguards were applied to reduce the risk.",
+    "ar": "مستوى المخاطر المتبقي منخفض لأن لم تُستخدم أي ضمانات لخفض المخاطر."
+   }
+  ]
+ }
+}

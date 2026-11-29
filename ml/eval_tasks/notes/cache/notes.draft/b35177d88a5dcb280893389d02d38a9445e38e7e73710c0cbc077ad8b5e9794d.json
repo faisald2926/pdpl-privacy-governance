@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.6,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"delivery.drivers\" في النظام \"Rawabi Retail\" يحتوي على بيانات موظفي التوصيل، بما في ذلك معلومات شخصية ومالية ورقم الهوية.",
+  "about_en": "The table \"delivery.drivers\" in the system \"Rawabi Retail\" contains data about delivery drivers, including personal and financial information and ID numbers.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل رقم الهوية (iqama_no)، ورقم الرخصة (license_no)، ورقم الموبايل (mobile)، ورقم الحساب (payout_iban)، وصور (photo_url).",
+   "يوجد تواصل مباشر مع جداول أخرى مثل \"delivery.shipments\" و\"delivery.tracking_points\" عبر مفتاح \"driver_id\".",
+   "جميع الأعمدة مُعلقة للتدقيق، ولا توجد إجراءات حماية محددة مُسجلة.",
+   "البيانات الشخصية مثل \"full_name_ar\" و\"full_name_en\" تُعتبر مُستهدفة للاستخدام غير المصرح به."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal data such as ID number (iqama_no), license number (license_no), mobile number (mobile), IBAN (payout_iban), and photos (photo_url).",
+   "There is a direct link to other tables such as \"delivery.shipments\" and \"delivery.tracking_points\" via the \"driver_id\" key.",
+   "All columns are pending review, and no specific protection measures are registered.",
+   "Personal data such as \"full_name_ar\" and \"full_name_en\" are at risk of unauthorized use."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين بيانات الموظفين في الجدول \"delivery.drivers\"؟",
+   "من لديه الوصول إلى بيانات الموظفين في الجدول \"delivery.drivers\"؟",
+   "ما هي مدة الاحتفاظ ببيانات الموظفين في الجدول \"delivery.drivers\"؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing employee data in the table \"delivery.drivers\"?",
+   "Who has access to employee data in the table \"delivery.drivers\"?",
+   "What is the retention period for employee data in the table \"delivery.drivers\"?"
+  ]
+ }
+}

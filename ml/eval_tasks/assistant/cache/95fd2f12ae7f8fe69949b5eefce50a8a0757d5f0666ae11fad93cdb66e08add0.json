@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "حملات الرسائل النصية"}}], "seconds": 1.0, "prompt_tokens": 3454, "output_tokens": 27}

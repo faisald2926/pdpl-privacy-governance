@@ -1,0 +1,46 @@
+{
+  "id": "RK-018",
+  "title": "Activity registered with almost no facts",
+  "description_en": "Only the activity name and purpose are known. Every factor and every DPIA trigger is assumed present until answered; the assessment is blocked.",
+  "description_ar": "لا يُعرف إلا اسم النشاط وغرضه. يُفترض قيام كل العوامل وكل حالات تقييم الأثر حتى الإجابة، ويُوقف التقييم.",
+  "facts": {
+    "activity_id": "act-unknown",
+    "activity_name": "New data project",
+    "purpose": "Not described yet"
+  },
+  "mitigations": [],
+  "expected_status": "blocked_missing_information",
+  "expected_missing_fields": [
+    "legal_basis",
+    "data_categories",
+    "collection_sources",
+    "recipients",
+    "data_subject_categories",
+    "data_subjects_count",
+    "transfers_outside_ksa",
+    "retention_period",
+    "automated_decisions",
+    "continuous_monitoring",
+    "new_technology",
+    "links_datasets_from_different_sources",
+    "serious_harm_likely",
+    "access_scope"
+  ],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01",
+    "DPIA-T02",
+    "DPIA-T03",
+    "DPIA-T04",
+    "DPIA-T05",
+    "DPIA-T06",
+    "DPIA-T07"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 4,
+  "expected_inherent_level": "very_high",
+  "expected_residual_level": "very_high",
+  "expected_applied_mitigations": [],
+  "expected_priority": "P1",
+  "notes": "Worst case by design (RISK-P-001): missing information never lowers risk."
+}

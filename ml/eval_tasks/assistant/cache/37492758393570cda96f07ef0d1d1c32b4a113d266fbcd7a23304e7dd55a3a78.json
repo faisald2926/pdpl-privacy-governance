@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "Some joins on the data map are not declared foreign keys. How does Mizan work those out, and how many did it infer for Rawabi Retail?"}}], "seconds": 1.259, "prompt_tokens": 2146, "output_tokens": 50}

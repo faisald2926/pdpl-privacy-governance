@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.39,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "تتبع مستمر لمواقع 3,000 سائق",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "تتبع مستمر لمواقع 3,000 سائق",
+   "value": "private_entity"
+  }
+ }
+}

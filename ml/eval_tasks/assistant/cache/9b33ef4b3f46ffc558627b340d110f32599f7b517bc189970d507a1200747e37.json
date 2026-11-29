@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "كيف يتم تقييم الامتثال لنظام حماية البيانات الشخصية؟"}}], "seconds": 0.941, "prompt_tokens": 3581, "output_tokens": 35}

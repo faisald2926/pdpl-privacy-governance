@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "new_technology": {
+   "quote": "أداة ذكية جديدة لفحص الأعراض",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "يعمل النموذج لدى مورد أمريكي",
+   "value": false
+  }
+ }
+}

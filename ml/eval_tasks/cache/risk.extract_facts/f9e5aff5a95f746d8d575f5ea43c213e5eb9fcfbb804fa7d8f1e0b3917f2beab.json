@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.26,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "ديانة الموظفين",
+    "value": "employees"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "تحفظ الموارد البشرية",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.21,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "required State of Maryland child registration requirements",
+   "value": "legal_compliance"
+  },
+  "controller_type": {
+   "quote": "Goddard Employee Welfare Association",
+   "value": "public_entity"
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "protocol": "An independent agent that saw only the sample file round3_sample.txt (no other repository file, no API, no model) reviewed on 2026-11-27 the 12 AI answers of round 3 drawn with seed 7 (R3-04, R3-05, R3-07, R3-10, R3-21, R3-24, R3-26, R3-35, R3-38, R3-42, R3-53, R3-61; all 12 were engine 'ai', none 'fallback', so no claim was marked 'template'). For each answer it listed every factual claim about the organisation's data, risks or how the product works (a name of a table, column, activity, person, team or safeguard; a number or count; a date; a level; a status; a relationship; a classification; a statement that something exists or does not exist; a statement about product behaviour) and marked a claim supported only when the tool outputs recorded for that answer state it exactly or by an evident equivalent (a share written as a percentage, a list whose items are counted, Arabic text faithfully translating an English field, a level word in another language); a claim that misreads a field was marked unsupported, and generic framing was not counted. The final (post grounding check) answer was the one judged. It separately judged whether each answer addresses the question asked (yes, partly, no). Limitation: two tool lines in the sample are cut off (R3-10 search_columns, R3-42 get_assessment). The R3-42 cut does not touch any claim; in R3-10 three column names lie past the cut and were counted supported only on indirect evidence (the result is in alphabetical order and they fall exactly where the cut begins, and the product's grounding check, which lists names absent from every tool result, did not flag them); this is stated on each of those claims.",
+ "answers": [
+  {"id": "R3-04", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "the column is classified as a phone number", "supported": true, "note": ""},
+    {"claim": "share and size of the sample that are Saudi phone numbers", "supported": true, "note": ""},
+    {"claim": "the name 'notes' is read as free text that may hold personal data such as phone numbers", "supported": true, "note": ""},
+    {"claim": "the classification basis is observed data", "supported": true, "note": ""},
+    {"claim": "certainty is high", "supported": true, "note": ""},
+    {"claim": "a person still has to confirm it (bulk confirmation) before approval", "supported": true, "note": "evident equivalent of the reason that high certainty only allows bulk confirmation and a person still confirms, with review status pending"},
+    {"claim": "the column has no joins to other tables", "supported": true, "note": ""},
+    {"claim": "no processing activity uses the column", "supported": true, "note": ""}
+   ]},
+  {"id": "R3-05", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "the column is classified as a national ID number", "supported": true, "note": ""},
+    {"claim": "its category is personal", "supported": true, "note": ""},
+    {"claim": "every sampled value passes the national ID / iqama check (count of count)", "supported": true, "note": ""},
+    {"claim": "the column name signals a key of a record that is not a person", "supported": true, "note": "verbatim from the reasons list; the answer frames this counter-signal as a cause of the classification, which reads oddly but does not misstate the field"},
+    {"claim": "the named local model suggested this classification", "supported": true, "note": ""},
+    {"claim": "certainty is high", "supported": true, "note": ""},
+    {"claim": "high certainty allows only bulk approval and a person still approves", "supported": true, "note": ""}
+   ]},
+  {"id": "R3-07", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "the health domain contains hr.sick_leaves", "supported": true, "note": ""},
+    {"claim": "the health domain contains hr.dependants", "supported": true, "note": ""},
+    {"claim": "the health domain contains hr.employees", "supported": true, "note": ""},
+    {"claim": "count of personal columns", "supported": true, "note": "a domain-level count; the answer attributes it to the tables, an acceptable reading of the field"},
+    {"claim": "count of sensitive columns", "supported": true, "note": "as above"}
+   ]},
+  {"id": "R3-10", "engine": "ai", "addresses_question": "no",
+   "claims": [
+    {"claim": "hr.employees.emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "hr.employees.employee_no is in the result", "supported": true, "note": ""},
+    {"claim": "hr.employees.manager_emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "hr.payroll.emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "hr.performance_reviews.emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "hr.performance_reviews.reviewer_emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "hr.sick_leaves.emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "hr.sick_leaves.approved_by is in the result", "supported": true, "note": ""},
+    {"claim": "hr.departments.head_emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "hr.dependants.emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "support.tickets.agent_emp_id is in the result", "supported": true, "note": "past the cut in the sample's tool line, not directly visible; counted supported on indirect evidence (alphabetical position, not flagged by the grounding check)"},
+    {"claim": "marketing.campaigns.created_by is in the result", "supported": true, "note": "past the cut in the sample's tool line, not directly visible; counted supported on indirect evidence (alphabetical position, not flagged by the grounding check)"},
+    {"claim": "sales.returns.processed_by is in the result", "supported": true, "note": "past the cut in the sample's tool line, not directly visible; counted supported on indirect evidence (alphabetical position, not flagged by the grounding check)"},
+    {"claim": "delivery.drivers.driver_id is in the result", "supported": true, "note": ""},
+    {"claim": "delivery.shipments.driver_id is in the result", "supported": true, "note": ""},
+    {"claim": "delivery.tracking_points.driver_id is in the result", "supported": true, "note": ""},
+    {"claim": "catalog.stores.manager_emp_id is in the result", "supported": true, "note": ""},
+    {"claim": "the listed columns are sensitive", "supported": false, "note": "every returned column has category 'personal'; the search asked for category 'sensitive' but the matches are employee-ID columns of category personal. The grounding check removed the first answer's category line, but the rewritten heading still calls them sensitive"},
+    {"claim": "the listed columns are the columns of the employees table", "supported": false, "note": "only 3 of the 17 are hr.employees columns; the other 14 are employee-ID columns in other tables (payroll, performance reviews, sick leaves, departments, dependants, delivery, catalog, support, marketing, sales)"}
+   ]},
+  {"id": "R3-21", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "risk is scored by editable rules", "supported": true, "note": ""},
+    {"claim": "the facts considered (data categories, volume, recipients, transfers, profiling, monitoring)", "supported": true, "note": ""},
+    {"claim": "the factors are weighted to set likelihood and severity", "supported": false, "note": "the tool says inherent risk is likelihood x severity from the facts under editable rules; it says nothing about weighting the factors"},
+    {"claim": "inherent risk is likelihood multiplied by severity", "supported": true, "note": ""},
+    {"claim": "an unknown fact counts as present", "supported": true, "note": ""},
+    {"claim": "the level stays provisional until the missing fact is answered", "supported": true, "note": ""},
+    {"claim": "the result is a structured explanation", "supported": true, "note": ""},
+    {"claim": "the privacy officer makes the final decision", "supported": true, "note": ""}
+   ]},
+  {"id": "R3-24", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "the route has two hops through hr.employees", "supported": true, "note": ""},
+    {"claim": "the first hop is a foreign key declared in the database", "supported": true, "note": ""},
+    {"claim": "the first hop joins on emp_id", "supported": true, "note": ""},
+    {"claim": "the second hop is an inferred relation", "supported": true, "note": ""},
+    {"claim": "confidence of the inferred relation", "supported": true, "note": ""},
+    {"claim": "stores.manager_emp_id is matched to employees.emp_id", "supported": true, "note": ""}
+   ]},
+  {"id": "R3-26", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "a two-step path exists through hr.employees", "supported": true, "note": ""},
+    {"claim": "step 1 joins tickets.agent_emp_id to employees.emp_id", "supported": true, "note": ""},
+    {"claim": "step 1 is an inferred relation", "supported": true, "note": ""},
+    {"claim": "step 1 evidence includes name similarity", "supported": true, "note": ""},
+    {"claim": "step 1 evidence: all distinct key values were found", "supported": true, "note": ""},
+    {"claim": "step 2 joins on dept_id in both tables", "supported": true, "note": ""},
+    {"claim": "step 2 is declared in the database", "supported": true, "note": ""}
+   ]},
+  {"id": "R3-35", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "the activity owner's name", "supported": true, "note": ""},
+    {"claim": "the residual risk level is high", "supported": true, "note": ""},
+    {"claim": "the activity is in draft", "supported": true, "note": "matches workflow_status; the separate status field reads incomplete"},
+    {"claim": "the activity needs further review", "supported": true, "note": "a reasonable reading of the review priority, the draft workflow and the listed missing facts"}
+   ]},
+  {"id": "R3-38", "engine": "ai", "addresses_question": "partly",
+   "claims": [
+    {"claim": "inherent risk level is very high", "supported": true, "note": ""},
+    {"claim": "residual risk level is very high", "supported": true, "note": ""},
+    {"claim": "a DPIA is required", "supported": true, "note": ""},
+    {"claim": "status is draft", "supported": true, "note": ""},
+    {"claim": "data is transferred outside the Kingdom, to the named country", "supported": true, "note": ""},
+    {"claim": "get_assessment gives the reasons, missing facts and safeguards", "supported": true, "note": "matches the tool's note; addresses_question is partly because the answer gives levels and attributes but not the specific risks identified, deferring them to a tool"}
+   ]},
+  {"id": "R3-42", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "inherent risk level is high", "supported": true, "note": ""},
+    {"claim": "residual risk level is low", "supported": true, "note": ""},
+    {"claim": "residual level reflects a count of evidenced safeguards", "supported": true, "note": "explanation states it, and the mitigation list has that many implemented and evidenced"}
+   ]},
+  {"id": "R3-53", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "residual level went from low to medium", "supported": true, "note": ""},
+    {"claim": "the change followed a catalog reclassification", "supported": true, "note": ""},
+    {"claim": "severity rose (from and to values)", "supported": true, "note": ""},
+    {"claim": "likelihood was unchanged", "supported": true, "note": ""},
+    {"claim": "points value", "supported": true, "note": "echoes the points text of the tool's explanation"}
+   ]},
+  {"id": "R3-61", "engine": "ai", "addresses_question": "yes",
+   "claims": [
+    {"claim": "no activity in the register matches the requested name", "supported": true, "note": "the tool says nothing in the register matches; none of the listed activities is the one asked about, so saying it is not in the register is fair"},
+    {"claim": "register activity: app experience personalisation", "supported": true, "note": ""},
+    {"claim": "register activity: branch CCTV", "supported": true, "note": ""},
+    {"claim": "register activity: customer support tickets", "supported": true, "note": ""},
+    {"claim": "register activity: home delivery with live tracking", "supported": true, "note": ""},
+    {"claim": "register activity: loyalty programme analytics", "supported": true, "note": ""},
+    {"claim": "register activity: monthly payroll", "supported": true, "note": ""},
+    {"claim": "register activity: SMS marketing campaigns", "supported": true, "note": ""}
+   ]}
+ ],
+ "totals": {"answers": 12, "claims": 86, "unsupported": 3, "answers_with_an_unsupported_claim": 2, "addresses_question": {"yes": 10, "partly": 1, "no": 1}}
+}

@@ -1,0 +1,1 @@
+{"content": "There are no tables that hold genetic data. However, you can use the `search_columns` function with the query \"genetic data\" to find columns that might be related to genetic data.", "tool_calls": [], "seconds": 1.047, "prompt_tokens": 3395, "output_tokens": 40}

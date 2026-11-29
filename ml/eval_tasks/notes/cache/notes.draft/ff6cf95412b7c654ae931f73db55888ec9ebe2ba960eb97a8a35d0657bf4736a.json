@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.85,
+ "ok": true,
+ "output": {
+  "about_ar": "حملات التسويق بالرسائل النصية (SMS) لإرسال رسائل ترويجية للعملاء الموافقين.",
+  "about_en": "SMS marketing campaigns to send promotional messages to opted-in customers.",
+  "privacy_points_ar": [
+   "بيانات شخصية: 4 في المجموع، 0 حساسة",
+   "التجميع من مصادر مختلفة: نعم",
+   "الوصول: الفريق"
+  ],
+  "privacy_points_en": [
+   "Personal data elements: 4 in total, 0 sensitive",
+   "Data is collected from different sources",
+   "Access is limited to the team"
+  ],
+  "open_questions_ar": [
+   "الغرض: ما هو الهدف من حملات التسويق بالرسائل النصية؟",
+   "الوصول: من لديه حق الوصول إلى البيانات؟",
+   "التخزين: كم من الوقت يتم تخزين البيانات؟"
+  ],
+  "open_questions_en": [
+   "Purpose: What is the purpose of the SMS marketing campaigns?",
+   "Access: Who has access to the data?",
+   "Retention: How long is the data retained?"
+  ]
+ }
+}

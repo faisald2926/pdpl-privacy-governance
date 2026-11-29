@@ -1,0 +1,68 @@
+{
+  "greeting": {
+    "morning": "Good morning, {{name}}",
+    "afternoon": "Good afternoon, {{name}}",
+    "evening": "Good evening, {{name}}"
+  },
+  "posture": {
+    "title": "Privacy posture",
+    "description": "Where the platform stands today, across all modules.",
+    "review_queue": "Review queue",
+    "review_queue_sub": "Items waiting for a specialist's decision",
+    "modules": "Modules",
+    "modules_ready": "{{ready}} of {{total}} ready",
+    "ai": "AI assistance",
+    "ai_connected": "Connected",
+    "ai_connected_sub": "Suggestions are checked by rules and confirmed by a person",
+    "ai_rules_only": "Rules only",
+    "ai_rules_only_sub": "Deterministic rules are active; nothing is lost",
+    "audit": "Audit log",
+    "audit_valid": "Chain verified",
+    "audit_broken": "Chain broken",
+    "audit_checked_one": "{{formatted}} event checked",
+    "audit_checked_other": "{{formatted}} events checked",
+    "retention": "Sample retention",
+    "retention_sub": "Masked samples are deleted after this period",
+    "days_one": "{{formatted}} day",
+    "days_other": "{{formatted}} days",
+    "unavailable": "Not available",
+    "ai_models_sub_one": "{{formatted}} local model in use; suggestions are checked by rules and confirmed by a person",
+    "ai_models_sub_other": "{{formatted}} local models in use; suggestions are checked by rules and confirmed by a person"
+  },
+  "modules": {
+    "title": "Modules",
+    "description": "Each module works on its own and shares results with the others when connected.",
+    "empty": "No modules are available to you",
+    "empty_hint": "Ask an administrator to give your role access to a module."
+  },
+  "module": {
+    "no_kpis": "No figures yet. Open the module to start.",
+    "setup_hint": "Open the module to see what it needs.",
+    "enable_hint": "An administrator can turn it on from Administration, Modules.",
+    "pending_one": "{{formatted}} item awaiting review",
+    "pending_other": "{{formatted}} items awaiting review",
+    "no_pending": "Nothing awaiting review",
+    "open": "Open",
+    "learn_more": "What it needs",
+    "uses": "Connections to other modules"
+  },
+  "pending": {
+    "title": "Awaiting review",
+    "description": "Open items by module",
+    "empty": "Nothing is waiting for review."
+  },
+  "activity": {
+    "title": "Recent activity",
+    "description": "The latest recorded changes on the platform",
+    "view_all": "Open audit log",
+    "empty": "No activity recorded yet.",
+    "system": "System"
+  },
+  "load_error": {
+    "title": "Figures could not be loaded",
+    "body": "Module status is shown, but counts and recent activity are unavailable right now."
+  },
+  "entries": {
+    "label": "Tools across modules"
+  }
+}

@@ -1,0 +1,63 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.0,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the safeguards significantly reduced the inherent very high risk.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية خفّضت المخاطر الأصلية التي كانت عالية جداً.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Sensitive data (including health data) is processed, which increases severity.",
+    "ar": "تُعالج بيانات حساسة (بما فيها بيانات الصحة)، مما يزيد من مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-07"
+    ],
+    "en": "Data is handled by processors, transferred outside the Kingdom, and uses new technology, increasing likelihood.",
+    "ar": "تُعالج البيانات بواسطة مُعالجين، وتُنقل خارج المملكة، وتُستخدم تقنيات جديدة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL",
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Encryption, access controls, and transfer safeguards reduce the risk.",
+    "ar": "تُستخدم تشفير البيانات، وتحكم الوصول، وضمانات نقل البيانات، مما يقلل من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PROCESSOR-CONTRACT",
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Processor agreements and pseudonymisation further reduce the risk.",
+    "ar": "تُستخدم اتفاقيات مع المُعالجين وتقنيات التخفيض المُزيف، مما يقلل من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "A DPIA is required due to processing sensitive data, new technologies, automated decisions, and high inherent risk.",
+    "ar": "يجب إجراء تقييم تأثير خصوصية (DPIA) بسبب معالجة بيانات حساسة، واستخدام تقنيات جديدة، واتخاذ قرارات تلقائية، وارتفاع المخاطر الأصلية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with unknown failure modes is assumed to increase likelihood.",
+    "ar": "تقنيات جديدة ذات نماذج فشل غير معروفة تُعتبر تزيد من احتمال المخاطر."
+   }
+  ]
+ }
+}

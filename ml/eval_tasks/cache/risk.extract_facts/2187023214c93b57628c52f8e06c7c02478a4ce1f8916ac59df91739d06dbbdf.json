@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.06,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "الأشخاص المصرح لهم والذين يقومون بالعمل لدمج مجموعات البيانات للأصول",
+   "value": "need_to_know"
+  }
+ }
+}

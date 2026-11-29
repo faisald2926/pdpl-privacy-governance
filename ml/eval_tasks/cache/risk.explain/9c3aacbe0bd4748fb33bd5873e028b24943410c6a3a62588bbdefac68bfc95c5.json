@@ -1,0 +1,29 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 3.55,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is medium and the residual level is low after applying safeguards. The review priority is P3 and a DPIA is required.",
+  "summary_ar": "المستوى الجوهري متوسط والمستوى المتبقي منخفض بعد تطبيق الضمانات. الأولوية للمراجعة هي P3 ويتطلب إجراء دراسة تأثير حماية البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-01",
+     "LIK-06",
+     "LIK-08"
+    ],
+    "en": "DPIA triggers and likelihood factors are identified.",
+    "ar": "تم تحديد عوامل تشغيل دراسة تأثير حماية البيانات وعوامل الاحتمالية."
+   },
+   {
+    "factor_ids": [
+     "MIT-CONSENT-OPTOUT"
+    ],
+    "en": "Safeguards applied: Per-purpose consent and easy opt-out for marketing or profiling.",
+    "ar": "تم تطبيق الضمانات: الحصول على موافقة لكل غرض وسهولة الانسحاب للتسويق أو التنميط."
+   }
+  ]
+ }
+}

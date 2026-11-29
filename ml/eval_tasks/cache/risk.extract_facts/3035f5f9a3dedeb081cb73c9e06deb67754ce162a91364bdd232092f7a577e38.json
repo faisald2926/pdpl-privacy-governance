@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.89,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Member State competent authority/ies",
+    "name": "Member State competent authority",
+    "role": "independent_controller",
+    "country": "Saudi Arabia"
+   },
+   {
+    "quote": "the EUAA",
+    "name": "EUAA",
+    "role": "independent_controller",
+    "country": "the EU"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "the EUAA in accordance with section ‘6.2. Case sampling’",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "the EU",
+    "value": "the EU"
+   }
+  ],
+  "retention_period": {
+   "quote": "until the adoption of the recommendations under Article 15 of the EUAA Regulation",
+   "value": "until the adoption of the recommendations under Article 15"
+  },
+  "access_scope": {
+   "quote": "the EUAA uses the case files only in order to carry out analysis",
+   "value": "need_to_know"
+  }
+ }
+}

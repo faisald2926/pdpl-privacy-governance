@@ -1,0 +1,27 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.46,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "محفظة إلكترونية برموز البطاقات والآيبان",
+    "field": "data_types"
+   },
+   {
+    "quote": "وصول على مستوى الجهة",
+    "field": "access_scope"
+   },
+   {
+    "quote": "يدّعي الفريق التشفير وضبط الصلاحيات دون أدلة",
+    "field": "security_fraud_prevention"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "card_number",
+   "iban"
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.74,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "security of staff, visitors, contractors, information and equipment",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "to help in a matter of public interest",
+   "value": "public_interest"
+  },
+  "controller_type": {
+   "quote": "The Department for Work and Pensions",
+   "value": "public_entity"
+  }
+ }
+}

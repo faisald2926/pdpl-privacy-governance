@@ -1,0 +1,15 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.0,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "transfers_outside_ksa",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

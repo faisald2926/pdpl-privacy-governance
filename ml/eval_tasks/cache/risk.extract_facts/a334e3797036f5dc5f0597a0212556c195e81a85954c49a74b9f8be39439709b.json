@@ -1,0 +1,55 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.58,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Third parties includes third-party service providers",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "process personal information about you for the following purposes",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "transfer the personal information we collect about you to the following [country OR countries outside the EU [India]",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "There is not an adequacy decision by the European Commission in respect of India",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IN"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "passport_number",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "salary_income",
+   "job_info",
+   "education",
+   "consent_or_preference"
+  ]
+ }
+}

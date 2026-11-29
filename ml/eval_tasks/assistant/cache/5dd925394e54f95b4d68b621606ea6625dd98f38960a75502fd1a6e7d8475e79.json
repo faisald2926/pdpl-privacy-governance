@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "example_table1", "to_table": "example_table2", "max_hops": 4}}], "seconds": 0.945, "prompt_tokens": 2231, "output_tokens": 41}

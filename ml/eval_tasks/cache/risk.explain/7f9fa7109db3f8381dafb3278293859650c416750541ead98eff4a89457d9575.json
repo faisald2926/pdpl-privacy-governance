@@ -1,0 +1,66 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 9.91,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium and the residual level remains Medium after applying safeguards. Review priority is P3 and a DPIA is required.",
+  "summary_ar": "مستوى الخطورة المتوسط قبل تطبيق الإجراءات الاحترازية يبقى متوسطًا بعد تطبيق الإجراءات الاحترازية. الأولوية للمراجعة هي P3 ويتطلب إجراء تقييم تأثير حماية البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04",
+     "LIKE-02"
+    ],
+    "en": "DPIA triggers: Processing of sensitive data. Severity factors: Sensitive data as defined in PDPL Art.1(11). Likelihood factors: Processors handle the data on the controller's behalf.",
+    "ar": "تثير DPIA: معالجة البيانات الحساسة. عوامل الخطورة: البيانات الحساسة كما هو معرف في المادة 1(11) من قانون حماية البيانات الشخصية. عوامل الاحتمالية: المعالجون يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Severity factors: Sensitive data as defined in PDPL Art.1(11). Health data (PDPL Art.1(13); extra controls in Art.23).",
+    "ar": "عوامل الخطورة: البيانات الحساسة كما هو معرف في المادة 1(11) من قانون حماية البيانات الشخصية. بيانات الصحة (المادة 1(13) من قانون حماية البيانات الشخصية؛ ضوابط إضافية في المادة 23)."
+   },
+   {
+    "factor_ids": [
+     "LIKE-02"
+    ],
+    "en": "Likelihood factors: Processors handle the data on the controller's behalf.",
+    "ar": "عوامل الاحتمالية: المعالجون يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Safeguards applied: none.",
+    "ar": "تم تطبيق إجراءات احترازية: لا شيء."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Severity factors: Sensitive data as defined in PDPL Art.1(11). Health data (PDPL Art.1(13); extra controls in Art.23).",
+    "ar": "عوامل الخطورة: البيانات الحساسة كما هو معرف في المادة 1(11) من قانون حماية البيانات الشخصية. بيانات الصحة (المادة 1(13) من قانون حماية البيانات الشخصية؛ ضوابط إضافية في المادة 23)."
+   },
+   {
+    "factor_ids": [
+     "LIKE-02"
+    ],
+    "en": "Likelihood factors: Processors handle the data on the controller's behalf.",
+    "ar": "عوامل الاحتمالية: المعالجون يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Safeguards applied: none.",
+    "ar": "تم تطبيق إجراءات احترازية: لا شيء."
+   }
+  ]
+ }
+}

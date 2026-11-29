@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 20.47,
+ "ok": true,
+ "output": {
+  "about_ar": "نشاط معالجة مسير الرواتب الشهري",
+  "about_en": "Monthly payroll processing activity",
+  "privacy_points_ar": [
+   "بيانات شخصية: 5 في المجموع، 0 حساسة",
+   "بيانات شخصية: 5 في المجموع، 0 حساسة",
+   "بيانات شخصية: 5 في المجموع، 0 حساسة",
+   "بيانات شخصية: 5 في المجموع، 0 حساسة"
+  ],
+  "privacy_points_en": [
+   "Personal data elements: 5 in total, 0 sensitive",
+   "Personal data elements: 5 in total, 0 sensitive",
+   "Personal data elements: 5 in total, 0 sensitive",
+   "Personal data elements: 5 in total, 0 sensitive"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من نشاط معالجة مسير الرواتب الشهري؟",
+   "من لديه حق الوصول إلى ملف الرواتب الشهري؟",
+   "ما هي فترة الاحتفاظ ببيانات الرواتب؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the monthly payroll processing activity?",
+   "Who has access to the payroll file?",
+   "What is the retention period for payroll data?"
+  ]
+ }
+}

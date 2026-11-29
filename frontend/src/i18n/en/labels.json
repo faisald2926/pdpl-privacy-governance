@@ -1,0 +1,52 @@
+{
+  "module_status": {
+    "ready": "Ready",
+    "needs_setup": "Needs set-up",
+    "degraded": "Degraded",
+    "disabled": "Disabled",
+    "unknown": "Status unknown"
+  },
+  "pdpl": {
+    "non_personal": "Non-personal",
+    "personal": "Personal data",
+    "sensitive": "Sensitive personal data"
+  },
+  "ndmo": {
+    "public": "Public",
+    "confidential": "Confidential",
+    "secret": "Secret",
+    "top_secret": "Top Secret"
+  },
+  "risk": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "very_high": "Very high"
+  },
+  "result": {
+    "met": "Met",
+    "not_met": "Not met",
+    "not_applicable": "Not applicable",
+    "evidence_missing": "Evidence missing",
+    "refer_to_specialist": "Refer to specialist"
+  },
+  "basis": {
+    "observed": "Observed",
+    "declared": "Declared",
+    "rule": "Rule",
+    "ai_suggested": "AI suggested",
+    "specialist_confirmed": "Specialist confirmed"
+  },
+  "band": {
+    "high": "High",
+    "review": "Needs review",
+    "safe_default": "Safe default"
+  },
+  "job_status": {
+    "queued": "Queued",
+    "running": "Running",
+    "succeeded": "Succeeded",
+    "failed": "Failed",
+    "retrying": "Retrying"
+  }
+}

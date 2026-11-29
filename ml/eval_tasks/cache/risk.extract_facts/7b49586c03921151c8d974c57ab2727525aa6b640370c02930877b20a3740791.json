@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.92,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "respondents’ household situation",
+    "value": "public"
+   },
+   {
+    "quote": "experiences of discrimination in the areas of employment",
+    "value": "public"
+   },
+   {
+    "quote": "experiences of hate crime",
+    "value": "public"
+   },
+   {
+    "quote": "rights awareness",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "13 survey countries",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "respondents’ household situation",
+    "value": "data_subject"
+   },
+   {
+    "quote": "experiences of discrimination in the areas of employment",
+    "value": "data_subject"
+   },
+   {
+    "quote": "experiences of hate crime",
+    "value": "data_subject"
+   },
+   {
+    "quote": "rights awareness",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

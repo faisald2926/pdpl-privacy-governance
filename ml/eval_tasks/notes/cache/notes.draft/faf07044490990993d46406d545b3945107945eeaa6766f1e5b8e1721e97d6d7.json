@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.81,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 1500 rows of sensitive and confidential personal data of individuals from the 'legacy.customers_2015' table in the 'Rawabi Retail' system. The data is outdated, with 100% of the records not being updated for more than 3 years and 100% of the 'تاريخ_الميلاد' column in a non-standard format.",
+  "about_en": "This table contains 1500 rows of sensitive and confidential personal data of individuals from the 'legacy.customers_2015' table in the 'Rawabi Retail' system. The data is outdated, with 100% of the records not being updated for more than 3 years and 100% of the 'تاريخ_الميلاد' column in a non-standard format.",
+  "privacy_points_ar": [
+   "لا يوجد غرض أو مالك موثق",
+   "100% من السجلات تجاوزت مدة الاحتفاظ (5 سنوات)",
+   "100% من السجلات لم تُحدّث منذ أكثر من 3 سنوات",
+   "30% من تاريخ_الميلاد بصيغة غير موحدة"
+  ],
+  "privacy_points_en": [
+   "No documented purpose or owner",
+   "100% of records exceeded the 5-year retention period",
+   "100% of records not updated for more than 3 years",
+   "30% of تاريخ_الميلاد in non-standard format"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذه البيانات؟",
+   "من يملك هذه البيانات؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "Who owns this data?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

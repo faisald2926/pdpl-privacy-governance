@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.36,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "أرقام الهويات وبيانات الأسرة لثلاثة ملايين مواطن",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "تُشارك مع جهة عامة أخرى",
+   "value": false
+  }
+ }
+}

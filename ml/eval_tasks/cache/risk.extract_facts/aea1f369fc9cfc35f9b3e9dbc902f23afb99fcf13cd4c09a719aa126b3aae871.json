@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.95,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "المعلومات الشخصية مثل الأسماء والعناوين",
+    "value": "patients"
+   },
+   {
+    "quote": "حالة التوظيف",
+    "value": "employees"
+   }
+  ],
+  "large_scale": {
+   "quote": "البيانات التحليلية مجهولة الهوية",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "البيانات الموجودة في أصول بيانات الإعاقة الوطنية",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

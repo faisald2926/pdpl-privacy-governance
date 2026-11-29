@@ -1,0 +1,88 @@
+{
+  "id": "RK-021",
+  "title": "Automatic CV rejection",
+  "description_en": "An ATS automatically rejects candidates below a score; a new machine-learning model.",
+  "description_ar": "نظام توظيف يرفض المرشحين آلياً تحت درجة معينة باستخدام نموذج تعلم آلي جديد.",
+  "facts": {
+    "activity_id": "act-cv",
+    "activity_name": "CV screening",
+    "purpose": "Shortlist candidates",
+    "purpose_category": "employment_hr",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "email",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "education",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "job_info",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "free_text_personal",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "job_applicants"
+    ],
+    "data_subjects_count": 30000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "ATS (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P1Y",
+    "automated_decisions": "solely_automated",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": true,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-HUMAN-REVIEW",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T05",
+    "DPIA-T06"
+  ],
+  "expected_severity": 2,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-HUMAN-REVIEW"
+  ],
+  "expected_priority": "P3",
+  "notes": "Base 1 + solely automated 1 = 2. Processor 1 + new tech 1 = 2 -> 2. 2x2 = medium. Human review -> severity 1; 1x2 = low."
+}

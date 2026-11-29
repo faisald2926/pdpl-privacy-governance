@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.42,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "بيانات الموظفين",
+    "value": "employees"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "لا يتم مشاركة بيانات الموظفين",
+   "value": 0
+  },
+  "collection_sources": [
+   {
+    "quote": "لا يتم مشاركة بيانات الموظفين",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

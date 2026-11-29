@@ -1,0 +1,66 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.29,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "الخطر المتبقي للخصوصية مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر جسيم للخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-02",
+     "SEV-03"
+    ],
+    "en": "Processing of sensitive data, including biometric or genetic data, and security/criminal data, which can cause severe harm.",
+    "ar": "معالجة بيانات حساسة، بما في ذلك بيانات بصريّة أو جينيّة، وبيانات الأمن أو الجنائية، والتي قد تؤدي إلى ضرر جسيم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Collecting and linking datasets from different sources increases the risk of data exposure and privacy harm.",
+    "ar": "جمع وربط بيانات من مصادر مختلفة يزيد من خطر تسرب البيانات وضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-01",
+     "LIK-03",
+     "LIK-04"
+    ],
+    "en": "The inherent risk is very high, and data may be disclosed to other entities, transferred outside the Kingdom, or kept indefinitely.",
+    "ar": "الخطر الأصلي مرتفع جداً، وقد تُكشف البيانات إلى جهات أخرى، أو تُنقل خارج المملكة، أو تُحتفظ بها بشكل غير محدود."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technologies with unknown failure modes increases the likelihood of data breaches or errors.",
+    "ar": "استخدام تقنيات جديدة ذات عيوب غير معروفة يزيد من احتمال اختراق البيانات أو الأخطاء."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review can lead to serious privacy harm.",
+    "ar": "القرارات الآلية دون مراجعة بشرية قد تؤدي إلى ضرر جسيم للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "data_subjects_count",
+     "legal_basis",
+     "purpose"
+    ],
+    "en": "Missing facts such as purpose, legal basis, number of individuals, and internal access scope are assumed to be unknown.",
+    "ar": "الحقائق المفقودة مثل الغرض، والأساس القانوني، وعدد الأفراد، ونطاق الوصول الداخلي مُفترض أنها غير معروفة."
+   }
+  ]
+ }
+}

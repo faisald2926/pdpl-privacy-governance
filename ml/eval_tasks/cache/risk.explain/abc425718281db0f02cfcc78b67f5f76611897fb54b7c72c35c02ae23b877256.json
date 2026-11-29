@@ -1,0 +1,52 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.34,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing of sensitive data, including health data and data of minors, remains after safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات الحساسة، بما في ذلك بيانات الصحة وبيانات الأطفال، ما زالت قائمة بعد تطبيق الإجراءات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data as defined in PDPL Art. 1(11) contributes to the risk level.",
+    "ar": "معالجة البيانات الحساسة كما هو محدد في المادة 1(11) من PDPL تضيف إلى مستوى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data (PDPL Art. 1(13)) increases the severity of the risk due to extra controls required.",
+    "ar": "بيانات الصحة (المادة 1(13) من PDPL) تزيد من خطورة المخاطر بسبب ضرورة إجراء إجراءات إضافية."
+   },
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "Data of minors or people lacking legal capacity (guardian rules, IR Art. 13) adds to the risk severity.",
+    "ar": "بيانات الأطفال أو الأشخاص الذين لا يمتلكون قدرة قانونية (قواعد الوصاية، المادة 13 من IR) تضيف إلى خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject (people may not know) increases the likelihood of risk.",
+    "ar": "البيانات المستمدة من شخص آخر غير المُستفيد (قد لا يعرف الأشخاص ذلك) تزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing, which is a required fact to finalize the assessment.",
+    "ar": "غائب هدف المعالجة، وهو حقيقة مطلوبة لتحديد المخاطر بشكل نهائي."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied, so the inherent and residual levels are the same.",
+    "ar": "لم تُستخدم أي إجراءات وقائية، لذلك فإن مستوى المخاطر المتأثر والمتبقي هو نفسه."
+   }
+  ]
+ }
+}

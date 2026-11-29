@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.45,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "participating third-party apps and services",
+    "name": "third-party apps and services",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "digital health services as necessary for that service",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "as necessary for that service",
+   "value": "as necessary for that service"
+  },
+  "access_scope": {
+   "quote": "digital health services as necessary for that service",
+   "value": "need_to_know"
+  }
+ }
+}

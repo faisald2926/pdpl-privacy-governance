@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.49,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مزود بريد محلي",
+    "name": "مزود بريد محلي",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "بناءً على الموافقة",
+   "value": false
+  },
+  "access_scope": {
+   "quote": "بناءً على الموافقة",
+   "value": "need_to_know"
+  }
+ }
+}

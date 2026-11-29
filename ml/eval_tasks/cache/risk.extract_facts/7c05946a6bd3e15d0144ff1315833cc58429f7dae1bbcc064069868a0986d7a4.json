@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.99,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "نظام EES",
+    "name": "نظام EES",
+    "role": "independent_controller",
+    "country": "الاتحاد الأوروبي"
+   },
+   {
+    "quote": "خدمة المطابقة البيومترية المشتركة",
+    "name": "خدمة المطابقة البيومترية المشتركة",
+    "role": "independent_controller",
+    "country": "الاتحاد الأوروبي"
+   },
+   {
+    "quote": "نظام معلومات التأشيرة (VIS)",
+    "name": "نظام معلومات التأشيرة (VIS)",
+    "role": "independent_controller",
+    "country": "الاتحاد الأوروبي"
+   },
+   {
+    "quote": "نظام معلومات وتصاريح السفر الأوروبي (ETIAS)",
+    "name": "نظام معلومات وتصاريح السفر الأوروبي (ETIAS)",
+    "role": "independent_controller",
+    "country": "الاتحاد الأوروبي"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "الحدود الخارجية للبلدان الأوروبية",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "الحدود الخارجية للبلدان الأوروبية",
+    "value": "الاتحاد الأوروبي"
+   }
+  ],
+  "access_scope": {
+   "quote": "اعتمادًا على وضعك الخاص",
+   "value": "need_to_know"
+  }
+ }
+}

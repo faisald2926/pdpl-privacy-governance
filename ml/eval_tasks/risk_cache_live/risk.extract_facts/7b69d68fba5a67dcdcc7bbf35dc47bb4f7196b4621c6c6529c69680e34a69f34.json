@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.44,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Reports of alleged offences by 5,000 employees",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "run by a hotline provider in the UK",
+    "field": "recipients"
+   }
+  ],
+  "data_subjects_count": 5000,
+  "recipients": [
+   {
+    "name": "hotline provider",
+    "role": "independent_controller",
+    "country": "GB"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB"
+  ],
+  "data_types": [
+   "full_name",
+   "phone",
+   "email",
+   "national_id",
+   "nationality",
+   "date_of_birth",
+   "gender",
+   "marital_status",
+   "job_info",
+   "employee_id",
+   "performance_or_discipline",
+   "consent_or_preference"
+  ]
+ }
+}

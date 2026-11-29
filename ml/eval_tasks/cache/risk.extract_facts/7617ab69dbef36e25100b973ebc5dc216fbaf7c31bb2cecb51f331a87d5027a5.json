@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.98,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "نقوم بجمع المعلومات الصحية منك مباشرة كلما أمكن ذلك؛ وإذا تعذّر ذلك أو في الحالات الطارئة، فإننا قد نحصل عليها من سجلاتك الصحية السابقة والجهات التي قدمت لك الر",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "حرصاً على تأمين المعالجة المناسبة لك",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.85,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "centralized role-based system",
+   "value": "need_to_know"
+  }
+ }
+}

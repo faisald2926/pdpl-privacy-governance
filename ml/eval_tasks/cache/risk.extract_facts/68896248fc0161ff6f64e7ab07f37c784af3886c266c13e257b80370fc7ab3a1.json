@@ -1,0 +1,27 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.1,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يشارك المستشفى نتائج الفحوصات المخبرية",
+    "field": "data_types"
+   },
+   {
+    "quote": "مع وزارة الصحة",
+    "field": "recipients"
+   },
+   {
+    "quote": "وفق نظام مكافحة الأمراض المعدية",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_types": [
+   "health_condition",
+   "medical_record_number"
+  ]
+ }
+}

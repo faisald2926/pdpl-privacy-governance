@@ -1,0 +1,61 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.25,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may collect, compare, or link datasets from different sources, and datasets from different sources may be linked.",
+    "ar": "قد يتم جمع البيانات أو مقارنتها أو ربطها من مصادر مختلفة، وقد يتم ربط مجموعات بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "The processing involves financial account or card data, which could lead to direct financial loss.",
+    "ar": "المعالجة تشمل بيانات حسابات أو بطاقات مالية، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-04",
+     "LIK-05"
+    ],
+    "en": "Data may be shared with other entities, accessed outside the Kingdom, kept indefinitely, or continuously monitored.",
+    "ar": "قد يتم مشاركة البيانات مع جهات أخرى، أو الوصول إليها خارج المملكة، أو الاحتفاظ بها إلى الأبد، أو مراقبة الأفراد بشكل مستمر."
+   },
+   {
+    "factor_ids": [
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Data may be obtained from third parties, used for marketing or profiling, or accessed by broad internal groups.",
+    "ar": "قد يتم الحصول على البيانات من طرف ثالث، أو استخدامها في التسويق أو التصنيف، أو الوصول إليها من قبل مجموعات داخلية واسعة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "The processing may involve continuous monitoring of individuals, which increases the risk.",
+    "ar": "المعالجة قد تتضمن مراقبة مستمرة للأفراد، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The processing is likely to cause serious harm to privacy due to the inherent risk level being very high.",
+    "ar": "المعالجة من المرجح أن تؤدي إلى ضرر جسيم للخصوصية بسبب مستوى المخاطر الأصلية المرتفع جداً."
+   }
+  ]
+ }
+}

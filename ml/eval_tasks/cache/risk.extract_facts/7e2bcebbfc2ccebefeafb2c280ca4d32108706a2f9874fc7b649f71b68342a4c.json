@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.2,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "بياناتك الشخصية",
+    "value": "customers"
+   },
+   {
+    "quote": "持有人",
+    "value": "employees"
+   }
+  ],
+  "large_scale": {
+   "quote": "نقل بياناتك، وفقًا لشروط صارمة",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "سلطات الحدود والتأشيرات والهجرة في الدول الأوروبية",
+    "value": "third_party"
+   },
+   {
+    "quote": "سلطات تطبيق القانون في البلدان",
+    "value": "third_party"
+   }
+  ]
+ }
+}

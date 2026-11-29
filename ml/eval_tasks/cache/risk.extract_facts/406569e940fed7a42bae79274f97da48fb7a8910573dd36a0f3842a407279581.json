@@ -1,0 +1,57 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.01,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "أرقام الهويات",
+    "field": "data_types"
+   },
+   {
+    "quote": "بيانات الأسرة",
+    "field": "data_types"
+   },
+   {
+    "quote": "ثلاثة ملايين مواطن",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "تُشارك مع جهة عامة أخرى",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 3000000,
+  "large_scale": true,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "جهة عامة أخرى",
+    "role": "public_entity",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "national_id",
+   "family_member"
+  ]
+ }
+}

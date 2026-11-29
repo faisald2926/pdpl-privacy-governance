@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.54,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "The e-Gate will attempt to replicate the function of the TDC",
+   "value": "assistive"
+  },
+  "new_technology": {
+   "quote": "using facial recognition technology",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "compare the facial images of aviation passengers who are e-Passport holders",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "TSA will only collect personally identifiable information (PII) from e-Passport holders who volunteer to help test the technology",
+   "value": false
+  }
+ }
+}

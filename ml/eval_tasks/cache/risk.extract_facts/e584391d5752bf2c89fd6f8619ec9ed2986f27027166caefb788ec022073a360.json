@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.88,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "النظام القرار تلقائياً دون تدخل بشري",
+   "value": "need_to_know"
+  }
+ }
+}

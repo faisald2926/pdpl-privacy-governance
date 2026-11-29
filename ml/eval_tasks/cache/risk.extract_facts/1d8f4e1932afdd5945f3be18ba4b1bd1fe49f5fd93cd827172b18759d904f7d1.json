@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.22,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "An AI model scores loan applicants' creditworthiness",
+   "value": "assistive"
+  },
+  "profiling": {
+   "quote": "An AI model scores loan applicants' creditworthiness",
+   "value": true
+  }
+ }
+}

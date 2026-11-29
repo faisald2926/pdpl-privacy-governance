@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.27,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "سجلات المرضى بالتشخيص والأدوية",
+   "value": "health_care"
+  },
+  "controller_type": {
+   "quote": "مستضافة لدى جهة معالجة",
+   "value": "private_entity"
+  }
+ }
+}

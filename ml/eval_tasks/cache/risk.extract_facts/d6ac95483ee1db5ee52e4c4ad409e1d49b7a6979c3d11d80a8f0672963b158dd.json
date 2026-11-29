@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.59,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "the Department other than public program information",
+    "name": "Department",
+    "role": "independent_controller",
+    "country": "United States"
+   },
+   {
+    "quote": "the programs and lines of business the contact center serves",
+    "name": "programs and lines of business",
+    "role": "independent_controller",
+    "country": "United States"
+   },
+   {
+    "quote": "customer relationship management (CRM) application (Salesforce)",
+    "name": "Salesforce",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "telephony and multi-channel communication application (NICE inContact)",
+    "name": "NICE inContact",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "secure file sharing application (Box)",
+    "name": "Box",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "no_recipients": {
+   "quote": "The DOL-NCC system does not share any information outside the Department",
+   "value": true
+  },
+  "transfers_outside_ksa": {
+   "quote": "The DOL-NCC system does not share any information outside the Department",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "information received from or transmitted to the programs and lines of business the contact center serves",
+   "value": "organisation_wide"
+  }
+ }
+}

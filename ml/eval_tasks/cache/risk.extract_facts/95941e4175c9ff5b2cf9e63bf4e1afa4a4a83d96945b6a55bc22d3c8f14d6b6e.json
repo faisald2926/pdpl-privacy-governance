@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.07,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "tax return",
+    "value": "national_id"
+   },
+   {
+    "quote": "unpaid tax assessment",
+    "value": "national_id"
+   },
+   {
+    "quote": "Oracle database information",
+    "value": "national_id"
+   }
+  ]
+ }
+}

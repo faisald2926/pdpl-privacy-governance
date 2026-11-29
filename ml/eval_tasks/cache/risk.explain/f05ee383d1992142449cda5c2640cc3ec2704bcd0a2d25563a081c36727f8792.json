@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.73,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة يتم معالجتها، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is being processed, which requires extra controls and increases the severity.",
+    "ar": "البيانات الصحية يتم معالجتها، مما يتطلب إجراءات إضافية ويزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data may be transferred or accessed outside the Kingdom, increasing the likelihood of risk.",
+    "ar": "قد يتم نقل البيانات أو الوصول إليها خارج المملكة، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, or data may be kept indefinitely, increasing the likelihood.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو قد تُحتفظ بالبيانات إلى الأبد، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the likelihood.",
+    "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which increases the likelihood.",
+    "ar": "يُفترض أن يتم ربط قواعد البيانات من مصادر مختلفة، مما يزيد من احتمال المخاطر."
+   }
+  ]
+ }
+}

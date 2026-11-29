@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.42,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a US analytics provider",
+    "name": "US analytics provider",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "a US analytics provider",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "a US analytics provider",
+    "value": "United States"
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.98,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "تحتفظ الشركة بالتسجيلات لمدة ستة أشهر",
+   "value": "ستة أشهر"
+  },
+  "access_scope": {
+   "quote": "مركز الاتصال",
+   "value": "team"
+  }
+ }
+}

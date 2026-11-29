@@ -1,0 +1,48 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.79,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing involves sensitive data, such as health data, which requires extra controls but no safeguards have been applied yet.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن المعالجة تشمل بيانات حساسة مثل بيانات الصحة، والتي تتطلب إجراءات إضافية، ولكن لم تُستخدم أي إجراءات بعد.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing involves sensitive data as defined in PDPL Art. 1(11).",
+    "ar": "المعالجة تشمل بيانات حساسة وفقًا لنص PDPL المادة 1(11)."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is being processed, which requires extra controls under PDPL Art. 23.",
+    "ar": "البيانات الصحية تُعالج، والتي تتطلب إجراءات إضافية وفقًا لنص PDPL المادة 23."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing is missing, which is required to complete the assessment.",
+    "ar": "غرض المعالجة غير متوفر، وهو ضروري لإكمال التقييم."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards have been applied to reduce the risk.",
+    "ar": "لم تُستخدم أي إجراءات وقائية لتقليل المخاطر."
+   },
+   {
+    "factor_ids": [],
+    "en": "The inherent risk level is Medium due to the sensitivity of the data.",
+    "ar": "مستوى المخاطر الأصلية هو متوسط بسبب حساسية البيانات."
+   },
+   {
+    "factor_ids": [],
+    "en": "A written DPIA is required because the processing involves sensitive data.",
+    "ar": "يتطلب إعداد تقرير DPIA كتابيًا لأن المعالجة تشمل بيانات حساسة."
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.53,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلية كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Data from different sources are linked, increasing the risk of personal data being combined.",
+    "ar": "البيانات من مصادر مختلفة مُربوطة، مما يزيد من مخاطر تجميع بيانات الأفراد الشخصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the risk of misuse.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من مخاطر الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the risk of privacy violations.",
+    "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد من مخاطر انتهاك الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "There is no defined retention period, meaning data may be kept indefinitely, increasing risk.",
+    "ar": "لا يوجد فترة احتفاظ محددة، مما يعني أن البيانات قد تُحتفظ بها إلى الأبد، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-10"
+    ],
+    "en": "The data may be shared with others, handled by processors, transferred outside the Kingdom, or accessed widely, all of which increase risk.",
+    "ar": "قد تُشارك البيانات مع الآخرين، أو تُعالج بواسطة مُعالجين، أو تُنقل خارج المملكة، أو تُستعرض بشكل واسع، مما يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "The processing meets several DPIA triggers, including linking datasets, continuous monitoring, new technologies, and automated decisions (assumed).",
+    "ar": "المعالجة تتوافق مع عدة محفزات للتحقيق في الخصوصية (DPIA)، بما في ذلك ربط البيانات، ومراقبة الأفراد بشكل مستمر، وتقنيات جديدة، واتخاذ قرارات تلقائية (مُفترض)."
+   }
+  ]
+ }
+}

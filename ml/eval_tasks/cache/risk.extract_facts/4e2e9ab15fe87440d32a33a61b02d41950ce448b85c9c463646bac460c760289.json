@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.09,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "أرقام هويات الزوار وأسماؤهم وصورهم تُحفظ 90 يوماً في الاستقبال دون جهات مستلمة",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "أرقام هويات الزوار وأسماؤهم وصورهم تُحفظ 90 يوماً في الاستقبال دون جهات مستلمة",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "أرقام هويات الزوار وأسماؤهم وصورهم تُحفظ 90 يوماً في الاستقبال دون جهات مستلمة",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "أرقام هويات الزوار وأسماؤهم وصورهم تُحفظ 90 يوماً في الاستقبال دون جهات مستلمة",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "أرقام هويات الزوار وأسماؤهم وصورهم تُحفظ 90 يوماً في الاستقبال دون جهات مستلمة",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "أرقام هويات الزوار وأسماؤهم وصورهم تُحفظ 90 يوماً في الاستقبال دون جهات مستلمة",
+   "value": false
+  }
+ }
+}

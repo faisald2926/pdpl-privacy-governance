@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Claims of 600,000 members",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "processed by a third-party administrator",
+   "value": "private_entity"
+  }
+ }
+}

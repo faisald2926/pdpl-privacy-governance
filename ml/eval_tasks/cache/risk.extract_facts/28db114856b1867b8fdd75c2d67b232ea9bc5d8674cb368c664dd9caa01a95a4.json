@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.53,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "We use external companies called Mitie, Marlowe and some sub-contractors to install, maintain and, in some cases, monitor our CCTV",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Where images or recordings show evidence of an offence, it may be combined with other personal data we hold about you",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "We use external companies called Mitie, Marlowe and some sub-contractors to install, maintain and, in some cases, monitor our CCTV",
+   "value": false
+  }
+ }
+}

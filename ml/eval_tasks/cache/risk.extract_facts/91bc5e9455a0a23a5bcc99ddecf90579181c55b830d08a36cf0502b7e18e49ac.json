@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نظام ذكي لمنع تسرب البيانات",
+    "field": "new_technology"
+   },
+   {
+    "quote": "لمنع تسرب البيانات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يفحص بريد 4,000 موظف باستمرار",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "4,000 موظف",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "بريد 4,000 موظف",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "ويُعلّم الرسائل للمراجعة",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "يفحص بريد 4,000 موظف",
+    "field": "free_text_personal"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_subjects_count": 4000,
+  "automated_decisions": "assistive",
+  "continuous_monitoring": true,
+  "new_technology": true,
+  "data_types": [
+   "free_text_personal"
+  ]
+ },
+ "frontier_request": "r0022"
+}

@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.79,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "any applicant who has submitted his/her final application",
+    "value": "job_applicants"
+   },
+   {
+    "quote": "non-interviewed, interviewed and selected individual",
+    "value": "job_applicants"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "any applicant who has submitted his/her final application",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "any applicant who has submitted his/her final application",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "submitted in response to vacancy announcements",
+    "value": "data_subject"
+   },
+   {
+    "quote": "pre-recorded interviews with our current provider",
+    "value": "third_party"
+   },
+   {
+    "quote": "external consultant based in Germany",
+    "value": "third_party"
+   }
+  ]
+ }
+}

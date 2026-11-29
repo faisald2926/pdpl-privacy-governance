@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.45,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "لأغراض إنفاذ القانون",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "سلطات الحدود والتأشيرات والهجرة في الدول الأوروبية",
+   "value": "public_entity"
+  }
+ }
+}

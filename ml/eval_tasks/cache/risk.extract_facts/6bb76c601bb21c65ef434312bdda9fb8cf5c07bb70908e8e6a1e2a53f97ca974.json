@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.1,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "البيانات لا تخرج من المملكة",
+    "value": "street_address"
+   },
+   {
+    "quote": "التسجيل في فعالية عبر جهة تذاكر محلية",
+    "value": "username_or_account"
+   }
+  ]
+ }
+}

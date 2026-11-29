@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "loyalty.members.nid"}}], "seconds": 0.718, "prompt_tokens": 3504, "output_tokens": 24}

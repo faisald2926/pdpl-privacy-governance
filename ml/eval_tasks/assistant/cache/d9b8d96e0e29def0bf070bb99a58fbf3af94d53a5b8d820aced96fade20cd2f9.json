@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"needs_attention": false, "query": "Nora Al-Harbi"}}], "seconds": 0.857, "prompt_tokens": 2136, "output_tokens": 31}

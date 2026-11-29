@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "no_recipients": {
+   "quote": "لا يتم مشاركة بيانات الموظفين مع أي جهة خارجية",
+   "value": true
+  },
+  "transfers_outside_ksa": {
+   "quote": "لا تُتخذ أي قرارات آلية بشأنهم",
+   "value": false
+  }
+ }
+}

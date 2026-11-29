@@ -1,0 +1,67 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.71,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يتم على وجه العموم جمع المعلومات الشخصية عنك من جانب موظفي شركة لتقديم الخدمات بالتعاقد",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "يتم عموماً جمع المعلومات منك مباشرةً",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "جمع المعلومات الشخصية الخاصة بك مسألة طوعية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "إذا لم تُجمع معلومات شخصية عنك، لن تتمكن “الدائرة” من البتّ بطلب زيارتك لمرفق احتجاز تابع لسلطات الهجرة",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ويتم إدخال المعلومات الشخصية الخاصة بك في سجلّ في مرفق الاحتجاز التابع لسلطات الهجرة",
+    "field": "data_types"
+   },
+   {
+    "quote": "يمكن التقاط صورتك وتسجيل صوتك بواسطة أي من كاميرات CCTV",
+    "field": "data_types"
+   },
+   {
+    "quote": "ويتم التعامل مع أية تسجيلات صوتية أو فيديوية يتم الحصول عليها من كاميرات CCTV بسرية ولن تُستخدم أو يُفصح عنها إلا للأغراض المذكورة أعلاه أو كما هو مطلوب أو مصرح به بموجب أحد القوانين الأسترالية",
+    "field": "retention_period"
+   },
+   {
+    "quote": "يمكن تتواجد كاميرات مراقبة بدائرة مغلقة (CCTV) قيد العمل بصورة متواصلة في جميع أنحاء مرفق الاحتجاز التابع لسلطات الهجرة",
+    "field": "continuous_monitoring"
+   }
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "data_types": [
+   "photo",
+   "online_behavior",
+   "geolocation",
+   "biometric",
+   "phone",
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "nationality",
+   "gender",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "email",
+   "ip_address",
+   "device_id",
+   "timestamp"
+  ]
+ }
+}

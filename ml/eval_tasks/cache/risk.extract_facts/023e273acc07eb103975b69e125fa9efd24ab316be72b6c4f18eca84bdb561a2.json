@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.9,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "حماية البيانات الموجودة في أصول بيانات الإعاقة الوطنية",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "بما يتماشى مع مبادئ مشاركة البيانات للحكومة الأسترالية",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "سنستخدم مبدأ الفصل",
+   "value": "public_entity"
+  }
+ }
+}

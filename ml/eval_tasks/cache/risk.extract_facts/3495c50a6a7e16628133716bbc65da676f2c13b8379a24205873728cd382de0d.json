@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.75,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a US vendor",
+    "name": "US vendor",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "a US vendor",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "a US vendor",
+    "value": "United States"
+   }
+  ],
+  "access_scope": {
+   "quote": "supports doctors for 120,000 patients",
+   "value": "organisation_wide"
+  }
+ }
+}

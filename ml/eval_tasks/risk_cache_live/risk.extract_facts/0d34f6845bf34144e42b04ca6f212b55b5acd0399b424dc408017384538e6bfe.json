@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.1,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "DNA test results for 8,000 customers analysed by a laboratory in the US.",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "DNA test results for 8,000 customers analysed by a laboratory in the US.",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "DNA test results for 8,000 customers analysed by a laboratory in the US.",
+    "field": "data_types"
+   },
+   {
+    "quote": "DNA test results for 8,000 customers analysed by a laboratory in the US.",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "data_subjects_count": 8000,
+  "data_types": [
+   "genetic"
+  ]
+ }
+}

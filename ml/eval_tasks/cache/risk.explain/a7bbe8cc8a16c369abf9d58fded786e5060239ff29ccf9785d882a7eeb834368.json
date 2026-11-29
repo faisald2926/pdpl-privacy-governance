@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.42,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of data being exposed or misused.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لتسريب البيانات أو استخدامها بشكل غير صحيح.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, which is a key factor in the high risk.",
+    "ar": "معالجة بيانات حساسة، بما في ذلك بيانات الصحة، وهي عامل رئيسي في ارتفاع مستوى الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-04",
+     "LIK-06"
+    ],
+    "en": "Data is likely to be shared with others, transferred outside the Kingdom, or kept indefinitely, increasing the risk.",
+    "ar": "البيانات قد تُشارك مع أطراف أخرى، أو تُنقل خارج المملكة، أو تُحتفظ بها بشكل غير محدد، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means the risk remains high even without additional factors.",
+    "ar": "الخطر الأساسي مرتفع جداً، مما يعني أن الخطر يبقى مرتفعًا حتى بدون عوامل إضافية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which increases the risk of data exposure.",
+    "ar": "الربط بين مجموعات بيانات من مصادر مختلفة مُفترض، مما يزيد من خطر تسريب البيانات."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "New technology is assumed, which may have unknown risks and failure modes.",
+    "ar": "التقنية الجديدة مُفترض، والتي قد تحتوي على مخاطر غير معروفة وعوامل فشل غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions are assumed, which may affect people without human review, increasing the risk.",
+    "ar": "القرارات الآلية مُفترض، والتي قد تؤثر على الأفراد دون مراجعة بشرية، مما يزيد من الخطر."
+   }
+  ]
+ }
+}

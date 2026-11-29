@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.13,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "collection_sources",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "retention_period",
+    "stated": true,
+    "quote": "طالما كان ذلك ضروريًا لتحقيق الغرض"
+   },
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

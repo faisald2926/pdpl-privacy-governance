@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.11,
+ "ok": true,
+ "output": {
+  "about_ar": "تُعد حملات التسويق بالرسائل النصية بيانات العملاء المُختارين بناءً على سجل المشتريات وتُرسل عبر بوابة الرسائل النصية.",
+  "about_en": "The SMS marketing campaigns are built from purchase history and sent through an SMS gateway.",
+  "privacy_points_ar": [
+   "تتضمن البيانات الشخصية أسماء العملاء ورقم الهاتف وحالة الموافقة.",
+   "تُربط البيانات مع مصادر مختلفة مما يزيد من المخاطر.",
+   "لا توجد إجراءات مراقبة مستمرة لضمان الامتثال.",
+   "لا توجد معلومات عن كيفية حماية البيانات من الوصول غير المصرح به."
+  ],
+  "privacy_points_en": [
+   "Contains personal data such as customer names, phone numbers, and consent status.",
+   "Data is linked to different sources, increasing risks.",
+   "No continuous monitoring is in place to ensure compliance.",
+   "No information on how data is protected from unauthorized access."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من استخدام البيانات الشخصية في هذه الحملات؟",
+   "من يمكنه الوصول إلى البيانات ومتى يتم حذفها؟",
+   "هل تم توثيق جميع الإجراءات المتخذة لحماية البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using personal data in these campaigns?",
+   "Who can access the data and when is it deleted?",
+   "Have all the measures taken to protect data been documented?"
+  ]
+ }
+}

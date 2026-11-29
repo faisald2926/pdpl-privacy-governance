@@ -1,0 +1,1 @@
+{"content": "The data map has 35 tables, with 12 inferred relationships and 30 declared relationships, totaling 42 connections. The isolated tables (with no relationships to any other table) are:\n\n- legacy.customers_2015\n- legacy.pos_card_log\n- legacy.tmp_import_2019", "tool_calls": [], "seconds": 1.6, "prompt_tokens": 3668, "output_tokens": 68}

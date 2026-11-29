@@ -1,0 +1,82 @@
+{
+  "id": "RK-017",
+  "title": "Website analytics",
+  "description_en": "Analytics on 1.5 million visitors with a US analytics provider.",
+  "description_ar": "تحليلات لـ1.5 مليون زائر عبر مزود تحليلات أمريكي.",
+  "facts": {
+    "activity_id": "act-webstats",
+    "activity_name": "Web analytics",
+    "purpose": "Measure visits",
+    "purpose_category": "analytics",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "ip_address",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "device_id",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "online_behavior",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "website_visitors"
+    ],
+    "data_subjects_count": 1500000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Analytics provider (fictional)",
+        "role": "processor",
+        "country": "US"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "US"
+    ],
+    "retention_period": "P13M",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-PSEUDONYMISATION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 2,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-PSEUDONYMISATION",
+    "MIT-TRANSFER-SAFEGUARDS"
+  ],
+  "expected_priority": "P3",
+  "notes": "Base 1 + large 1 = 2. Processor 1 + cross-border 2 = 3 -> 2. 2x2 = medium. Pseudonymised IPs -> severity 1; safeguards -> 2 points -> 2. 1x2 = low."
+}

@@ -1,0 +1,21 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مزود تتبع في الإمارات",
+    "name": "مزود تتبع",
+    "role": "processor",
+    "country": "الإمارات"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "في الإمارات",
+   "value": false
+  },
+  "transfer_countries": []
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.35,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "أي جهة أو طرف ثالث",
+    "name": "جهة أو طرف ثالث",
+    "role": "other",
+    "country": null
+   }
+  ],
+  "no_recipients": {
+   "quote": "عدم مشاركتها مع أي جهة أو طرف ثالث",
+   "value": true
+  },
+  "transfers_outside_ksa": {
+   "quote": "داخل الحدود الجغرافية للمملكة العربية السعودية",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "للفترة اللازمة لتحقيق الأغراض النظامية",
+   "value": "لفترة اللازمة لتحقيق الأغراض النظامية"
+  },
+  "access_scope": {
+   "quote": "في نطاق ضيق وفق ما تقرره الأنظمة ذات العلاقة",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+# Challenge brief is marked "Confidential - مقيد" — never publish it
+/_تحديات الخصوصية وحوكمة البيانات.pdf
+/private/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Model weights (large, local only)
+*.gguf
+*.safetensors
+models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Reference PDFs (NDMO/SDAIA docs) stay local; cite official URLs instead
+/*.pdf
+
+# Backend tooling caches and reports
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Agent worktrees and local tool state
+/.claude/
+
+# Unsloth/torch compile cache (created by fine-tuning runs)
+unsloth_compiled_cache/
+
+# Official legal texts kept locally for data/legal/tools/verify.py (never committed)
+/data/legal/sources/

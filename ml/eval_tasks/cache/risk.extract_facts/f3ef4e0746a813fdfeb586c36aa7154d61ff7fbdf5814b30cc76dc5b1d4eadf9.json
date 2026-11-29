@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.37,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الإحصاء السكاني",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "الإحصاء السكاني",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "الإحصاء السكاني",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

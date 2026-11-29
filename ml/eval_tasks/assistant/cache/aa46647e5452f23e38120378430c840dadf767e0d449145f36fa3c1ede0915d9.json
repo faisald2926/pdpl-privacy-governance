@@ -1,0 +1,1 @@
+{"content": "The query parameter is not allowed in the action_board function. Please specify the activity name or use other allowed parameters like owner, status, or limit. Let me know how you'd like to refine your search.", "tool_calls": [], "seconds": 1.061, "prompt_tokens": 3519, "output_tokens": 43}

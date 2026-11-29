@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Employee fingerprints are captured",
+   "value": "security_fraud_prevention"
+  },
+  "controller_type": {
+   "quote": "Employee fingerprints are captured at the gate",
+   "value": "private_entity"
+  }
+ }
+}

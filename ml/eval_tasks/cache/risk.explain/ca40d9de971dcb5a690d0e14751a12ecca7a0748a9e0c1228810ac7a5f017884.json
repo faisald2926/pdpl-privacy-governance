@@ -1,0 +1,43 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.16,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the severity is high and the likelihood is medium, but safeguards have reduced the risk.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن الشدة مرتفعة والاحتمال متوسط، لكن الإجراءات الوقائية خفّضت هذا الخطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "Using new technologies to process personal data and making decisions based on automated processing increases the risk.",
+    "ar": "استخدام التكنولوجيا الجديدة لمعالجة البيانات الشخصية واتخاذ قرارات بناءً على المعالجة الآلية يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-08"
+    ],
+    "en": "Processing credit data and financial account or card data can lead to serious consequences like financial loss.",
+    "ar": "معالجة بيانات الائتمان وبيانات الحسابات أو البطاقات المالية يمكن أن تؤدي إلى عواقب جسيمة مثل الخسائر المالية."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09"
+    ],
+    "en": "New technology with unknown failure modes and using data for marketing or profiling increases the likelihood of risk.",
+    "ar": "التكنولوجيا الجديدة ذات الاحتمالات غير المعروفة واستخدام البيانات لأغراض التسويق أو التصنيف يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is missing, which is a key factor in assessing the risk.",
+    "ar": "غائب هدف معالجة البيانات، وهو عامل رئيسي في تقييم الخطر."
+   }
+  ]
+ }
+}

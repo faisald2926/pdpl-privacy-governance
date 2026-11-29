@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.28,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high due to the processing of sensitive data and the potential for serious harm to privacy.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً بسبب معالجة البيانات الحساسة والمخاطر المحتملة للضرر الشديد على الخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, contributes to the high risk.",
+    "ar": "معالجة البيانات الحساسة، بما في ذلك البيانات الصحية، تساهم في مستوى المخاطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already very high, which means serious harm to privacy is likely.",
+    "ar": "المخاطر الأصلية مرتفعة جداً، مما يعني أن الضرر الشديد على الخصوصية محتمل."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources increases the risk of privacy harm.",
+    "ar": "ربط البيانات من مصادر مختلفة يزيد من مخاطر الضرر على الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "Using new technologies with unknown failure modes adds to the risk.",
+    "ar": "استخدام تقنيات جديدة ذات عيوب غير معروفة تضيف إلى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review can lead to serious privacy issues.",
+    "ar": "القرارات الآلية دون مراجعة بشرية قد تؤدي إلى مشاكل خصوصية خطيرة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed to be part of the processing, increasing the risk.",
+    "ar": "المراقبة المستمرة للأفراد مُفترض أن تكون جزءاً من المعالجة، مما يزيد من المخاطر."
+   }
+  ]
+ }
+}

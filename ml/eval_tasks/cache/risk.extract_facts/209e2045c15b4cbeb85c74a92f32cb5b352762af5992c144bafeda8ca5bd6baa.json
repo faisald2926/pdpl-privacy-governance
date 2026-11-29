@@ -1,0 +1,27 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.87,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "ربط ملفات العملاء",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "مجموعة بيانات من وسيط بيانات",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "لأغراض التسويق بالبريد",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "marketing",
+  "collection_sources": [
+   "third_party"
+  ],
+  "links_datasets_from_different_sources": true
+ }
+}

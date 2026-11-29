@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.27,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is High because the likelihood of data being disclosed or accessed outside the Kingdom remains high, and the safeguards applied are none.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع لأن احتمال تسريب البيانات أو الوصول إليها خارج المملكة ما زال مرتفعًا، والإجراءات المطبقة هي لا شيء.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is disclosed to other controllers or entities. This factor is assumed because the answer is unknown.",
+    "ar": "البيانات تُ Disclosed إلى مسؤولين آخرين أو جهات. هذا العامل مُفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf. This factor is assumed because the answer is unknown.",
+    "ar": "الجهات المعالجة تُعالج البيانات نيابة عن المسؤول. هذا العامل مُفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom. This factor is assumed because the answer is unknown.",
+    "ar": "البيانات تُنقل أو تُصلح خارج المملكة. هذا العامل مُفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely. This factor is assumed because the answer is unknown.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو البيانات تُحتفظ بها إلى الأبد. هذا العامل مُفترض لأن الإجابة غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف."
+   },
+   {
+    "factor_ids": [
+     "legal_basis",
+     "recipients",
+     "data_subjects_count",
+     "transfers_outside_ksa"
+    ],
+    "en": "Missing facts: legal_basis, recipients, data_subjects_count, transfers_outside_ksa. The final assessment is blocked until these are answered.",
+    "ar": "العوامل المفقودة: legal_basis, recipients, data_subjects_count, transfers_outside_ksa. توقفت التقييمات النهائية حتى يتم الإجابة على هذه العوامل."
+   }
+  ]
+ }
+}

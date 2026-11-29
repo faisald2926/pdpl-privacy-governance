@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.75,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "صف التلميذ",
+    "value": "full_name"
+   },
+   {
+    "quote": "فئة الإعاقة: جسدية، إدراكية، حسّية أو اجتماعية/نفسانية",
+    "value": "disability"
+   },
+   {
+    "quote": "مستوى التعديلات التي يتم توفيرها",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

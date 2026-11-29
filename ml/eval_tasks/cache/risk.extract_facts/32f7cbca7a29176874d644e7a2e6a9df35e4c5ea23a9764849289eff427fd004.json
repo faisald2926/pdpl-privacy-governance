@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.86,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "We can analyse how users interact with our website through mouse movement, heatmaps and session replay",
+   "value": "assistive"
+  },
+  "continuous_monitoring": {
+   "quote": "We use third parties such as Microsoft Clarity, Google Analytics, Coveo, Sitecore and Cloudflare to capture and track website activity",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "We do not try to identify users or their browsing activities unless they choose to give us personal information",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "We do not try to identify users or their browsing activities unless they choose to give us personal information",
+   "value": false
+  }
+ }
+}

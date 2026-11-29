@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.88,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Solely automated credit decisions",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "500,000 applicants",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "using credit-bureau data",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "legal_basis": "legitimate_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "job_applicants"
+  ],
+  "data_subjects_count": 500000,
+  "collection_sources": [
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "credit-bureau",
+    "role": "independent_controller",
+    "country": "SA"
+   }
+  ],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "solely_automated",
+  "profiling": true,
+  "data_types": [
+   "credit_info"
+  ]
+ }
+}

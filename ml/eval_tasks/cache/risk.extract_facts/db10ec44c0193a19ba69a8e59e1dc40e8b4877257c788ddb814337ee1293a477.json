@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.08,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بيانات المرضى المؤمَّن عليهم",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "السجلات الطبية",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.85,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data and there is a high likelihood of data being disclosed or transferred outside the Kingdom.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لتسريب البيانات أو نقلها خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data (DPIA-T01) and sensitive data as defined in PDPL Art. 1(11) (SEV-01) contribute to the high severity.",
+    "ar": "معالجة البيانات الحساسة (DPIA-T01) وبيانات حساسة وفقاً لنص PDPL المادة 1(11) (SEV-01) تضيف إلى مستوى الخطورة المرتفع."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03"
+    ],
+    "en": "Data is disclosed to other controllers or entities (LIK-01) and data is transferred or accessed outside the Kingdom (LIK-03) increase the likelihood of risk.",
+    "ar": "البيانات تُ Disclosed إلى مُعالجين آخرين أو جهات (LIK-01) والبيانات تُنقل أو تُوصَّل خارج المملكة (LIK-03) تزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-06"
+    ],
+    "en": "No defined retention period or data kept indefinitely (LIK-04) and datasets from different sources are linked (LIK-06) contribute to the high likelihood.",
+    "ar": "عدم وجود فترة احتفاظ محددة أو حفظ البيانات إلى الأبد (LIK-04) وربط قواعد بيانات من مصادر مختلفة (LIK-06) يضيف إلى احتمال الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-07"
+    ],
+    "en": "Continuous monitoring of individuals (LIK-05) and new technology with less-known failure modes (LIK-07) increase the likelihood of risk.",
+    "ar": "مراقبة الأفراد بشكل مستمر (LIK-05) وتقنية جديدة ذات عيوب غير معروفة (LIK-07) تزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "Data obtained from someone other than the data subject (LIK-08) and marketing or profiling use of the data (LIK-09) contribute to the high likelihood.",
+    "ar": "البيانات المستمدة من شخص غير مُستفيد البيانات (LIK-08) واستخدام البيانات في التسويق أو التصنيف (LIK-09) يضيف إلى احتمال الخطر المرتفع."
+   },
+   {
+    "factor_ids": [
+     "LIK-10",
+     "access_scope"
+    ],
+    "en": "Broad internal access (LIK-10) and missing fact about internal access scope (access_scope) are assumed to increase the likelihood.",
+    "ar": "الوصول الداخلي الواسع (LIK-10) وغياب معلومة حول نطاق الوصول الداخلي (access_scope) مُفترض أن يزيد من احتمال الخطر."
+   }
+  ]
+ }
+}

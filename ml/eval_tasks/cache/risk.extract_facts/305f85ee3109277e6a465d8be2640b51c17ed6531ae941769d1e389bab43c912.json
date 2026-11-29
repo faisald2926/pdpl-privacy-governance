@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.38,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مورد أمريكي",
+    "name": "American provider",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "مورد أمريكي",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "مورد أمريكي",
+    "value": "United States"
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "1.5 مليون زائر",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "مليون زائر",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "عبر مزود تحليلات أمريكي",
+    "field": "recipients"
+   },
+   {
+    "quote": "مزود تحليلات أمريكي",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "تحليلات أمريكي",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "تحليلات لـ1.5 مليون زائر",
+    "field": "online_behavior"
+   }
+  ],
+  "purpose_category": "analytics",
+  "data_subject_categories": [
+   "website_visitors"
+  ],
+  "data_subjects_count": 1500000,
+  "recipients": [
+   {
+    "name": "مزود تحليلات أمريكي",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "data_types": [
+   "online_behavior"
+  ]
+ },
+ "frontier_request": "r0058"
+}

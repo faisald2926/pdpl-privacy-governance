@@ -1,0 +1,29 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.5,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تقييمات الأداء",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "في أداة سحابية للموارد البشرية",
+    "field": "controller_type"
+   },
+   {
+    "quote": "لم تُحدد مدة الحفظ",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "controller_type": "private_entity",
+  "retention_period": "indefinite",
+  "data_types": [
+   "employee_id",
+   "performance_or_discipline"
+  ]
+ }
+}

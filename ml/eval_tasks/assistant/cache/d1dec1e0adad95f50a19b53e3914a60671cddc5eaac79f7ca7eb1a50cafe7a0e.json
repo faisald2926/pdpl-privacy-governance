@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_sources", "arguments": {"query": "روابي"}}], "seconds": 0.703, "prompt_tokens": 3644, "output_tokens": 21}

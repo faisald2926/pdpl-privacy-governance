@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.3,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "information relating to leave of absence",
+    "value": "employees"
+   },
+   {
+    "quote": "information about your physical or mental health",
+    "value": "employees"
+   },
+   {
+    "quote": "information about your race or national or ethnic origin",
+    "value": "employees"
+   },
+   {
+    "quote": "trade union membership information",
+    "value": "employees"
+   }
+  ],
+  "large_scale": {
+   "quote": "we will use information about your physical or mental health",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "We will use your particularly sensitive personal information",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

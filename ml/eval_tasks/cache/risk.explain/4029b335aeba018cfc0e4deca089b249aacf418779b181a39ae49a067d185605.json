@@ -1,0 +1,53 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 7.9,
+ "ok": true,
+ "output": {
+  "summary_en": "High inherent level (severity 2, likelihood 4, 6 likelihood points) reduces to high residual level (severity 2, likelihood 4) after safeguards.",
+  "summary_ar": "مستوى الخطر الأساسي المرتفع (شدة 2 من 4، احتمال 4 من 4، 6 نقاط احتمال) ينخفض إلى مستوى الخطر المتبقي المرتفع (شدة 2، احتمال 4) بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1",
+     "LIK-01",
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Large-scale processing (unknown) and data disclosed to other controllers or entities (unknown), processors handle data on behalf of the controller (unknown), data is not disclosed outside the Kingdom (unknown), no defined retention period or indefinite retention (unknown).",
+    "ar": "معالجة واسعة النطاق (غير معروف) وكشف البيانات إلى جهات تحكم أو كيانات أخرى (غير معروف)، المعالجون يتعاملون مع البيانات نيابة عن المتحكم (غير معروف)، البيانات لا تُنقل أو تُستدعى خارج المملكة (غير معروف)، لا يوجد فترة احتفاظ محددة أو احتفاظ غير محدد (غير معروف)."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data (unknown).",
+    "ar": "استخدام البيانات للتسويق أو التنميط (غير معروف)."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "None of the likelihood factors are known.",
+    "ar": "لا يُعرف أي من عوامل الاحتمال."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "None of the safeguards are applied.",
+    "ar": "لا تُطبق أي إجراءات وقائية."
+   },
+   {
+    "factor_ids": [
+     "legal_basis",
+     "recipients",
+     "data_subjects_count",
+     "transfers_outside_ksa"
+    ],
+    "en": "Missing facts: Legal basis, Recipients, Number of individuals, Transfers outside KSA, Retention period (unknown).",
+    "ar": "حقائق مفقودة: الأساس القانوني، المستلمون، عدد الأفراد، التحويلات خارج المملكة، فترة الاحتفاظ (غير معروفة)."
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.24,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "make decisions, and take actions on veterans’ claims for compensation",
+   "value": "assistive"
+  },
+  "profiling": {
+   "quote": "read and analyze information",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "The system is hosted at Amazon Web Services (AWS) GovCloud West location",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "Technical components of VBAAP solution include Robotic Process Automation, Optical Character Recognition engine, Natural Language Processing (NLP), AI",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "data Ingestion and Management engine",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "Security and privacy controls are maintained consistently",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 5.6,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على بيانات العملاء من عام 2015، ويشمل بيانات شخصية وحساسة.",
+  "about_en": "The table contains customer data from 2015, including personal and sensitive information.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية وحساسة مثل رقم الهوية وتاريخ الميلاد.",
+   "يحتوي على بيانات غير موحدة لـ تاريخ_الميلاد.",
+   "لا توجد إجراءات تقييدية أو حماية.",
+   "جميع السجلات لم تُحدّث منذ أكثر من 3 سنوات."
+  ],
+  "privacy_points_en": [
+   "Contains personal and sensitive data such as national ID and date of birth.",
+   "Contains non-standard formatted date of birth data.",
+   "No restrictions or safeguards are in place.",
+   "All records have not been updated for over 3 years."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات العملاء من عام 2015؟",
+   "من لديه صلاحية الوصول إلى هذه البيانات؟",
+   "ما الأسباب التي تجعل البيانات لا تزال مُحتفظ بها رغم تجاوزها مدة الاحتفاظ؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing customer data from 2015?",
+   "Who has access to this data?",
+   "What are the reasons for keeping this data despite it having exceeded the retention period?"
+  ]
+ }
+}

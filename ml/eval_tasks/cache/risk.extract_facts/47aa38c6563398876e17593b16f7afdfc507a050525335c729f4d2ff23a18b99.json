@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.29,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any subsequent engagement or enforcement decision is made by officers",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "Inclusion on a watchlist does not itself result in any enforcement action",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "The LFR system converts the facial image into a biometric template",
+   "value": true
+  },
+  "new_technology": {
+   "quote": "The LFR system converts the facial image into a biometric template",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "They are created only for an authorised LFR deployment",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "Inclusion on a watchlist does not itself result in any enforcement action",
+   "value": false
+  }
+ }
+}

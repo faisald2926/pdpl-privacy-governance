@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.74,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'sales.payments' في النظام 'Rawabi Retail' يحتوي على بيانات متعلقة بالدفعات المرتبطة بالطلبات.",
+  "about_en": "The table 'sales.payments' in the system 'Rawabi Retail' contains data related to payments associated with orders.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل 'card_last4' و'card_token' و'amount'، والتي قد تتطلب إجراءات حماية إضافية.",
+   "يحتوي الجدول على مفاتيح ربط إلى جدول 'sales.orders'، مما قد يزيد من مساحة البيانات الشخصية.",
+   "جميع الأعمدة معلقة للتحليل، مما قد يؤخر عملية تحديد المخاطر بدقة.",
+   "البيانات المُعلقة تُصنف كسرية (confidential) في NDMO، مما يتطلب مراجعة إضافية."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as 'card_last4', 'card_token', and 'amount', which may require additional protection measures.",
+   "The table contains foreign keys linked to the 'sales.orders' table, which may increase the scope of personal data.",
+   "All columns are pending review, which may delay accurate risk assessment.",
+   "The pending data is classified as confidential in NDMO, requiring additional review."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الدفعات في هذا الجدول؟",
+   "هل يتم الوصول إلى هذه البيانات من قبل أطراف خارجية؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing payment data in this table?",
+   "Is this data accessed by external parties?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.59,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Analytics",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 12.5,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما زال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-06"
+    ],
+    "en": "The data includes sensitive information, health data, and data of minors or people lacking legal capacity, which increases the severity of the risk.",
+    "ar": "تشمل البيانات معلومات حساسة، وبيانات صحية، وبيانات الأشخاص الأحداث أو الذين يفتقدون للقدرة القانونية، مما يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The data may be kept indefinitely, obtained from third parties, used for marketing, and accessed by many people inside the organization, increasing the likelihood of exposure.",
+    "ar": "قد تُحتفظ بالبيانات إلى الأبد، وقد تم الحصول عليها من طرف ثالث، وستُستخدم للتسويق، وستُستعرض من قبل العديد من الأشخاص داخل المنظمة، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, processing people lacking legal capacity, and continuous monitoring, which are all triggers for a DPIA.",
+    "ar": "تتضمن المعالجة بيانات حساسة، وربط قواعد بيانات من مصادر مختلفة، ومعالجة الأشخاص الذين يفتقدون للقدرة القانونية، ومراقبة الأفراد بشكل مستمر، وهي جميعها محفزات لإجراء تقييم DPIA."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "The use of new technologies, automated decisions, and the likelihood of serious harm to privacy are all triggers for a DPIA.",
+    "ar": "استخدام التكنولوجيا الجديدة، واتخاذ قرارات تلقائية، واحتمال حدوث ضرر خطير على الخصوصية هي جميعها محفزات لإجراء تقييم DPIA."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03",
+     "LIK-05"
+    ],
+    "en": "The data may be shared with other entities, handled by processors, transferred outside the Kingdom, or accessed continuously, which increases the likelihood of exposure.",
+    "ar": "قد تُشارك البيانات مع جهات أخرى، وتعمل عليها مُعالجين، أو تُنقل خارج المملكة، أو تُستعرض بشكل مستمر، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-06",
+     "LIK-07",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "The data may be linked from different sources, involve new technology with unknown risks, be used for marketing, and have broad internal access, which increases the likelihood of exposure.",
+    "ar": "قد تُربط البيانات من مصادر مختلفة، وتُستخدم للتكنولوجيا الجديدة ذات المخاطر غير المعروفة، وستُستخدم للتسويق، وستُستعرض من قبل العديد من الأشخاص داخل المنظمة، مما يزيد من احتمال التعرض."
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 7.61,
+ "ok": true,
+ "output": {
+  "meaning_en": "A person's digital footprint: accounts, devices, IP addresses and activity.",
+  "meaning_ar": "الدرب الرقمي للشخص: الحسابات والأجهزة والعنوان البريدي والنشاط.",
+  "contents_en": "63 elements in 13 tables (app.app_users, app.devices, support.tickets, app.events, marketing.consents (+8)): internal key / reference / status code (18), username / customer account id (17), timestamp / audit date (11), consent / marketing preference (6), password hash / secret / token (4), ip address (3).",
+  "contents_ar": "63 عنصرًا في 13 جدول (app.app_users، app.devices، support.tickets، app.events، marketing.consents (+8)): مفتاح داخلي / مرجع / كود الحالة (18)، اسم المستخدم / معرف الحساب (17)، توقيت / تاريخ المراجعة (11)، الموافقة / تفضيلات التسويق (6)، تشفير كلمة المرور / السر / التوكن (4)، عنوان IP (3).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 34 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوع ينتمي إلى هذا المجال؛ مفاتيح، كودات، وتوقيتات الجداول التي تضم بيانات شخصية معظمها من هذا المجال. 34 عنصر شخصي، 0 عناصر حساسة.",
+  "relations_en": "Linked to Location (in 5 shared tables); Identity (in 4 shared tables); Orders & commerce (in 3 shared tables); Contact (in 5 shared tables).",
+  "relations_ar": "مرتبطة بالمكان (في 5 جداول مشتركة)؛ الهوية (في 4 جداول مشتركة)؛ الطلبات والتجارة (في 3 جداول مشتركة)؛ الاتصال (في 5 جداول مشتركة)."
+ }
+}

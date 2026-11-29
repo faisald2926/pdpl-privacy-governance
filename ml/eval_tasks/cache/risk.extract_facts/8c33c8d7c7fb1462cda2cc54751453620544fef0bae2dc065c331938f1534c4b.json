@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.75,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "يُفترض قيام كل العوامل",
+   "value": "organisation_wide"
+  }
+ }
+}

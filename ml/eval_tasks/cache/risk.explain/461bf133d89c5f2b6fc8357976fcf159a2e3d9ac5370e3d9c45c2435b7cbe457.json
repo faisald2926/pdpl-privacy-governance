@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.22,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity are both low.",
+  "summary_ar": "مستوى المخاطر الخفية منخفض لأن الاحتمال والخطورة منخفضة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of privacy risks.",
+    "ar": "المنشئون يتعاملون مع البيانات نيابة عن المسيطر، مما يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which increases the likelihood of privacy risks.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال مخاطر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is missing, which affects the assessment and is considered an assumed fact.",
+    "ar": "غائب هدف معالجة البيانات، مما يؤثر على التقييم ويعتبر حقيقة مفترضة."
+   }
+  ]
+ }
+}

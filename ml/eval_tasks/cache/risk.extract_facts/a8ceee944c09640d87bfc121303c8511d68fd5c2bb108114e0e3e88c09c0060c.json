@@ -1,0 +1,77 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.87,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Your personal data, which for these purposes constitutes names and email addresses",
+    "field": "data_types"
+   },
+   {
+    "quote": "is being collected to support in the ongoing delivery of the Windrush Day Grant Scheme",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "you give your permission for MHCLG to pass the relevant data highlighted in this document to Near Neighbours",
+    "field": "recipients"
+   },
+   {
+    "quote": "MHCL and Near Neighbours may also contact you to discuss your application further",
+    "field": "recipients"
+   },
+   {
+    "quote": "We have appointed the organisation Near Neighbours to provide administrative support",
+    "field": "recipients"
+   },
+   {
+    "quote": "They act as our Data Processor when handling your personal data",
+    "field": "recipients"
+   },
+   {
+    "quote": "Your personal data will be held solely by MHCLG and Near Neighbours for the purposes of delivering the scheme",
+    "field": "recipients"
+   },
+   {
+    "quote": "Personal data will be held for up to 7 years for audit purposes",
+    "field": "retention_period"
+   },
+   {
+    "quote": "After this time, it will be deleted",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "Near Neighbours",
+    "role": "processor",
+    "country": "GB"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "P2Y",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "full_name",
+   "email"
+  ]
+ }
+}

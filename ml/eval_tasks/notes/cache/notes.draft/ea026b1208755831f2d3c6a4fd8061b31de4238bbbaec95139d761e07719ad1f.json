@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.64,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'app.events' في النظام 'Rawabi Retail' يحتوي على بيانات تتعلق بسلوك المستخدمين ونشاطاتهم، مع تحديد مواقع دقيقة.",
+  "about_en": "The table 'app.events' in the system 'Rawabi Retail' contains data related to user behavior and their activities, with precise location information.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية من نوع 'location' تتطلب موافقة قبل استخدامها.",
+   "يوجد تعيينات تشير إلى أن الموقع الدقيق يُعتبر من الدرجة 'secret' في NDMO.",
+   "الحقول مثل lat و lng تُعتبر مؤشرات غير مباشرة على هوية المستخدم.",
+   "الحقول مثل customer_id و device_pk تُعتبر مُعرفات مباشرة قد تُستخدم لتحديد هوية المستخدم."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data of type 'location' that requires consent before use.",
+   "There are designations indicating that precise location is considered 'secret' in NDMO.",
+   "Fields such as lat and lng are considered indirect identifiers of the user.",
+   "Fields such as customer_id and device_pk are considered direct identifiers that may be used to identify the user."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من تخزين بيانات الموقع الدقيقة في هذا الجدول؟",
+   "هل يتم التحقق من إذن المستخدم قبل استخدام بيانات الموقع؟",
+   "ما هي سياسة الاحتفاظ بالبيانات المتعلقة بسلوك المستخدم؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing precise location data in this table?",
+   "Is user consent verified before using location data?",
+   "What is the data retention policy for user behavior-related data?"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.24,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "live camera images",
+    "value": "public"
+   },
+   {
+    "quote": "biometric templates",
+    "value": "public"
+   },
+   {
+    "quote": "Watchlist data",
+    "value": "public"
+   },
+   {
+    "quote": "data held",
+    "value": "public"
+   },
+   {
+    "quote": "Cameras will be used",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "live camera images",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "derived from Home Office systems",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

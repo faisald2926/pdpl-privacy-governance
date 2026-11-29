@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-11-27T00:09:45+00:00",
+  "set": "round3",
+  "questions": 62,
+  "questions_sha256": "06a25cc4ac23eef9135724ef4d5900d99a2d0f4120ca8b1255eb50ba35163a07",
+  "providers": "real",
+  "model": "qwen3:8b",
+  "prompt_version": "assistant.chat/v3",
+  "limits": {
+    "max_steps": 6,
+    "time_budget_s": 90.0
+  },
+  "cache": {
+    "hits": 0,
+    "misses": 146
+  },
+  "engines": {
+    "ai": {
+      "n": 62,
+      "correct": 0.677,
+      "answer_questions": 56,
+      "answer_correct": 0.643,
+      "fact_recall": 0.797,
+      "citations": 187,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 0.807,
+      "answers_without_citation": 3,
+      "deferral_correct": 1.0,
+      "refusal_correct": 1.0,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 2,
+      "engine_used": {
+        "ai": 61,
+        "fallback": 1
+      },
+      "fallback_reasons": {
+        "ai_ungrounded": 1
+      },
+      "latency_s": {
+        "mean": 4.61,
+        "p50": 3.56,
+        "p90": 8.22,
+        "p95": 8.56,
+        "max": 12.84
+      },
+      "by_language": {
+        "en": {
+          "n": 34,
+          "correct": 0.676
+        },
+        "ar": {
+          "n": 28,
+          "correct": 0.679
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 12,
+          "correct": 8
+        },
+        "value": {
+          "n": 4,
+          "correct": 1
+        },
+        "how_it_works": {
+          "n": 6,
+          "correct": 6
+        },
+        "join_path": {
+          "n": 4,
+          "correct": 4
+        },
+        "linkability": {
+          "n": 4,
+          "correct": 1
+        },
+        "map_insights": {
+          "n": 3,
+          "correct": 2
+        },
+        "risk": {
+          "n": 9,
+          "correct": 7
+        },
+        "actions": {
+          "n": 5,
+          "correct": 2
+        },
+        "missing_facts": {
+          "n": 4,
+          "correct": 2
+        },
+        "before_after": {
+          "n": 3,
+          "correct": 1
+        },
+        "legal_deferral": {
+          "n": 3,
+          "correct": 3
+        },
+        "refusal": {
+          "n": 2,
+          "correct": 2
+        },
+        "not_exist": {
+          "n": 2,
+          "correct": 2
+        },
+        "out_of_scope": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    },
+    "fallback": {
+      "n": 62,
+      "correct": 0.629,
+      "answer_questions": 56,
+      "answer_correct": 0.589,
+      "fact_recall": 0.724,
+      "citations": 228,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 0.737,
+      "answers_without_citation": 1,
+      "deferral_correct": 1.0,
+      "refusal_correct": 1.0,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 4,
+      "engine_used": {
+        "fallback": 62
+      },
+      "fallback_reasons": {
+        "eval_rules_only": 62
+      },
+      "latency_s": {
+        "mean": 0.06,
+        "p50": 0.05,
+        "p90": 0.1,
+        "p95": 0.11,
+        "max": 0.13
+      },
+      "by_language": {
+        "en": {
+          "n": 34,
+          "correct": 0.588
+        },
+        "ar": {
+          "n": 28,
+          "correct": 0.679
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 12,
+          "correct": 5
+        },
+        "value": {
+          "n": 4,
+          "correct": 3
+        },
+        "how_it_works": {
+          "n": 6,
+          "correct": 2
+        },
+        "join_path": {
+          "n": 4,
+          "correct": 4
+        },
+        "linkability": {
+          "n": 4,
+          "correct": 2
+        },
+        "map_insights": {
+          "n": 3,
+          "correct": 1
+        },
+        "risk": {
+          "n": 9,
+          "correct": 7
+        },
+        "actions": {
+          "n": 5,
+          "correct": 3
+        },
+        "missing_facts": {
+          "n": 4,
+          "correct": 2
+        },
+        "before_after": {
+          "n": 3,
+          "correct": 2
+        },
+        "legal_deferral": {
+          "n": 3,
+          "correct": 3
+        },
+        "refusal": {
+          "n": 2,
+          "correct": 2
+        },
+        "not_exist": {
+          "n": 2,
+          "correct": 2
+        },
+        "out_of_scope": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  }
+}

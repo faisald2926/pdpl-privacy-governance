@@ -1,0 +1,39 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.24,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Low because the safeguards significantly reduce the likelihood and severity of the risks.",
+  "summary_ar": "مستوى المخاطر الخطرة منخفض لأن الإجراءات الأمنية تقلل بشكل كبير من احتمال وخطورة المخاطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09",
+     "SEV-A1"
+    ],
+    "en": "The inherent risk was High due to precise location data revealing movements and habits, and large-scale processing affecting many people.",
+    "ar": "كان مستوى المخاطر الأصلية مرتفع بسبب بيانات الموقع الدقيقة التي تكشف عن الحركات والعادات، ومعالجة كميات كبيرة من البيانات التي تؤثر على عدد كبير من الأشخاص."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-09"
+    ],
+    "en": "The likelihood was High because processors handle data on the controller's behalf, data is transferred outside the Kingdom, and data is used for marketing or profiling.",
+    "ar": "كان احتمال المخاطر مرتفع لأن المُعالجين يتعاملون مع البيانات نيابة عن المُسيطر، وتم نقل البيانات خارج المملكة، واستخدام البيانات لأغراض التسويق أو التصنيف."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PSEUDONYMISATION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "The residual risk is Low because encryption, transfer safeguards, pseudonymisation, and access controls were applied.",
+    "ar": "مستوى المخاطر الخطرة منخفض لأن تم تطبيق التشفير، وضمانات نقل البيانات، والتبديل المزيف، وتحكم الوصول."
+   }
+  ]
+ }
+}

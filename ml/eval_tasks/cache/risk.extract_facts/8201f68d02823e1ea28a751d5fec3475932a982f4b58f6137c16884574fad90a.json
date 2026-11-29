@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.29,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الساكن",
+    "value": "business_contacts"
+   },
+   {
+    "quote": "الساكن",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "الساكن",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "الساكن",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "سنسألك عن",
+    "value": "data_subject"
+   },
+   {
+    "quote": "إذا لم يكن الشخص الساكن عندك هو أحد عملائنا",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

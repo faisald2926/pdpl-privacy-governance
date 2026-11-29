@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.15,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "Support for special needs",
+   "value": "research_statistics"
+  },
+  "controller_type": {
+   "quote": "We will not use your personal data",
+   "value": "private_entity"
+  }
+ }
+}

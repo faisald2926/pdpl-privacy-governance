@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.2,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "جهة عامة أخرى",
+    "name": "جهة عامة أخرى",
+    "role": "public_entity",
+    "country": "السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "السعودية",
+   "value": false
+  }
+ }
+}

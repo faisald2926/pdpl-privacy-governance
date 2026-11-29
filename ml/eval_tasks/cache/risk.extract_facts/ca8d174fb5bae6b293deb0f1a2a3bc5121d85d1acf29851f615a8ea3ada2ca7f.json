@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Face recognition at mall entrances",
+    "field": "biometric"
+   },
+   {
+    "quote": "Face recognition",
+    "field": "new_technology"
+   },
+   {
+    "quote": "Face recognition at mall entrances",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "two million visitors",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "two million visitors",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "analysed by a US vendor",
+    "field": "recipients"
+   },
+   {
+    "quote": "analysed by a US vendor",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "a US vendor",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "declared likely to cause serious harm",
+    "field": "serious_harm_likely"
+   }
+  ],
+  "data_subject_categories": [
+   "public"
+  ],
+  "data_subjects_count": 2000000,
+  "recipients": [
+   {
+    "name": "US vendor",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "continuous_monitoring": true,
+  "new_technology": true,
+  "serious_harm_likely": true,
+  "data_types": [
+   "biometric"
+  ]
+ },
+ "frontier_request": "r0034"
+}

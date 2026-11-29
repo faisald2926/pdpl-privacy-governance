@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.11,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات الموردين في نظام 'Rawabi Retail' ويقدر أن يحتوي على 150 صفًا.",
+  "about_en": "This table contains supplier data in the 'Rawabi Retail' system and is estimated to contain 150 rows.",
+  "privacy_points_ar": [
+   "نسبة 2.7% من أرقام ضريبة القيمة المضافة فارغة.",
+   "نسبة 2.0% من أرقام CR فارغة.",
+   "11 عمودًا من أصل 12 عمودًا قيد المراجعة."
+  ],
+  "privacy_points_en": [
+   "2.7% of VAT numbers are empty.",
+   "2.0% of CR numbers are empty.",
+   "11 out of 12 columns are pending review."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات المفقودة من هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for this table?",
+   "What data is missing from this table?"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.44,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "سجلات المرضى",
+    "value": "medical_record_number"
+   },
+   {
+    "quote": "التشخيص",
+    "value": "health_condition"
+   },
+   {
+    "quote": "الأدوية",
+    "value": "medication"
+   },
+   {
+    "quote": "300,000 مريض",
+    "value": "full_name"
+   },
+   {
+    "quote": "مستضافة لدى جهة معالجة",
+    "value": "national_id"
+   },
+   {
+    "quote": "مشاركة مع شركات التأمين",
+    "value": "insurance_policy"
+   },
+   {
+    "quote": "يمكن لكل الموظفين فتحها",
+    "value": "employee_id"
+   }
+  ]
+ }
+}

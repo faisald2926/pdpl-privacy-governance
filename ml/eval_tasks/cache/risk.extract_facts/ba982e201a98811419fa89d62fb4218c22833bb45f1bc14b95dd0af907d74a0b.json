@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.72,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "التأكد من سلامتك",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "باعتبارها جزء من الحكومة البريطانية",
+   "value": "public_entity_security_judicial"
+  },
+  "controller_type": {
+   "quote": "وزارة الداخلية",
+   "value": "public_entity"
+  }
+ }
+}

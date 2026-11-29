@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.0,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "someone is not meeting their tax obligations",
+    "value": "customers"
+   },
+   {
+    "quote": "to confirm details you’ve given us",
+    "value": "customers"
+   },
+   {
+    "quote": "you’re eligible for entitlements",
+    "value": "customers"
+   },
+   {
+    "quote": "personal information that is publicly available",
+    "value": "public"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "from 3rd parties",
+    "value": "third_party"
+   },
+   {
+    "quote": "banks; credit unions; financial institutions",
+    "value": "third_party"
+   },
+   {
+    "quote": "utility companies",
+    "value": "third_party"
+   },
+   {
+    "quote": "credit reporters; local authorities",
+    "value": "third_party"
+   },
+   {
+    "quote": "publicly available on open-source websites",
+    "value": "publicly_available"
+   }
+  ]
+ }
+}

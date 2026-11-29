@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.9,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "HR performance reviews",
+    "value": "employees"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "HR performance reviews",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

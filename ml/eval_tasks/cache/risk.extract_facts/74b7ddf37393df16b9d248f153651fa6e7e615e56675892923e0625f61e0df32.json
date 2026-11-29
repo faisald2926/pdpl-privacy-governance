@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.71,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "everyone in HR and management",
+   "value": "organisation_wide"
+  }
+ }
+}

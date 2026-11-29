@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.81,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "first name",
+    "value": "name_part"
+   },
+   {
+    "quote": "middle name",
+    "value": "name_part"
+   },
+   {
+    "quote": "preferred name",
+    "value": "name_part"
+   },
+   {
+    "quote": "last name",
+    "value": "name_part"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "email address",
+    "value": "email"
+   },
+   {
+    "quote": "mobile phone number",
+    "value": "phone"
+   },
+   {
+    "quote": "NHI number",
+    "value": "national_id"
+   },
+   {
+    "quote": "HPI number (CPN)",
+    "value": "national_id"
+   },
+   {
+    "quote": "related family member NHI numbers",
+    "value": "family_member"
+   }
+  ]
+ }
+}

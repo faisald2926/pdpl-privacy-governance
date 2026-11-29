@@ -1,0 +1,44 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.75,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نتائج فحوص الحمض النووي",
+    "field": "data_types"
+   },
+   {
+    "quote": "8,000 عميل",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يحللها مختبر في الولايات المتحدة",
+    "field": "recipients"
+   }
+  ],
+  "data_types": [
+   "genetic",
+   "full_name",
+   "national_id",
+   "passport_number",
+   "phone",
+   "email",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.2,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "لمدة سنتين",
+   "value": "2 years"
+  },
+  "access_scope": {
+   "quote": "مديرو التوظيف في الإدارة المعنية فقط",
+   "value": "need_to_know"
+  }
+ }
+}

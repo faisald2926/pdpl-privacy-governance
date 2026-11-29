@@ -1,0 +1,33 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.36,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يتلقى مركز الاتصال مكالمات العملاء",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "يتم تسجيلها لأغراض الجودة",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تحتفظ الشركة بالتسجيلات لمدة ستة أشهر",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subjects_count": 0,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "retention_period": "P6M",
+  "data_types": [
+   "phone",
+   "timestamp",
+   "free_text_personal"
+  ]
+ }
+}

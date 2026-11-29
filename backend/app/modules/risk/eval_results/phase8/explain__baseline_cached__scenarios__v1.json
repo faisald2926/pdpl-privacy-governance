@@ -1,0 +1,359 @@
+{
+ "task": "risk.explain",
+ "pipeline": "v1",
+ "set": "scenarios",
+ "generated_at": "2026-11-28T22:45:23+00:00",
+ "scenarios": 30,
+ "cache": {
+  "hits": 30,
+  "misses": 0,
+  "changed": 0
+ },
+ "results": {
+  "qwen3:8b": {
+   "counts": {
+    "answers": 30,
+    "points_written": 171,
+    "points_shown": 144,
+    "points_without_ids": 12,
+    "points_with_foreign_ids": 15,
+    "summary_replaced": 3
+   },
+   "examples": [
+    {
+     "id": "RK-001",
+     "summary": {
+      "en": "The residual privacy risk level is Low because the likelihood of a privacy incident was reduced by implementing safeguards for marketing and profiling activities.",
+      "ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال وقوع حادث خصوصي تراجع بفضل تطبيق إجراءات الحماية المتعلقة بالتسويق والتحليل."
+     },
+     "points": [
+      {
+       "en": "Processors handle the data on the controller's behalf, which slightly increases the likelihood of a privacy incident.",
+       "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المُسيطر، مما يزيد قليلاً من احتمال وقوع حادث خصوصي."
+      },
+      {
+       "en": "Marketing or profiling use of the data increases the likelihood of a privacy incident.",
+       "ar": "استخدام البيانات للتسويق أو التحليل يزيد من احتمال وقوع حادث خصوصي."
+      },
+      {
+       "en": "Per-purpose consent and easy opt-out for marketing or profiling reduces the likelihood of a privacy incident.",
+       "ar": "الموافقة بالغرض وسهولة الانسحاب من التسويق أو التحليل يقلل من احتمال وقوع حادث خصوصي."
+      }
+     ],
+     "cited": [
+      "LIK-02",
+      "LIK-09",
+      "MIT-CONSENT-OPTOUT"
+     ]
+    },
+    {
+     "id": "RK-002",
+     "summary": {
+      "en": "The residual privacy risk level is Low because the safeguards significantly reduce the likelihood and severity of data breaches.",
+      "ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الإجراءات الأمنية تقلل بشكل كبير من احتمال وخطورة اختراق البيانات."
+     },
+     "points": [
+      {
+       "en": "The data includes official identity numbers or documents, which pose a risk of identity fraud.",
+       "ar": "تشمل البيانات أرقام الهويات الرسمية أو الوثائق، مما يشكل خطرًا على سرقة الهوية."
+      },
+      {
+       "en": "The data includes financial account or card details, which could lead to direct financial loss.",
+       "ar": "تشمل البيانات تفاصيل حسابات مالية أو بطاقات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+      },
+      {
+       "en": "The data is shared with other controllers or entities, increasing the risk of disclosure.",
+       "ar": "تُشارك البيانات مع مسؤولين آخرين أو جهات، مما يزيد من خطر الإفصاح."
+      }
+     ],
+     "cited": [
+      "SEV-07",
+      "SEV-08",
+      "LIK-01",
+      "LIK-02",
+      "MIT-ENCRYPTION",
+      "MIT-ACCESS-CONTROL"
+     ]
+    },
+    {
+     "id": "RK-003",
+     "summary": {
+      "en": "The residual privacy risk is Medium because the safeguards reduced the likelihood of data exposure, even though sensitive data is being processed.",
+      "ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية خفّضت احتمال تسرب البيانات، رغم معالجة البيانات الحساسة."
+     },
+     "points": [
+      {
+       "en": "High severity due to processing sensitive data (including health data and official identity information), which increases the risk of identity fraud and broader impact.",
+       "ar": "مستوى عالٍ من الخطورة بسبب معالجة البيانات الحساسة (بما فيها بيانات الصحة والهويات الرسمية)، مما يزيد من خطر الاحتيال الهويدي وتأثيرها الأوسع."
+      },
+      {
+       "en": "High likelihood due to data being shared with other entities, processors handling the data, and broad internal access across the organization.",
+       "ar": "احتمال عالٍ بسبب مشاركة البيانات مع جهات أخرى، وتشغيل المُعالجين للبيانات نيابة عن المُسيطر، ووصول واسع داخل المنظمة."
+      },
+      {
+       "en": "Access is restricted to roles that need it, with logging and regular reviews to limit exposure.",
+       "ar": "الوصول محدود إلى الأدوار التي تحتاجه، مع تسجيل الأنشطة وتحليلها بشكل دوري لتقليل التعرض."
+      }
+     ],
+     "cited": [
+      "SEV-01",
+      "SEV-04",
+      "SEV-07",
+      "SEV-A1",
+      "LIK-01",
+      "LIK-02",
+      "LIK-10",
+      "MIT-ACCESS-CONTROL",
+      "MIT-ENCRYPTION"
+     ]
+    }
+   ],
+   "cases": [
+    {
+     "id": "RK-001",
+     "written": 3,
+     "dropped": 0,
+     "shown": 3,
+     "summary_replaced": false,
+     "seconds": 12.01
+    },
+    {
+     "id": "RK-002",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.24
+    },
+    {
+     "id": "RK-003",
+     "written": 6,
+     "dropped": 2,
+     "shown": 4,
+     "summary_replaced": false,
+     "seconds": 9.48
+    },
+    {
+     "id": "RK-004",
+     "written": 6,
+     "dropped": 2,
+     "shown": 4,
+     "summary_replaced": false,
+     "seconds": 8.5
+    },
+    {
+     "id": "RK-005",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.27
+    },
+    {
+     "id": "RK-006",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.13
+    },
+    {
+     "id": "RK-007",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": true,
+     "seconds": 8.51
+    },
+    {
+     "id": "RK-008",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.92
+    },
+    {
+     "id": "RK-009",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.14
+    },
+    {
+     "id": "RK-010",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 9.66
+    },
+    {
+     "id": "RK-011",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": true,
+     "seconds": 13.38
+    },
+    {
+     "id": "RK-012",
+     "written": 6,
+     "dropped": 2,
+     "shown": 4,
+     "summary_replaced": false,
+     "seconds": 9.37
+    },
+    {
+     "id": "RK-013",
+     "written": 6,
+     "dropped": 2,
+     "shown": 4,
+     "summary_replaced": false,
+     "seconds": 9.01
+    },
+    {
+     "id": "RK-014",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 8.1
+    },
+    {
+     "id": "RK-015",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.95
+    },
+    {
+     "id": "RK-016",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 7.99
+    },
+    {
+     "id": "RK-017",
+     "written": 6,
+     "dropped": 2,
+     "shown": 4,
+     "summary_replaced": false,
+     "seconds": 9.24
+    },
+    {
+     "id": "RK-018",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 13.98
+    },
+    {
+     "id": "RK-019",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 9.58
+    },
+    {
+     "id": "RK-020",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 10.79
+    },
+    {
+     "id": "RK-021",
+     "written": 6,
+     "dropped": 2,
+     "shown": 4,
+     "summary_replaced": false,
+     "seconds": 9.6
+    },
+    {
+     "id": "RK-022",
+     "written": 6,
+     "dropped": 5,
+     "shown": 1,
+     "summary_replaced": false,
+     "seconds": 8.97
+    },
+    {
+     "id": "RK-023",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.3
+    },
+    {
+     "id": "RK-024",
+     "written": 3,
+     "dropped": 0,
+     "shown": 3,
+     "summary_replaced": false,
+     "seconds": 5.31
+    },
+    {
+     "id": "RK-025",
+     "written": 6,
+     "dropped": 0,
+     "shown": 6,
+     "summary_replaced": false,
+     "seconds": 8.29
+    },
+    {
+     "id": "RK-026",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 7.81
+    },
+    {
+     "id": "RK-027",
+     "written": 6,
+     "dropped": 2,
+     "shown": 4,
+     "summary_replaced": true,
+     "seconds": 9.19
+    },
+    {
+     "id": "RK-028",
+     "written": 3,
+     "dropped": 0,
+     "shown": 3,
+     "summary_replaced": false,
+     "seconds": 5.5
+    },
+    {
+     "id": "RK-029",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 8.3
+    },
+    {
+     "id": "RK-030",
+     "written": 6,
+     "dropped": 1,
+     "shown": 5,
+     "summary_replaced": false,
+     "seconds": 8.78
+    }
+   ],
+   "latency_s": {
+    "median": 8.99,
+    "max": 13.98
+   }
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.05,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Only the activity name and purpose are known.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Every factor and every DPIA trigger is assumed present until answered;",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "the assessment is blocked.",
+    "field": "controller_type"
+   }
+  ],
+  "purpose_category": "other",
+  "legal_basis": "undetermined",
+  "controller_type": "natural_person",
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [],
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "indefinite",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": []
+ }
+}

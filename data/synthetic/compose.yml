@@ -1,0 +1,53 @@
+# Demo company databases ("target-db") for Athar. ALL DATA IS FICTIONAL.
+#
+# Standalone:   docker compose -f data/synthetic/compose.yml up -d
+# From root:    include:
+#                 - data/synthetic/compose.yml
+#
+# Required environment (no defaults on purpose; see data/synthetic/README.md):
+#   TARGET_DB_PASSWORD         superuser password of target-db (used only by the seeder)
+#   TARGET_DB_READER_PASSWORD  password of the read-only role `mizan_reader` the platform connects with
+# Optional:
+#   TARGET_DB_PORT             host port (default 5434)
+
+services:
+  target-db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD: ${TARGET_DB_PASSWORD:?TARGET_DB_PASSWORD is required (see data/synthetic/README.md)}
+    ports:
+      - "${TARGET_DB_PORT:-5434}:5432"
+    volumes:
+      - target-db-data:/var/lib/postgresql/data
+      - ./docker/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      # TCP on loopback only succeeds once init scripts have run and the final server is up;
+      # querying the last-created database proves the databases exist.
+      test: ["CMD-SHELL", "psql -h 127.0.0.1 -U postgres -d qafila_logistics -tAc 'select 1' >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 15s
+    restart: unless-stopped
+
+  target-seed:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SEED: "42"
+    image: mizan-target-seed:0.1.0
+    depends_on:
+      target-db:
+        condition: service_healthy
+    environment:
+      TARGET_DB_PASSWORD: ${TARGET_DB_PASSWORD:?TARGET_DB_PASSWORD is required}
+      TARGET_DB_READER_PASSWORD: ${TARGET_DB_READER_PASSWORD:?TARGET_DB_READER_PASSWORD is required}
+    command: ["seed", "--dsn", "host=target-db port=5432 user=postgres dbname=postgres", "--out", "/app/output"]
+    restart: "no"
+
+volumes:
+  target-db-data:
+    name: mizan_target_db_data

@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.03,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "بياناتك الشخصية",
+    "value": "customers"
+   },
+   {
+    "quote": "البيانات البيومترية",
+    "value": "customers"
+   },
+   {
+    "quote": "معلوماتك الشخصية",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "نظام معلومات التأشيرة",
+    "value": "third_party"
+   },
+   {
+    "quote": "نظام معلومات وتصاريح السفر الأوروبي",
+    "value": "third_party"
+   }
+  ]
+ }
+}

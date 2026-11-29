@@ -1,0 +1,64 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.18,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is 'Very high' because the processing involves credit and financial data, which can lead to serious harm, and there are no safeguards in place.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي هو 'مرتفع جداً' لأن المعالجة تشمل بيانات الائتمان والمالية، والتي قد تؤدي إلى ضرر جسيم، ولا توجد أي ضمانات أمان.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-08"
+    ],
+    "en": "Credit and financial data are being processed, which can lead to direct financial loss and serious harm.",
+    "ar": "تُعالج بيانات الائتمان والمالية، والتي قد تؤدي إلى خسائر مالية مباشرة وضرر جسيم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07"
+    ],
+    "en": "The inherent risk is already 'Very high', which means there is a high likelihood of serious harm to privacy.",
+    "ar": "المخاطر المتأصلة هي 'مرتفعة جداً'، مما يعني أن هناك احتمال مرتفع لحدوث ضرر جسيم للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "There is no defined retention period, data may be used for marketing or profiling, and internal access is broad.",
+    "ar": "لا يوجد فترة احتفاظ محددة، وقد تُستخدم البيانات لأغراض التسويق أو التصنيف، وتمكين الوصول الداخلي على نطاق واسع."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "New technologies are being used, and decisions may be based on automated processing.",
+    "ar": "تُستخدم تقنيات جديدة، وقد تُتخذ قرارات بناءً على معالجة تلقائية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "The processing may involve linking datasets, continuous monitoring, automated decisions, or likely serious harm.",
+    "ar": "قد تشمل المعالجة ربط قواعد بيانات، مراقبة مستمرة، قرارات تلقائية، أو ضرر جسيم محتمل."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "collection_sources",
+     "continuous_monitoring",
+     "data_subjects_count"
+    ],
+    "en": "Missing facts include data sources, number of individuals, internal access scope, and whether continuous monitoring is involved.",
+    "ar": "الحقائق المفقودة تشمل مصادر البيانات، عدد الأفراد، نطاق الوصول الداخلي، وتحديد ما إذا كانت هناك مراقبة مستمرة."
+   }
+  ]
+ }
+}

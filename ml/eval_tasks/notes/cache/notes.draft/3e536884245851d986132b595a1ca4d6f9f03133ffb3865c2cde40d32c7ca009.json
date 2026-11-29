@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.14,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"catalog.stores\" في النظام \"Rawabi Retail\" يحتوي على معلومات حول المتاجر، بما في ذلك أسماءها، مواقعها، وبيانات الاتصال، بالإضافة إلى معلومات عن المديرين.",
+  "about_en": "The table \"catalog.stores\" in the system \"Rawabi Retail\" contains information about stores, including their names, locations, contact details, and information about managers.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على معلومات شخصية مباشرة (manager_emp_id) والتي تحتاج إلى مراجعة.",
+   "يوجد تواصل مع جدول \"hr.employees\" مما قد يؤدي إلى تجميع بيانات شخصية.",
+   "جميع الأعمدة لم تُراجع بعد، مما يزيد من مخاطر عدم الامتثال.",
+   "القيمة المفقودة في 5.0% من معلومات manager_emp_id قد تؤثر على دقة البيانات."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal identifiers (manager_emp_id) that require review.",
+   "There is a relationship with the \"hr.employees\" table, which may lead to personal data aggregation.",
+   "All columns have not been reviewed yet, increasing the risk of non-compliance.",
+   "The missing value in 5.0% of manager_emp_id may affect data accuracy."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من استخدام معرف الموظف (manager_emp_id) في هذا الجدول؟",
+   "هل يتم التحكم في الوصول إلى معلومات المديرين بشكل مناسب؟",
+   "ما هي مدة الاحتفاظ بمعلومات المديرين في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using the employee ID (manager_emp_id) in this table?",
+   "Is access to manager information properly controlled?",
+   "What is the retention period for manager information in this table?"
+  ]
+ }
+}

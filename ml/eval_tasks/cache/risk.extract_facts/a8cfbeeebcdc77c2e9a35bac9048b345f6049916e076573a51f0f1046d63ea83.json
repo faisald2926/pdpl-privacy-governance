@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.3,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Analytics on 1.5 million visitors with a US analytics provider",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "Analytics on 1.5 million visitors with a US analytics provider",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "Analytics on 1.5 million visitors with a US analytics provider",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "Analytics on 1.5 million visitors with a US analytics provider",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Analytics on 1.5 million visitors with a US analytics provider",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "Analytics on 1.5 million visitors with a US analytics provider",
+   "value": false
+  }
+ }
+}

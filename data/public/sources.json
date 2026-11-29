@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bird_dev",
+    "name": "BIRD benchmark dev set - database_description CSVs + dev_tables.json",
+    "url": "https://bird-bench.github.io/ (archive: https://bird-bench.oss-cn-beijing.aliyuncs.com/dev.zip)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved_at": "2026-11-23T18:42:10+00:00",
+    "sha256": "cdd6d19faeb45a23970b98d3ef6c40a87987c95459c2cf12076897a60cf5a630",
+    "size_bytes": 76866,
+    "contains_personal_data": false,
+    "notes": "sha256 is of the official dev.zip (346207293 bytes), which was downloaded, stripped to 75 database_description CSVs plus dev_tables.json, and deleted. size_bytes is the kept metadata. SQLite data files are never extracted or retained."
+  },
+  {
+    "id": "spider",
+    "name": "Spider text-to-SQL schemas (tables.json)",
+    "url": "https://raw.githubusercontent.com/taoyds/spider/master/evaluation_examples/examples/tables.json",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "retrieved_at": "2026-11-23T18:42:11+00:00",
+    "sha256": "61bb20aa401f03164e2d7f3b16509b7b5f79cc9c943ca7bd159046df1159e2ed",
+    "size_bytes": 810971,
+    "contains_personal_data": false,
+    "notes": "Schema metadata only (db ids, table and column names, types, keys). License per the Spider project site (yale-lily.github.io/spider); the GitHub repo code is Apache-2.0."
+  },
+  {
+    "id": "synthea_dictionary",
+    "name": "Synthea CSV file data dictionary",
+    "url": "https://raw.githubusercontent.com/wiki/synthetichealth/synthea/CSV-File-Data-Dictionary.md",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/synthetichealth/synthea/blob/master/LICENSE",
+    "retrieved_at": "2026-11-23T18:42:11+00:00",
+    "sha256": "d8abc24e0c19e84d6623d6d7147a9a7c7e037db0f37fe08b173d3cdd79d8f585",
+    "size_bytes": 27425,
+    "contains_personal_data": false,
+    "notes": "Documentation of column names of the Synthea CSV exporter. Synthea output is fully synthetic; no records downloaded."
+  },
+  {
+    "id": "gretel_pii_finance_en",
+    "name": "gretelai/synthetic_pii_finance_multilingual (English train split)",
+    "url": "https://huggingface.co/datasets/gretelai/synthetic_pii_finance_multilingual/resolve/main/data/English_train-00000-of-00001.parquet",
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "retrieved_at": "2026-11-23T18:42:13+00:00",
+    "sha256": "2858af81ec59d8528f81059facb099ac33e6b47caf2501da3eac113bccfee9c7",
+    "size_bytes": 24403359,
+    "contains_personal_data": false,
+    "notes": "Synthetic financial documents with labelled PII spans (LLM-generated, fictional). Only the English train parquet is fetched; a subset is processed by clean.py."
+  }
+]

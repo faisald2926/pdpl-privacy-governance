@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.18,
+ "ok": true,
+ "output": {
+  "about_ar": "تحتوي المذكرة على نشاط معالجة البيانات المرتبط بحملات التسويق بالرسائل النصية، حيث يتم إرسال رسائل ترويجية للعملاء الموافقين.",
+  "about_en": "The object contains a data processing activity related to SMS marketing campaigns, where promotional messages are sent to opted-in customers.",
+  "privacy_points_ar": [
+   "تتضمن البيانات الشخصية أرقام الهواتف وحالة الموافقة، ولا توجد بيانات حساسة.",
+   "تُربط البيانات مع مصادر مختلفة، مما يزيد من مخاطر التجميع.",
+   "يتم إرسال البيانات عبر بوابة رسائل تُعتبر جهة معالجة.",
+   "لا توجد إجراءات مراقبة مستمرة أو اتفاقيات مع جهات معالجة."
+  ],
+  "privacy_points_en": [
+   "The personal data includes phone numbers and consent status, with no sensitive data.",
+   "The data is linked to different sources, increasing the risk of aggregation.",
+   "The data is sent through an SMS gateway, which is considered a processor.",
+   "There are no ongoing monitoring procedures or agreements with processors."
+  ],
+  "open_questions_ar": [
+   "ما الغرض الدقيق من استخدام بيانات المشتريات في بناء الشرائح؟",
+   "هل يتم التحقق من صلاحيات الوصول للمستخدمين في فريق التسويق؟",
+   "هل تم توثيق مدة الاحتفاظ بالبيانات بشكل دقيق؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of using purchase data to build audiences?",
+   "Is access to the data verified for users in the marketing team?",
+   "Has the data retention period been accurately documented?"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.73,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "third-party identity verification service",
+    "name": "third-party identity verification service",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "Login.gov’s fraud operations team",
+    "name": "Login.gov’s fraud operations team",
+    "role": "independent_controller",
+    "country": null
+   },
+   {
+    "quote": "LexisNexis and Socure",
+    "name": "LexisNexis and Socure",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "state-issued ID portrait by the third-party identity verification service",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "not to exceed one year",
+   "value": "not to exceed one year"
+  },
+  "access_scope": {
+   "quote": "only by Login.gov’s fraud operations team",
+   "value": "need_to_know"
+  }
+ }
+}

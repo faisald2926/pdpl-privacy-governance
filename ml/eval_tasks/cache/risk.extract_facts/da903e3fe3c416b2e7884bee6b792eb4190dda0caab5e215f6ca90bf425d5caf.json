@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.18,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "أغراض التسويق بالبريد",
+   "value": "marketing"
+  },
+  "controller_type": {
+   "quote": "ربط ملفات العملاء بمجموعة بيانات",
+   "value": "private_entity"
+  }
+ }
+}

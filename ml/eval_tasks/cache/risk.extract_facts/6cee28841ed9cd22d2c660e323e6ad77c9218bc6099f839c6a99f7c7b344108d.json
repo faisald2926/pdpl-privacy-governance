@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.66,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "direct, personalised answers to general questions",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "in order to provide you with direct, personalised answers",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "the EUROPE DIRECT Contact Centre",
+   "value": "public_entity"
+  }
+ }
+}

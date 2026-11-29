@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_tables", "arguments": {"query": "job applicants", "min_category": "personal"}}], "seconds": 0.948, "prompt_tokens": 2128, "output_tokens": 28}

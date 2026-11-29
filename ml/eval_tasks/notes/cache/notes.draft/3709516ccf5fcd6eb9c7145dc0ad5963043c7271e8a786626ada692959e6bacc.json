@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.73,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"marketing.campaigns\" في النظام \"Rawabi Retail\" يحتوي على معلومات حول الحملات التسويقية، بما في ذلك معرف الحملة، واسم الحملة، وتاريخ البدء والانتهاء، والميزانية، والمُعدّل القانوني، والمُسؤول عن إنشاء الحملة.",
+  "about_en": "The table \"marketing.campaigns\" in the system \"Rawabi Retail\" contains information about marketing campaigns, including campaign ID, name, start and end dates, budget, legal basis, and the creator of the campaign.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على معلومات شخصية مثل معرف الموظف (created_by) والتي تُعتبر مُعرفًا مباشرًا.",
+   "يحتوي الجدول على معلومات تُعتبر سرية (NDMO confidential) مثل تاريخ الحملة، والميزانية، والمُعدّل القانوني.",
+   "جميع الأعمدة مُعلقة للتدقيق (review pending)، مما يستدعي مراجعة شاملة.",
+   "يوجد روابط مع جداول أخرى (marketing.audience_members و hr.employees)، مما قد يزيد من مسؤولية الحماية."
+  ],
+  "privacy_points_en": [
+   "The table contains personal information such as the employee ID (created_by), which is a direct identifier.",
+   "The table contains confidential information (NDMO confidential) such as campaign dates, budget, and legal basis.",
+   "All columns are pending review, requiring a comprehensive audit.",
+   "There are relationships with other tables (marketing.audience_members and hr.employees), which may increase data protection responsibilities."
+  ],
+  "open_questions_ar": [
+   "ما هو الهدف من تخزين معرف الموظف (created_by) في الجدول؟",
+   "هل توجد سياسات واضحة لتحديد مدة الاحتفاظ بالحملات في الجدول؟",
+   "هل تم تقييم المخاطر المرتبطة بالروابط مع جداول أخرى (marketing.audience_members و hr.employees)؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing the employee ID (created_by) in the table?",
+   "Are there clear policies for determining the retention period of campaigns in the table?",
+   "Has the risk associated with the relationships with other tables (marketing.audience_members and hr.employees) been assessed?"
+  ]
+ }
+}

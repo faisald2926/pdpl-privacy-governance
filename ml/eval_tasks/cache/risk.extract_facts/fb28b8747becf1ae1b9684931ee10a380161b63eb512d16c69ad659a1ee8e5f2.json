@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.87,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "موافقة صاحب البيانات الشخصية",
+   "value": "need_to_know"
+  }
+ }
+}

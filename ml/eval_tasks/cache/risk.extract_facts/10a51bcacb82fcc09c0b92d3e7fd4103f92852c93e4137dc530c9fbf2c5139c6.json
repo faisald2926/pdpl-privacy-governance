@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.12,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "سنستخدم مبدأ الفصل لحماية البيانات الموجودة في أصول بيانات الإعاقة الوطنية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "نحتفظ بالمعلومات الشخصية مثل الأسماء والعناوين منفصلة عن البيانات التحليلية",
+    "field": "data_types"
+   },
+   {
+    "quote": "الأشخاص المصرح لهم والذين يقومون بالعمل لدمج مجموعات البيانات للأصول من الوصول إلى بعض المعلومات الشخصية",
+    "field": "access_scope"
+   },
+   {
+    "quote": "سيتمكن الباحثون المعتمدون فقط من الوصول إلى البيانات التحليلية مجهولة الهوية",
+    "field": "data_types"
+   },
+   {
+    "quote": "لن يتمكن أي شخص يتعامل مع البيانات من رؤية أو استخدام المعلومات الشخصية والتحليلية في نفس الوقت",
+    "field": "links_datasets_from_different_sources"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "data_types": [
+   "full_name",
+   "national_address",
+   "city_region",
+   "medical_record_number",
+   "health_condition"
+  ]
+ }
+}

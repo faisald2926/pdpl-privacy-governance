@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "protecting the fundamental rights of persons with Roma or Travellers background",
+   "value": "research_statistics"
+  },
+  "controller_type": {
+   "quote": "FRA",
+   "value": "public_entity"
+  }
+ }
+}

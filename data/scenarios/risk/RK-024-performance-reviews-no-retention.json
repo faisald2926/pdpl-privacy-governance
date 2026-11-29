@@ -1,0 +1,70 @@
+{
+  "id": "RK-024",
+  "title": "Performance reviews without a retention period",
+  "description_en": "HR performance reviews in a SaaS tool; the retention period has not been decided.",
+  "description_ar": "تقييمات الأداء في أداة سحابية للموارد البشرية؛ ولم تُحدد مدة الحفظ.",
+  "facts": {
+    "activity_id": "act-perf",
+    "activity_name": "Performance reviews",
+    "purpose": "Annual reviews",
+    "purpose_category": "employment_hr",
+    "legal_basis": "previous_agreement",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "performance_or_discipline",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "employee_id",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "employees"
+    ],
+    "data_subjects_count": 2500,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "HR SaaS (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": null,
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [],
+  "expected_status": "blocked_missing_information",
+  "expected_missing_fields": [
+    "retention_period"
+  ],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 1,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "low",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [],
+  "expected_priority": "P2",
+  "notes": "Unknown retention counts as present (+1): processor 1 + retention 1 = 2 -> 2. 1x2 = low, but blocked: priority raised to P2 until answered."
+}

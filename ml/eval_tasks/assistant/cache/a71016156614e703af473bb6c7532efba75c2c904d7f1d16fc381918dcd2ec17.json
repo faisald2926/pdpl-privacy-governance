@@ -1,0 +1,1 @@
+{"content": "Tables that hold Iqama (resident ID) numbers include:\n\n- `delivery.drivers.iqama_no`\n- `delivery.drivers.license_no`\n- `hr.dependants.raqam_aliqama`\n- `hr.employees.emp_iqm`\n- `sales.returns.ref_code`", "tool_calls": [], "seconds": 1.726, "prompt_tokens": 4146, "output_tokens": 63}

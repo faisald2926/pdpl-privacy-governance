@@ -1,0 +1,10 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 3.05,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level after safeguards is Medium (severity 3, likelihood 1) with a review priority of P3 and a written DPIA required. DPIA triggers include Processing of sensitive data and factors such as Sensitive data, Security/criminal data, Data showing that parents are unknown, Data of minors or people lacking legal capacity, and Data disclosed to other controllers or entities.",
+  "summary_ar": "المستوى المتبقي بعد الإجراءات الأمنية هو متوسط (شدة 3، احتمال 1) مع أولوية مراجعة P3 ويتطلب إجراء تقييم تأثير حماية البيانات (DPIA). عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة والعوامل مثل البيانات الحساسة، البيانات الأمنية/الجنائية، البيانات التي تظهر أن الوالدين غير معروفين، بيانات القصر أو الأشخاص الذين يفتقرون إلى القدرة القانونية، والبيانات التي يتم الكشف عنها لمراقبين أو كيانات أخرى."
+ }
+}

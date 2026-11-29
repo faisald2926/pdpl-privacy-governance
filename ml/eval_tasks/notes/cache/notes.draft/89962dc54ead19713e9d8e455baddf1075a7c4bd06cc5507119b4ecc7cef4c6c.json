@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.91,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 84,316 rows of order items in the Rawabi Retail system, related to orders and commerce.",
+  "about_en": "This table contains 84,316 rows of order items in the Rawabi Retail system, related to orders and commerce.",
+  "privacy_points_ar": [
+   "Data subject: thing",
+   "Highest PDPL category: personal",
+   "Highest NDMO level: confidential",
+   "5 out of 7 columns are pending review"
+  ],
+  "privacy_points_en": [
+   "Data subject: thing",
+   "Highest PDPL category: personal",
+   "Highest NDMO level: confidential",
+   "5 out of 7 columns are pending review"
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this table?",
+   "What is the access policy for this table?",
+   "How long do these records need to be retained?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the access policy for this table?",
+   "How long do these records need to be retained?"
+  ]
+ }
+}

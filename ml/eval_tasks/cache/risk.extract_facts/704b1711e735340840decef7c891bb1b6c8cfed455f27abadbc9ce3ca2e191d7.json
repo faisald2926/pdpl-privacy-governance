@@ -1,0 +1,65 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.12,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The number of individuals/veterans the VBAAP system processes is nearly 6,787,884.",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "VA systems acquire data from Veterans.",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "VBAAP acts only as a data processor and the processed data is stored back in the VA systems.",
+    "field": "controller_type"
+   },
+   {
+    "quote": "The system is hosted at Amazon Web Services (AWS) GovCloud West location.",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "Security and privacy controls are maintained consistently in both instances.",
+    "field": "security_fraud_prevention"
+   },
+   {
+    "quote": "The system, VBA Automation Platform (VBAAP) solution, brings together multiple technologies that work together to read and analyze information, make decisions, and take actions on veterans’ claims for",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Technical components of VBAAP solution include Robotic Process Automation, Optical Character Recognition engine, Natural Language Processing (NLP), AI, Business intelligence, Business Rules engine,",
+    "field": "new_technology"
+   },
+   {
+    "quote": "The system has the capability to migrate to the AWS GovCloud East in case of recovery continuity of operations.",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "data_subjects_count": 6787884,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "credential_secret",
+   "iban",
+   "card_number",
+   "salary_income"
+  ]
+ }
+}

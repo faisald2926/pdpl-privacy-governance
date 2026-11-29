@@ -1,0 +1,10 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.26,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium (severity 2 of 4, likelihood 3 of 4, 5 likelihood points) and the residual level after safeguards is Medium (severity 2, likelihood 2) with a review priority of P3 and a written DPIA required. DPIA triggers include DPIA-T04, SEV-09, LIK-02, LIK-03, and LIK-05. Safeguards applied include MIT-TRANSFER-SAFEGUARDS and MIT-PROCESSOR-CONTRACT.",
+  "summary_ar": "المستوى الجوهري متوسط (شدة 2 من 4، احتمال 3 من 4، 5 نقاط احتمال) والمستوى المتبقي بعد الإجراءات الأمنية متوسط (شدة 2، احتمال 2) مع أولوية مراجعة P3 وطلب إجراء تقييم تأثير حماية البيانات المكتوب. عوامل تشغيل تقييم تأثير حماية البيانات تشمل DPIA-T04، SEV-09، LIK-02، LIK-03، وLIK-05. الإجراءات الأمنية المطبقة تشمل MIT-TRANSFER-SAFEGUARDS وMIT-PROCESSOR-CONTRACT."
+ }
+}

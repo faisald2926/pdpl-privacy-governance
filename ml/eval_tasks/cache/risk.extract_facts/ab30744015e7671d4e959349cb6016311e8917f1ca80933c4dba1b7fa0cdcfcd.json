@@ -1,0 +1,84 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.17,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The purpose for which we are processing your personal data is to perform counter fraud checks",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Your personal data will be shared by us with other government bodies",
+    "field": "recipients"
+   },
+   {
+    "quote": "business address; business postcode; County Court Judgements against the non-limited company",
+    "field": "data_types"
+   },
+   {
+    "quote": "disqualified directorships, convictions against directors and failed directorships",
+    "field": "data_types"
+   },
+   {
+    "quote": "bankruptcies; credit limit; business failure/business default probability",
+    "field": "data_types"
+   },
+   {
+    "quote": "amount/value of accounts in collection; payment to terms and payment pattern",
+    "field": "data_types"
+   },
+   {
+    "quote": "unpaid/late accounts; nature of grants and contracts applied for",
+    "field": "data_types"
+   },
+   {
+    "quote": "Your personal data will be stored on our IT infrastructure it will also be shared with our data processors",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "business_contacts"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "other government bodies",
+    "role": "public_entity",
+    "country": "SA"
+   },
+   {
+    "name": "data processors",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "business_metric",
+   "credit_info",
+   "geolocation",
+   "ip_address",
+   "online_behavior",
+   "company_identifier",
+   "product_catalog",
+   "public_info"
+  ]
+ }
+}

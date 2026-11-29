@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.68,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "commercial sources, such as LexisNexis",
+    "name": "LexisNexis",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Core Logic, and RS Means",
+    "name": "Core Logic",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "RS Means",
+    "name": "RS Means",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "access_scope": {
+   "quote": "A limited number of FEMA Disaster Assistance Improvement Program staff",
+   "value": "need_to_know"
+  }
+ }
+}

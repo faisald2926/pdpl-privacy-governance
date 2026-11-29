@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.61,
+ "ok": true,
+ "output": {
+  "meaning_en": "Free text that may contain personal data of any kind.",
+  "meaning_ar": "نص حر قد يحتوي على بيانات شخصية من أي نوع.",
+  "contents_en": "7 elements in 7 tables (delivery.shipments, hr.performance_reviews, legacy.customers_2015, sales.orders, sales.returns (+2)): free text that may contain personal data (7).",
+  "contents_ar": "7 عناصر في 7 جداول (delivery.shipments, hr.performance_reviews, legacy.customers_2015, sales.orders, sales.returns (+2)): نص حر قد يحتوي على بيانات شخصية (7).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes, and timestamps of tables whose personal data is mostly from this domain. 7 elements are personal, 6 sensitive.",
+  "boundaries_ar": "يشمل كل عنصر ينتمي إلى هذا المجال؛ مفاتيح، أكواد، وتوقيتات الجداول التي تحتوي على بيانات شخصية بشكل رئيسي من هذا المجال. 7 عناصر شخصية، 6 حساسة.",
+  "relations_en": "Linked to Online & device (in 3 shared tables); Orders & commerce (in 2 shared tables); Identity (in 3 shared tables); Location (in 3 shared tables).",
+  "relations_ar": "مرتبط بالإنترنت والجهاز (في 3 جداول مشتركة); الطلبات والتجارة (في 2 جداول مشتركة); الهوية (في 3 جداول مشتركة); الموقع (في 3 جداول مشتركة)."
+ }
+}

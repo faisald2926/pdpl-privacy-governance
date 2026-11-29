@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.93,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "automated FR software developed and built by the FBI",
+    "name": "FBI",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "Federal photograph repositories include the photographs collected by FBI",
+    "name": "FBI",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "visa and passport photographs maintained by the Department of State (DOS)",
+    "name": "Department of State (DOS)",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "photographs maintained in the Department of Defense’s (DoD) biometric system",
+    "name": "Department of Defense (DoD)",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "Federal photograph repositories include the photographs collected by FBI",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "NARA has approved the destruction of FCMS data when queries, photographs, or log entries (1) are 20 years old",
+   "value": "20 years"
+  },
+  "access_scope": {
+   "quote": "FACE Operations Services uses automated FR software developed and built by the FBI",
+   "value": "need_to_know"
+  }
+ }
+}

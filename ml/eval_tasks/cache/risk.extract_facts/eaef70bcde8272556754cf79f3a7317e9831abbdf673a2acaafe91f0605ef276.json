@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "حقل النص الحر في تذاكر الدعم",
+    "field": "free_text_personal"
+   },
+   {
+    "quote": "يصف العملاء أمراضهم",
+    "field": "health_condition"
+   },
+   {
+    "quote": "إذ يصف العملاء",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "تذاكر الدعم",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يصف العملاء أمراضهم",
+    "field": "collection_sources"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_types": [
+   "free_text_personal",
+   "health_condition"
+  ]
+ },
+ "frontier_request": "r0044"
+}

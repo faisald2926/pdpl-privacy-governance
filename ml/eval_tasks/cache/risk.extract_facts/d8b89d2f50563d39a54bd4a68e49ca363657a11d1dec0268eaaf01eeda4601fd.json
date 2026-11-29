@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.01,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا توجد مشاركة أو تبادل للبيانات الشخصية",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "لا توجد مشاركة أو تبادل للبيانات الشخصية",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "لا تقوم منظومة إحسان بجمع أي بيانات شخصية",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "لا توجد مشاركة أو تبادل للبيانات الشخصية",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "لا تقوم منظومة إحسان بجمع أي بيانات شخصية",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "لا توجد مشاركة أو تبادل للبيانات الشخصية",
+   "value": false
+  }
+ }
+}

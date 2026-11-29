@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.95,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 11,857 rows of sensitive and personal data, with 5 columns that are pending review.",
+  "about_en": "This table contains 11,857 rows of sensitive and personal data, with 5 columns that are pending review.",
+  "privacy_points_ar": [
+   "Data subject: thing",
+   "Sensitive data category: sensitive",
+   "Data type: text",
+   "Data subject's personal data should be masked before analytics."
+  ],
+  "privacy_points_en": [
+   "Data subject: thing",
+   "Sensitive data category: sensitive",
+   "Data type: text",
+   "Data subject's personal data should be masked before analytics."
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this table?",
+   "How is the data accessed?",
+   "What is the retention period for this data?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "How is the data accessed?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.28,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity are both low, even though there is a factor that could increase the likelihood if not addressed.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن مستوى الخطورة والشدة منخفضان، حتى مع وجود عامل يمكن أن يزيد من مستوى الاحتمال إذا لم يتم معالجته.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "The likelihood factor LIK-08 indicates that data is obtained from someone other than the data subject, which may increase the likelihood of risk if not addressed.",
+    "ar": "عامل الاحتمال LIK-08 يشير إلى أن البيانات تم الحصول عليها من شخص آخر غير مُستفيد البيانات، وقد يزيد من احتمال المخاطر إذا لم يتم معالجتها."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of data processing is missing, which is a required fact to finalize the assessment. This is assumed to be unknown.",
+    "ar": "غرض معالجة البيانات غير متوفر، وهو عامل ضروري لتحديد المخاطر. هذا العامل مُفترض أنه غير معروف."
+   }
+  ]
+ }
+}

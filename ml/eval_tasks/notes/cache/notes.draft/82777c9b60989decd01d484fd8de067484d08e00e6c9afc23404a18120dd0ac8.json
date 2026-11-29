@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.66,
+ "ok": true,
+ "output": {
+  "about_ar": "تحليلات برنامج الولاء تهدف إلى تقسيم أعضاء برنامج الولاء لاستهداف العروض.",
+  "about_en": "Loyalty analytics aims to segment loyalty members to target offers.",
+  "privacy_points_ar": [
+   "تحتوي البيانات على معلومات شخصية مثل البريد الإلكتروني والهاتف والنقاط والمستوى، لكنها لا تحتوي على بيانات حساسة.",
+   "التحليل يعتمد على بيانات من منصة الولاء ونموذج المبيعات، مما قد يزيد من مخاطر الربط مع مصادر أخرى.",
+   "لا توجد إجراءات أمان معلنة، مما يزيد من مخاطر الوصول غير المصرح به أو تسرب البيانات.",
+   "لا توجد مدة احتفاظ محددة، مما يزيد من مخاطر الاحتفاظ بالبيانات أطول من اللازم."
+  ],
+  "privacy_points_en": [
+   "The data contains personal information such as email, phone, points, and tier, but it does not include sensitive data.",
+   "The analysis relies on data from the loyalty platform and sales data mart, which may increase the risk of joining with other data sources.",
+   "There are no declared security measures, increasing the risk of unauthorized access or data breaches.",
+   "There is no defined retention period, increasing the risk of retaining data longer than necessary."
+  ],
+  "open_questions_ar": [
+   "ما هي الأسباب القانونية التي تُبرر معالجة هذه البيانات؟",
+   "هل هناك جهات أخرى تُستفيد من هذه البيانات؟",
+   "ما هي المدة الزمنية المحددة لاحتفاظ البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the legal basis for processing this data?",
+   "Are there other parties that benefit from this data?",
+   "What is the defined retention period for the data?"
+  ]
+ }
+}

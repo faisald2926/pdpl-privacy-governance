@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.22,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains high because the data is being processed without defined retention periods and there is a risk of serious harm to privacy.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع لأن البيانات يتم معالجتها دون وجود فترة احتفاظ محددة ووجود خطر على الخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period, or data kept indefinitely.",
+    "ar": "لا يوجد فترة احتفاظ محددة، أو يتم الاحتفاظ بالبيانات إلى الأبد."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject (people may not know).",
+    "ar": "البيانات تم الحصول عليها من شخص غير مُستفيد البيانات (قد لا يعرف الأشخاص ذلك)."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-07",
+     "LIK-10"
+    ],
+    "en": "Continuous monitoring, linking datasets, new technology, and broad internal access are assumed but not confirmed.",
+    "ar": "الرصد المستمر، ربط قواعد البيانات، التقنيات الجديدة، والوصول الداخلي الواسع نطاقه مُفترض ولكن غير مؤكد."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Decisions made solely by automated processing affect people without human review.",
+    "ar": "القرارات التي تُتخذ فقط من خلال المعالجة الآلية تؤثر على الأشخاص دون مراجعة بشرية."
+   }
+  ]
+ }
+}

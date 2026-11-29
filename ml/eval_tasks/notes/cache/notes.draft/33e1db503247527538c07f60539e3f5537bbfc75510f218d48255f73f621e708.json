@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 21.19,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على بيانات شخصية تخص أشياء، مع وجود مراجعة معلقة على جميع الأعمدة.",
+  "about_en": "The table contains personal data relating to things, with pending reviews on all columns.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية مع مستوى حماية مرتفع (NDMO secret) وتحتاج إلى مراجعة.",
+   "يوجد أعمدة تُعتبر مُعرِّفة مباشرة (direct identifier) مثل الاسم الكامل، رقم الهاتف، الهوية الوطنية، البريد الإلكتروني، والiban.",
+   "نسبة عالية من البيانات غير موحدة أو فارغة في بعض الأعمدة مثل col_08 وcol_04.",
+   "لا توجد إجراءات تقييدية أو حماية مُسجلة."
+  ],
+  "privacy_points_en": [
+   "Contains personal data with a high protection level (NDMO secret) requiring review.",
+   "Includes columns considered direct identifiers such as full name, phone number, national ID, email, and iban.",
+   "High percentage of data is non-standard or empty in some columns such as col_08 and col_04.",
+   "No restrictions or safeguards are registered."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من هذه البيانات؟",
+   "من يملك هذه البيانات؟",
+   "ما مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "Who owns this data?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

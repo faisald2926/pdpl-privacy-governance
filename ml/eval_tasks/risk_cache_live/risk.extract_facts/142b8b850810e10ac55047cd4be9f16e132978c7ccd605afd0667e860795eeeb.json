@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.6,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Customer analytics run in a data warehouse hosted in Ireland.",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "Previously only encryption was evidenced; the team now adds transfer safeguards, pseudonymisation and access control with evidence.",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "Customer analytics run in a data warehouse hosted in Ireland.",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "Customer analytics run in a data warehouse hosted in Ireland.",
+    "field": "data_types"
+   },
+   {
+    "quote": "Customer analytics run in a data warehouse hosted in Ireland.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Customer analytics run in a data warehouse hosted in Ireland.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Customer analytics run in a data warehouse hosted in Ireland.",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "Customer analytics run in a data warehouse hosted in Ireland.",
+    "field": "data_subject_categories"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IE"
+  ],
+  "data_types": [
+   "online_behavior",
+   "email",
+   "phone",
+   "national_id",
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "biometric",
+   "photo",
+   "health_condition",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability"
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.52,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is high because the processing involves sensitive data and continuous monitoring of individuals.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي مرتفع لأن المعالجة تشمل بيانات حساسة ومراقبة مستمرة للأفراد.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, which is a serious risk factor.",
+    "ar": "معالجة بيانات حساسة، بما في ذلك بيانات الصحة، وهي عامل خطر جسيم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is part of the processing nature and increases the likelihood of risk.",
+    "ar": "المراقبة المستمرة للأفراد جزء من طبيعة المعالجة وتزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources adds to the risk severity and likelihood.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد من جدية الخطر واحتماله."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from third parties without the data subject's knowledge increases the likelihood of risk.",
+    "ar": "الحصول على بيانات من طرف ثالث دون علم مالك البيانات يزيد من احتمال الخطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is an assumed fact that affects the risk assessment.",
+    "ar": "غائب هدف المعالجة، وهو حقيقة مفترضة تؤثر على تقييم الخطر."
+   }
+  ]
+ }
+}

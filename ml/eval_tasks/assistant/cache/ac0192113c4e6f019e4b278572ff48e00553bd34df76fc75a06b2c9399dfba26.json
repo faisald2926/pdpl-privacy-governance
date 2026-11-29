@@ -1,0 +1,1 @@
+{"content": "يوجد رابط بين جدول المرتجعات sales.returns وجدول الطلبات sales.orders من خلال عمود order_id، وهو مفتاح أجنبي معرّف في قاعدة البيانات.", "tool_calls": [], "seconds": 1.277, "prompt_tokens": 2253, "output_tokens": 46}

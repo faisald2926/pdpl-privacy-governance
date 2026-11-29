@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.51,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "should be destroyed six years after final action is taken on the file",
+   "value": "six years after final action is taken on the file"
+  },
+  "access_scope": {
+   "quote": "only authorised staff who need it, role-based",
+   "value": "need_to_know"
+  }
+ }
+}

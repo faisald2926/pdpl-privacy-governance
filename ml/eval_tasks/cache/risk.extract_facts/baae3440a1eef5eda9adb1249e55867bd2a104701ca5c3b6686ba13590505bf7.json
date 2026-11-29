@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.61,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "مزود تحليلات أمريكي",
+    "name": "مزود تحليلات",
+    "role": "processor",
+    "country": "الولايات المتحدة"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "مزود تحليلات أمريكي",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "أمريكي",
+    "value": "الولايات المتحدة"
+   }
+  ]
+ }
+}

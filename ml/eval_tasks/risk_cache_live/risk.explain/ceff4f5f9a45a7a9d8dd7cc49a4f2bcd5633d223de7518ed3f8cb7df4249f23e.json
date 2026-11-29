@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.72,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the safeguards significantly reduce the likelihood and severity of data breaches.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات الوقائية هو منخفض لأن الإجراءات الوقائية تقلل بشكل كبير من احتمال وخطورة اختراق البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The data includes official identity numbers or documents, which pose a risk of identity fraud.",
+    "ar": "تشمل البيانات أرقام الهويات الرسمية أو الوثائق، مما يشكل خطرًا على سرقة الهوية."
+   },
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "The data includes financial account or card details, which could lead to direct financial loss.",
+    "ar": "تشمل البيانات تفاصيل حسابات مالية أو بطاقات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "The data is shared with other controllers or entities, increasing the risk of disclosure.",
+    "ar": "تُشارك البيانات مع مسؤولين آخرين أو جهات، مما يزيد من خطر الإفصاح."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which increases the likelihood of a breach.",
+    "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المسؤول، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Data is encrypted at rest and in transit, reducing the risk of unauthorized access.",
+    "ar": "تم تشفير البيانات أثناء الراحة وخلال النقل، مما يقلل من خطر الوصول غير المصرح به."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Access is restricted to roles with a need-to-know, with logging and periodic review, which helps prevent unauthorized use.",
+    "ar": "يتم تقييد الوصول إلى الأدوار التي تحتاج إلى معرفة، مع تسجيل الأنشطة وفحص دوري، مما يساعد على منع استخدام غير مصرح به."
+   }
+  ]
+ }
+}

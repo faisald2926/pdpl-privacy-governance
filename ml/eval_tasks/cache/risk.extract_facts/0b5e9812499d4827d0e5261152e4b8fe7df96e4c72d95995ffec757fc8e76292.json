@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.4,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "بيانات الأفراد",
+    "value": "public"
+   },
+   {
+    "quote": "البيانات الفردية",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "بإحصاء كل فرد",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "من مصادر متاحة للعموم",
+    "value": "publicly_available"
+   },
+   {
+    "quote": "لتطبيق نظام آخر",
+    "value": "other_internal_system"
+   },
+   {
+    "quote": "لتلبية متطلبات قضائية",
+    "value": "third_party"
+   }
+  ]
+ }
+}

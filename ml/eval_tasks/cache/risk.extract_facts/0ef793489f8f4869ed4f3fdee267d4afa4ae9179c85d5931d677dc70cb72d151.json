@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تتبع مستمر لمواقع",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "لمواقع 3,000 سائق",
+    "field": "geolocation"
+   },
+   {
+    "quote": "3,000 سائق",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "3,000 سائق",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "عبر مزود تتبع",
+    "field": "recipients"
+   },
+   {
+    "quote": "مزود تتبع في الإمارات",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "في الإمارات",
+    "field": "transfer_countries"
+   }
+  ],
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_subjects_count": 3000,
+  "recipients": [
+   {
+    "name": "مزود تتبع",
+    "role": "processor",
+    "country": "AE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "AE"
+  ],
+  "continuous_monitoring": true,
+  "data_types": [
+   "geolocation"
+  ]
+ },
+ "frontier_request": "r0018"
+}

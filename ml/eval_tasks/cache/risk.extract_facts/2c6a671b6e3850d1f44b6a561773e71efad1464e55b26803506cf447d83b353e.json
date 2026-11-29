@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.63,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بيانات النشاط",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

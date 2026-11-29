@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.23,
+ "ok": true,
+ "output": {
+  "about_ar": "نشاط معالجة مسير الرواتب الشهري",
+  "about_en": "Monthly payroll processing activity",
+  "privacy_points_ar": [
+   "بيانات شخصية: 5 في المجموع، 0 حساسة",
+   "الوصول: الوصول المصرح به فقط",
+   "التشفير: تشفير AES-256"
+  ],
+  "privacy_points_en": [
+   "Personal data elements: 5 in total, 0 sensitive",
+   "Access: Access restricted to authorized personnel only",
+   "Encryption: AES-256 encryption"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من نشاط معالجة مسير الرواتب الشهري؟",
+   "من هم المستلمون الداخليون لنشاط معالجة مسير الرواتب الشهري؟",
+   "ما هي فترة الاحتفاظ بنشاط معالجة مسير الرواتب الشهري؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the monthly payroll processing activity?",
+   "Who are the internal recipients of the monthly payroll processing activity?",
+   "What is the retention period of the monthly payroll processing activity?"
+  ]
+ }
+}

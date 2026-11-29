@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.59,
+ "ok": true,
+ "output": {
+  "no_recipients": {
+   "quote": "الجهات المستلمة",
+   "value": true
+  },
+  "transfers_outside_ksa": {
+   "quote": "هل تخرج البيانات من المملكة",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "مدة الحفظ",
+   "value": "none"
+  },
+  "access_scope": {
+   "quote": "كل مجهول قائماً",
+   "value": "organisation_wide"
+  }
+ }
+}

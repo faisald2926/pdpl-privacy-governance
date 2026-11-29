@@ -1,0 +1,51 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.9,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Payroll with IBANs",
+    "field": "data_types"
+   },
+   {
+    "quote": "salaries and national IDs",
+    "field": "data_types"
+   },
+   {
+    "quote": "paid through a bank",
+    "field": "recipients"
+   },
+   {
+    "quote": "and a payroll processor",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "legal_basis": "another_law",
+  "controller_type": "private_entity",
+  "data_subjects_count": 0,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "bank",
+    "role": "processor",
+    "country": "SA"
+   },
+   {
+    "name": "payroll processor",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "data_types": [
+   "iban",
+   "salary_income",
+   "national_id"
+  ]
+ }
+}

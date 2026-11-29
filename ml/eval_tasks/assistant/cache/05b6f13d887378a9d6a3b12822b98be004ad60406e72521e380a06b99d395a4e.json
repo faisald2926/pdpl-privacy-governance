@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "drivers.license_number", "max_hops": 3}}], "seconds": 1.038, "prompt_tokens": 3445, "output_tokens": 31}

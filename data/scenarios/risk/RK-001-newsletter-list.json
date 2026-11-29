@@ -1,0 +1,70 @@
+{
+  "id": "RK-001",
+  "title": "Email newsletter subscribers",
+  "description_en": "Newsletter list (names and emails) sent through a local email service, consent-based.",
+  "description_ar": "قائمة النشرة البريدية (الأسماء والبريد الإلكتروني) تُرسل عبر مزود بريد محلي بناءً على الموافقة.",
+  "facts": {
+    "activity_id": "act-newsletter",
+    "activity_name": "Newsletter",
+    "purpose": "Send the monthly newsletter",
+    "purpose_category": "marketing",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "email",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 20000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Email service (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P2Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "need_to_know",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-CONSENT-OPTOUT",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": false,
+  "expected_dpia_triggers": [],
+  "expected_severity": 1,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "low",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-CONSENT-OPTOUT"
+  ],
+  "expected_priority": "P4",
+  "notes": "Severity 1 (no flags). Likelihood: processor 1 + marketing 1 = 2 -> level 2. Matrix 1x2 = low. Opt-out removes 1 point -> level 1 -> low."
+}

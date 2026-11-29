@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.79,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "قائمة النشرة البريدية (الأسماء والبريد الإلكتروني)",
+   "value": "marketing"
+  },
+  "legal_basis": {
+   "quote": "بناءً على الموافقة",
+   "value": "consent"
+  },
+  "controller_type": {
+   "quote": "قائمة النشرة البريدية (الأسماء والبريد الإلكتروني)",
+   "value": "private_entity"
+  }
+ }
+}

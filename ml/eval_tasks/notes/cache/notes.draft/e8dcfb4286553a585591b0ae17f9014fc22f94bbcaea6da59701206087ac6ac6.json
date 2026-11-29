@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.48,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'crm.customers' في نظام 'Rawabi Retail' يحتوي على 5100 صف من بيانات الأشخاص.",
+  "about_en": "The 'crm.customers' table in the 'Rawabi Retail' system contains 5100 rows of personal data on individuals.",
+  "privacy_points_ar": [
+   "100% من البيانات في الجدول تصنف على أنها شخصية.",
+   "20 من الأعمدة الـ 23 في الجدول تصنف على أنها شخصية.",
+   "40% من السجلات لا تحتوي على موافقة مسجلة.",
+   "8.2% من السجلات لم يتم تحديثها منذ أكثر من 3 سنوات."
+  ],
+  "privacy_points_en": [
+   "All data in the table is classified as personal.",
+   "20 out of the 23 columns in the table are classified as personal.",
+   "40% of the records do not have recorded consent.",
+   "8.2% of the records have not been updated for more than 3 years."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'crm.customers'؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي الإجراءات المتبعة لضمان عدم فقدان البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'crm.customers' table?",
+   "What is the data retention policy for this table?",
+   "What measures are in place to ensure data is not lost?"
+  ]
+ }
+}

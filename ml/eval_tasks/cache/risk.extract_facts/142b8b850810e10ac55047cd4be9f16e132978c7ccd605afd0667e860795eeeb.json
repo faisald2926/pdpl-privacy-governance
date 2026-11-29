@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.52,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Customer analytics run in a data warehouse",
+    "field": "data_types"
+   },
+   {
+    "quote": "hosted in Ireland",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "transfer safeguards, pseudonymisation and access control",
+    "field": "data_types"
+   },
+   {
+    "quote": "the assessment is re-run and explains the difference",
+    "field": "large_scale"
+   }
+  ],
+  "purpose_category": "analytics",
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "IE"
+  ],
+  "data_types": [
+   "online_behavior",
+   "ip_address",
+   "device_id",
+   "email",
+   "phone",
+   "national_address",
+   "geolocation",
+   "timestamp",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "public_info"
+  ]
+ }
+}

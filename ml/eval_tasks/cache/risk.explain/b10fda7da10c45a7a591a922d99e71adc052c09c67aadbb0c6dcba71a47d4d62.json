@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.99,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the safeguards reduce the likelihood and severity of the risks associated with processing sensitive data.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية تقلل من احتمال وشدة المخاطر المرتبطة بمعالجة البيانات الحساسة.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing sensitive data increases severity because it can lead to serious harm if exposed.",
+    "ar": "معالجة البيانات الحساسة تزيد من الشدة لأنها قد تؤدي إلى ضرر كبير إذا تم تسريبها."
+   },
+   {
+    "factor_ids": [
+     "SEV-02"
+    ],
+    "en": "Biometric or genetic data is more severe because harm cannot be undone.",
+    "ar": "البيانات البيومترية أو الجينية أكثر خطورة لأن الضرر لا يمكن إصلاحه."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data is more severe due to the extra controls required by law.",
+    "ar": "البيانات الصحية أكثر خطورة بسبب المعايير الإضافية المطلوبة قانونًا."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handling data on the controller's behalf increases the likelihood of risk.",
+    "ar": "العملاء الذين يتعاملون مع البيانات نيابة عن المُسيطر يزيدون من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data transferred or accessed outside the Kingdom increases the likelihood of risk.",
+    "ar": "البيانات المُرسلة أو المُستخدمة خارج المملكة تزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION",
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Pseudonymisation and transfer safeguards reduce the risk to Medium.",
+    "ar": "الإخفاء المُزيف والإجراءات الأمنية أثناء النقل تقلل المخاطر إلى مستوى متوسط."
+   }
+  ]
+ }
+}

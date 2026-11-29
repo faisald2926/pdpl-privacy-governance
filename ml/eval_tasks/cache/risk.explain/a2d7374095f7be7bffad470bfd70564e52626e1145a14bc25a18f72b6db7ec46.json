@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 12.88,
+ "ok": true,
+ "output": {
+  "summary_en": "High inherent level (severity 4, likelihood 2, 2 likelihood points) reduces to medium residual level (severity 4, 1 likelihood point) with review priority P2 and written DPIA required. DPIA triggers DPIA-T03 and SEV-06, SEV-A1, LIK-02, LIK-08. Safeguards include MIT-ACCESS-CONTROL and MIT-ENCRYPTION.",
+  "summary_ar": "مستوى الخطر الأساسي مرتفع (شدة 4 من 4، احتمال 2 من 4، نقطتا احتمال) ينخفض إلى مستوى الخطر المتبقي متوسط (شدة 4، نقطة احتمال واحدة) مع أولوية المراجعة P2 وطلب إجراء تقييم تأثير حماية البيانات (DPIA) مكتوب. عوامل شدة تشمل SEV-06 وSEV-A1، وعوامل احتمال تشمل LIK-02 وLIK-08. إجراءات الحماية تشمل MIT-ACCESS-CONTROL وMIT-ENCRYPTION.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T03",
+     "SEV-06",
+     "SEV-A1",
+     "LIK-02"
+    ],
+    "en": "DPIA triggers DPIA-T03 and SEV-06, SEV-A1, LIK-02, LIK-08. Inherent level is high due to large-scale processing and data of minors or people lacking legal capacity.",
+    "ar": "تثير عوامل شدة DPIA-T03 وSEV-06 وSEV-A1 وLIK-02 وLIK-08. المستوى الأساسي مرتفع بسبب المعالجة واسعة النطاق وبيانات القصر أو الأشخاص الذين يفتقرون إلى القدرة القانونية."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Safeguards include role-based access control with logging and periodic review, and encryption at rest and in transit.",
+    "ar": "إجراءات الحماية تشمل التحكم في الوصول بناءً على الأدوار مع تسجيل دوري ومراجعة، والتشفير في حالة الراحة وأثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T03"
+    ],
+    "en": "DPIA triggers DPIA-T03 due to large-scale processing of data of people who lack full legal capacity.",
+    "ar": "تثير DPIA DPIA-T03 بسبب المعالجة واسعة النطاق لبيانات الأشخاص الذين يفتقرون إلى القدرة القانونية الكاملة."
+   },
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "Severity factors include SEV-06 due to data of minors or people lacking legal capacity (guardian rules, IR Art. 13).",
+    "ar": "عوامل شدة تشمل SEV-06 بسبب بيانات القصر أو الأشخاص الذين يفتقرون إلى القدرة القانونية (قواعد الوصي، المادة 13 من القانون الدولي)."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-08"
+    ],
+    "en": "Likelihood factors include LIK-02 and LIK-08 due to processors handling the data on behalf of the controller and data obtained from someone other than the data subject (people may not know).",
+    "ar": "عوامل احتمال تشمل LIK-02 وLIK-08 بسبب أن المعالجين يتعاملون مع البيانات نيابة عن المتحكم، والبيانات التي تم الحصول عليها من شخص آخر غير موضوع البيانات (قد لا يعرف الناس)."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Safeguards include MIT-ACCESS-CONTROL and MIT-ENCRYPTION.",
+    "ar": "إجراءات الحماية تشمل MIT-ACCESS-CONTROL وMIT-ENCRYPTION."
+   }
+  ]
+ }
+}

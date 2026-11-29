@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.04,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "الأطراف المعلن عنها",
+    "name": "الأطراف المعلن عنها",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "no_recipients": {
+   "quote": "لن يتم نشر أو مشاركة المعلومات المجمَّعة عن المستخدمين مع أي طرف",
+   "value": true
+  },
+  "access_scope": {
+   "quote": "للأغراض المعلن عنها فقط",
+   "value": "need_to_know"
+  }
+ }
+}

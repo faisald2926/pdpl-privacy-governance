@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 19.33,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'sales.returns' في النظام 'Rawabi Retail' يحتوي على بيانات متعلقة بطلبات الإرجاع، بما في ذلك معلومات شخصية وحساسة.",
+  "about_en": "The 'sales.returns' table in the 'Rawabi Retail' system contains data related to return requests, including personal and sensitive information.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية وحساسة مثل رقم الآيبان وحساب البنوك.",
+   "يوجد تعلقات مع جداول أخرى قد تؤدي إلى تجميع بيانات شخصية.",
+   "القيمة المخفضة بسبب صيغة غير موحدة لرقم الآيبان وفشل بعض القيم في التحقق.",
+   "يوجد نص حر يحتوي بيانات شخصية ويحتاج إلى تغطية قبل التحليل."
+  ],
+  "privacy_points_en": [
+   "The table contains personal and sensitive data such as IBAN and bank account numbers.",
+   "There are relationships with other tables that may lead to the aggregation of personal data.",
+   "The value is reduced due to non-standard formatting of the IBAN and failed checksum for some values.",
+   "There is free text containing personal data that needs to be masked before analysis."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات الإرجاع في هذا الجدول؟",
+   "من لديه الوصول إلى بيانات الإرجاع والحقول الشخصية؟",
+   "ما مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing return data in this table?",
+   "Who has access to return data and the personal fields?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

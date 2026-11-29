@@ -1,0 +1,110 @@
+{
+  "id": "RK-003",
+  "title": "Clinic electronic health records",
+  "description_en": "Patient records with diagnoses and medication for 300,000 patients, hosted by a processor and shared with insurers; every staff member can open them.",
+  "description_ar": "سجلات المرضى بالتشخيص والأدوية لـ300,000 مريض، مستضافة لدى جهة معالجة ومشاركة مع شركات التأمين، ويمكن لكل الموظفين فتحها.",
+  "facts": {
+    "activity_id": "act-ehr",
+    "activity_name": "EHR",
+    "purpose": "Provide care",
+    "purpose_category": "health_care",
+    "legal_basis": "another_law",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "health_condition",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "health"
+        ]
+      },
+      {
+        "type": "medical_record_number",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "health"
+        ]
+      },
+      {
+        "type": "medication",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "health"
+        ]
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "national_id",
+        "pdpl_category": "personal",
+        "flags": [
+          "official_id"
+        ]
+      },
+      {
+        "type": "phone",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "patients"
+    ],
+    "data_subjects_count": 300000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "EHR host (fictional)",
+        "role": "processor",
+        "country": "SA"
+      },
+      {
+        "name": "Insurer (fictional)",
+        "role": "independent_controller",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P10Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "organisation_wide",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "high",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-ACCESS-CONTROL",
+    "MIT-ENCRYPTION"
+  ],
+  "expected_priority": "P2",
+  "notes": "Severity: health/sensitive floor 3 + large volume 1 = 4. Likelihood: disclosure 1 + processor 1 + organisation-wide access 1 = 3 -> 2. 4x2 = high. Safeguards -2 points -> 1; 4x1 = medium."
+}

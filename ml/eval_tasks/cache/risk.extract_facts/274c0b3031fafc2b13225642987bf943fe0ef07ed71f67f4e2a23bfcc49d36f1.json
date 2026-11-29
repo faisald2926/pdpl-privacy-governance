@@ -1,0 +1,92 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.43,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "systematically direct unfiled tax return and/or unpaid tax assessment cases",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "upwards of 20 million annually",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "systematically direct unfiled tax return and/or unpaid tax assessment cases",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "predictive models within the Blaze Advisor rules engine",
+    "field": "data_types"
+   },
+   {
+    "quote": "Automated Collection System (ACS), Field Collection (FC), Automated Substitute for Return (ASFR), and Automated A6020(b)",
+    "field": "recipients"
+   },
+   {
+    "quote": "archive and purge the Oracle database information based on established retention schedules",
+    "field": "retention_period"
+   },
+   {
+    "quote": "predictive models within the Blaze Advisor rules engine",
+    "field": "profiling"
+   },
+   {
+    "quote": "systemic triggers to archive and purge the Oracle database information based on established retention schedules",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "business_contacts"
+  ],
+  "data_subjects_count": 20000000,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "Automated Collection System (ACS)",
+    "role": "independent_controller"
+   },
+   {
+    "name": "Field Collection (FC)",
+    "role": "independent_controller"
+   },
+   {
+    "name": "Automated Substitute for Return (ASFR)",
+    "role": "independent_controller"
+   },
+   {
+    "name": "Automated A6020(b)",
+    "role": "independent_controller"
+   }
+  ],
+  "retention_period": "until_purpose_ends",
+  "profiling": true,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "national_address",
+   "postal_code",
+   "phone",
+   "email",
+   "iban",
+   "card_number",
+   "salary_income",
+   "transaction_amount",
+   "purchase_history",
+   "credit_info",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "company_identifier",
+   "product_catalog"
+  ]
+ }
+}

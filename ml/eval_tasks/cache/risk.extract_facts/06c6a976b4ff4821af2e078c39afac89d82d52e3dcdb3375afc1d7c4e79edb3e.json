@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.31,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "لا تُتخذ أي قرارات آلية بشأنهم",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "لا يتم مشاركة بيانات الموظفين مع أي جهة خارجية",
+   "value": false
+  }
+ }
+}

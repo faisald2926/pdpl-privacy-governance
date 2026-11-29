@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.28,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "نتائج الفحوصات المخبرية",
+    "value": "patients"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "يشارك المستشفى",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

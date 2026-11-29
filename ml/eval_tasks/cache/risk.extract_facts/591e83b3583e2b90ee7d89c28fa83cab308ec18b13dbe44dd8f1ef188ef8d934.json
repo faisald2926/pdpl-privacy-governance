@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.26,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "المعلومات الصحية",
+    "value": "health_condition"
+   },
+   {
+    "quote": "الأمراض المُعدية والسرطان والأمراض الأخرى",
+    "value": "health_condition"
+   },
+   {
+    "quote": "الولادات والوفيّات",
+    "value": "health_condition"
+   },
+   {
+    "quote": "مديكير",
+    "value": "health_condition"
+   },
+   {
+    "quote": "الباحثين",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "الخدمات الصحية الأخرى",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "وكالات إنفاذ القانون",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "الجرائم الخطيرة",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "الاعتداء أو عنف منزلي",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "إساءة معاملة أطفال",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "سلامة طفل أو شاب صغير",
+    "value": "health_condition"
+   },
+   {
+    "quote": "التقيّد بمذكرة تقديم معلومات",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "مذكرة تفتيش",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

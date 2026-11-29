@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.65,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "معلومات يمكن من خلالها تحديد هوية المستخدم",
+    "value": "website_visitors"
+   },
+   {
+    "quote": "عند استخدام بعض الخدمات الحكومية عبر البوابة",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "تم تقديمها طوعًا أثناء استخدام الخدمات الإلكترونية",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

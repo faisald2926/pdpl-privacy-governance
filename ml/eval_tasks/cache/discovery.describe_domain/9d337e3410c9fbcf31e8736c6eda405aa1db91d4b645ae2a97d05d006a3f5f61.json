@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 6.85,
+ "ok": true,
+ "output": {
+  "meaning_en": "How a person can be reached: phone numbers and e-mail addresses.",
+  "meaning_ar": "كيف يمكن التواصل مع شخص ما: أرقام الهواتف والإيميلات.",
+  "contents_en": "25 elements in 10 tables (marketing.audience_members, finance.suppliers, hr.employees, crm.customers, legacy.customers_2015 (+5)): phone number (10), email address (8), internal key / reference / status code (6), timestamp / audit date (1).",
+  "contents_ar": "25 عنصرًا في 10 جداول (marketing.audience_members، finance.suppliers، hr.employees، crm.customers، legacy.customers_2015 (+5)): رقم هاتف (10)، عنوان بريد إلكتروني (8)، مفتاح داخلي / مرجع / كود الحالة (6)، توقيت / تاريخ المراجعة (1).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 18 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوع يندرج ضمن هذا المجال؛ مفاتيح، كودات، وتوقيتات جداول البيانات التي تضم بيانات شخصية رئيسية من هذا المجال. 18 عنصرًا شخصي، 0 عنصر حساس.",
+  "relations_en": "Linked to Identity (in 9 shared tables); Online & device (in 5 shared tables); Location (in 4 shared tables); Employment (in 3 shared tables).",
+  "relations_ar": "مرتبطة بـ الهوية (في 9 جداول مشتركة)؛ الإنترنت والأجهزة (في 5 جداول مشتركة)؛ الموقع (في 4 جداول مشتركة)؛ العمل (في 3 جداول مشتركة)."
+ }
+}

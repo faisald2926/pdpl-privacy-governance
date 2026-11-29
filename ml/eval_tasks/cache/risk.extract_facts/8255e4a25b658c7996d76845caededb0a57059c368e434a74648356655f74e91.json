@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.1,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بيانات المستفيدين",
+    "value": "full_name"
+   },
+   {
+    "quote": "بيانات المستفيدين",
+    "value": "national_id"
+   },
+   {
+    "quote": "بيانات المستفيدين",
+    "value": "nationality"
+   },
+   {
+    "quote": "بيانات المستفيدين",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "بيانات المستفيدين",
+    "value": "gender"
+   },
+   {
+    "quote": "بيانات المستفيدين",
+    "value": "marital_status"
+   },
+   {
+    "quote": "بيانات المستفيدين",
+    "value": "family_member"
+   }
+  ]
+ }
+}

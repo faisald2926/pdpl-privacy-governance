@@ -1,0 +1,86 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.21,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "full name and title",
+    "value": "full_name"
+   },
+   {
+    "quote": "address",
+    "value": "street_address"
+   },
+   {
+    "quote": "telephone number",
+    "value": "phone"
+   },
+   {
+    "quote": "email address",
+    "value": "email"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "disability, health conditions and learning difficulties",
+    "value": "health_condition"
+   },
+   {
+    "quote": "driving licence number",
+    "value": "national_id"
+   },
+   {
+    "quote": "entitlement details",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "disqualification dates",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "vehicle registration number",
+    "value": "national_id"
+   },
+   {
+    "quote": "type of test",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "personal reference number",
+    "value": "national_id"
+   },
+   {
+    "quote": "language you’ve asked to use",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "driving instructor’s personal reference number",
+    "value": "national_id"
+   },
+   {
+    "quote": "theory test certificate pass number",
+    "value": "national_id"
+   },
+   {
+    "quote": "card number",
+    "value": "card_number"
+   },
+   {
+    "quote": "dates the card is valid from and to",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "issue number",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "card type",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

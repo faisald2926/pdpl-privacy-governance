@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.0,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Customer profiles",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "data broker's dataset",
+    "value": "third_party"
+   }
+  ]
+ }
+}

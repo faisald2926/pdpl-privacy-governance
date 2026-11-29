@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.9,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "أرقام الهويات",
+    "value": "national_id"
+   },
+   {
+    "quote": "بيانات الأسرة",
+    "value": "family_member"
+   }
+  ]
+ }
+}

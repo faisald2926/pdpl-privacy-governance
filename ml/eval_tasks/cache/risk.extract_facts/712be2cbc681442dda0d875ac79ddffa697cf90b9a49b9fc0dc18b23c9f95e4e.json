@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.14,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "Customer profiles linked with a data broker's dataset",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "email marketing",
+   "value": false
+  }
+ }
+}

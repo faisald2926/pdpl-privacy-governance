@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 8.54,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'crm.customers' في النظام 'Rawabi Retail' يحتوي على بيانات شخصية لعملاء الشركة، بما في ذلك معلومات الهوية، والعنوان، والاتصالات، وPreferences.",
+  "about_en": "The table 'crm.customers' in the system 'Rawabi Retail' contains personal data for the company's customers, including identity information, address, contact details, and preferences.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل 'national_id' و'mobile' و'email'، والتي قد تكون قابلة للتعرف على الأفراد.",
+   "يوجد عدد كبير من البيانات التي لم تُحدّث منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات.",
+   "يوجد 40% من السجلات بلا موافقة مسجلة، مما قد يشير إلى نقص في التوثيق.",
+   "البيانات مثل 'birth_date_hijri' و'profile' قد تتطلب مراجعة إضافية لتحديد ما إذا كانت تحتوي على بيانات حساسة."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal data such as 'national_id', 'mobile', and 'email', which may be identifiable.",
+   "A large percentage of the records have not been updated for over 3 years, which may affect data accuracy.",
+   "40% of the records have no recorded consent, indicating a possible lack of documentation.",
+   "Data such as 'birth_date_hijri' and 'profile' may require further review to determine if they contain sensitive data."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من الجدول 'crm.customers' وما نوع البيانات التي يتم تخزينها فيه؟",
+   "ما هي سياسات الوصول إلى البيانات الشخصية في الجدول؟",
+   "ما هي مدة الاحتفاظ بالبيانات الشخصية في الجدول وما هي الإجراءات المتبعة لحذفها؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table 'crm.customers' and what type of personal data is stored in it?",
+   "What are the access policies for personal data in the table?",
+   "What is the retention period for personal data in the table and what are the procedures for deleting it?"
+  ]
+ }
+}

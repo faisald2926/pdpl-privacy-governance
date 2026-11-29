@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.95,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "process and manage your claims",
+    "value": "customers"
+   },
+   {
+    "quote": "provide services or payments to you",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "we may not be able to process your claims",
+   "value": 1
+  },
+  "large_scale": {
+   "quote": "we may not be able to process your claims",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "you create and use a Centrelink online account",
+    "value": "data_subject"
+   },
+   {
+    "quote": "you download and use the Express Plus Centrelink mobile app",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

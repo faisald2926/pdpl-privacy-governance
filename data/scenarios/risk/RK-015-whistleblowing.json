@@ -1,0 +1,91 @@
+{
+  "id": "RK-015",
+  "title": "Whistleblowing hotline",
+  "description_en": "Reports of alleged offences by 5,000 employees, run by a hotline provider in the UK.",
+  "description_ar": "بلاغات عن مخالفات مزعومة لـ5,000 موظف يديرها مزود خط ساخن في المملكة المتحدة.",
+  "facts": {
+    "activity_id": "act-whistle",
+    "activity_name": "Whistleblowing",
+    "purpose": "Investigate reports",
+    "purpose_category": "legal_compliance",
+    "legal_basis": "another_law",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "criminal_record",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "criminal"
+        ]
+      },
+      {
+        "type": "free_text_personal",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "employees"
+    ],
+    "data_subjects_count": 5000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Hotline provider (fictional)",
+        "role": "processor",
+        "country": "GB"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "GB"
+    ],
+    "retention_period": "P5Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "need_to_know",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-PSEUDONYMISATION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "high",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-TRANSFER-SAFEGUARDS",
+    "MIT-ENCRYPTION",
+    "MIT-PSEUDONYMISATION"
+  ],
+  "expected_priority": "P2",
+  "notes": "Criminal floor 4. Processor 1 + cross-border 2 = 3 -> 2. 4x2 = high. Two likelihood safeguards -> 1 point -> 1; pseudonymisation -> severity 3 (floor 2 for sensitive). 3x1 = medium."
+}

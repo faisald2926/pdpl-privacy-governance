@@ -1,0 +1,195 @@
+{
+ "task": "risk.explain",
+ "generated_at": "2026-11-26T23:10:59+00:00",
+ "scenarios": 30,
+ "cache": {
+  "hits": 60,
+  "misses": 0,
+  "changed": 0
+ },
+ "results": {
+  "iKhalid/ALLaM:7b": {
+   "counts": {
+    "answers": 30,
+    "points_written": 136,
+    "points_with_foreign_ids": 37,
+    "points_shown": 99,
+    "template_fallback": 5,
+    "summary_replaced": 2
+   },
+   "examples": [
+    {
+     "id": "RK-001",
+     "summary": {
+      "en": "The residual level is Low (severity 1, likelihood 1) with 2 likelihood points. The review priority is P4. No DPIA is required and no DPIA triggers are present. The inherent level is Low (severity 1 of 4, likelihood 2 of 4, 2 likelihood points).",
+      "ar": "المستوى المتبقي منخفض (شدة 1، احتمال 1) مع نقطتين احتماليتين. مستوى الخطورة الأساسي منخفض (شدة 1 من 4، احتمال 2 من 4، نقطتي احتمال)."
+     },
+     "points": [
+      {
+       "en": "Processors handle the data on the controller's behalf. Marketing or profiling use of the data.",
+       "ar": "المعالجون يتعاملون مع البيانات نيابة عن المتحكم. استخدام البيانات للتسويق أو التنميط."
+      },
+      {
+       "en": "Per-purpose consent and easy opt-out for marketing or profiling.",
+       "ar": "الرضا لكل غرض وسهولة الانسحاب للتسويق أو التنميط."
+      }
+     ],
+     "cited": [
+      "LIK-02",
+      "LIK-09",
+      "MIT-CONSENT-OPTOUT"
+     ]
+    },
+    {
+     "id": "RK-002",
+     "summary": {
+      "en": "The inherent level is Medium and the residual level is Low after applying safeguards. The review priority is P3 and a DPIA is not required. The main risk factors are SEV-07 and SEV-08. Safeguards applied include encryption and access control.",
+      "ar": "مستوى الخطورة المتوسط قبل تطبيق الإجراءات الأمنية ينخفض إلى مستوى الخطورة المنخفض بعد تطبيق الإجراءات الأمنية. الأولوية لمراجعة الخصوصية هي P3 ولا يتطلب الأمر إجراء تقييم تأثير الخصوصية. العوامل الرئيسية للمخاطر هي SEV-07 وSEV-08. الإجراءات الأمنية المطبقة تشمل التشفير والتحكم في الوصول."
+     },
+     "points": [],
+     "cited": []
+    },
+    {
+     "id": "RK-003",
+     "summary": {
+      "en": "The inherent level is high and the residual level is medium after applying safeguards.",
+      "ar": "المستوى الجوهري عالي والمستوى المتبقي متوسط بعد تطبيق الإجراءات الوقائية."
+     },
+     "points": [
+      {
+       "en": "DPIA triggers and severity factors are related to sensitive data, health data, official identity numbers, and identity fraud risk.",
+       "ar": "عوامل DPIA وعوامل الخطورة مرتبطة بالبيانات الحساسة، البيانات الصحية، أرقام الهوية الرسمية، ومخاطر الاحتيال بالهوية."
+      },
+      {
+       "en": "Likelihood factors are related to data disclosure to other controllers or entities, processors handling data on behalf of the controller, and broad internal access.",
+       "ar": "عوامل الاحتمالية مرتبطة بالكشف عن البيانات إلى جهات تحكم أخرى أو كيانات، المعالجين الذين يتعاملون مع البيانات نيابة عن المتحكم، والوصول الواسع الداخلي."
+      },
+      {
+       "en": "Safeguards applied include role-based, need-to-know access with logging and periodic review, and encryption at rest and in transit.",
+       "ar": "الإجراءات الوقائية المطبقة تشمل الوصول بناءً على الأدوار، مع تسجيل ومراجعة دورية، والتشفير في حالة الراحة وأثناء النقل."
+      }
+     ],
+     "cited": [
+      "DPIA-T01",
+      "SEV-01",
+      "SEV-04",
+      "SEV-07",
+      "LIK-01",
+      "LIK-02",
+      "LIK-10",
+      "MIT-ACCESS-CONTROL",
+      "MIT-ENCRYPTION",
+      "SEV-A1"
+     ]
+    }
+   ],
+   "latency_s": {
+    "median": 7.13,
+    "max": 22.15
+   }
+  },
+  "qwen3:8b": {
+   "counts": {
+    "answers": 30,
+    "points_written": 171,
+    "points_shown": 144,
+    "points_without_ids": 12,
+    "points_with_foreign_ids": 15,
+    "summary_replaced": 3
+   },
+   "examples": [
+    {
+     "id": "RK-001",
+     "summary": {
+      "en": "The residual privacy risk level is Low because the likelihood of a privacy incident was reduced by implementing safeguards for marketing and profiling activities.",
+      "ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال وقوع حادث خصوصي تراجع بفضل تطبيق إجراءات الحماية المتعلقة بالتسويق والتحليل."
+     },
+     "points": [
+      {
+       "en": "Processors handle the data on the controller's behalf, which slightly increases the likelihood of a privacy incident.",
+       "ar": "الجهات المعالجة تتعامل مع البيانات نيابة عن المُسيطر، مما يزيد قليلاً من احتمال وقوع حادث خصوصي."
+      },
+      {
+       "en": "Marketing or profiling use of the data increases the likelihood of a privacy incident.",
+       "ar": "استخدام البيانات للتسويق أو التحليل يزيد من احتمال وقوع حادث خصوصي."
+      },
+      {
+       "en": "Per-purpose consent and easy opt-out for marketing or profiling reduces the likelihood of a privacy incident.",
+       "ar": "الموافقة بالغرض وسهولة الانسحاب من التسويق أو التحليل يقلل من احتمال وقوع حادث خصوصي."
+      }
+     ],
+     "cited": [
+      "LIK-02",
+      "LIK-09",
+      "MIT-CONSENT-OPTOUT"
+     ]
+    },
+    {
+     "id": "RK-002",
+     "summary": {
+      "en": "The residual privacy risk level is Low because the safeguards significantly reduce the likelihood and severity of data breaches.",
+      "ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن الإجراءات الأمنية تقلل بشكل كبير من احتمال وخطورة اختراق البيانات."
+     },
+     "points": [
+      {
+       "en": "The data includes official identity numbers or documents, which pose a risk of identity fraud.",
+       "ar": "تشمل البيانات أرقام الهويات الرسمية أو الوثائق، مما يشكل خطرًا على سرقة الهوية."
+      },
+      {
+       "en": "The data includes financial account or card details, which could lead to direct financial loss.",
+       "ar": "تشمل البيانات تفاصيل حسابات مالية أو بطاقات، والتي قد تؤدي إلى خسائر مالية مباشرة."
+      },
+      {
+       "en": "The data is shared with other controllers or entities, increasing the risk of disclosure.",
+       "ar": "تُشارك البيانات مع مسؤولين آخرين أو جهات، مما يزيد من خطر الإفصاح."
+      }
+     ],
+     "cited": [
+      "SEV-07",
+      "SEV-08",
+      "LIK-01",
+      "LIK-02",
+      "MIT-ENCRYPTION",
+      "MIT-ACCESS-CONTROL"
+     ]
+    },
+    {
+     "id": "RK-003",
+     "summary": {
+      "en": "The residual privacy risk is Medium because the safeguards reduced the likelihood of data exposure, even though sensitive data is being processed.",
+      "ar": "مستوى المخاطر الخصوصية المتبقي متوسط لأن الإجراءات الأمنية خفّضت احتمال تسرب البيانات، رغم معالجة البيانات الحساسة."
+     },
+     "points": [
+      {
+       "en": "High severity due to processing sensitive data (including health data and official identity information), which increases the risk of identity fraud and broader impact.",
+       "ar": "مستوى عالٍ من الخطورة بسبب معالجة البيانات الحساسة (بما فيها بيانات الصحة والهويات الرسمية)، مما يزيد من خطر الاحتيال الهويدي وتأثيرها الأوسع."
+      },
+      {
+       "en": "High likelihood due to data being shared with other entities, processors handling the data, and broad internal access across the organization.",
+       "ar": "احتمال عالٍ بسبب مشاركة البيانات مع جهات أخرى، وتشغيل المُعالجين للبيانات نيابة عن المُسيطر، ووصول واسع داخل المنظمة."
+      },
+      {
+       "en": "Access is restricted to roles that need it, with logging and regular reviews to limit exposure.",
+       "ar": "الوصول محدود إلى الأدوار التي تحتاجه، مع تسجيل الأنشطة وتحليلها بشكل دوري لتقليل التعرض."
+      }
+     ],
+     "cited": [
+      "SEV-01",
+      "SEV-04",
+      "SEV-07",
+      "SEV-A1",
+      "LIK-01",
+      "LIK-02",
+      "LIK-10",
+      "MIT-ACCESS-CONTROL",
+      "MIT-ENCRYPTION"
+     ]
+    }
+   ],
+   "latency_s": {
+    "median": 8.99,
+    "max": 13.98
+   }
+  }
+ }
+}

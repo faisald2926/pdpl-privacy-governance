@@ -1,0 +1,53 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 6.1,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "controls access to SSA facilities using an authorized credential",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We collect the information shown in the table below for individuals with a legitimate need for entry to the secured Automated Data Processing (ADP) areas",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "LSAS determines that the card PIN entered is correct for the card presented to the card reader and that the individual is authorized access to that area",
+    "field": "data_types"
+   },
+   {
+    "quote": "The system records (or sounds an alarm in designated areas) when there is an unauthorized attempt to enter a protected zone or if anyone attempts to tamper with security sensors",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "We use LSAS to safeguard personal and sensitive records about individuals",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "LSAS collects information to verify individuals’ access to a given secured area and to provide a record of those individuals authorized to access various areas of the NCC and adjacent building when他们做",
+    "field": "data_types"
+   },
+   {
+    "quote": "data in the system is also used for management purposes to ensure and to verify time and attendance when employee fraud or abuse is suspected",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "data_types": [
+   "card_number",
+   "card_token_or_last4",
+   "full_name",
+   "national_id",
+   "passport_number",
+   "phone",
+   "national_address",
+   "geolocation",
+   "timestamp"
+  ]
+ }
+}

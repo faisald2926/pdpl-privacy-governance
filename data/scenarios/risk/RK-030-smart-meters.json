@@ -1,0 +1,88 @@
+{
+  "id": "RK-030",
+  "title": "Smart meter readings",
+  "description_en": "Smart meters stream consumption of one million households; readings are linked with billing data.",
+  "description_ar": "عدادات ذكية ترسل الاستهلاك لمليون منزل باستمرار، وتُربط القراءات ببيانات الفوترة.",
+  "facts": {
+    "activity_id": "act-meters",
+    "activity_name": "Smart meters",
+    "purpose": "Bill consumption",
+    "purpose_category": "service_delivery",
+    "legal_basis": "previous_agreement",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "device_id",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "national_address",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "transaction_amount",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 1000000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Meter data platform (fictional)",
+        "role": "processor",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P3Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": true,
+    "new_technology": false,
+    "links_datasets_from_different_sources": true,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-PSEUDONYMISATION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T02",
+    "DPIA-T04"
+  ],
+  "expected_severity": 2,
+  "expected_likelihood": 3,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "low",
+  "expected_applied_mitigations": [
+    "MIT-PSEUDONYMISATION",
+    "MIT-ACCESS-CONTROL"
+  ],
+  "expected_priority": "P3",
+  "notes": "Base 1 + large 1 = 2. Processor 1 + monitoring 2 + linking 1 = 4 -> 3. 2x3 = medium. Pseudonymisation -> 1; access control -> 3 points -> 2. 1x2 = low."
+}

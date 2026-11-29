@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "support.tickets", "to_table": "crm.customers", "max_hops": 3}}], "seconds": 1.234, "prompt_tokens": 3311, "output_tokens": 41}

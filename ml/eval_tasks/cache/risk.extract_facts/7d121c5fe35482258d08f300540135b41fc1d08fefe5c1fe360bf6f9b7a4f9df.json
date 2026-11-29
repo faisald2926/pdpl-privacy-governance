@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.05,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "لن يتم الكشف عن هويتك ما لم تُعطِ الإذن بذلك",
+   "value": "need_to_know"
+  }
+ }
+}

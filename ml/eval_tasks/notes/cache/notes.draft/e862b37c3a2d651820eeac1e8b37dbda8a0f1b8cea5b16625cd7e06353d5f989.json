@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.55,
+ "ok": true,
+ "output": {
+  "about_ar": "النشاط يتعامل مع توصيل الطلبات وعرض موقع السائق المباشر للعميل.",
+  "about_en": "The processing activity involves delivering orders and showing customers the driver's live location.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات جغرافية شخصية من تطبيق السائقين وخرائط المسار.",
+   "يتم تجميع بيانات الموقع بشكل تلقائي من خلال هواتف السائقين.",
+   "لا توجد بيانات حساسة، لكن البيانات الجغرافية قد تُعتبر شخصية.",
+   "لا توجد ضمانات موثقة للنقل إلى خارج المملكة العربية السعودية."
+  ],
+  "privacy_points_en": [
+   "Contains personal geolocation data from driver apps and map routing.",
+   "Location data is collected automatically through driver phones.",
+   "No sensitive data, but geolocation may be considered personal.",
+   "No documented transfer safeguards for data sent outside Saudi Arabia."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض الدقيق من مشاركة بيانات الموقع مع مزود الخرائط؟",
+   "هل يتم التحقق من هوية السائقين قبل إرسال بيانات الموقع؟",
+   "هل تُستخدم بيانات الموقع لأغراض أخرى غير توصيل الطلبات؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of sharing location data with the map provider?",
+   "Is driver identity verified before sending location data?",
+   "Are location data used for purposes other than order delivery?"
+  ]
+ }
+}

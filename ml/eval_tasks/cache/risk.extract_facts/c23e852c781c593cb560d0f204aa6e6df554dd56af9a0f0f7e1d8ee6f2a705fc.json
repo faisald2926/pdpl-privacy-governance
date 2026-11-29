@@ -1,0 +1,70 @@
+{
+ "task": "risk.extract_facts",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 11.49,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Customer analytics",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "data_subjects_count",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "large_scale",
+    "field": "large_scale"
+   },
+   {
+    "quote": "collection_sources",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "recipients",
+    "field": "recipients"
+   },
+   {
+    "quote": "transfers_outside_ksa",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "retention_period",
+    "field": "retention_period"
+   },
+   {
+    "quote": "automated_decisions",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "profiling",
+    "field": "profiling"
+   },
+   {
+    "quote": "continuous_monitoring",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "new_technology",
+    "field": "new_technology"
+   },
+   {
+    "quote": "links_datasets_from_different_sources",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "access_scope",
+    "field": "access_scope"
+   },
+   {
+    "quote": "serious_harm_likely",
+    "field": "serious_harm_likely"
+   },
+   {
+    "quote": "data_types",
+    "field": "data_types"
+   }
+  ]
+ }
+}

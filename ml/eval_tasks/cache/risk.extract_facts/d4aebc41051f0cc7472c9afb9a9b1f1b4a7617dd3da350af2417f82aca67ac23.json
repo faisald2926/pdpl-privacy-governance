@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Wallet card tokens",
+    "field": "card_token_or_last4"
+   },
+   {
+    "quote": "card tokens and IBANs",
+    "field": "iban"
+   },
+   {
+    "quote": "organisation-wide access",
+    "field": "access_scope"
+   }
+  ],
+  "access_scope": "organisation_wide",
+  "data_types": [
+   "card_token_or_last4",
+   "iban"
+  ]
+ },
+ "frontier_request": "r0056"
+}

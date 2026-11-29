@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.64,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الأفراد الذين يتصلون بـ Step Together",
+    "value": "website_visitors"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "يجمع Step Together فقط المعلومات التي يقدمها لنا الأفراد",
+    "value": "data_subject"
+   },
+   {
+    "quote": "نقوم أيضًا بتسجيل رقم هاتف المتصل",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

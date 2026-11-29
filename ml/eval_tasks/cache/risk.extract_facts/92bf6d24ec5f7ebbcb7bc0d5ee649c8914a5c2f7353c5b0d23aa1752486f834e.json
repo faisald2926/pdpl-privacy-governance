@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.86,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a third-party administrator in the UAE",
+    "name": "third-party administrator",
+    "role": "processor",
+    "country": "UAE"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "a third-party administrator in the UAE",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "UAE",
+    "value": "UAE"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "hr.sick_leaves", "to_table": "catalog.stores", "max_hops": 3}}], "seconds": 1.238, "prompt_tokens": 3459, "output_tokens": 43}

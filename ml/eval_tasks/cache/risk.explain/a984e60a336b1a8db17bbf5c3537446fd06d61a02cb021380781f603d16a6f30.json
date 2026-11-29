@@ -1,0 +1,53 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.63,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing of sensitive data, including health data, remains after applying safeguards.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات الحساسة، بما في ذلك بيانات الصحة، ما زالت قائمة بعد تطبيق الإجراءات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-06"
+    ],
+    "en": "The processing of sensitive data, including health data, and data of minors or people lacking legal capacity increases the severity of the risk.",
+    "ar": "معالجة البيانات الحساسة، بما في ذلك بيانات الصحة، وبيانات الأحداث أو الأشخاص الذين لا يمتلكون قدرة قانونية تزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03"
+    ],
+    "en": "The likelihood of data being disclosed to other entities or accessed outside the Kingdom increases the risk.",
+    "ar": "احتمال تسريب البيانات إلى جهات أخرى أو الوصول إليها خارج المملكة يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is required to finalize the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو ضروري لتحديد التقييم النهائي."
+   },
+   {
+    "factor_ids": [],
+    "en": "No safeguards were applied to reduce the risk.",
+    "ar": "لم تُستخدم أي إجراءات وقائية لتقليل المخاطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "A Data Protection Impact Assessment (DPIA) is required due to the processing of sensitive data.",
+    "ar": "يجب إجراء تقييم تأثير المعالجة (DPIA) بسبب معالجة البيانات الحساسة."
+   },
+   {
+    "factor_ids": [],
+    "en": "The review priority is P2, indicating a medium risk that requires attention.",
+    "ar": "الترتيب الأولوية للتحقيق هو P2، مما يشير إلى مخاطر متوسطة تتطلب الانتباه."
+   }
+  ]
+ }
+}

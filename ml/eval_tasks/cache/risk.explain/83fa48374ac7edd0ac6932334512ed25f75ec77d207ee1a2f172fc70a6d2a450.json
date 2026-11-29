@@ -1,0 +1,69 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 12.08,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed to be true, but the answers are unknown. These include processing sensitive data, linking datasets, and continuous monitoring.",
+    "ar": "تم افتراض أن المحفزات DPIA صحيحة، لكن الإجابات غير معروفة. هذه المحفزات تشمل معالجة البيانات الحساسة، وربط مجموعات بيانات مختلفة، ومراقبة المستخدمين بشكل مستمر."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors are assumed to be true, but the answers are unknown. These include sensitive data, biometric data, and health data.",
+    "ar": "تم افتراض أن العوامل التي تزيد من خطورة الخطر صحيحة، لكن الإجابات غير معروفة. هذه العوامل تشمل البيانات الحساسة، والبيانات البيومترية، والبيانات الصحية."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The likelihood factors are assumed to be true, but the answers are unknown. These include data transfers outside the Kingdom, no defined retention period, and continuous monitoring.",
+    "ar": "تم افتراض أن العوامل التي تزيد من احتمال الخطر صحيحة، لكن الإجابات غير معروفة. هذه العوامل تشمل نقل البيانات خارج المملكة، وعدم وجود فترة احتفاظ محددة، ومراقبة المستخدمين بشكل مستمر."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "data_categories",
+     "collection_sources"
+    ],
+    "en": "Missing facts include the purpose, legal basis, data categories, and data sources. These are required to complete the assessment.",
+    "ar": "العوامل المفقودة تشمل الغرض، والأساس القانوني، ونوع البيانات، ومصادر جمع البيانات. هذه العوامل مطلوبة ل завершение التقييم."
+   },
+   {
+    "factor_ids": [
+     "data_subjects_count",
+     "retention_period",
+     "access_scope"
+    ],
+    "en": "Missing facts include the number of individuals, retention period, and internal access scope. These are required to complete the assessment.",
+    "ar": "العوامل المفقودة تشمل عدد الأفراد، وفترة الاحتفاظ بالبيانات، ونطاق الوصول الداخلي. هذه العوامل مطلوبة ل завершение التقييم."
+   },
+   {
+    "factor_ids": [
+     "new_technology",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Missing facts include whether new technology is used and whether datasets from different sources are linked. These are required to complete the assessment.",
+    "ar": "العوامل المفقودة تشمل استخدام التكنولوجيا الجديدة وربط مجموعات بيانات من مصادر مختلفة. هذه العوامل مطلوبة ل завершение التقييم."
+   }
+  ]
+ }
+}

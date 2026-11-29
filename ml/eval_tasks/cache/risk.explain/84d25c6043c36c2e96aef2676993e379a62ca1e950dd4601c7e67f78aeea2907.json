@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.95,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents increase the risk of identity fraud.",
+    "ar": "الأرقام أو الوثائق الرسمية الخاصة بالهوية تزيد من خطر الاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period means data might be kept indefinitely, increasing risk.",
+    "ar": "عدم وجود فترة احتفاظ محددة يعني أن البيانات قد تُحتفظ بها إلى الأبد، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the risk.",
+    "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Linking datasets from different sources is assumed, which increases the risk.",
+    "ar": "يُفترض أن يتم ربط قواعد البيانات من مصادر مختلفة، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with unknown failure modes increases the risk.",
+    "ar": "التقنية الجديدة مع عدم معرفة أوجه الفشل تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of data is assumed, which increases the risk.",
+    "ar": "يُفترض استخدام البيانات لأغراض التسويق أو التصنيف، مما يزيد من الخطر."
+   }
+  ]
+ }
+}

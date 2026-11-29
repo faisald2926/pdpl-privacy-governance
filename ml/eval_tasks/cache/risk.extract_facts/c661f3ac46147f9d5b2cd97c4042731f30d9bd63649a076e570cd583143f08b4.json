@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.77,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "understanding and mitigating the highest risks to astronaut health and performance",
+   "value": "health_care"
+  },
+  "legal_basis": {
+   "quote": "We will use the information to determine eligibility",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "NASA's Human Research Program (HRP)",
+   "value": "public_entity"
+  }
+ }
+}

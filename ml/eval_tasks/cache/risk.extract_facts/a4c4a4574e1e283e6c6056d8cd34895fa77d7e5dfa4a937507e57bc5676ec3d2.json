@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.8,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "مكالمات العملاء",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "لمدة ستة أشهر",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "لمدة ستة أشهر",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "يتلقى مركز الاتصال مكالمات العملاء",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

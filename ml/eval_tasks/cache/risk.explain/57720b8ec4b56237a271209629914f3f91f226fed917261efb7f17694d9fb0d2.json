@@ -1,0 +1,63 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.01,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي كان مرتفعًا جدًا ولم تُستخدم أي ضمانات، لذا يبقى الخطر الخفي مرتفعًا جدًا.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "The DPIA triggers are assumed to be true, but the answers are unknown. These include collecting and linking datasets, continuous monitoring, using new technologies, and automated decisions.",
+    "ar": "المحفزات المطلوبة في تقييم DPIA مُفترض أنها صحيحة، لكن الإجابات غير معروفة. هذه المحفزات تشمل جمع وربط البيانات، والرصد المستمر، واستخدام التكنولوجيا الجديدة، واتخاذ قرارات تلقائية."
+   },
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The risk of identity fraud is high because the data includes official identity numbers or documents.",
+    "ar": "الخطر المرتبط بتهريب الهوية مرتفع لأن البيانات تحتوي على أرقام الهوية الرسمية أو الوثائق."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-05",
+     "LIK-06",
+     "LIK-07"
+    ],
+    "en": "The likelihood is high due to data being transferred outside the Kingdom, continuous monitoring, linking datasets, and using new technology with unknown failure modes.",
+    "ar": "الخطر مرتفع بسبب نقل البيانات خارج المملكة، والرصد المستمر، وربط البيانات، واستخدام تكنولوجيا جديدة مع عدم معرفة أوجه الفشل."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "recipients",
+     "data_subjects_count"
+    ],
+    "en": "Missing facts include the purpose, legal basis, recipients, and number of individuals affected. These are required to finalize the assessment.",
+    "ar": "الحقائق المفقودة تشمل الغرض، والأساس القانوني، والمستلمين، وعدد الأفراد المؤثرين. هذه المعلومات ضرورية لتحديد التقييم النهائي."
+   },
+   {
+    "factor_ids": [
+     "serious_harm_likely"
+    ],
+    "en": "The risk of serious harm to privacy is declared, which contributes to the high inherent risk.",
+    "ar": "الخطر المرتبط بالضرر الشديد على الخصوصية معلَّن، مما يسهم في الخطر الخفي المرتفع."
+   },
+   {
+    "factor_ids": [
+     "access_scope"
+    ],
+    "en": "The internal access scope is broad, which increases the risk of unauthorized access.",
+    "ar": "الوصول الداخلي واسع النطاق، مما يزيد من خطر الوصول غير المصرح به."
+   }
+  ]
+ }
+}

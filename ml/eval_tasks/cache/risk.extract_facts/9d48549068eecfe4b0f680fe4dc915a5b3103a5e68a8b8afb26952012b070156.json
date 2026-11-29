@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.52,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "The licence plate recognition system is put in place in order to control the access of vehicles to the premises of the ECB",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "The licence plate recognition system aims at ensuring that only registered vehicles of ECB staff members are granted access to the ECB staff parking areas",
+   "value": false
+  },
+  "continuous_monitoring": {
+   "quote": "The personal data captured by the cameras of the licence plate recognition system are not stored beyond the access procedure",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "Identification data of the car of the data subject: licence plate number, make, model and colour of the car",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "The ECB stores personal data related to the identification of a car for a maximum period of 10 years",
+   "value": false
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.92,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the safeguards reduced the likelihood of the risk, even though the severity remains high due to processing data of people lacking legal capacity.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن الإجراءات الأمنية خفّضت احتمال المخاطر، رغم أن الدرجة كانت مرتفعة بسبب معالجة بيانات الأشخاص الذين لا يملكون قدرة قانونية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "Data of minors or people lacking legal capacity increases severity because of guardian rules and legal requirements (Article 13 of the GDPR).",
+    "ar": "بيانات الأطفال أو الأشخاص الذين لا يملكون قدرة قانونية تزيد من الدرجة بسبب قواعد الوصاية والمتطلبات القانونية (المادة 13 من GDPR)."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing increases severity because more people are affected, based on the platform's threshold parameters.",
+    "ar": "معالجة البيانات على نطاق واسع تزيد من الدرجة لأن أكثر الأشخاص تأثروا، بناءً على معايير المنصة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handling data on the controller's behalf increases likelihood because they may not fully control the data.",
+    "ar": "العملاء الذين يعالجون البيانات نيابة عن المُسيطر يزيدون من احتمال المخاطر لأنهم قد لا يملكون سيطرة كاملة على البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from third parties increases likelihood because people may not be aware they are providing their data.",
+    "ar": "البيانات المستمدة من طرف ثالث تزيد من احتمال المخاطر لأن الأشخاص قد لا يكونوا على علم بأنهم يقدّمون بياناتهم."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and periodic review reduces likelihood by limiting who can access the data.",
+    "ar": "الوصول المُستندة إلى الأدوار مع تسجيل الأنشطة وفحص دوري يقلل من احتمال المخاطر من خلال تقييد من يمكنه الوصول إلى البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption at rest and in transit reduces likelihood by protecting data from unauthorized access.",
+    "ar": "التشفير أثناء الراحة وخلال النقل يقلل من احتمال المخاطر من خلال حماية البيانات من الوصول غير المصرح به."
+   }
+  ]
+ }
+}

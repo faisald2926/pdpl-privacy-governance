@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.86,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "مسافر على وثيقة سفر صالحة",
+    "value": "customers"
+   },
+   {
+    "quote": "طاقم الطائرة",
+    "value": "employees"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "عملية تسجيل الوصول",
+    "value": "data_subject"
+   },
+   {
+    "quote": "تقديمها إلى الدائرة",
+    "value": "third_party"
+   }
+  ]
+ }
+}

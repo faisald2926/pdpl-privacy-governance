@@ -1,0 +1,70 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 8.02,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لغرض إجراء إحصاء AEDC",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تطلب دائرة التربية والتعليم التابعة للحكومة الأسترالية موافقتكم على جمع معلومات شخصية",
+    "field": "controller_type"
+   },
+   {
+    "quote": "يشمل ذلك معلومات معروفة عن صحة طفلكم",
+    "field": "data_types"
+   },
+   {
+    "quote": "إذا كنتم موافقين على جمع المعلومات عن طفلكم، لا يتعيّن عليكم القيام بأي شيء",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "إذا لم توافقوا على جمع المعلومات عن طفلكم، يرجي الاتصال بالشخص المذكور اسمه أدناه قبل التاريخ المبيّن أدناه حتى لا يتم جمع أية معلومات عن طفلكم",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "يمكنكم أيضاً سحب موافقتكم بعد هذا الموعد",
+    "field": "retention_period"
+   },
+   {
+    "quote": "الدائرة بالتوقف عن استخدام المعلومات الخاصة بطفلكم ولن تزود أحداً آخر بها",
+    "field": "recipients"
+   },
+   {
+    "quote": "لكن لا يمكن إزالة المعلومات التي يكون قد تم تبادلها أو كتابة تقارير بها أو نشرها",
+    "field": "retention_period"
+   },
+   {
+    "quote": "هوية طفلكم الشخصية لن يتم الكشف عنها في تلك المعلومات",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "controller_type": "public_entity",
+  "data_types": [
+   "health_condition",
+   "medical_record_number",
+   "blood_type",
+   "disability",
+   "sick_leave",
+   "national_id",
+   "full_name",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record",
+   "biometric",
+   "photo"
+  ]
+ }
+}

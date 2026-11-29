@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.82,
+ "ok": true,
+ "output": {
+  "about_ar": "تحليلات برنامج الولاء تستخدم تحليلات التسويق لتقسيم أعضاء برنامج الولاء لاستهداف العروض.",
+  "about_en": "Loyalty analytics uses marketing analyses to segment loyalty members to target offers.",
+  "privacy_points_ar": [
+   "بيانات حساسة: 0",
+   "بيانات شخصية: 5",
+   "بيانات شخصية من مصادر مختلفة: 0",
+   "بيانات شخصية من مصادر مختلفة من جهات تحكم مختلفة: 0"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: 0",
+   "Personal data: 5",
+   "Personal data from different sources: 0",
+   "Personal data from different controller sources: 0"
+  ],
+  "open_questions_ar": [
+   "الغرض: ما هو الهدف من معالجة نشاط تحليلات برنامج الولاء؟",
+   "الوصول: من لديه حق الوصول إلى بيانات تحليلات برنامج الولاء؟",
+   "التخزين: ما هي مدة تخزين بيانات تحليلات برنامج الولاء؟"
+  ],
+  "open_questions_en": [
+   "Purpose: What is the purpose of the loyalty analytics processing activity?",
+   "Access: Who has access to the loyalty analytics data?",
+   "Retention: What is the retention period for the loyalty analytics data?"
+  ]
+ }
+}

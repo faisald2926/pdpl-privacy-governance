@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "Sara Al-Qahtani"}}], "seconds": 0.787, "prompt_tokens": 3524, "output_tokens": 25}

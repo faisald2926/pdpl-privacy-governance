@@ -1,0 +1,38 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.15,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "العنوان",
+    "value": "national_address"
+   },
+   {
+    "quote": "رقم الهاتف",
+    "value": "phone"
+   },
+   {
+    "quote": "نوع الجهاز",
+    "value": "device_id"
+   },
+   {
+    "quote": "المتصفح",
+    "value": "device_id"
+   },
+   {
+    "quote": "تاريخ الزيارة",
+    "value": "geolocation"
+   },
+   {
+    "quote": "الصفحات التي زرتها",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

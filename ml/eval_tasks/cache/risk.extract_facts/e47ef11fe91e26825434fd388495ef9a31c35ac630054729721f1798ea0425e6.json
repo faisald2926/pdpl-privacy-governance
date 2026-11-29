@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.89,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "مبلغ مدفوعات السكن مع الغير",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "إذا لم يكن الشخص الساكن عندك هو أحد عملائنا",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "سنسألك عن: الاسم والعنوان",
+   "value": "private_entity"
+  }
+ }
+}

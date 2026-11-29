@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.23,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'support.tickets' في النظام 'Rawabi Retail' يحتوي على تذاكر الدعم المتعلقة بالتوظيف، ويحتوي على بيانات شخصية وحساسة، مع وجود مراجع إلى جداول أخرى.",
+  "about_en": "The table 'support.tickets' in the system 'Rawabi Retail' contains support tickets related to employment, with personal and sensitive data, and references to other tables.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية وحساسة، بما في ذلك نص حر يحتوي على بيانات شخصية.",
+   "يوجد مراجع إلى جداول أخرى قد تحتوي على بيانات شخصية أو حساسة.",
+   "نسبة 5.3% من customer_id فارغة، مما قد يشير إلى مشاكل في جودة البيانات.",
+   "البيانات الحرة (body) تُعتبر حساسة وتحتاج إلى إخفاء قبل التحليل."
+  ],
+  "privacy_points_en": [
+   "The table contains personal and sensitive data, including free text with personal information.",
+   "There are references to other tables that may contain personal or sensitive data.",
+   "5.3% of customer_id is empty, which may indicate data quality issues.",
+   "The free text (body) is considered sensitive and needs to be masked before analysis."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من تخزين بيانات العملاء في هذا الجدول؟",
+   "هل يتم التحقق من صلاحيات الوصول إلى البيانات الشخصية والحساسة؟",
+   "ما هي سياسة الاحتفاظ بالبيانات في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of storing customer data in this table?",
+   "Is access to personal and sensitive data being verified?",
+   "What is the data retention policy for this table?"
+  ]
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Account",
+  "description": "Your profile, language and theme, and your password.",
+  "profile": {
+    "title": "Profile",
+    "description": "How your name appears in the platform and in the audit log.",
+    "display_name": "Display name",
+    "username": "Username",
+    "email": "Email",
+    "no_email": "Not set",
+    "roles": "Roles",
+    "save": "Save profile",
+    "saved": "Profile saved"
+  },
+  "preferences": {
+    "title": "Language and theme",
+    "description": "Applied on this device right away and saved to your profile.",
+    "language": "Language",
+    "theme": "Theme",
+    "note": "Numbers in tables always use Latin digits so they read the same in both languages."
+  },
+  "password": {
+    "title": "Change password",
+    "description": "You will stay signed in on this device.",
+    "current": "Current password",
+    "new": "New password",
+    "confirm": "Confirm new password",
+    "help": "At least {{min}} characters. A short sentence is easier to remember and harder to guess.",
+    "required": "This field is required.",
+    "too_short": "Use at least {{min}} characters.",
+    "same": "The new password must differ from the current one.",
+    "mismatch": "The passwords don't match.",
+    "submit": "Change password",
+    "changed": "Password changed"
+  }
+}

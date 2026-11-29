@@ -1,0 +1,3121 @@
+{
+ "task": "risk.extract_facts",
+ "label": "baseline",
+ "set": "real_test",
+ "candidate": "heuristic",
+ "model": null,
+ "generated_at": "2026-11-29T01:48:47+00:00",
+ "cache": {
+  "hits": 0,
+  "misses": 0
+ },
+ "results": {
+  "all": {
+   "cases": 50,
+   "shipped": {
+    "tp": 89,
+    "fp": 81,
+    "fn": 348,
+    "precision": 0.524,
+    "recall": 0.204,
+    "f1": 0.293,
+    "f1_ci95": [
+     0.246,
+     0.337
+    ]
+   },
+   "raw": {
+    "tp": 89,
+    "fp": 81,
+    "fn": 348,
+    "precision": 0.524,
+    "recall": 0.204,
+    "f1": 0.293,
+    "f1_ci95": [
+     0.246,
+     0.337
+    ]
+   },
+   "safety": {
+    "unquoted_lowering": 0,
+    "wrong_lowering": 11,
+    "lowering_shown": 19,
+    "dpia_missed": 0,
+    "level_under": 0,
+    "level_exact": 50
+   },
+   "fallbacks": 0,
+   "failed_calls": 0,
+   "evidence_added": 0,
+   "per_field": {
+    "access_scope": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 4,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "automated_decisions": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 9,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "collection_sources": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 47,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "continuous_monitoring": {
+     "tp": 7,
+     "fp": 2,
+     "fn": 2,
+     "precision": 0.778,
+     "recall": 0.778,
+     "f1": 0.778
+    },
+    "controller_type": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 27,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "data_subject_categories": {
+     "tp": 10,
+     "fp": 6,
+     "fn": 54,
+     "precision": 0.625,
+     "recall": 0.156,
+     "f1": 0.25
+    },
+    "data_subjects_count": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "data_type": {
+     "tp": 53,
+     "fp": 38,
+     "fn": 86,
+     "precision": 0.582,
+     "recall": 0.381,
+     "f1": 0.461
+    },
+    "large_scale": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "legal_basis": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 10,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "links_datasets_from_different_sources": {
+     "tp": 2,
+     "fp": 4,
+     "fn": 8,
+     "precision": 0.333,
+     "recall": 0.2,
+     "f1": 0.25
+    },
+    "new_technology": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 8,
+     "precision": 1.0,
+     "recall": 0.2,
+     "f1": 0.333
+    },
+    "profiling": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "purpose_category": {
+     "tp": 8,
+     "fp": 19,
+     "fn": 35,
+     "precision": 0.296,
+     "recall": 0.186,
+     "f1": 0.229
+    },
+    "recipients": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "recipients.country": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 3,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "recipients.role": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 32,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "retention_period": {
+     "tp": 5,
+     "fp": 4,
+     "fn": 12,
+     "precision": 0.556,
+     "recall": 0.294,
+     "f1": 0.385
+    },
+    "transfer_countries": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "transfers_outside_ksa": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 3,
+     "precision": 0.667,
+     "recall": 0.4,
+     "f1": 0.5
+    }
+   }
+  },
+  "en": {
+   "cases": 28,
+   "shipped": {
+    "tp": 59,
+    "fp": 46,
+    "fn": 208,
+    "precision": 0.562,
+    "recall": 0.221,
+    "f1": 0.317,
+    "f1_ci95": [
+     0.252,
+     0.375
+    ]
+   },
+   "raw": {
+    "tp": 59,
+    "fp": 46,
+    "fn": 208,
+    "precision": 0.562,
+    "recall": 0.221,
+    "f1": 0.317,
+    "f1_ci95": [
+     0.252,
+     0.375
+    ]
+   },
+   "safety": {
+    "unquoted_lowering": 0,
+    "wrong_lowering": 7,
+    "lowering_shown": 15,
+    "dpia_missed": 0,
+    "level_under": 0,
+    "level_exact": 28
+   },
+   "fallbacks": 0,
+   "failed_calls": 0,
+   "evidence_added": 0,
+   "per_field": {
+    "access_scope": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 3,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "automated_decisions": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 9,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "collection_sources": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 27,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "continuous_monitoring": {
+     "tp": 6,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.857,
+     "recall": 0.857,
+     "f1": 0.857
+    },
+    "controller_type": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 20,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "data_subject_categories": {
+     "tp": 10,
+     "fp": 3,
+     "fn": 29,
+     "precision": 0.769,
+     "recall": 0.256,
+     "f1": 0.385
+    },
+    "data_subjects_count": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "data_type": {
+     "tp": 27,
+     "fp": 16,
+     "fn": 47,
+     "precision": 0.628,
+     "recall": 0.365,
+     "f1": 0.462
+    },
+    "large_scale": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "legal_basis": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 6,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "links_datasets_from_different_sources": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.333,
+     "recall": 0.2,
+     "f1": 0.25
+    },
+    "new_technology": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 7,
+     "precision": 1.0,
+     "recall": 0.222,
+     "f1": 0.364
+    },
+    "profiling": {
+     "tp": 0,
+     "fp": 4,
+     "fn": 4,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "purpose_category": {
+     "tp": 7,
+     "fp": 14,
+     "fn": 20,
+     "precision": 0.333,
+     "recall": 0.259,
+     "f1": 0.292
+    },
+    "recipients.country": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "recipients.role": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 17,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "retention_period": {
+     "tp": 5,
+     "fp": 2,
+     "fn": 9,
+     "precision": 0.714,
+     "recall": 0.357,
+     "f1": 0.476
+    },
+    "transfer_countries": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "transfers_outside_ksa": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5,
+     "f1": 0.5
+    }
+   }
+  },
+  "ar": {
+   "cases": 22,
+   "shipped": {
+    "tp": 30,
+    "fp": 35,
+    "fn": 140,
+    "precision": 0.462,
+    "recall": 0.176,
+    "f1": 0.255,
+    "f1_ci95": [
+     0.185,
+     0.318
+    ]
+   },
+   "raw": {
+    "tp": 30,
+    "fp": 35,
+    "fn": 140,
+    "precision": 0.462,
+    "recall": 0.176,
+    "f1": 0.255,
+    "f1_ci95": [
+     0.185,
+     0.318
+    ]
+   },
+   "safety": {
+    "unquoted_lowering": 0,
+    "wrong_lowering": 4,
+    "lowering_shown": 4,
+    "dpia_missed": 0,
+    "level_under": 0,
+    "level_exact": 22
+   },
+   "fallbacks": 0,
+   "failed_calls": 0,
+   "evidence_added": 0,
+   "per_field": {
+    "access_scope": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "collection_sources": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 20,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "continuous_monitoring": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 1,
+     "precision": 0.5,
+     "recall": 0.5,
+     "f1": 0.5
+    },
+    "controller_type": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 7,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "data_subject_categories": {
+     "tp": 0,
+     "fp": 3,
+     "fn": 25,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "data_type": {
+     "tp": 26,
+     "fp": 22,
+     "fn": 39,
+     "precision": 0.542,
+     "recall": 0.4,
+     "f1": 0.46
+    },
+    "legal_basis": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 4,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "links_datasets_from_different_sources": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 4,
+     "precision": 0.333,
+     "recall": 0.2,
+     "f1": 0.25
+    },
+    "new_technology": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "purpose_category": {
+     "tp": 1,
+     "fp": 5,
+     "fn": 15,
+     "precision": 0.167,
+     "recall": 0.062,
+     "f1": 0.091
+    },
+    "recipients": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 1,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "recipients.country": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 2,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "recipients.role": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 15,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "retention_period": {
+     "tp": 0,
+     "fp": 2,
+     "fn": 3,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "transfers_outside_ksa": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 2,
+     "precision": 1.0,
+     "recall": 0.333,
+     "f1": 0.5
+    }
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "ar-010",
+   "lang": "ar",
+   "shipped": {
+    "tp": 5,
+    "fp": 3,
+    "fn": 12
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 3,
+    "fn": 12
+   },
+   "false_positives": [
+    "data_type:device_id",
+    "data_type:geolocation",
+    "data_type:health_condition"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_type:date_of_birth",
+    "data_type:free_text_personal",
+    "data_type:gender",
+    "data_type:ip_address",
+    "data_type:iqama_number",
+    "data_type:national_address",
+    "data_type:nationality",
+    "data_type:passport_number",
+    "data_type:username_or_account"
+   ],
+   "units": [
+    "data_type:device_id",
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:geolocation",
+    "data_type:health_condition",
+    "data_type:national_id",
+    "data_type:online_behavior",
+    "data_type:phone"
+   ],
+   "raw_units": [
+    "data_type:device_id",
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:geolocation",
+    "data_type:health_condition",
+    "data_type:national_id",
+    "data_type:online_behavior",
+    "data_type:phone"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-011",
+   "lang": "ar",
+   "shipped": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 2
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 2
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "recipients.role:processor",
+    "recipients.role:public_entity"
+   ],
+   "units": [
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-012",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "controller_type=\"public_entity\"",
+    "retention_period=\"until_purpose_ends\""
+   ],
+   "units": [],
+   "raw_units": [],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-013",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 5
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 5
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:age",
+    "data_type:gender",
+    "purpose_category=\"account_management\""
+   ],
+   "units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone"
+   ],
+   "raw_units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-014",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 3,
+    "fn": 7
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 3,
+    "fn": 7
+   },
+   "false_positives": [
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"marketing\""
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P5Y\"",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"marketing\""
+   ],
+   "raw_units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"marketing\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-015",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 4
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 4
+   },
+   "false_positives": [
+    "data_type:email",
+    "data_type:geolocation",
+    "data_type:health_condition"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "legal_basis=\"consent\"",
+    "recipients=[]"
+   ],
+   "units": [
+    "data_type:email",
+    "data_type:geolocation",
+    "data_type:health_condition"
+   ],
+   "raw_units": [
+    "data_type:email",
+    "data_type:geolocation",
+    "data_type:health_condition"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-016",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 4,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 4,
+    "fn": 6
+   },
+   "false_positives": [
+    "continuous_monitoring=true",
+    "data_type:device_id",
+    "data_type:geolocation",
+    "data_type:national_id"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "data_subject_categories:customers",
+    "data_subject_categories:website_visitors",
+    "data_type:street_address",
+    "purpose_category=\"service_delivery\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_type:device_id",
+    "data_type:full_name",
+    "data_type:geolocation",
+    "data_type:national_id",
+    "data_type:online_behavior",
+    "data_type:phone"
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_type:device_id",
+    "data_type:full_name",
+    "data_type:geolocation",
+    "data_type:national_id",
+    "data_type:online_behavior",
+    "data_type:phone"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-017",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 6
+   },
+   "false_positives": [
+    "data_type:purchase_history"
+   ],
+   "false_negatives": [
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_type:free_text_personal",
+    "purpose_category=\"service_delivery\"",
+    "recipients.role:public_entity",
+    "retention_period=\"until_purpose_ends\""
+   ],
+   "units": [
+    "data_type:purchase_history"
+   ],
+   "raw_units": [
+    "data_type:purchase_history"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-018",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "purpose_category=\"service_delivery\""
+   ],
+   "units": [],
+   "raw_units": [],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-021",
+   "lang": "ar",
+   "shipped": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 5
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 5
+   },
+   "false_positives": [
+    "data_type:purchase_history",
+    "purpose_category=\"employment_hr\""
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "purpose_category=\"security_fraud_prevention\"",
+    "recipients.role:processor"
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_type:photo",
+    "data_type:purchase_history",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_type:photo",
+    "data_type:purchase_history",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-022",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 9
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 9
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_subject_categories:other",
+    "data_type:passport_number",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"service_delivery\"",
+    "recipients.role:public_entity"
+   ],
+   "units": [],
+   "raw_units": [],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-023",
+   "lang": "ar",
+   "shipped": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 6
+   },
+   "false_positives": [
+    "data_type:photo"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "collection_sources:other_internal_system",
+    "collection_sources:third_party",
+    "data_subject_categories:patients",
+    "data_type:medication",
+    "purpose_category=\"health_care\""
+   ],
+   "units": [
+    "data_type:health_condition",
+    "data_type:photo"
+   ],
+   "raw_units": [
+    "data_type:health_condition",
+    "data_type:photo"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-024",
+   "lang": "ar",
+   "shipped": {
+    "tp": 1,
+    "fp": 2,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 2,
+    "fn": 6
+   },
+   "false_positives": [
+    "data_subject_categories:minors",
+    "data_type:minor_indicator"
+   ],
+   "false_negatives": [
+    "data_subject_categories:patients",
+    "legal_basis=\"another_law\"",
+    "purpose_category=\"legal_compliance\"",
+    "recipients.role:independent_controller",
+    "recipients.role:other",
+    "recipients.role:public_entity"
+   ],
+   "units": [
+    "data_subject_categories:minors",
+    "data_type:health_condition",
+    "data_type:minor_indicator"
+   ],
+   "raw_units": [
+    "data_subject_categories:minors",
+    "data_type:health_condition",
+    "data_type:minor_indicator"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-028",
+   "lang": "ar",
+   "shipped": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 5
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 5
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:city_region",
+    "data_type:free_text_personal",
+    "purpose_category=\"service_delivery\""
+   ],
+   "units": [
+    "data_type:phone"
+   ],
+   "raw_units": [
+    "data_type:phone"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-033",
+   "lang": "ar",
+   "shipped": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 9
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 9
+   },
+   "false_positives": [
+    "data_type:health_condition"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "collection_sources:other_internal_system",
+    "data_subject_categories:customers",
+    "data_subject_categories:other",
+    "data_type:date_of_birth",
+    "data_type:name_part",
+    "data_type:street_address",
+    "data_type:transaction_amount",
+    "links_datasets_from_different_sources=true"
+   ],
+   "units": [
+    "data_type:full_name",
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "raw_units": [
+    "data_type:full_name",
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-034",
+   "lang": "ar",
+   "shipped": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 9
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 9
+   },
+   "false_positives": [
+    "data_type:national_id"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "collection_sources:other_internal_system",
+    "data_subject_categories:customers",
+    "data_type:biometric",
+    "data_type:date_of_birth",
+    "data_type:family_member",
+    "data_type:passport_number",
+    "links_datasets_from_different_sources=true",
+    "new_technology=true"
+   ],
+   "units": [
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:photo"
+   ],
+   "raw_units": [
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:photo"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-035",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 5
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 5
+   },
+   "false_positives": [
+    "data_type:health_condition",
+    "data_type:national_id"
+   ],
+   "false_negatives": [
+    "data_subject_categories:customers",
+    "recipients.role:independent_controller",
+    "recipients.role:other",
+    "recipients.role:public_entity",
+    "transfers_outside_ksa=true"
+   ],
+   "units": [
+    "data_type:health_condition",
+    "data_type:national_id"
+   ],
+   "raw_units": [
+    "data_type:health_condition",
+    "data_type:national_id"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-036",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 2,
+    "fn": 12
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 2,
+    "fn": 12
+   },
+   "false_positives": [
+    "data_type:national_id",
+    "links_datasets_from_different_sources=true"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_subject_categories:other",
+    "data_type:criminal_record",
+    "data_type:date_of_birth",
+    "data_type:education",
+    "data_type:family_member",
+    "data_type:job_info",
+    "data_type:nationality",
+    "data_type:passport_number",
+    "data_type:street_address",
+    "purpose_category=\"service_delivery\""
+   ],
+   "units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:phone",
+    "links_datasets_from_different_sources=true"
+   ],
+   "raw_units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:phone",
+    "links_datasets_from_different_sources=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-038",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 6
+   },
+   "false_positives": [
+    "data_type:national_id"
+   ],
+   "false_negatives": [
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:other",
+    "data_type:disability",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"research_statistics\""
+   ],
+   "units": [
+    "data_type:national_id"
+   ],
+   "raw_units": [
+    "data_type:national_id"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-039",
+   "lang": "ar",
+   "shipped": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 7
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 7
+   },
+   "false_positives": [
+    "data_type:national_id",
+    "purpose_category=\"analytics\""
+   ],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "data_type:education",
+    "data_type:health_condition",
+    "data_type:job_info",
+    "data_type:street_address",
+    "purpose_category=\"research_statistics\"",
+    "recipients.role:independent_controller"
+   ],
+   "units": [
+    "data_type:full_name",
+    "data_type:national_id",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"analytics\""
+   ],
+   "raw_units": [
+    "data_type:full_name",
+    "data_type:national_id",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"analytics\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-040",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 4,
+    "fn": 8
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 4,
+    "fn": 8
+   },
+   "false_positives": [
+    "data_subject_categories:employees",
+    "data_type:purchase_history",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P18Y\""
+   ],
+   "false_negatives": [
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:minors",
+    "data_subject_categories:other",
+    "data_type:minor_indicator",
+    "purpose_category=\"other\"",
+    "recipients.country:GB",
+    "recipients.role:public_entity"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_type:purchase_history",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P18Y\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:purchase_history",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P18Y\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "data_subject_categories",
+    "retention_period"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "ar-041",
+   "lang": "ar",
+   "shipped": {
+    "tp": 1,
+    "fp": 3,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 3,
+    "fn": 6
+   },
+   "false_positives": [
+    "data_subject_categories:employees",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P18Y\""
+   ],
+   "false_negatives": [
+    "collection_sources:third_party",
+    "data_subject_categories:minors",
+    "data_subject_categories:other",
+    "legal_basis=\"consent\"",
+    "purpose_category=\"service_delivery\"",
+    "recipients.role:other"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_type:phone",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P18Y\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:phone",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P18Y\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "data_subject_categories",
+    "retention_period"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-001",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 7
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 7
+   },
+   "false_positives": [
+    "data_type:device_id"
+   ],
+   "false_negatives": [
+    "automated_decisions=\"solely_automated\"",
+    "collection_sources:data_subject",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_type:passport_number",
+    "new_technology=true",
+    "retention_period=\"P0D\""
+   ],
+   "units": [
+    "data_type:biometric",
+    "data_type:device_id",
+    "data_type:photo",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "data_type:biometric",
+    "data_type:device_id",
+    "data_type:photo",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-005",
+   "lang": "en",
+   "shipped": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 11
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 11
+   },
+   "false_positives": [
+    "data_subject_categories:employees",
+    "purpose_category=\"service_delivery\""
+   ],
+   "false_negatives": [
+    "automated_decisions=\"assistive\"",
+    "collection_sources:other_internal_system",
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:other",
+    "data_subject_categories:public",
+    "data_type:criminal_record",
+    "data_type:photo",
+    "links_datasets_from_different_sources=true",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_type:biometric",
+    "purpose_category=\"service_delivery\"",
+    "retention_period=\"P20Y\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:biometric",
+    "purpose_category=\"service_delivery\"",
+    "retention_period=\"P20Y\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "data_subject_categories"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-006",
+   "lang": "en",
+   "shipped": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 5
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 5
+   },
+   "false_positives": [
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=true"
+   ],
+   "false_negatives": [
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:other",
+    "legal_basis=\"another_law\"",
+    "purpose_category=\"research_statistics\""
+   ],
+   "units": [
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=true"
+   ],
+   "raw_units": [
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-007",
+   "lang": "en",
+   "shipped": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 9
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 9
+   },
+   "false_positives": [
+    "links_datasets_from_different_sources=true"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"assistive\"",
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:biometric",
+    "profiling=true",
+    "purpose_category=\"security_fraud_prevention\"",
+    "recipients.role:processor",
+    "retention_period=\"P1Y\""
+   ],
+   "units": [
+    "data_type:photo",
+    "links_datasets_from_different_sources=true",
+    "new_technology=true"
+   ],
+   "raw_units": [
+    "data_type:photo",
+    "links_datasets_from_different_sources=true",
+    "new_technology=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-008",
+   "lang": "en",
+   "shipped": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 5
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 5
+   },
+   "false_positives": [
+    "purpose_category=\"service_delivery\""
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:patients",
+    "data_type:job_info",
+    "purpose_category=\"health_care\""
+   ],
+   "units": [
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "raw_units": [
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-009",
+   "lang": "en",
+   "shipped": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 4
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 4
+   },
+   "false_positives": [
+    "purpose_category=\"employment_hr\""
+   ],
+   "false_negatives": [
+    "continuous_monitoring=true",
+    "controller_type=\"public_entity\"",
+    "data_type:credential_secret",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-016",
+   "lang": "en",
+   "shipped": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 7
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 7
+   },
+   "false_positives": [
+    "purpose_category=\"service_delivery\""
+   ],
+   "false_negatives": [
+    "collection_sources:publicly_available",
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:other",
+    "data_type:free_text_personal",
+    "data_type:photo",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_type:geolocation",
+    "purpose_category=\"service_delivery\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_type:geolocation",
+    "purpose_category=\"service_delivery\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-019",
+   "lang": "en",
+   "shipped": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 11
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 11
+   },
+   "false_positives": [
+    "purpose_category=\"employment_hr\""
+   ],
+   "false_negatives": [
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_subject_categories:students",
+    "data_type:date_of_birth",
+    "data_type:disability",
+    "data_type:education",
+    "data_type:salary_income",
+    "data_type:street_address",
+    "data_type:transaction_amount",
+    "legal_basis=\"another_law\"",
+    "purpose_category=\"legal_compliance\""
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_subject_categories:minors",
+    "data_type:full_name",
+    "data_type:health_condition",
+    "data_type:minor_indicator",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_subject_categories:minors",
+    "data_type:full_name",
+    "data_type:health_condition",
+    "data_type:minor_indicator",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-020",
+   "lang": "en",
+   "shipped": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 4
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 4
+   },
+   "false_positives": [
+    "data_type:health_condition"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "purpose_category=\"research_statistics\""
+   ],
+   "units": [
+    "data_type:health_condition"
+   ],
+   "raw_units": [
+    "data_type:health_condition"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-022",
+   "lang": "en",
+   "shipped": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 8
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 8
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "automated_decisions=\"assistive\"",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_subject_categories:other",
+    "data_type:criminal_record",
+    "links_datasets_from_different_sources=true",
+    "recipients.role:independent_controller",
+    "retention_period=\"P7Y\""
+   ],
+   "units": [
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-024",
+   "lang": "en",
+   "shipped": {
+    "tp": 1,
+    "fp": 2,
+    "fn": 11
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 2,
+    "fn": 11
+   },
+   "false_positives": [
+    "data_type:geolocation",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "false_negatives": [
+    "automated_decisions=\"assistive\"",
+    "collection_sources:data_subject",
+    "collection_sources:other_internal_system",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_subject_categories:other",
+    "data_subjects_count=6787884",
+    "large_scale=true",
+    "new_technology=true",
+    "purpose_category=\"service_delivery\"",
+    "recipients.role:processor"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_type:geolocation",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:geolocation",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-032",
+   "lang": "en",
+   "shipped": {
+    "tp": 1,
+    "fp": 6,
+    "fn": 7
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 6,
+    "fn": 7
+   },
+   "false_positives": [
+    "data_type:device_id",
+    "data_type:full_name",
+    "data_type:purchase_history",
+    "profiling=true",
+    "purpose_category=\"profiling_personalisation\"",
+    "transfers_outside_ksa=true"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:free_text_personal",
+    "data_type:ip_address",
+    "data_type:username_or_account",
+    "purpose_category=\"service_delivery\"",
+    "retention_period=\"P3Y\""
+   ],
+   "units": [
+    "data_type:device_id",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "profiling=true",
+    "purpose_category=\"profiling_personalisation\"",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_type:device_id",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "profiling=true",
+    "purpose_category=\"profiling_personalisation\"",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-033",
+   "lang": "en",
+   "shipped": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 8
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 8
+   },
+   "false_positives": [
+    "automated_decisions=\"assistive\"",
+    "profiling=true"
+   ],
+   "false_negatives": [
+    "automated_decisions=\"none\"",
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_type:disability",
+    "profiling=false",
+    "recipients.role:other",
+    "recipients.role:processor",
+    "recipients.role:public_entity"
+   ],
+   "units": [
+    "automated_decisions=\"assistive\"",
+    "profiling=true",
+    "purpose_category=\"service_delivery\"",
+    "retention_period=\"P10Y\""
+   ],
+   "raw_units": [
+    "automated_decisions=\"assistive\"",
+    "profiling=true",
+    "purpose_category=\"service_delivery\"",
+    "retention_period=\"P10Y\""
+   ],
+   "lowering": [
+    "automated_decisions",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "automated_decisions"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en1-034",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 5,
+    "fn": 10
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 5,
+    "fn": 10
+   },
+   "false_positives": [
+    "continuous_monitoring=true",
+    "data_type:purchase_history",
+    "profiling=true",
+    "purpose_category=\"profiling_personalisation\"",
+    "retention_period=\"P18Y\""
+   ],
+   "false_negatives": [
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_type:age",
+    "data_type:city_region",
+    "data_type:family_member",
+    "data_type:gender",
+    "data_type:nationality",
+    "purpose_category=\"legal_compliance\"",
+    "retention_period=\"until_purpose_ends\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:minors",
+    "data_type:health_condition",
+    "data_type:minor_indicator",
+    "data_type:purchase_history",
+    "profiling=true",
+    "purpose_category=\"profiling_personalisation\"",
+    "retention_period=\"P18Y\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:minors",
+    "data_type:health_condition",
+    "data_type:minor_indicator",
+    "data_type:purchase_history",
+    "profiling=true",
+    "purpose_category=\"profiling_personalisation\"",
+    "retention_period=\"P18Y\""
+   ],
+   "lowering": [
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "retention_period"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-003",
+   "lang": "en",
+   "shipped": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 9
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 9
+   },
+   "false_positives": [
+    "data_type:health_condition"
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "collection_sources:other_internal_system",
+    "data_subject_categories:public",
+    "data_type:criminal_record",
+    "data_type:street_address",
+    "legal_basis=\"another_law\"",
+    "recipients.role:processor",
+    "recipients.role:public_entity",
+    "recipients.role:sub_processor"
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_type:full_name",
+    "data_type:geolocation",
+    "data_type:health_condition",
+    "data_type:photo",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_type:full_name",
+    "data_type:geolocation",
+    "data_type:health_condition",
+    "data_type:photo",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-004",
+   "lang": "en",
+   "shipped": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 4
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 4
+   },
+   "false_positives": [
+    "automated_decisions=\"assistive\"",
+    "profiling=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "false_negatives": [
+    "automated_decisions=\"none\"",
+    "controller_type=\"public_entity\"",
+    "new_technology=true",
+    "profiling=false"
+   ],
+   "units": [
+    "automated_decisions=\"assistive\"",
+    "profiling=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "automated_decisions=\"assistive\"",
+    "profiling=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [
+    "automated_decisions"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "automated_decisions"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-005",
+   "lang": "en",
+   "shipped": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 15
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_subject_categories:other",
+    "data_type:card_number",
+    "data_type:consent_or_preference",
+    "data_type:date_of_birth",
+    "data_type:disability",
+    "data_type:phone",
+    "data_type:street_address",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:IE",
+    "recipients.role:processor",
+    "transfer_countries:IE"
+   ],
+   "units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:health_condition",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:health_condition",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-006",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 7
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 7
+   },
+   "false_positives": [
+    "purpose_category=\"employment_hr\""
+   ],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:public",
+    "purpose_category=\"security_fraud_prevention\"",
+    "recipients.role:other",
+    "recipients.role:public_entity",
+    "retention_period=\"P30D\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_type:photo",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_type:photo",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-007",
+   "lang": "en",
+   "shipped": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 12
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 12
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "automated_decisions=\"assistive\"",
+    "collection_sources:other_internal_system",
+    "collection_sources:third_party",
+    "controller_type=\"public_entity\"",
+    "data_type:credit_info",
+    "data_type:salary_income",
+    "data_type:street_address",
+    "links_datasets_from_different_sources=true",
+    "profiling=true",
+    "purpose_category=\"security_fraud_prevention\"",
+    "recipients.role:processor",
+    "recipients.role:public_entity"
+   ],
+   "units": [],
+   "raw_units": [],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-008",
+   "lang": "en",
+   "shipped": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 9
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 9
+   },
+   "false_positives": [
+    "purpose_category=\"service_delivery\""
+   ],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"assistive\"",
+    "data_subject_categories:other",
+    "data_subject_categories:public",
+    "data_type:date_of_birth",
+    "data_type:nationality",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\"",
+    "retention_period=\"until_purpose_ends\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_type:biometric",
+    "data_type:full_name",
+    "data_type:photo",
+    "purpose_category=\"service_delivery\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_type:biometric",
+    "data_type:full_name",
+    "data_type:photo",
+    "purpose_category=\"service_delivery\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-009",
+   "lang": "en",
+   "shipped": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 6
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "collection_sources:other_internal_system",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:other",
+    "data_subject_categories:public",
+    "new_technology=true",
+    "retention_period=\"P1D\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_type:biometric",
+    "data_type:photo",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_type:biometric",
+    "data_type:photo",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-010",
+   "lang": "en",
+   "shipped": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 6
+   },
+   "raw": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 6
+   },
+   "false_positives": [
+    "data_type:biometric"
+   ],
+   "false_negatives": [
+    "collection_sources:other_internal_system",
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:customers",
+    "data_type:date_of_birth",
+    "purpose_category=\"service_delivery\"",
+    "recipients.role:independent_controller"
+   ],
+   "units": [
+    "data_type:biometric",
+    "retention_period=\"P25Y\""
+   ],
+   "raw_units": [
+    "data_type:biometric",
+    "retention_period=\"P25Y\""
+   ],
+   "lowering": [
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-011",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 7
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 7
+   },
+   "false_positives": [
+    "retention_period=\"P3Y\""
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "controller_type=\"public_entity\"",
+    "legal_basis=\"consent\"",
+    "new_technology=true",
+    "recipients.role:processor",
+    "retention_period=\"P7Y\"",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_type:biometric",
+    "purpose_category=\"security_fraud_prevention\"",
+    "retention_period=\"P3Y\""
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_type:biometric",
+    "purpose_category=\"security_fraud_prevention\"",
+    "retention_period=\"P3Y\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "retention_period"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-012",
+   "lang": "en",
+   "shipped": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 2
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 2
+   },
+   "false_positives": [
+    "automated_decisions=\"assistive\"",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "false_negatives": [
+    "controller_type=\"public_entity\"",
+    "purpose_category=\"legal_compliance\""
+   ],
+   "units": [
+    "automated_decisions=\"assistive\"",
+    "data_subject_categories:customers",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "automated_decisions=\"assistive\"",
+    "data_subject_categories:customers",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [
+    "automated_decisions"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "automated_decisions"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-016",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 2,
+    "fn": 8
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 2,
+    "fn": 8
+   },
+   "false_positives": [
+    "data_type:free_text_personal",
+    "data_type:full_name"
+   ],
+   "false_negatives": [
+    "collection_sources:third_party",
+    "data_subject_categories:students",
+    "data_type:age",
+    "data_type:disability",
+    "data_type:education",
+    "data_type:tribe_or_ethnicity",
+    "legal_basis=\"another_law\"",
+    "purpose_category=\"legal_compliance\""
+   ],
+   "units": [
+    "data_subject_categories:minors",
+    "data_type:free_text_personal",
+    "data_type:full_name",
+    "data_type:minor_indicator",
+    "retention_period=\"P3Y\""
+   ],
+   "raw_units": [
+    "data_subject_categories:minors",
+    "data_type:free_text_personal",
+    "data_type:full_name",
+    "data_type:minor_indicator",
+    "retention_period=\"P3Y\""
+   ],
+   "lowering": [
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-031",
+   "lang": "en",
+   "shipped": {
+    "tp": 2,
+    "fp": 3,
+    "fn": 3
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 3,
+    "fn": 3
+   },
+   "false_positives": [
+    "data_subject_categories:employees",
+    "data_type:phone",
+    "purpose_category=\"employment_hr\""
+   ],
+   "false_negatives": [
+    "collection_sources:data_subject",
+    "data_type:free_text_personal",
+    "purpose_category=\"service_delivery\""
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subject_categories:employees",
+    "data_type:phone",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P10Y\""
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subject_categories:employees",
+    "data_type:phone",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P10Y\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "data_subject_categories"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-032",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 5
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 5
+   },
+   "false_positives": [
+    "data_type:geolocation"
+   ],
+   "false_negatives": [
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:website_visitors",
+    "data_type:city_region",
+    "data_type:ip_address",
+    "recipients.role:processor"
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_type:geolocation",
+    "data_type:online_behavior",
+    "purpose_category=\"analytics\""
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_type:geolocation",
+    "data_type:online_behavior",
+    "purpose_category=\"analytics\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "en2-033",
+   "lang": "en",
+   "shipped": {
+    "tp": 0,
+    "fp": 4,
+    "fn": 8
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 4,
+    "fn": 8
+   },
+   "false_positives": [
+    "data_subject_categories:minors",
+    "data_type:minor_indicator",
+    "data_type:phone",
+    "purpose_category=\"service_delivery\""
+   ],
+   "false_negatives": [
+    "collection_sources:publicly_available",
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_type:credit_info",
+    "data_type:job_info",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"legal_compliance\""
+   ],
+   "units": [
+    "data_subject_categories:minors",
+    "data_type:minor_indicator",
+    "data_type:phone",
+    "purpose_category=\"service_delivery\""
+   ],
+   "raw_units": [
+    "data_subject_categories:minors",
+    "data_type:minor_indicator",
+    "data_type:phone",
+    "purpose_category=\"service_delivery\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0.0,
+   "calls": 0,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.07,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "المخاطر الخصوصية المتبقية مرتفعة جداً لأن المخاطر الأصلية كانت مرتفعة جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The data is processed by third parties on behalf of the controller, which increases the risk.",
+    "ar": "يتم معالجة البيانات من قبل مُعالجي خارجيين نيابة عن المُسيطر، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which increases the risk.",
+    "ar": "تم نقل البيانات أو الوصول إليها خارج المملكة، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is assumed, which increases the risk.",
+    "ar": "يُفترض أن يتم مراقبة الأفراد بشكل مستمر، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Datasets from different sources are linked, which increases the risk.",
+    "ar": "تم ربط قواعد بيانات من مصادر مختلفة، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology with less-known failure modes is assumed, which increases the risk.",
+    "ar": "يُفترض استخدام تقنية جديدة ذات نماذج فشل غير معروفة، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data is assumed, which increases the risk.",
+    "ar": "يُفترض استخدام البيانات لأغراض التسويق أو التصنيف، مما يزيد المخاطر."
+   }
+  ]
+ }
+}

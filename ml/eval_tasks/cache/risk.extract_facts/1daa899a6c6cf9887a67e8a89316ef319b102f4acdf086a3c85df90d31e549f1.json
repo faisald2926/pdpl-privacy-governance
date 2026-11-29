@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.68,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "the individual’s name",
+    "value": "full_name"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "nationality",
+    "value": "nationality"
+   },
+   {
+    "quote": "facial image",
+    "value": "photo"
+   },
+   {
+    "quote": "biometric template",
+    "value": "biometric"
+   }
+  ]
+ }
+}

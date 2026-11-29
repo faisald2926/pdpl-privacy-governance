@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.17,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "providers, deployers (authorities) and other experts",
+    "value": "employees"
+   },
+   {
+    "quote": "providers, deployers (authorities) and other experts",
+    "value": "business_contacts"
+   }
+  ],
+  "large_scale": {
+   "quote": "twelve EU Member States",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "carried out by FRANET contractors",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

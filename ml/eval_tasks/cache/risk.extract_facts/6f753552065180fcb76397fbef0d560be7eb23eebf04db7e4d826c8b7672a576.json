@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.7,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "حتفظ باسمه الأول، والحرف الأول من اسم العائلة",
+   "value": "حتفظ باسمه الأول، والحرف الأول من اسم العائلة"
+  },
+  "access_scope": {
+   "quote": "إذا كان الساكن لديك يحصل على معونة دعم الإسكان منا أيضا",
+   "value": "organisation_wide"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.78,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "loyalty members",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "about 80,000",
+   "value": 80000
+  },
+  "large_scale": {
+   "quote": "about 80,000",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "opted in",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

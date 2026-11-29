@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 27.11,
+ "ok": true,
+ "output": {
+  "about_ar": "تذاكر دعم العملاء التي يكتبها العملاء ويرد عليها الوكلاء عبر نظام التذاكر.",
+  "about_en": "Customer support tickets are written by customers and answered by agents in the ticketing tool.",
+  "privacy_points_ar": [
+   "بيانات حساسة: نوع اسم المستخدم أو الحساب (username_or_account) في Rawabi Retail.support.tickets.customer_id",
+   "بيانات شخصية حساسة: نوع نص حر (free_text_personal) في Rawabi Retail.support.tickets.body",
+   "بيانات شخصية: نوع الاسم الكامل (full_name) في Rawabi Retail.crm.customers.full_name_en"
+  ],
+  "privacy_points_en": [
+   "Sensitive data: username_or_account type in Rawabi Retail.support.tickets.customer_id",
+   "Sensitive personal data: free_text_personal type in Rawabi Retail.support.tickets.body",
+   "Personal data: full_name type in Rawabi Retail.crm.customers.full_name_en"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من معالجة نشاط تذاكر دعم العملاء؟",
+   "من لديه حق الوصول إلى البيانات؟",
+   "ما هي فترة الاحتفاظ بالبيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of processing customer support tickets activity?",
+   "Who has access to the data?",
+   "What is the retention period for the data?"
+  ]
+ }
+}

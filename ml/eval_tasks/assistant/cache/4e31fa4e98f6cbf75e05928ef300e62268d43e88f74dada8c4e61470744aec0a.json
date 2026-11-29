@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "crm.customers.national_id", "max_hops": 3}}], "seconds": 0.96, "prompt_tokens": 3458, "output_tokens": 33}

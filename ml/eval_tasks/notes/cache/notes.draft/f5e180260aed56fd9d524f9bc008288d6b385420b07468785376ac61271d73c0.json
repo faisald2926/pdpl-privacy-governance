@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.05,
+ "ok": true,
+ "output": {
+  "about_ar": "يحتوي هذا الكائن على معلومات مرتبطة بمسير الرواتب الشهري، بما في ذلك أسماء الموظفين، أرقام الiban، الهويات الوطنية، والاشتراكات في التأمينات الاجتماعية.",
+  "about_en": "This object contains information related to the monthly payroll, including employee names, IBAN numbers, national IDs, and contributions to social insurance.",
+  "privacy_points_ar": [
+   "يحتوي الملف على بيانات شخصية غير حساسة مثل الأسماء والهويات الوطنية.",
+   "يتم تشفير الملف، لكن من المهم التحقق من أن الوصول محدود بالدور والاحتياج.",
+   "لا توجد بيانات حساسة، لكن هناك بيانات مالية قد تتطلب إجراءات إضافية.",
+   "لا توجد روابط مع مصادر بيانات أخرى."
+  ],
+  "privacy_points_en": [
+   "The file contains non-sensitive personal data such as names and national IDs.",
+   "The file is encrypted, but it is important to verify that access is limited to roles and needs.",
+   "There are no sensitive data, but there are financial data that may require additional measures.",
+   "There are no links to other data sources."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض الدقيق من مشاركة بيانات الرواتب مع البنك؟",
+   "هل يتم تقييم مدة الاحتفاظ بالبيانات بشكل دوري؟",
+   "هل تم توثيق إجراءات الحماية الخاصة ببيانات المدفوعات المالية؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of sharing payroll data with the bank?",
+   "Is the retention period of the data reviewed periodically?",
+   "Has the protection process for financial data been documented?"
+  ]
+ }
+}

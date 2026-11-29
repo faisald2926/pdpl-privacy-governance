@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "تحليلات برنامج الولاء", "min_residual_level": "low", "needs_attention": false}}], "seconds": 1.141, "prompt_tokens": 3461, "output_tokens": 39}

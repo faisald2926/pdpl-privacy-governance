@@ -1,0 +1,23 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "والأساس النظامي غير محدد",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "ولا عدد العملاء",
+    "field": "data_subject_categories"
+   }
+  ],
+  "legal_basis": "undetermined",
+  "data_subject_categories": [
+   "customers"
+  ]
+ },
+ "frontier_request": "r0005"
+}

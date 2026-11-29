@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.45,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a US maps API",
+    "name": "US maps API",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "sent to a US maps API",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "to a US maps API",
+    "value": "United States"
+   }
+  ]
+ }
+}

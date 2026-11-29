@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.84,
+ "ok": true,
+ "output": {
+  "access_scope": {
+   "quote": "Access to the payroll file is restricted to two payroll officers",
+   "value": "need_to_know"
+  }
+ }
+}

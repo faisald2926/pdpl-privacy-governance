@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.82,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a payroll processor",
+    "name": "payroll processor",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "a bank",
+    "name": "bank",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "paid through a bank and a payroll processor",
+   "value": false
+  }
+ }
+}

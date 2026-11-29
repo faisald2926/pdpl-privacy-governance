@@ -1,0 +1,42 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.99,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Low because the safeguards reduce the severity and likelihood of the risks.",
+  "summary_ar": "مستوى المخاطر الخفية منخفض لأن الإجراءات الأمنية تقلل من شدة واحتمال المخاطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "Using new technologies for personal data processing and making automated decisions can lead to serious risks if not properly managed.",
+    "ar": "استخدام التكنولوجيا الجديدة لمعالجة بيانات الأفراد واتخاذ القرارات الآلية يمكن أن يؤدي إلى مخاطر جسيمة إذا لم يتم إدارتها بشكل صحيح."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-07"
+    ],
+    "en": "The data is handled by processors on behalf of the controller, and the use of new technology increases the likelihood of unknown failures.",
+    "ar": "تُعالج البيانات من قبل المُعالجين على حساب المُسيطر، ويزيد استخدام التكنولوجيا الجديدة من احتمال الفشل غير المعروف."
+   },
+   {
+    "factor_ids": [
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review can have serious consequences for individuals.",
+    "ar": "اتخاذ القرارات الآلية دون مراجعة بشرية يمكن أن يؤدي إلى عواقب جسيمة على الأفراد."
+   },
+   {
+    "factor_ids": [
+     "MIT-HUMAN-REVIEW"
+    ],
+    "en": "Human review of automated decisions with a route to contest reduces the severity of the risk.",
+    "ar": "مراجعة البشرية للقرارات الآلية مع وجود مسار للتحقيق يقلل من شدة المخاطر."
+   }
+  ]
+ }
+}

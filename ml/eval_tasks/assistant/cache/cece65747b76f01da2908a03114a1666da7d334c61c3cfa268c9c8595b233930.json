@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "أرقام بطاقات الدفع"}}], "seconds": 0.781, "prompt_tokens": 3324, "output_tokens": 27}

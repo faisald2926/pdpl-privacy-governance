@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.95,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Home Office systems such as the Person Centric Data Platform (PCDP), ATLAS, Immigration and Biometrics System (IABS), Central Reference System (CRS), Initial",
+    "name": "Home Office systems",
+    "role": "independent_controller",
+    "country": "United Kingdom"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "All data held is derived from Home Office systems",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "within 24 hours",
+   "value": "within 24 hours"
+  },
+  "access_scope": {
+   "quote": "LFR system and not for general CCTV purposes",
+   "value": "need_to_know"
+  }
+ }
+}

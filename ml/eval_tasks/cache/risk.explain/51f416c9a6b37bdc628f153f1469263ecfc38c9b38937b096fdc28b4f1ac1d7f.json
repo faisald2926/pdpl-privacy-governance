@@ -1,0 +1,66 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.34,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما زال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Data is shared with others, handled by processors, or transferred outside the Kingdom, increasing the chance of exposure.",
+    "ar": "البيانات تُشارك مع الآخرين، تُعالج بواسطة مُعالجين، أو تُنقل خارج المملكة، مما يزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-04",
+     "LIK-05",
+     "LIK-06",
+     "LIK-07"
+    ],
+    "en": "No defined retention period, continuous monitoring, linking datasets, or using new technology increases the risk of data misuse.",
+    "ar": "عدم وجود فترة احتفاظ محددة، ومراقبة مستمرة، أو ربط قواعد بيانات مختلفة، أو استخدام تقنيات جديدة يزيد من خطر الاستخدام غير المشروع للبيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-08",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Data obtained from third parties, used for marketing, or accessed by many people increases the risk of misuse.",
+    "ar": "البيانات المستمدة من طرف ثالث، واستخدامها للتسويق، أو الوصول إليها من قبل الكثير من الأشخاص يزيد من خطر الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "SEV-08",
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "Processing financial data, large-scale data, or automated decisions without human review increases the severity of the risk.",
+    "ar": "معالجة بيانات مالية، معالجة بيانات على نطاق واسع، أو اتخاذ قرارات تلقائية دون مراجعة بشرية يزيد من خطورة الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "The activity may trigger a DPIA due to linking datasets, continuous monitoring, using new technology, or automated decisions.",
+    "ar": "النشاط قد يُعتبر محفزًا لإجراء تقييم تأثير خصوصية (DPIA) بسبب ربط قواعد بيانات، مراقبة مستمرة، استخدام تقنيات جديدة، أو اتخاذ قرارات تلقائية."
+   },
+   {
+    "factor_ids": [
+     "serious_harm_likely"
+    ],
+    "en": "The risk is considered very high, which likely means serious harm to privacy is possible.",
+    "ar": "الخطر مُعتبر مرتفع جداً، مما يعني أن الضرر الجسيم للخصوصية قد يكون ممكنًا."
+   }
+  ]
+ }
+}

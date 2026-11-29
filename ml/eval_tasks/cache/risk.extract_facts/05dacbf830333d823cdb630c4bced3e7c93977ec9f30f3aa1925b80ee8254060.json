@@ -1,0 +1,40 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.55,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "الحكومة الأسترالية",
+    "name": "Australian Government",
+    "role": "independent_controller",
+    "country": "Australia"
+   },
+   {
+    "quote": "حكومات الولايات",
+    "name": "State Governments",
+    "role": "independent_controller",
+    "country": "Australia"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "الحكومة الأسترالية",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "Australia",
+    "value": "Australia"
+   }
+  ],
+  "retention_period": {
+   "quote": "للمدة اللازمة لتحقيق الأغراض النظامية",
+   "value": "for the period necessary to achieve the regulatory purposes"
+  },
+  "access_scope": {
+   "quote": "تحظى جميع المعلومات بحماية قوانين الخصوصية",
+   "value": "organisation_wide"
+  }
+ }
+}

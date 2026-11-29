@@ -1,0 +1,1790 @@
+{
+ "protocol": {
+  "objects": "every table of the seeded Rawabi Retail source and every processing activity of the risk register; facts from the explore capabilities",
+  "adapter": "dev",
+  "approaches": [
+   "template",
+   "iKhalid/ALLaM:7b",
+   "qwen3:8b"
+  ],
+  "settings": "temperature 0, JSON schema via Ollama format, think false, timeout 180 s, guards and fallback exactly as shipped",
+  "latency": "wall time of the original model call (RTX 3070 8 GB, shared GPU)"
+ },
+ "objects": 42,
+ "summary": {
+  "template": {
+   "n": 42,
+   "missing": 0,
+   "model_used": 0,
+   "fallback_rate": 1.0,
+   "fallbacks": {
+    "evaluation": 42
+   },
+   "sentences_checked": 699,
+   "sentences_dropped": {},
+   "dropped_share": 0.0,
+   "drafts_with_a_drop": 0,
+   "latency_s": null
+  },
+  "iKhalid/ALLaM:7b": {
+   "n": 42,
+   "missing": 0,
+   "model_used": 28,
+   "fallback_rate": 0.333,
+   "fallbacks": {
+    "guard_rejected": 14
+   },
+   "sentences_checked": 678,
+   "sentences_dropped": {
+    "legal_conclusion": 8,
+    "unsupported_name": 14,
+    "wrong_language": 59
+   },
+   "dropped_share": 0.119,
+   "drafts_with_a_drop": 16,
+   "latency_s": {
+    "median": 6.0,
+    "p90": 18.6,
+    "max": 27.1
+   }
+  },
+  "qwen3:8b": {
+   "n": 42,
+   "missing": 0,
+   "model_used": 42,
+   "fallback_rate": 0.0,
+   "fallbacks": {},
+   "sentences_checked": 672,
+   "sentences_dropped": {
+    "legal_conclusion": 12,
+    "unsupported_name": 24,
+    "unsupported_number": 2
+   },
+   "dropped_share": 0.057,
+   "drafts_with_a_drop": 20,
+   "latency_s": {
+    "median": 8.4,
+    "p90": 21.2,
+    "max": 33.1
+   }
+  }
+ },
+ "rows": [
+  {
+   "object": "catalog.table:app_users",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول app.app_users في النظام Rawabi Retail أعمدةً عددها 9، منها 6 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: user_id، customer_id، username.\n- يرتبط بالجداول customers، devices، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري للغاية حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table app.app_users in the Rawabi Retail system has 9 columns: 6 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: user_id, customer_id, username.\n- It joins to customers, devices, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n- Highest classification: Personal data, NDMO Top Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:devices",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول app.devices في النظام Rawabi Retail أعمدةً عددها 9، منها 2 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: user_id.\n- يرتبط بالجداول app_users، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري للغاية حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table app.devices in the Rawabi Retail system has 9 columns: 2 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: user_id.\n- It joins to app_users, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n- Highest classification: Personal data, NDMO Top Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:events",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول app.events في النظام Rawabi Retail أعمدةً عددها 10، منها 8 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 10.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table app.events in the Rawabi Retail system has 10 columns: 8 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id.\n- 10 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:categories",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 10,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول catalog.categories في النظام Rawabi Retail أعمدةً عددها 5، وليس بينها عمود شخصي. ينتمي إلى نطاق بيانات الأعمال.\n\n**نقاط خصوصية تستحق الانتباه**\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 5.\n- أعلى تصنيف: غير شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table catalog.categories in the Rawabi Retail system has 5 columns, none of them personal. It belongs to the Business reference domain.\n\n**Privacy points worth attention**\n- 5 classifications still await review.\n- Highest classification: Non-personal, NDMO Confidential.\n\n**Open questions for the owner**\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:products",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 10,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول catalog.products في النظام Rawabi Retail أعمدةً عددها 13، وليس بينها عمود شخصي. ينتمي إلى نطاق بيانات الأعمال.\n\n**نقاط خصوصية تستحق الانتباه**\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 13.\n- أعلى تصنيف: غير شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table catalog.products in the Rawabi Retail system has 13 columns, none of them personal. It belongs to the Business reference domain.\n\n**Privacy points worth attention**\n- 13 classifications still await review.\n- Highest classification: Non-personal, NDMO Confidential.\n\n**Open questions for the owner**\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:stores",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول catalog.stores في النظام Rawabi Retail أعمدةً عددها 11، منها 1 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق التوظيف.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: manager_emp_id.\n- يرتبط بالجداول daily_store_sales، orders، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table catalog.stores in the Rawabi Retail system has 11 columns: 1 personal and none sensitive. It belongs to the Employment domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: manager_emp_id.\n- It joins to daily_store_sales, orders, so its personal data can be combined with theirs.\n- 11 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:customer_addresses",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول crm.customer_addresses في النظام Rawabi Retail أعمدةً عددها 15، منها 12 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الموقع.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id.\n- يرتبط بالجداول customers، orders، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 15.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table crm.customer_addresses in the Rawabi Retail system has 15 columns: 12 personal and none sensitive. It belongs to the Location domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id.\n- It joins to customers, orders, so its personal data can be combined with theirs.\n- 15 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:customer_contacts",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول crm.customer_contacts في النظام Rawabi Retail أعمدةً عددها 7، منها 4 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id، contact_name، notes.\n- يرتبط بالجداول customers، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table crm.customer_contacts in the Rawabi Retail system has 7 columns: 4 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id, contact_name, notes.\n- It joins to customers, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:customers",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول crm.customers في النظام Rawabi Retail أعمدةً عددها 23، منها 20 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id، full_name_en، national_id، mobile، email.\n- يرتبط بالجداول app_users، consents، customer_addresses، customer_contacts، members، orders، وغيرها، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 23.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table crm.customers in the Rawabi Retail system has 23 columns: 20 personal and none sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id, full_name_en, national_id, mobile, email.\n- It joins to app_users, consents, customer_addresses, customer_contacts, members, orders, and others, so its personal data can be combined with theirs.\n- 23 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:drivers",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول delivery.drivers في النظام Rawabi Retail أعمدةً عددها 11، منها 9 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: driver_id، full_name_ar، full_name_en، iqama_no، license_no، mobile، وغيرها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table delivery.drivers in the Rawabi Retail system has 11 columns: 9 personal and none sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: driver_id, full_name_ar, full_name_en, iqama_no, license_no, mobile, and others.\n- 11 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:shipments",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول delivery.shipments في النظام Rawabi Retail أعمدةً عددها 11، منها 6 شخصية و1 حساسة. ينتمي إلى نطاق الموقع.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: delivery_instructions.\n- معرّفات مباشرة للأشخاص: driver_id، recipient_name، recipient_mobile.\n- يرتبط بالجداول orders، tracking_points، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table delivery.shipments in the Rawabi Retail system has 11 columns: 6 personal and 1 sensitive. It belongs to the Location domain.\n\n**Privacy points worth attention**\n- Sensitive columns: delivery_instructions.\n- Direct identifiers of people: driver_id, recipient_name, recipient_mobile.\n- It joins to orders, tracking_points, so its personal data can be combined with theirs.\n- 11 classifications still await review.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:tracking_points",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول delivery.tracking_points في النظام Rawabi Retail أعمدةً عددها 7، منها 3 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الموقع.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: driver_id.\n- يرتبط بالجداول shipments، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table delivery.tracking_points in the Rawabi Retail system has 7 columns: 3 personal and none sensitive. It belongs to the Location domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: driver_id.\n- It joins to shipments, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:supplier_invoices",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 10,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول finance.supplier_invoices في النظام Rawabi Retail أعمدةً عددها 12، وليس بينها عمود شخصي. ينتمي إلى نطاق بيانات الأعمال.\n\n**نقاط خصوصية تستحق الانتباه**\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 12.\n- أعلى تصنيف: غير شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table finance.supplier_invoices in the Rawabi Retail system has 12 columns, none of them personal. It belongs to the Business reference domain.\n\n**Privacy points worth attention**\n- 12 classifications still await review.\n- Highest classification: Non-personal, NDMO Confidential.\n\n**Open questions for the owner**\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:suppliers",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول finance.suppliers في النظام Rawabi Retail أعمدةً عددها 12، منها 3 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الاتصال.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: contact_person، contact_mobile، contact_email، iban.\n- يرتبط بالجداول supplier_invoices، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table finance.suppliers in the Rawabi Retail system has 12 columns: 3 personal and none sensitive. It belongs to the Contact domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: contact_person, contact_mobile, contact_email, iban.\n- It joins to supplier_invoices, so its personal data can be combined with theirs.\n- 11 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:departments",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول hr.departments في النظام Rawabi Retail أعمدةً عددها 6، منها 1 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق التوظيف.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: head_emp_id.\n- يرتبط بالجداول employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 6.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.departments in the Rawabi Retail system has 6 columns: 1 personal and none sensitive. It belongs to the Employment domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: head_emp_id.\n- It joins to employees, so its personal data can be combined with theirs.\n- 6 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:dependants",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول hr.dependants في النظام Rawabi Retail أعمدةً عددها 8، منها 8 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الأسرة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: emp_id، raqam_aliqama، fiat_altamin.\n- يرتبط بالجداول employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 8.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.dependants in the Rawabi Retail system has 8 columns: 8 personal and none sensitive. It belongs to the Family domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: emp_id, raqam_aliqama, fiat_altamin.\n- It joins to employees, so its personal data can be combined with theirs.\n- 8 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:employees",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول hr.employees في النظام Rawabi Retail أعمدةً عددها 30، منها 27 شخصية و2 حساسة. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: blood_group، religion.\n- معرّفات مباشرة للأشخاص: emp_id، employee_no، full_name_en، national_id، emp_iqm، passport_no، وغيرها.\n- يرتبط بالجداول campaigns، departments، dependants، payroll، performance_reviews، sick_leaves، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 30.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.employees in the Rawabi Retail system has 30 columns: 27 personal and 2 sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Sensitive columns: blood_group, religion.\n- Direct identifiers of people: emp_id, employee_no, full_name_en, national_id, emp_iqm, passport_no, and others.\n- It joins to campaigns, departments, dependants, payroll, performance_reviews, sick_leaves, so its personal data can be combined with theirs.\n- 30 classifications still await review.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:payroll",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول hr.payroll في النظام Rawabi Retail أعمدةً عددها 9، منها 6 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق المالية.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: emp_id، iban.\n- يرتبط بالجداول employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.payroll in the Rawabi Retail system has 9 columns: 6 personal and none sensitive. It belongs to the Financial domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: emp_id, iban.\n- It joins to employees, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:performance_reviews",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول hr.performance_reviews في النظام Rawabi Retail أعمدةً عددها 7، منها 5 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق التوظيف.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: emp_id، reviewer_emp_id.\n- يرتبط بالجداول employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.performance_reviews in the Rawabi Retail system has 7 columns: 5 personal and none sensitive. It belongs to the Employment domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: emp_id, reviewer_emp_id.\n- It joins to employees, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:sick_leaves",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول hr.sick_leaves في النظام Rawabi Retail أعمدةً عددها 9، منها 6 شخصية و4 حساسة. ينتمي إلى نطاق الصحة.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: days، reason، medical_report_no، issuing_facility.\n- معرّفات مباشرة للأشخاص: emp_id، approved_by.\n- يرتبط بالجداول employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.sick_leaves in the Rawabi Retail system has 9 columns: 6 personal and 4 sensitive. It belongs to the Health domain.\n\n**Privacy points worth attention**\n- Sensitive columns: days, reason, medical_report_no, issuing_facility.\n- Direct identifiers of people: emp_id, approved_by.\n- It joins to employees, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:customers_2015",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول legacy.customers_2015 في النظام Rawabi Retail أعمدةً عددها 9، منها 8 شخصية و1 حساسة. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: ملاحظات.\n- معرّفات مباشرة للأشخاص: رقم_العميل، الاسم، رقم_الهوية، الجوال، البريد.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية حساسة، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table legacy.customers_2015 in the Rawabi Retail system has 9 columns: 8 personal and 1 sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Sensitive columns: ملاحظات.\n- Direct identifiers of people: رقم_العميل, الاسم, رقم_الهوية, الجوال, البريد.\n- 9 classifications still await review.\n- Highest classification: Sensitive personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:pos_card_log",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول legacy.pos_card_log في النظام Rawabi Retail أعمدةً عددها 8، منها 7 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق المالية.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: fld_a2، fld_a4.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 8.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري للغاية حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table legacy.pos_card_log in the Rawabi Retail system has 8 columns: 7 personal and none sensitive. It belongs to the Financial domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: fld_a2, fld_a4.\n- 8 classifications still await review.\n- Highest classification: Personal data, NDMO Top Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:tmp_import_2019",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول legacy.tmp_import_2019 في النظام Rawabi Retail أعمدةً عددها 12، منها 11 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: col_02، col_03، col_04، col_05، col_09.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 12.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table legacy.tmp_import_2019 in the Rawabi Retail system has 12 columns: 11 personal and none sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: col_02, col_03, col_04, col_05, col_09.\n- 12 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:members",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول loyalty.members في النظام Rawabi Retail أعمدةً عددها 9، منها 8 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: member_id، customer_id، cust_nid، ext_id.\n- يرتبط بالجداول customers، points_ledger، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table loyalty.members in the Rawabi Retail system has 9 columns: 8 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: member_id, customer_id, cust_nid, ext_id.\n- It joins to customers, points_ledger, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:points_ledger",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول loyalty.points_ledger في النظام Rawabi Retail أعمدةً عددها 6، منها 2 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: member_id.\n- يرتبط بالجداول members، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 6.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table loyalty.points_ledger in the Rawabi Retail system has 6 columns: 2 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: member_id.\n- It joins to members, so its personal data can be combined with theirs.\n- 6 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:audience_members",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول marketing.audience_members في النظام Rawabi Retail أعمدةً عددها 7، منها 3 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الاتصال.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id، email، mobile.\n- يرتبط بالجداول campaigns، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table marketing.audience_members in the Rawabi Retail system has 7 columns: 3 personal and none sensitive. It belongs to the Contact domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id, email, mobile.\n- It joins to campaigns, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:campaigns",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول marketing.campaigns في النظام Rawabi Retail أعمدةً عددها 9، منها 1 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق التوظيف.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: created_by.\n- يرتبط بالجداول audience_members، employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table marketing.campaigns in the Rawabi Retail system has 9 columns: 1 personal and none sensitive. It belongs to the Employment domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: created_by.\n- It joins to audience_members, employees, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:consents",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول marketing.consents في النظام Rawabi Retail أعمدةً عددها 8، منها 6 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id.\n- يرتبط بالجداول customers، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 8.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table marketing.consents in the Rawabi Retail system has 8 columns: 6 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id.\n- It joins to customers, so its personal data can be combined with theirs.\n- 8 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:daily_store_sales",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 10,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول sales.daily_store_sales في النظام Rawabi Retail أعمدةً عددها 5، وليس بينها عمود شخصي. ينتمي إلى نطاق بيانات الأعمال.\n\n**نقاط خصوصية تستحق الانتباه**\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 5.\n- أعلى تصنيف: غير شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table sales.daily_store_sales in the Rawabi Retail system has 5 columns, none of them personal. It belongs to the Business reference domain.\n\n**Privacy points worth attention**\n- 5 classifications still await review.\n- Highest classification: Non-personal, NDMO Confidential.\n\n**Open questions for the owner**\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:order_items",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول sales.order_items في النظام Rawabi Retail أعمدةً عددها 7، منها 5 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الطلبات والتجارة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يرتبط بالجداول orders، products، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table sales.order_items in the Rawabi Retail system has 7 columns: 5 personal and none sensitive. It belongs to the Orders & commerce domain.\n\n**Privacy points worth attention**\n- It joins to orders, products, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:orders",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول sales.orders في النظام Rawabi Retail أعمدةً عددها 15، منها 6 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الطلبات والتجارة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id.\n- يرتبط بالجداول customer_addresses، customers، order_items، payments، returns، shipments، وغيرها، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 15.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table sales.orders in the Rawabi Retail system has 15 columns: 6 personal and none sensitive. It belongs to the Orders & commerce domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id.\n- It joins to customer_addresses, customers, order_items, payments, returns, shipments, and others, so its personal data can be combined with theirs.\n- 15 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:payments",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول sales.payments في النظام Rawabi Retail أعمدةً عددها 10، منها 3 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق المالية.\n\n**نقاط خصوصية تستحق الانتباه**\n- يرتبط بالجداول orders، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 10.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table sales.payments in the Rawabi Retail system has 10 columns: 3 personal and none sensitive. It belongs to the Financial domain.\n\n**Privacy points worth attention**\n- It joins to orders, so its personal data can be combined with theirs.\n- 10 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:returns",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول sales.returns في النظام Rawabi Retail أعمدةً عددها 9، منها 5 شخصية و1 حساسة. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: reason.\n- معرّفات مباشرة للأشخاص: ref_code، refund_iban، processed_by.\n- يرتبط بالجداول orders، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table sales.returns in the Rawabi Retail system has 9 columns: 5 personal and 1 sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Sensitive columns: reason.\n- Direct identifiers of people: ref_code, refund_iban, processed_by.\n- It joins to orders, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:ticket_messages",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول support.ticket_messages في النظام Rawabi Retail أعمدةً عددها 5، منها 1 شخصية و1 حساسة. ينتمي إلى نطاق تقنية / نظام.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: message_text.\n- يرتبط بالجداول tickets، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 5.\n- أعلى تصنيف: بيانات شخصية حساسة، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table support.ticket_messages in the Rawabi Retail system has 5 columns: 1 personal and 1 sensitive. It belongs to the Technical / system domain.\n\n**Privacy points worth attention**\n- Sensitive columns: message_text.\n- It joins to tickets, so its personal data can be combined with theirs.\n- 5 classifications still await review.\n- Highest classification: Sensitive personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:tickets",
+   "kind": "catalog.table",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يحتويه**\nيضم الجدول support.tickets في النظام Rawabi Retail أعمدةً عددها 11، منها 3 شخصية و1 حساسة. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: body.\n- معرّفات مباشرة للأشخاص: customer_id، agent_emp_id.\n- يرتبط بالجداول customers، ticket_messages، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table support.tickets in the Rawabi Retail system has 11 columns: 3 personal and 1 sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Sensitive columns: body.\n- Direct identifiers of people: customer_id, agent_emp_id.\n- It joins to customers, ticket_messages, so its personal data can be combined with theirs.\n- 11 classifications still await review.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "risk.activity:App personalisation",
+   "kind": "risk.activity",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يقوم به**\nيعالج نشاط «تخصيص تجربة التطبيق» عناصر بيانات شخصية عددها 5، وليس بينها عنصر حساس. الغرض: اقتراح المنتجات في تطبيق الجوال بناءً على التصفح والمشتريات. الأنظمة: Mobile app، Cloud analytics platform.\n\n**نقاط خصوصية تستحق الانتباه**\n- المخاطر المقدّرة: مرتفع قبل الضوابط ومنخفض بعدها.\n- ضوابط بلا دليل مرفق: موافقة لكل غرض ووسيلة إيقاف سهلة للتسويق أو التنميط.\n- تُشارك داخليًا مع: Digital، Data & Analytics.\n\n**أسئلة مفتوحة للمالك**\n- متى ستُطبَّق الضوابط المخطط لها؟\n- كم تُحفظ هذه البيانات، وكيف تُحذف في نهاية المدة؟\n\n---\n\n**What it does**\nThe activity \"App personalisation\" processes 5 personal data elements, none of them sensitive. Purpose: Recommend products in the mobile app from browsing and purchases. Systems: Mobile app, Cloud analytics platform.\n\n**Privacy points worth attention**\n- Assessed risk: high before safeguards, low after them.\n- Safeguards without evidence: Per-purpose consent and easy opt-out for marketing or profiling.\n- Shared internally with: Digital, Data & Analytics.\n\n**Open questions for the owner**\n- When will the planned safeguards be in place?\n- How long is this data kept, and how is it deleted at the end?"
+  },
+  {
+   "object": "risk.activity:Home delivery with live tracking",
+   "kind": "risk.activity",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 20,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يقوم به**\nيعالج نشاط «التوصيل المنزلي مع التتبع المباشر» عناصر بيانات شخصية عددها 5، وليس بينها عنصر حساس. الغرض: توصيل الطلبات وعرض موقع السائق المباشر للعميل. الأنظمة: Delivery app، Dispatch console.\n\n**نقاط خصوصية تستحق الانتباه**\n- المخاطر المقدّرة: مرتفع جدًا قبل الضوابط ومرتفع جدًا بعدها.\n- يلزم إعداد تقييم أثر مكتوب على حماية البيانات.\n- ضوابط بلا دليل مرفق: صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية، حذف آلي يطبق جدول الاحتفاظ (بما في ذلك النسخ الاحتياطية)، ضمانات نقل موثقة (مثل البنود التعاقدية القياسية) معتمدة من المختص.\n- تُشارك داخليًا مع: Logistics، Customer Care.\n\n**أسئلة مفتوحة للمالك**\n- متى ستُطبَّق الضوابط المخطط لها؟\n- كم تُحفظ هذه البيانات، وكيف تُحذف في نهاية المدة؟\n\n---\n\n**What it does**\nThe activity \"Home delivery with live tracking\" processes 5 personal data elements, none of them sensitive. Purpose: Deliver orders and show customers the driver's live location. Systems: Delivery app, Dispatch console.\n\n**Privacy points worth attention**\n- Assessed risk: very high before safeguards, very high after them.\n- A written data protection impact assessment is required.\n- Safeguards without evidence: Role-based, need-to-know access with logging and periodic review, Automatic deletion enforcing the retention schedule (incl. backups), Documented transfer safeguards (e.g. standard contractual clauses) approved by the specialist.\n- Shared internally with: Logistics, Customer Care.\n\n**Open questions for the owner**\n- When will the planned safeguards be in place?\n- How long is this data kept, and how is it deleted at the end?"
+  },
+  {
+   "object": "risk.activity:Loyalty analytics",
+   "kind": "risk.activity",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يقوم به**\nيعالج نشاط «تحليلات برنامج الولاء» عناصر بيانات شخصية عددها 5، وليس بينها عنصر حساس. الغرض: تقسيم أعضاء برنامج الولاء لاستهداف العروض. الأنظمة: Loyalty platform، Sales data mart.\n\n**نقاط خصوصية تستحق الانتباه**\n- المخاطر المقدّرة: مرتفع قبل الضوابط ومرتفع بعدها.\n- تُشارك داخليًا مع: Marketing.\n\n**أسئلة مفتوحة للمالك**\n- هل يستطيع المالك الإجابة عن الحقائق الناقصة: legal_basis، recipients، data_subjects_count، transfers_outside_ksa، retention_period؟\n- كم تُحفظ هذه البيانات، وكيف تُحذف في نهاية المدة؟\n\n---\n\n**What it does**\nThe activity \"Loyalty analytics\" processes 5 personal data elements, none of them sensitive. Purpose: Segment loyalty members to target offers. Systems: Loyalty platform, Sales data mart.\n\n**Privacy points worth attention**\n- Assessed risk: high before safeguards, high after them.\n- Shared internally with: Marketing.\n\n**Open questions for the owner**\n- Can the owner answer the missing facts: legal_basis, recipients, data_subjects_count, transfers_outside_ksa, retention_period?\n- How long is this data kept, and how is it deleted at the end?"
+  },
+  {
+   "object": "risk.activity:Monthly payroll",
+   "kind": "risk.activity",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 12,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يقوم به**\nيعالج نشاط «مسير الرواتب الشهري» عناصر بيانات شخصية عددها 5، وليس بينها عنصر حساس. الغرض: صرف الرواتب والبدلات والإبلاغ عن الاشتراكات للتأمينات الاجتماعية. الأنظمة: HR system، Payroll file exchange.\n\n**نقاط خصوصية تستحق الانتباه**\n- المخاطر المقدّرة: منخفض قبل الضوابط ومنخفض بعدها.\n- تُشارك داخليًا مع: Finance، Human Resources.\n\n**أسئلة مفتوحة للمالك**\n- كم تُحفظ هذه البيانات، وكيف تُحذف في نهاية المدة؟\n\n---\n\n**What it does**\nThe activity \"Monthly payroll\" processes 5 personal data elements, none of them sensitive. Purpose: Pay salaries and allowances and report contributions to GOSI. Systems: HR system, Payroll file exchange.\n\n**Privacy points worth attention**\n- Assessed risk: low before safeguards, low after them.\n- Shared internally with: Finance, Human Resources.\n\n**Open questions for the owner**\n- How long is this data kept, and how is it deleted at the end?"
+  },
+  {
+   "object": "risk.activity:SMS marketing campaigns",
+   "kind": "risk.activity",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 19,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يقوم به**\nيعالج نشاط «حملات التسويق بالرسائل النصية» عناصر بيانات شخصية عددها 4، وليس بينها عنصر حساس. الغرض: إرسال رسائل ترويجية للعملاء الموافقين. الأنظمة: Campaign manager، SMS gateway.\n\n**نقاط خصوصية تستحق الانتباه**\n- المخاطر المقدّرة: متوسط قبل الضوابط ومتوسط بعدها.\n- يلزم إعداد تقييم أثر مكتوب على حماية البيانات.\n- ضوابط بلا دليل مرفق: اتفاق مع جهة المعالجة يتضمن بنود المادة 17 مع تحقق دوري من الالتزام.\n- تُشارك داخليًا مع: Marketing.\n\n**أسئلة مفتوحة للمالك**\n- متى ستُطبَّق الضوابط المخطط لها؟\n- كم تُحفظ هذه البيانات، وكيف تُحذف في نهاية المدة؟\n\n---\n\n**What it does**\nThe activity \"SMS marketing campaigns\" processes 4 personal data elements, none of them sensitive. Purpose: Send promotional SMS to opted-in customers. Systems: Campaign manager, SMS gateway.\n\n**Privacy points worth attention**\n- Assessed risk: medium before safeguards, medium after them.\n- A written data protection impact assessment is required.\n- Safeguards without evidence: Processor agreement with IR Art. 17 clauses and periodic compliance checks.\n- Shared internally with: Marketing.\n\n**Open questions for the owner**\n- When will the planned safeguards be in place?\n- How long is this data kept, and how is it deleted at the end?"
+  },
+  {
+   "object": "risk.activity:CCTV in stores",
+   "kind": "risk.activity",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 20,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يقوم به**\nيعالج نشاط «كاميرات المراقبة في الفروع» عناصر بيانات شخصية عددها 2، وليس بينها عنصر حساس. الغرض: منع السرقة وحماية الموظفين والعملاء في الفروع. الأنظمة: Video management system.\n\n**نقاط خصوصية تستحق الانتباه**\n- المخاطر المقدّرة: متوسط قبل الضوابط ومتوسط بعدها.\n- يلزم إعداد تقييم أثر مكتوب على حماية البيانات.\n- ضوابط بلا دليل مرفق: صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية.\n- تُشارك داخليًا مع: Loss Prevention.\n\n**أسئلة مفتوحة للمالك**\n- هل يستطيع المالك الإجابة عن الحقائق الناقصة: retention_period؟\n- متى ستُطبَّق الضوابط المخطط لها؟\n- كم تُحفظ هذه البيانات، وكيف تُحذف في نهاية المدة؟\n\n---\n\n**What it does**\nThe activity \"CCTV in stores\" processes 2 personal data elements, none of them sensitive. Purpose: Prevent theft and protect staff and customers in stores. Systems: Video management system.\n\n**Privacy points worth attention**\n- Assessed risk: medium before safeguards, medium after them.\n- A written data protection impact assessment is required.\n- Safeguards without evidence: Role-based, need-to-know access with logging and periodic review.\n- Shared internally with: Loss Prevention.\n\n**Open questions for the owner**\n- Can the owner answer the missing facts: retention_period?\n- When will the planned safeguards be in place?\n- How long is this data kept, and how is it deleted at the end?"
+  },
+  {
+   "object": "risk.activity:Customer support tickets",
+   "kind": "risk.activity",
+   "approach": "template",
+   "generator": "template",
+   "fallback_reason": "evaluation",
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": null,
+   "body": "**ما يقوم به**\nيعالج نشاط «تذاكر دعم العملاء» عناصر بيانات شخصية عددها 4، منها 1 حساسة. الغرض: الرد على طلبات دعم العملاء. الأنظمة: Help desk.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: Rawabi Retail.support.tickets.body.\n- المخاطر المقدّرة: متوسط قبل الضوابط ومتوسط بعدها.\n- يلزم إعداد تقييم أثر مكتوب على حماية البيانات.\n- الاعتماد لم يعد حديثًا لأن المدخلات تغيّرت بعده.\n\n**أسئلة مفتوحة للمالك**\n- كم تُحفظ هذه البيانات، وكيف تُحذف في نهاية المدة؟\n\n---\n\n**What it does**\nThe activity \"Customer support tickets\" processes 4 personal data elements, 1 of them sensitive. Purpose: Answer customer support requests. Systems: Help desk.\n\n**Privacy points worth attention**\n- Sensitive data: Rawabi Retail.support.tickets.body.\n- Assessed risk: medium before safeguards, medium after them.\n- A written data protection impact assessment is required.\n- The approval is out of date because inputs changed after it.\n\n**Open questions for the owner**\n- How long is this data kept, and how is it deleted at the end?"
+  },
+  {
+   "object": "catalog.table:app_users",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 20,
+    "dropped": {}
+   },
+   "seconds": 6.68,
+   "body": "**ما يحتويه**\nهذه الجدول 'app.app_users' في نظام 'Rawabi Retail' يحتوي على 3575 صفًا من بيانات الأشخاص. البيانات حساسة وتشمل معلومات شخصية ومعلومات سرية للغاية. هناك 9 أعمدة في المجموع، 6 منها تحتوي على بيانات شخصية و0 بيانات حساسة. الجدول لا يزال قيد المراجعة.\n\n**نقاط خصوصية تستحق الانتباه**\n- البيانات الشخصية الحساسة\n- عمود 'last_login_ip' يحتوي على بيانات غير مباشرة\n- عمود 'password_hash' يحتوي على بيانات سرية للغاية\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات؟\n- ما هي البيانات المفقودة أو غير المكتملة في الجدول؟\n\n---\n\n**What it holds**\nThis 'app.app_users' table in the 'Rawabi Retail' system contains 3575 rows of person data. The data is sensitive and includes personal and top-secret information. There are 9 columns in total, 6 of which contain personal data and 0 sensitive data. The table is still under review.\n\n**Privacy points worth attention**\n- Sensitive personal data\n- Column 'last_login_ip' contains indirect identifier data\n- Column 'password_hash' contains top-secret data\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the data retention policy?\n- What data is missing or incomplete in the table?"
+  },
+  {
+   "object": "catalog.table:devices",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 6.14,
+   "body": "**ما يحتويه**\nجدول 'app.devices' في نظام 'Rawabi Retail' يحتوي على 3586 صفًا من البيانات المتعلقة بالأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية وحساسة.\n- هناك 9 أعمدة في الجدول، منها 2 بيانات شخصية و9 أعمدة قيد المراجعة.\n- هناك علاقة واحدة بين الجدول 'app.devices' وجدول 'app_users'.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'app.devices'؟\n- ما هي سياسة الاحتفاظ بالبيانات في جدول 'app.devices'؟\n- ما هي البيانات المفقودة أو غير الواضحة في جدول 'app.devices'؟\n\n---\n\n**What it holds**\nThe 'app.devices' table in the 'Rawabi Retail' system contains 3586 rows of data about devices.\n\n**Privacy points worth attention**\n- The table contains personal and sensitive data.\n- There are 9 columns in the table, including 2 personal data and 9 columns under review.\n- There is one relationship between the 'app.devices' table and the 'app_users' table.\n\n**Open questions for the owner**\n- What is the purpose of the 'app.devices' table?\n- What is the retention policy for the 'app.devices' table?\n- What missing or unclear data is in the 'app.devices' table?"
+  },
+  {
+   "object": "catalog.table:events",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 5.79,
+   "body": "**ما يحتويه**\nهذه الجدول 'app.events' في نظام 'Rawabi Retail' يحتوي على 80,000 صف من البيانات الشخصية، مع أعلى فئة من PDPL هي الشخصية وأعلى مستوى NDMO هو السري.\n\n**نقاط خصوصية تستحق الانتباه**\n- حاليًا 8 من أصل 10 أعمدة في الجدول تحت المراجعة.\n- عمود 'lat' و 'lng' يحتويان على بيانات موقع دقيقة تتطلب موافقة.\n- عمود 'ip' يحتوي على بيانات عنوان IP التي تعتبر بيانات حساسة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟\n- ما هي الإجراءات الأمنية المفقودة لهذا الجدول؟\n\n---\n\n**What it holds**\nThis 'app.events' table in the 'Rawabi Retail' system contains 80,000 rows of personal data, with the highest PDPL category being personal and the highest NDMO level being secret.\n\n**Privacy points worth attention**\n- Currently, 8 out of 10 columns in the table are under review.\n- The 'lat' and 'lng' columns contain precise location data that requires consent.\n- The 'ip' column contains sensitive IP address data.\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the data retention policy for this table?\n- What missing safeguards are there for this table?"
+  },
+  {
+   "object": "catalog.table:categories",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 4.5,
+   "body": "**ما يحتويه**\nجدول 'catalog.categories' في نظام 'Rawabi Retail' يحتوي على 41 صفًا من البيانات غير الشخصية للأعمال.\n\n**نقاط خصوصية تستحق الانتباه**\n- عدد الأعمدة التي تحتاج إلى مراجعة: 5\n- لا توجد بيانات حساسة\n- لا توجد بيانات شخصية\n- لا توجد بيانات قيد المراجعة\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات؟\n- ما هي البيانات المفقودة أو غير الواضحة؟\n\n---\n\n**What it holds**\nThe 'catalog.categories' table in the 'Rawabi Retail' system contains 41 rows of non-personal business data.\n\n**Privacy points worth attention**\n- Number of columns needing review: 5\n- No sensitive data\n- No personal data\n- No data under review\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the data retention policy?\n- What data is missing or unclear?"
+  },
+  {
+   "object": "catalog.table:products",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 18,
+    "dropped": {}
+   },
+   "seconds": 5.48,
+   "body": "**ما يحتويه**\nجدول 'catalog.products' في نظام 'Rawabi Retail' يحتوي على 1224 صفًا من بيانات غير شخصية تتعلق بالمنتجات. البيانات غير حساسة، ولكن 13 عمودًا لا تزال قيد المراجعة.\n\n**نقاط خصوصية تستحق الانتباه**\n- 13 عمودًا لا تزال قيد المراجعة\n- لا توجد بيانات حساسة\n- لا توجد بيانات شخصية\n- لا توجد ضوابط أمان مفقودة\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'catalog.products'؟\n- ما هي سياسة الوصول إلى البيانات في الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات في الجدول؟\n\n---\n\n**What it holds**\nThe 'catalog.products' table in the 'Rawabi Retail' system contains 1,224 rows of non-personal data related to products. The data is non-sensitive, but 13 columns are still under review.\n\n**Privacy points worth attention**\n- 13 columns are still under review\n- No sensitive data\n- No personal data\n- No missing security safeguards\n\n**Open questions for the owner**\n- What is the purpose of the 'catalog.products' table?\n- What is the access policy for the table?\n- What is the retention policy for the table?"
+  },
+  {
+   "object": "catalog.table:stores",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "wrong_language": 5
+    }
+   },
+   "seconds": 6.57,
+   "body": "**ما يحتويه**\nيضم الجدول catalog.stores في النظام Rawabi Retail أعمدةً عددها 11، منها 1 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق التوظيف.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: manager_emp_id.\n- يرتبط بالجداول daily_store_sales، orders، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table catalog.stores in the Rawabi Retail system has 11 columns: 1 personal and none sensitive. It belongs to the Employment domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: manager_emp_id.\n- It joins to daily_store_sales, orders, so its personal data can be combined with theirs.\n- 11 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:customer_addresses",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "wrong_language": 2
+    }
+   },
+   "seconds": 5.46,
+   "body": "**ما يحتويه**\nيضم الجدول crm.customer_addresses في النظام Rawabi Retail أعمدةً عددها 15، منها 12 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الموقع.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id.\n- يرتبط بالجداول customers، orders، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 15.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table crm.customer_addresses in the Rawabi Retail system has 15 columns: 12 personal and none sensitive. It belongs to the Location domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id.\n- It joins to customers, orders, so its personal data can be combined with theirs.\n- 15 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:customer_contacts",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 18,
+    "dropped": {
+     "unsupported_name": 4,
+     "wrong_language": 4
+    }
+   },
+   "seconds": 5.87,
+   "body": "**ما يحتويه**\nيضم الجدول crm.customer_contacts في النظام Rawabi Retail أعمدةً عددها 7، منها 4 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: customer_id، contact_name، notes.\n- يرتبط بالجداول customers، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table crm.customer_contacts in the Rawabi Retail system has 7 columns: 4 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: customer_id, contact_name, notes.\n- It joins to customers, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:customers",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 6.48,
+   "body": "**ما يحتويه**\nجدول 'crm.customers' في نظام 'Rawabi Retail' يحتوي على 5100 صف من بيانات الأشخاص.\n\n**نقاط خصوصية تستحق الانتباه**\n- 100% من البيانات في الجدول تصنف على أنها شخصية.\n- 20 من الأعمدة الـ 23 في الجدول تصنف على أنها شخصية.\n- 40% من السجلات لا تحتوي على موافقة مسجلة.\n- 8.2% من السجلات لم يتم تحديثها منذ أكثر من 3 سنوات.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'crm.customers'؟\n- ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟\n- ما هي الإجراءات المتبعة لضمان عدم فقدان البيانات؟\n\n---\n\n**What it holds**\nThe 'crm.customers' table in the 'Rawabi Retail' system contains 5100 rows of personal data on individuals.\n\n**Privacy points worth attention**\n- All data in the table is classified as personal.\n- 20 out of the 23 columns in the table are classified as personal.\n- 40% of the records do not have recorded consent.\n- 8.2% of the records have not been updated for more than 3 years.\n\n**Open questions for the owner**\n- What is the purpose of the 'crm.customers' table?\n- What is the data retention policy for this table?\n- What measures are in place to ensure data is not lost?"
+  },
+  {
+   "object": "catalog.table:drivers",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 14,
+    "dropped": {
+     "wrong_language": 1
+    }
+   },
+   "seconds": 5.47,
+   "body": "**ما يحتويه**\nيضم الجدول delivery.drivers في النظام Rawabi Retail أعمدةً عددها 11، منها 9 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: driver_id، full_name_ar، full_name_en، iqama_no، license_no، mobile، وغيرها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table delivery.drivers in the Rawabi Retail system has 11 columns: 9 personal and none sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: driver_id, full_name_ar, full_name_en, iqama_no, license_no, mobile, and others.\n- 11 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:shipments",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 5.77,
+   "body": "**ما يحتويه**\nجدول 'delivery.shipments' في نظام 'Rawabi Retail' يحتوي على 25643 صفًا من البيانات المتعلقة بالشحنات.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: بيانات شخصية حساسة\n- بيانات شخصية: بيانات شخصية غير مكتملة أو غير دقيقة\n- بيانات شخصية: بيانات شخصية غير مشفرة قبل التحليل\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من البيانات المخزنة في جدول 'delivery.shipments'؟\n- ما هي الإجراءات المتبعة للوصول إلى البيانات في جدول 'delivery.shipments'؟\n- ما هي سياسة الاحتفاظ بالبيانات في جدول 'delivery.shipments'؟\n\n---\n\n**What it holds**\nThe 'delivery.shipments' table in the 'Rawabi Retail' system contains 25643 rows of shipment data.\n\n**Privacy points worth attention**\n- Sensitive data: sensitive personal data\n- Personal data: incomplete or inaccurate personal data\n- Personal data: unencrypted personal data before analysis\n\n**Open questions for the owner**\n- What is the purpose of the data stored in the 'delivery.shipments' table?\n- What access procedures are in place for the data in the 'delivery.shipments' table?\n- What is the retention policy for the data in the 'delivery.shipments' table?"
+  },
+  {
+   "object": "catalog.table:tracking_points",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "wrong_language": 8
+    }
+   },
+   "seconds": 5.03,
+   "body": "**ما يحتويه**\nيضم الجدول delivery.tracking_points في النظام Rawabi Retail أعمدةً عددها 7، منها 3 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الموقع.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: driver_id.\n- يرتبط بالجداول shipments، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table delivery.tracking_points in the Rawabi Retail system has 7 columns: 3 personal and none sensitive. It belongs to the Location domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: driver_id.\n- It joins to shipments, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:supplier_invoices",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 6.34,
+   "body": "**ما يحتويه**\nجدول 'finance.supplier_invoices' في نظام 'Rawabi Retail' يحتوي على 3000 صف من البيانات المتعلقة بالمنظمة.\n\n**نقاط خصوصية تستحق الانتباه**\n- 11% من قيم posted_date_txt بصيغة غير قياسية\n- 3.1% من قيم supplier_vat فارغة\n- 0.4% من قيم vat_amount خارج النطاق المعقول\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'finance.supplier_invoices'؟\n- ما هي سياسة الاحتفاظ بالبيانات لجدول 'finance.supplier_invoices'؟\n- ما هي البيانات المفقودة أو غير المكتملة في جدول 'finance.supplier_invoices'؟\n\n---\n\n**What it holds**\nThe 'finance.supplier_invoices' table in the 'Rawabi Retail' system contains 3000 rows of data related to the organization.\n\n**Privacy points worth attention**\n- 11% of posted_date_txt values are in a non-standard format\n- 3.1% of supplier_vat values are empty\n- 0.4% of vat_amount values are out of range\n\n**Open questions for the owner**\n- What is the purpose of the 'finance.supplier_invoices' table?\n- What is the retention policy for the 'finance.supplier_invoices' table?\n- What missing or incomplete data is present in the 'finance.supplier_invoices' table?"
+  },
+  {
+   "object": "catalog.table:suppliers",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 2,
+     "wrong_language": 7
+    }
+   },
+   "seconds": 7.86,
+   "body": "**ما يحتويه**\nيضم الجدول finance.suppliers في النظام Rawabi Retail أعمدةً عددها 12، منها 3 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الاتصال.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: contact_person، contact_mobile، contact_email، iban.\n- يرتبط بالجداول supplier_invoices، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 11.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table finance.suppliers in the Rawabi Retail system has 12 columns: 3 personal and none sensitive. It belongs to the Contact domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: contact_person, contact_mobile, contact_email, iban.\n- It joins to supplier_invoices, so its personal data can be combined with theirs.\n- 11 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:departments",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "wrong_language": 8
+    }
+   },
+   "seconds": 12.41,
+   "body": "**ما يحتويه**\nيضم الجدول hr.departments في النظام Rawabi Retail أعمدةً عددها 6، منها 1 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق التوظيف.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: head_emp_id.\n- يرتبط بالجداول employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 6.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.departments in the Rawabi Retail system has 6 columns: 1 personal and none sensitive. It belongs to the Employment domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: head_emp_id.\n- It joins to employees, so its personal data can be combined with theirs.\n- 6 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:dependants",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 2,
+     "wrong_language": 7
+    }
+   },
+   "seconds": 5.22,
+   "body": "**ما يحتويه**\nيضم الجدول hr.dependants في النظام Rawabi Retail أعمدةً عددها 8، منها 8 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الأسرة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: emp_id، raqam_aliqama، fiat_altamin.\n- يرتبط بالجداول employees، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 8.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.dependants in the Rawabi Retail system has 8 columns: 8 personal and none sensitive. It belongs to the Family domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: emp_id, raqam_aliqama, fiat_altamin.\n- It joins to employees, so its personal data can be combined with theirs.\n- 8 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:employees",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 20,
+    "dropped": {
+     "unsupported_name": 2,
+     "wrong_language": 2
+    }
+   },
+   "seconds": 8.14,
+   "body": "**ما يحتويه**\nيضم الجدول hr.employees في النظام Rawabi Retail أعمدةً عددها 30، منها 27 شخصية و2 حساسة. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: blood_group، religion.\n- معرّفات مباشرة للأشخاص: emp_id، employee_no، full_name_en، national_id، emp_iqm، passport_no، وغيرها.\n- يرتبط بالجداول campaigns، departments، dependants، payroll، performance_reviews، sick_leaves، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 30.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table hr.employees in the Rawabi Retail system has 30 columns: 27 personal and 2 sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Sensitive columns: blood_group, religion.\n- Direct identifiers of people: emp_id, employee_no, full_name_en, national_id, emp_iqm, passport_no, and others.\n- It joins to campaigns, departments, dependants, payroll, performance_reviews, sick_leaves, so its personal data can be combined with theirs.\n- 30 classifications still await review.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:payroll",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 4.53,
+   "body": "**ما يحتويه**\nهذه الجدول يحتوي على بيانات الرواتب الخاصة بـ 6328 موظف في نظام 'Rawabi Retail'.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي على بيانات حساسة مثل الرواتب\n- يحتوي على بيانات شخصية\n- يحتوي على بيانات مالية\n- يحتوي على بيانات قيد المراجعة\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات؟\n- ما هي البيانات المفقودة أو غير المكتملة؟\n\n---\n\n**What it holds**\nThis table contains payroll data for 6328 employees in the 'Rawabi Retail' system.\n\n**Privacy points worth attention**\n- Contains sensitive data such as salaries\n- Contains personal data\n- Contains financial data\n- Contains data under review\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the retention policy?\n- What data is missing or incomplete?"
+  },
+  {
+   "object": "catalog.table:performance_reviews",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 20,
+    "dropped": {}
+   },
+   "seconds": 5.52,
+   "body": "**ما يحتويه**\nهذه الجدول يحتوي على مراجعات الأداء للأشخاص في شركة Rawabi Retail. يحتوي على 1259 صفًا، وكل صف يحتوي على معلومات حول مراجعة أداء شخص ما. البيانات حساسة وتشمل معلومات شخصية وسرية.\n\n**نقاط خصوصية تستحق الانتباه**\n- البيانات الشخصية والسرية موجودة في الجدول.\n- المراجعات معلقة وقد تحتوي على معلومات حساسة.\n- الجدول يحتوي على عمود 'comments' الذي يسمح بإدخال نص حر.\n- الجدول يحتوي على علاقة مع جدول 'employees'.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات لهذه المراجعات؟\n- ما هي الإجراءات الأمنية الموجودة لحماية البيانات الحساسة؟\n\n---\n\n**What it holds**\nThis table contains performance reviews for people in Rawabi Retail. It contains 1,259 rows, each with information on a person's performance review. The data is sensitive and includes personal and secret information.\n\n**Privacy points worth attention**\n- Personal and sensitive data is present in the table.\n- The reviews are pending and may contain sensitive information.\n- The table has an 'comments' column that allows free-text input.\n- The table has a relationship with the 'employees' table.\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the data retention policy for these reviews?\n- What security measures are in place to protect sensitive data?"
+  },
+  {
+   "object": "catalog.table:sick_leaves",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 4.15,
+   "body": "**ما يحتويه**\nجدول 'hr.sick_leaves' في نظام 'Rawabi Retail' يحتوي على بيانات حول الإجازات المرضية للأشخاص.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: معلومات صحية\n- بيانات شخصية: قيد المراجعة\n- بيانات شخصية: قيد المراجعة\n\n**أسئلة مفتوحة للمالك**\n- الغرض من البيانات\n- من لديه حق الوصول إلى البيانات\n- مدة احتفاظ البيانات\n\n---\n\n**What it holds**\nThe 'hr.sick_leaves' table in the 'Rawabi Retail' system contains data on sick leaves for people.\n\n**Privacy points worth attention**\n- Sensitive data: Health information\n- Personal data: Under review\n- Personal data: Under review\n\n**Open questions for the owner**\n- Purpose of the data\n- Who has access to the data\n- Duration of data retention"
+  },
+  {
+   "object": "catalog.table:customers_2015",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 18,
+    "dropped": {
+     "wrong_language": 2
+    }
+   },
+   "seconds": 5.47,
+   "body": "**ما يحتويه**\nيضم الجدول legacy.customers_2015 في النظام Rawabi Retail أعمدةً عددها 9، منها 8 شخصية و1 حساسة. ينتمي إلى نطاق الهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: ملاحظات.\n- معرّفات مباشرة للأشخاص: رقم_العميل، الاسم، رقم_الهوية، الجوال، البريد.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية حساسة، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table legacy.customers_2015 in the Rawabi Retail system has 9 columns: 8 personal and 1 sensitive. It belongs to the Identity domain.\n\n**Privacy points worth attention**\n- Sensitive columns: ملاحظات.\n- Direct identifiers of people: رقم_العميل, الاسم, رقم_الهوية, الجوال, البريد.\n- 9 classifications still await review.\n- Highest classification: Sensitive personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:pos_card_log",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 4
+    }
+   },
+   "seconds": 6.13,
+   "body": "**ما يحتويه**\nلا يوجد غرض موثق أو مالك للجدول، وهناك 7 أعمدة تحتوي على بيانات شخصية و8 أعمدة معلقة للمراجعة.\n\n**نقاط خصوصية تستحق الانتباه**\n- لا يوجد غرض موثق أو مالك للجدول.\n- 7 من 8 أعمدة تحتوي على بيانات شخصية و8 أعمدة معلقة للمراجعة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- من يملك هذا الجدول؟\n- ما هي فترة الاحتفاظ بالبيانات في هذا الجدول؟\n\n---\n\n**What it holds**\nThere is no documented purpose or owner for the table, and 7 columns contain personal data and 8 columns are pending review.\n\n**Privacy points worth attention**\n- There is no documented purpose or owner for the table.\n- 7 of 8 columns contain personal data and 8 columns are pending review.\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- Who owns this table?\n- What is the retention period for data in this table?"
+  },
+  {
+   "object": "catalog.table:tmp_import_2019",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 5.64,
+   "body": "**ما يحتويه**\nجدول 'legacy.tmp_import_2019' في نظام 'Rawabi Retail' يحتوي على 1236 صفًا من بيانات موضوع حساس.\n\n**نقاط خصوصية تستحق الانتباه**\n- لا يوجد غرض أو مالك موثق.\n- 19% من col_08 بصيغة غير موحدة.\n- 4.9% من col_04 فارغة.\n- 1.4% من col_03 بصيغة غير موحدة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- من يملك هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟\n\n---\n\n**What it holds**\nThe 'legacy.tmp_import_2019' table in the 'Rawabi Retail' system contains 1,236 rows of sensitive data subject.\n\n**Privacy points worth attention**\n- No documented purpose or owner.\n- 19% of col_08 is in a non-standard format.\n- 4.9% of col_04 is empty.\n- 1.4% of col_03 is in a non-standard format.\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- Who owns this table?\n- What is the data retention policy for this table?"
+  },
+  {
+   "object": "catalog.table:members",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 18,
+    "dropped": {
+     "wrong_language": 3
+    }
+   },
+   "seconds": 8.52,
+   "body": "**ما يحتويه**\nيضم الجدول loyalty.members في النظام Rawabi Retail أعمدةً عددها 9، منها 8 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- معرّفات مباشرة للأشخاص: member_id، customer_id، cust_nid، ext_id.\n- يرتبط بالجداول customers، points_ledger، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 9.\n- أعلى تصنيف: بيانات شخصية، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table loyalty.members in the Rawabi Retail system has 9 columns: 8 personal and none sensitive. It belongs to the Online & device domain.\n\n**Privacy points worth attention**\n- Direct identifiers of people: member_id, customer_id, cust_nid, ext_id.\n- It joins to customers, points_ledger, so its personal data can be combined with theirs.\n- 9 classifications still await review.\n- Highest classification: Personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:points_ledger",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 4.64,
+   "body": "**ما يحتويه**\nهذه الجدول يحتوي على بيانات حول أرصدة نقاط الولاء للعملاء في نظام 'Rawabi Retail'.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: يحتوي الجدول على بيانات شخصية وحساسة.\n- انضمامات: يحتوي الجدول على علاقة مع جدول 'members'.\n- مراجعات معلقة: بعض الأعمدة في الجدول لا تزال قيد المراجعة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟\n- ما هي البيانات المفقودة من هذا الجدول؟\n\n---\n\n**What it holds**\nThis table contains data on customer loyalty point balances in the 'Rawabi Retail' system.\n\n**Privacy points worth attention**\n- Sensitive data: The table contains sensitive personal data.\n- Joins: The table has a relationship with the 'members' table.\n- Pending reviews: Some columns in the table are still under review.\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the data retention policy for this table?\n- What data is missing from this table?"
+  },
+  {
+   "object": "catalog.table:audience_members",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 5.67,
+   "body": "**ما يحتويه**\nهذه الجدول يحتوي على بيانات الجمهور من نظام 'Rawabi Retail'.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: لا توجد بيانات حساسة في الجدول.\n- عمليات الربط: يحتوي الجدول على مفتاح خارجي واحد إلى جدول 'campaigns'.\n- مراجعات معلقة: 7 أعمدة في الجدول معلقة المراجعة.\n- أسس الموافقة: استخدام التسويق في الجدول يفتقر إلى أساس موافقة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'audience_members'؟\n- ما هي سياسة الاحتفاظ بالبيانات في الجدول؟\n- ما هي البيانات التي لم يتم ذكرها في وصف الجدول؟\n\n---\n\n**What it holds**\nThis table contains audience data from the 'Rawabi Retail' system.\n\n**Privacy points worth attention**\n- Sensitive data: No sensitive data in the table.\n- Joins: The table has one foreign key to the 'campaigns' table.\n- Pending reviews: 7 columns in the table are pending review.\n- Consent basis: Marketing use in the table lacks consent basis.\n\n**Open questions for the owner**\n- What is the purpose of the 'audience_members' table?\n- What is the retention policy for the table data?\n- What data is not mentioned in the table description?"
+  },
+  {
+   "object": "catalog.table:campaigns",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 6.55,
+   "body": "**ما يحتويه**\nهذه الجدول يحتوي على 40 صفًا من الحملات التسويقية في نظام 'Rawabi Retail'.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: يحتوي الجدول على بيانات شخصية (PDPL) وبيانات سرية (NDMO).\n- عمود 'created_by' يحتوي على معرفات الموظفين (employee_id) التي تعتبر بيانات شخصية (PDPL).\n- عمود 'audience_members' يحتوي على مفتاح أجنبي (declared foreign key) إلى جدول 'audience_members'.\n- عمود 'campaign_id' يحتوي على مفتاح أجنبي (declared foreign key) إلى جدول 'campaigns'.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟\n- ما هي البيانات المفقودة أو غير المكتملة في هذا الجدول؟\n\n---\n\n**What it holds**\nThis table contains 40 rows of marketing campaigns in the 'Rawabi Retail' system.\n\n**Privacy points worth attention**\n- Sensitive data: The table contains personal (PDPL) and confidential (NDMO) data.\n- The 'created_by' column contains employee IDs (employee_id) which are personal (PDPL) data.\n- The 'audience_members' column has a declared foreign key to the 'audience_members' table.\n- The 'campaign_id' column has a declared foreign key to the 'campaigns' table.\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the data retention policy for this table?\n- What missing or incomplete data is in this table?"
+  },
+  {
+   "object": "catalog.table:consents",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 5.03,
+   "body": "**ما يحتويه**\nهذه الجدول يحتوي على بيانات تتعلق بالموافقة في نظام 'Rawabi Retail'.\n\n**نقاط خصوصية تستحق الانتباه**\n- 15% من البيانات لا تحتوي على موافقة مسجلة.\n- 8% من قيم captured_at فارغة.\n- 8 أعمدة لا تزال قيد المراجعة.\n- لا توجد قيود على الوصول أو الاستخدام.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات؟\n- ما هي البيانات المفقودة أو غير المكتملة في هذا الجدول؟\n\n---\n\n**What it holds**\nThis table contains data on consents in the 'Rawabi Retail' system.\n\n**Privacy points worth attention**\n- 15% of the data does not have recorded consent.\n- 8% of captured_at values are empty.\n- 8 columns are still under review.\n- No restrictions on access or usage are in place.\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the retention policy for this data?\n- What data is missing or incomplete in this table?"
+  },
+  {
+   "object": "catalog.table:daily_store_sales",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 18,
+    "dropped": {
+     "unsupported_name": 5
+    }
+   },
+   "seconds": 6.1,
+   "body": "**ما يحتويه**\nيضم الجدول sales.daily_store_sales في النظام Rawabi Retail أعمدةً عددها 5، وليس بينها عمود شخصي. ينتمي إلى نطاق بيانات الأعمال.\n\n**نقاط خصوصية تستحق الانتباه**\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 5.\n- أعلى تصنيف: غير شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table sales.daily_store_sales in the Rawabi Retail system has 5 columns, none of them personal. It belongs to the Business reference domain.\n\n**Privacy points worth attention**\n- 5 classifications still await review.\n- Highest classification: Non-personal, NDMO Confidential.\n\n**Open questions for the owner**\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:order_items",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "wrong_language": 8
+    }
+   },
+   "seconds": 4.91,
+   "body": "**ما يحتويه**\nيضم الجدول sales.order_items في النظام Rawabi Retail أعمدةً عددها 7، منها 5 شخصية وليس بينها عمود حساس. ينتمي إلى نطاق الطلبات والتجارة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يرتبط بالجداول orders، products، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 7.\n- أعلى تصنيف: بيانات شخصية، ومستوى مقيد حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table sales.order_items in the Rawabi Retail system has 7 columns: 5 personal and none sensitive. It belongs to the Orders & commerce domain.\n\n**Privacy points worth attention**\n- It joins to orders, products, so its personal data can be combined with theirs.\n- 7 classifications still await review.\n- Highest classification: Personal data, NDMO Confidential.\n\n**Open questions for the owner**\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:orders",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 7.04,
+   "body": "**ما يحتويه**\nجدول 'sales.orders' في نظام 'Rawabi Retail' يحتوي على 50000 صف من بيانات العملاء.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: يحتوي الجدول على بيانات شخصية مثل customer_id و subtotal و discount_amount و vat_amount و total_amount و payment_method و shipping_address_id و coupon_code و gift_message.\n- بيانات غير حساسة: لا يحتوي الجدول على بيانات حساسة.\n- عمليات الربط: يحتوي الجدول على علاقات مع جداول أخرى مثل shipments و order_items و orders و store_id و payments و returns.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'sales.orders'؟\n- ما هي سياسة الاحتفاظ بالبيانات لجدول 'sales.orders'؟\n- ما هي الإجراءات الأمنية المفقودة في جدول 'sales.orders'؟\n\n---\n\n**What it holds**\nThe 'sales.orders' table in the 'Rawabi Retail' system contains 50,000 rows of customer data.\n\n**Privacy points worth attention**\n- Sensitive data: The table contains personal data such as customer_id, subtotal, discount_amount, vat_amount, total_amount, payment_method, shipping_address_id, coupon_code, gift_message.\n- Non-sensitive data: The table does not contain sensitive data.\n- Joins: The table has relationships with other tables such as shipments, order_items, orders, store_id, payments, and returns.\n\n**Open questions for the owner**\n- What is the purpose of the 'sales.orders' table?\n- What is the data retention policy for the 'sales.orders' table?\n- What are the missing safeguards in the 'sales.orders' table?"
+  },
+  {
+   "object": "catalog.table:payments",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 4.58,
+   "body": "**ما يحتويه**\nهذه الجدول يحتوي على بيانات المدفوعات من نظام 'Rawabi Retail'.\n\n**نقاط خصوصية تستحق الانتباه**\n- حقول تحتوي على بيانات شخصية\n- حقول تحتوي على بيانات حساسة\n- حقول لم يتم مراجعتها بعد\n- حقول تحتوي على معرفات غير مباشرة\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات؟\n- ما هي البيانات المفقودة من هذا الجدول؟\n\n---\n\n**What it holds**\nThis table contains payment data from the 'Rawabi Retail' system.\n\n**Privacy points worth attention**\n- Columns containing personal data\n- Columns containing sensitive data\n- Columns pending review\n- Columns containing indirect identifiers\n\n**Open questions for the owner**\n- What is the purpose of this table?\n- What is the data retention policy?\n- What data is missing from this table?"
+  },
+  {
+   "object": "catalog.table:returns",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 22,
+    "dropped": {}
+   },
+   "seconds": 6.4,
+   "body": "**ما يحتويه**\nهذه الجدول 'sales.returns' في نظام 'Rawabi Retail' يحتوي على 2416 صفًا من البيانات غير المعروفة حول الأفراد. البيانات حساسة وسرية. يحتوي الجدول على 9 أعمدة، 5 منها بيانات غير شخصية، 1 بيانات حساسة، و9 أعمدة قيد المراجعة. البيانات الشخصية في النص الحر يجب أن تُخفى قبل التحليل.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة وسرية\n- النص الحر يحتوي بيانات شخصية\n- قيم الآيبان / الحساب البنكي تفشل في رقم التحقق\n- 35% من refund_iban بصيغة غير قياسية\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من هذه البيانات؟\n- ما هي سياسة الاحتفاظ بالبيانات؟\n- ما هي البيانات المفقودة أو غير المكتملة؟\n\n---\n\n**What it holds**\nThis 'sales.returns' table in the 'Rawabi Retail' system contains 2416 rows of unknown data about individuals. The data is sensitive and secret. The table has 9 columns, 5 of which are non-personal data, 1 sensitive data, and 9 columns are under review. Personal data in the free text should be masked before analysis.\n\n**Privacy points worth attention**\n- Sensitive and secret data\n- Personal data in free text should be masked before analysis\n- IBAN / bank account values fail checksum\n- 35% of refund_iban is in a non-standard format\n\n**Open questions for the owner**\n- What is the purpose of this data?\n- What is the data retention policy?\n- What data is missing or incomplete?"
+  },
+  {
+   "object": "catalog.table:ticket_messages",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "template",
+   "fallback_reason": "guard_rejected",
+   "guard": {
+    "checked": 18,
+    "dropped": {
+     "unsupported_name": 1,
+     "wrong_language": 2
+    }
+   },
+   "seconds": 5.36,
+   "body": "**ما يحتويه**\nيضم الجدول support.ticket_messages في النظام Rawabi Retail أعمدةً عددها 5، منها 1 شخصية و1 حساسة. ينتمي إلى نطاق تقنية / نظام.\n\n**نقاط خصوصية تستحق الانتباه**\n- أعمدة حساسة: message_text.\n- يرتبط بالجداول tickets، فيمكن جمع بياناته الشخصية مع بياناتها.\n- عدد التصنيفات التي ما زالت بانتظار المراجعة: 5.\n- أعلى تصنيف: بيانات شخصية حساسة، ومستوى سري حسب تصنيف NDMO.\n\n**أسئلة مفتوحة للمالك**\n- من يحتاج إلى الوصول إلى الأعمدة الحساسة والمعرّفات، وهل الوصول مقصور عليه؟\n- كم تُحفظ هذه الصفوف، ومتى تُحذف؟\n- هل التصنيفات المقترحة للأعمدة المعلّقة صحيحة؟\n\n---\n\n**What it holds**\nThe table support.ticket_messages in the Rawabi Retail system has 5 columns: 1 personal and 1 sensitive. It belongs to the Technical / system domain.\n\n**Privacy points worth attention**\n- Sensitive columns: message_text.\n- It joins to tickets, so its personal data can be combined with theirs.\n- 5 classifications still await review.\n- Highest classification: Sensitive personal data, NDMO Secret.\n\n**Open questions for the owner**\n- Who needs access to the sensitive and identifying columns, and is access limited to them?\n- How long are these rows kept, and when are they deleted?\n- Are the suggested classifications of the pending columns correct?"
+  },
+  {
+   "object": "catalog.table:tickets",
+   "kind": "catalog.table",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 5.47,
+   "body": "**ما يحتويه**\nجدول 'support.tickets' في نظام 'Rawabi Retail' يحتوي على 4000 صف من البيانات المتعلقة بالأفراد.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: بيانات شخصية حساسة\n- بيانات معلقة المراجعة: 11 عمودًا معلق المراجعة\n- عمود 'body' يحتوي بيانات شخصية حساسة\n\n**أسئلة مفتوحة للمالك**\n- الغرض: ما هو الغرض من جدول 'support.tickets'؟\n- الوصول: من لديه وصول إلى البيانات في جدول 'support.tickets'؟\n- التخزين: كم من الوقت يتم تخزين البيانات في جدول 'support.tickets'؟\n\n---\n\n**What it holds**\nThe 'support.tickets' table in the 'Rawabi Retail' system contains 4000 rows of data about individuals.\n\n**Privacy points worth attention**\n- Sensitive data: personal sensitive data\n- Columns under review: 11 columns under review\n- Column 'body' contains sensitive personal data\n\n**Open questions for the owner**\n- Purpose: What is the purpose of the 'support.tickets' table?\n- Access: Who has access to the data in the 'support.tickets' table?\n- Retention: How long is the data in the 'support.tickets' table stored?"
+  },
+  {
+   "object": "risk.activity:App personalisation",
+   "kind": "risk.activity",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 12.36,
+   "body": "**ما يقوم به**\nنشاط معالجة تخصيص تجربة التطبيق\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: 0\n- بيانات شخصية: 5\n- بيانات شخصية حساسة: 0\n- بيانات شخصية غير حساسة: 5\n\n**أسئلة مفتوحة للمالك**\n- الغرض: ما هو الهدف من نشاط معالجة تخصيص تجربة التطبيق؟\n- الوصول: من لديه حق الوصول إلى البيانات؟\n- التخزين: كم من الوقت يتم تخزين البيانات؟\n\n---\n\n**What it does**\nProcessing activity App personalisation / تخصيص تجربة التطبيق\n\n**Privacy points worth attention**\n- Sensitive data: 0\n- Personal data: 5\n- Sensitive personal data: 0\n- Non-sensitive personal data: 5\n\n**Open questions for the owner**\n- Purpose: What is the purpose of the App personalisation processing activity?\n- Access: Who has access to the data?\n- Retention: How long is the data retained?"
+  },
+  {
+   "object": "risk.activity:Home delivery with live tracking",
+   "kind": "risk.activity",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 23.41,
+   "body": "**ما يقوم به**\nنشاط معالجة التوصيل المنزلي مع التتبع المباشر يهدف إلى توصيل الطلبات وعرض موقع السائق للعميل.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: لا توجد بيانات حساسة.\n- انضمام إلى جداول أخرى: لا توجد جداول أخرى مرتبطة.\n- ضوابط أمان مفقودة: لا توجد ضوابط أمان مفقودة.\n\n**أسئلة مفتوحة للمالك**\n- الغرض: ما هو الغرض من نشاط معالجة التوصيل المنزلي مع التتبع المباشر؟\n- الوصول: من لديه حق الوصول إلى نشاط معالجة التوصيل المنزلي مع التتبع المباشر؟\n- الاحتفاظ: ما هو جدول الاحتفاظ بالبيانات المتعلقة بنشاط معالجة التوصيل المنزلي مع التتبع المباشر؟\n\n---\n\n**What it does**\nThe processing activity for home delivery with live tracking aims to deliver orders and show the driver's live location to the customer.\n\n**Privacy points worth attention**\n- Sensitive data: No sensitive data.\n- Joins to other tables: No other tables are joined.\n- Missing security measures: No security measures are missing.\n\n**Open questions for the owner**\n- Purpose: What is the purpose of the home delivery processing activity with live tracking?\n- Access: Who has access to the home delivery processing activity with live tracking?\n- Retention: What is the retention schedule for data related to the home delivery processing activity with live tracking?"
+  },
+  {
+   "object": "risk.activity:Loyalty analytics",
+   "kind": "risk.activity",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 2
+    }
+   },
+   "seconds": 20.06,
+   "body": "**ما يقوم به**\nتحليلات برنامج الولاء لتقسيم أعضاء برنامج الولاء لاستهداف العروض.\n\n**نقاط خصوصية تستحق الانتباه**\n- عدم وجود تدابير أمنية.\n- عدم تحديد نطاق الوصول.\n- عدم وجود مراقبة مستمرة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من معالجة نشاط تحليلات برنامج الولاء؟\n- من هم المستلمون الداخليون لمعالجة نشاط تحليلات برنامج الولاء؟\n- ما هي المصادر التي يتم جمع البيانات منها؟\n\n---\n\n**What it does**\nLoyalty analytics to segment loyalty members to target offers.\n\n**Privacy points worth attention**\n- No security measures.\n- Access scope not declared.\n- Continuous monitoring not in place.\n\n**Open questions for the owner**\n- What is the purpose of the loyalty analytics processing activity?\n- Who are the internal recipients of the loyalty analytics processing activity?\n- What are the sources of data collection?"
+  },
+  {
+   "object": "risk.activity:Monthly payroll",
+   "kind": "risk.activity",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 20.47,
+   "body": "**ما يقوم به**\nنشاط معالجة مسير الرواتب الشهري\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات شخصية: 5 في المجموع، 0 حساسة\n- بيانات شخصية: 5 في المجموع، 0 حساسة\n- بيانات شخصية: 5 في المجموع، 0 حساسة\n- بيانات شخصية: 5 في المجموع، 0 حساسة\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من نشاط معالجة مسير الرواتب الشهري؟\n- من لديه حق الوصول إلى ملف الرواتب الشهري؟\n- ما هي فترة الاحتفاظ ببيانات الرواتب؟\n\n---\n\n**What it does**\nMonthly payroll processing activity\n\n**Privacy points worth attention**\n- Personal data elements: 5 in total, 0 sensitive\n- Personal data elements: 5 in total, 0 sensitive\n- Personal data elements: 5 in total, 0 sensitive\n- Personal data elements: 5 in total, 0 sensitive\n\n**Open questions for the owner**\n- What is the purpose of the monthly payroll processing activity?\n- Who has access to the payroll file?\n- What is the retention period for payroll data?"
+  },
+  {
+   "object": "risk.activity:SMS marketing campaigns",
+   "kind": "risk.activity",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 20.41,
+   "body": "**ما يقوم به**\nنشاط معالجة حملات التسويق عبر الرسائل النصية\n\n**نقاط خصوصية تستحق الانتباه**\n- الشرائح مبنية من سجل المشتريات\n- بيانات شخصية من مصادر متعددة\n- عدم وجود تدابير أمان كافية\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من حملات التسويق عبر الرسائل النصية؟\n- من لديه حق الوصول إلى البيانات الشخصية؟\n- ما هي فترة الاحتفاظ بالبيانات الشخصية؟\n\n---\n\n**What it does**\nProcessing activity for SMS marketing campaigns\n\n**Privacy points worth attention**\n- Audience segments are built from purchase history\n- Personal data from multiple sources\n- Insufficient security measures\n\n**Open questions for the owner**\n- What is the purpose of the SMS marketing campaigns?\n- Who has access to the personal data?\n- What is the retention period for personal data?"
+  },
+  {
+   "object": "risk.activity:CCTV in stores",
+   "kind": "risk.activity",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 18.61,
+   "body": "**ما يقوم به**\nنشاط معالجة كاميرات المراقبة في المتاجر\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: لقطات كاميرات المراقبة (الوجوه والحركات)\n- بيانات شخصية: تقارير الحوادث (النص الحر)\n- التحكم في الوصول: صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية\n\n**أسئلة مفتوحة للمالك**\n- الغرض: ما هو الهدف من نشاط معالجة كاميرات المراقبة في المتاجر؟\n- الوصول: من لديه حق الوصول إلى لقطات كاميرات المراقبة وتقارير الحوادث؟\n- التخزين: ما هو فترة الاحتفاظ بلقطات كاميرات المراقبة وتقارير الحوادث؟ (غير مؤكد)\n\n---\n\n**What it does**\nProcessing activity of CCTV in stores\n\n**Privacy points worth attention**\n- Sensitive data: CCTV footage (faces, movements)\n- Personal data: Incident reports (free text)\n- Access control: Role-based, need-to-know access with logging and periodic review\n\n**Open questions for the owner**\n- Purpose: What is the purpose of the CCTV processing activity in stores?\n- Access: Who has access to CCTV footage and incident reports?\n- Retention: What is the retention period for CCTV footage and incident reports? (Unconfirmed)"
+  },
+  {
+   "object": "risk.activity:Customer support tickets",
+   "kind": "risk.activity",
+   "approach": "iKhalid/ALLaM:7b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 14,
+    "dropped": {}
+   },
+   "seconds": 27.11,
+   "body": "**ما يقوم به**\nتذاكر دعم العملاء التي يكتبها العملاء ويرد عليها الوكلاء عبر نظام التذاكر.\n\n**نقاط خصوصية تستحق الانتباه**\n- بيانات حساسة: نوع اسم المستخدم أو الحساب (username_or_account) في Rawabi Retail.support.tickets.customer_id\n- بيانات شخصية حساسة: نوع نص حر (free_text_personal) في Rawabi Retail.support.tickets.body\n- بيانات شخصية: نوع الاسم الكامل (full_name) في Rawabi Retail.crm.customers.full_name_en\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من معالجة نشاط تذاكر دعم العملاء؟\n- من لديه حق الوصول إلى البيانات؟\n- ما هي فترة الاحتفاظ بالبيانات؟\n\n---\n\n**What it does**\nCustomer support tickets are written by customers and answered by agents in the ticketing tool.\n\n**Privacy points worth attention**\n- Sensitive data: username_or_account type in Rawabi Retail.support.tickets.customer_id\n- Sensitive personal data: free_text_personal type in Rawabi Retail.support.tickets.body\n- Personal data: full_name type in Rawabi Retail.crm.customers.full_name_en\n\n**Open questions for the owner**\n- What is the purpose of processing customer support tickets activity?\n- Who has access to the data?\n- What is the retention period for the data?"
+  },
+  {
+   "object": "catalog.table:app_users",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 33.11,
+   "body": "**ما يحتويه**\nالجدول 'app.app_users' في النظام 'Rawabi Retail' يحتوي على بيانات المستخدمين الشخصية والمرتبطة بحساباتهم.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مباشرة مثل 'user_id' و'customer_id' و'username' و'password_hash' و'otp_seed'، مما يستدعي مراجعة دقيقة.\n- يوجد تعلقات مع جداول أخرى مثل 'customers' و'devices'، مما قد يزيد من مساحة البيانات الشخصية.\n- البيانات المعلقة للتحليل (pending review) تشير إلى الحاجة إلى مراجعة شاملة لتحديد مستوى الحماية المناسب.\n- نسبة من السجلات (0.8%) لم تُحدّث منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'app.app_users' وما البيانات التي تُستخدم له؟\n- من لديه الوصول إلى البيانات في الجدول 'app.app_users'؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول 'app.app_users'؟\n\n---\n\n**What it holds**\nThe table 'app.app_users' in the system 'Rawabi Retail' contains personal user data and related account information.\n\n**Privacy points worth attention**\n- The table contains direct personal identifiers such as 'user_id', 'customer_id', 'username', 'password_hash', and 'otp_seed', requiring detailed review.\n- There are relationships with other tables such as 'customers' and 'devices', which may expand the scope of personal data.\n- The pending review status indicates the need for a comprehensive review to determine appropriate protection levels.\n- A percentage of records (0.8%) have not been updated in over 3 years, which may affect data accuracy.\n\n**Open questions for the owner**\n- What is the purpose of the 'app.app_users' table and what data is it used for?\n- Who has access to the data in the 'app.app_users' table?\n- What is the retention period for data in the 'app.app_users' table?"
+  },
+  {
+   "object": "catalog.table:devices",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 2
+    }
+   },
+   "seconds": 8.52,
+   "body": "**ما يحتويه**\nالجدول 'app.devices' في النظام 'Rawabi Retail' يحتوي على معلومات مرتبطة بالأجهزة والمستخدمين، بما في ذلك معرفات المستخدمين، أجهزة الأجهزة، وتواريخ الظهور.\n\n**نقاط خصوصية تستحق الانتباه**\n- يوجد تعلّق مباشر مع جدول 'app_users' عبر 'user_id'، مما قد يزيد من مسؤولية الخصوصية.\n- نسبة 25% من السجلات لم تُحدّث منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات.\n- جميع الأعمدة مُعلّقة للتدقيق، مما يتطلب مراجعة شاملة قبل التأكد من التصنيفات.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'app.devices' وما مدى أهميته للعمليات الحالية؟\n- هل يتم الوصول إلى البيانات في الجدول بشكل مناسب، وما هي الأدوار المُخولة؟\n- ما هي سياسة الاحتفاظ بالبيانات في الجدول، وما هي المعايير المستخدمة لتحديد فترة الاحتفاظ؟\n\n---\n\n**What it holds**\nThe table 'app.devices' in the system 'Rawabi Retail' contains information related to devices and users, including user identifiers, device identifiers, and timestamps of appearance.\n\n**Privacy points worth attention**\n- There is a direct link to the 'app_users' table via 'user_id', which may increase privacy responsibility.\n- 25% of the records have not been updated for over 3 years, which may affect data accuracy.\n- All columns are pending review, requiring a comprehensive check before confirming classifications.\n\n**Open questions for the owner**\n- What is the purpose of the 'app.devices' table and how critical is it to current operations?\n- Is access to the data in the table appropriately managed, and what roles are authorized?\n- What is the data retention policy for the table, and what criteria are used to determine retention periods?"
+  },
+  {
+   "object": "catalog.table:events",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 7.25,
+   "body": "**ما يحتويه**\nالجدول 'app.events' في النظام 'Rawabi Retail' يحتوي على بيانات تتعلق بسلوك المستخدمين عبر الإنترنت والأجهزة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل معرف العميل، ومعرف الجهاز، ومعلومات الموقع الجغرافي، وعناوين IP.\n- البيانات الجغرافية (lat وlng) تُعتبر من الدرجة السرية وتحتاج إلى مراجعة.\n- جميع الأعمدة مُعلقة بـ 'review pending' مما يشير إلى الحاجة إلى مراجعة تفصيلية.\n- البيانات الشخصية مثل 'props' تحتوي على معلومات مالية قد تتطلب إجراءات إضافية للحماية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول 'app.events' وما نوع البيانات التي يتم تجميعها فيه؟\n- من يمكنه الوصول إلى البيانات في الجدول وما هي سياسات الوصول المُطبقة؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول وما هي سياسات التخلص منها؟\n\n---\n\n**What it holds**\nThe table 'app.events' in the system 'Rawabi Retail' contains data related to user behavior online and devices.\n\n**Privacy points worth attention**\n- The table contains personal data such as customer ID, device ID, geolocation data, and IP addresses.\n- Geolocation data (lat and lng) is classified as secret and requires review.\n- All columns are marked with 'review pending', indicating the need for detailed review.\n- Personal data such as 'props' contains financial information that may require additional protection measures.\n\n**Open questions for the owner**\n- What is the purpose of the 'app.events' table and what type of data is being collected?\n- Who can access the data in the table and what are the access policies in place?\n- What is the retention period for the data in the table and what are the data deletion policies?"
+  },
+  {
+   "object": "catalog.table:categories",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 2
+    }
+   },
+   "seconds": 6.87,
+   "body": "**ما يحتويه**\nالجدول \"catalog.categories\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتعلق بتصنيفات المنتجات، ويُستخدم كمرجع تجاري.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على معلومات داخلية غير شخصية، لكنه يحتوي على مراجع داخلية قد تُستخدم لتحديد معلومات شخصية.\n- يحتوي الجدول على مراجع إلى جداول أخرى (categories وproducts)، مما قد يزيد من مسؤولية الخصوصية.\n- البيانات المُعلقة لا تزال غير مُصنفة بشكل كامل من حيث مستوى الخصوصية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من الجدول \"catalog.categories\"؟\n- من لديه الوصول إلى الجدول \"catalog.categories\"؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول \"catalog.categories\"؟\n\n---\n\n**What it holds**\nThe table \"catalog.categories\" in the system \"Rawabi Retail\" contains information related to product categories and is used as a business reference.\n\n**Privacy points worth attention**\n- The table contains internal non-personal data, but it includes internal references that could be used to identify personal information.\n- The table contains references to other tables (categories and products), which may increase privacy responsibility.\n- The pending data is not fully classified in terms of privacy levels yet.\n\n**Open questions for the owner**\n- What is the purpose of the table \"catalog.categories\"?\n- Who has access to the table \"catalog.categories\"?\n- What is the retention period for data in the table \"catalog.categories\"?"
+  },
+  {
+   "object": "catalog.table:products",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 2
+    }
+   },
+   "seconds": 14.67,
+   "body": "**ما يحتويه**\nالجدول \"catalog.products\" في النظام \"Rawabi Retail\" يحتوي على معلومات مرجعية تجارية تتعلق بالمنتجات، بما في ذلك معرف المنتج، ورقم SKU، واسم المنتج باللغتين الإنجليزية والعربية، وسعر الوحدة، ونوع الضريبة، وغيرها.\n\n**نقاط خصوصية تستحق الانتباه**\n- جميع الأعمدة مُعلقة بـ review pending، مما يشير إلى أن لا توجد إجراءات أمان أو سياسات واضحة مُعلنة.\n- الجدول يحتوي على مفاتيح خارجية تربطه بجدولين آخرين (categories وorder_items)، مما قد يزيد من مسؤولية الحماية.\n- العمود specs من نوع jsonb، مما قد يحتوي على بيانات غير مُعلنة أو غير مُصنفة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من تعيين بعض الأعمدة كـ confidential؟\n- هل توجد سياسات واضحة للوصول والاحتفاظ بالبيانات في هذا الجدول؟\n- هل تم تقييم العمود specs بشكل كافٍ لتحديد ما إذا كان يحتوي على بيانات غير مُصنفة؟\n\n---\n\n**What it holds**\nThe table \"catalog.products\" in the system \"Rawabi Retail\" contains business reference data related to products, including product ID, SKU, product name in English and Arabic, unit price, tax rate, and others.\n\n**Privacy points worth attention**\n- All columns are marked as review pending, indicating no clear security measures or policies are announced.\n- The table contains foreign keys linking it to two other tables (categories and order_items), which may increase protection responsibility.\n- The specs column is of type jsonb, which may contain unannounced or unclassified data.\n\n**Open questions for the owner**\n- What is the purpose of classifying some columns as confidential?\n- Are there clear policies for access and retention of data in this table?\n- Has the specs column been adequately assessed to determine if it contains unclassified data?"
+  },
+  {
+   "object": "catalog.table:stores",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 2
+    }
+   },
+   "seconds": 7.54,
+   "body": "**ما يحتويه**\nالجدول \"catalog.stores\" في النظام \"Rawabi Retail\" يحتوي على معلومات حول المتاجر، بما في ذلك أسماءها، مواقعها، وبيانات الاتصال، بالإضافة إلى معلومات عن مدير المتجر.\n\n**نقاط خصوصية تستحق الانتباه**\n- جميع الأعمدة مُعلَّقة للتدقيق، مما يستدعي مراجعة شاملة لتحديد مستوى الخصوصية.\n- القيمة المُحَدَّدة لـ manager_emp_id تشير إلى سجلات غير موجودة بنسبة 5.0%، مما يستدعي مراجعة بيانات المُشرف.\n- الجدول مرتبط بجداول أخرى (daily_store_sales وorders) مما قد يزيد من مسؤولية الحماية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من الجدول \"catalog.stores\"؟\n- من لديه الوصول إلى بيانات المتاجر والموظفين؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول؟\n\n---\n\n**What it holds**\nThe table \"catalog.stores\" in the system \"Rawabi Retail\" contains information about stores, including their names, locations, contact details, and information about the store manager.\n\n**Privacy points worth attention**\n- All columns are pending review, requiring a comprehensive privacy assessment.\n- The value statement indicates that 5.0% of manager_emp_id point to missing records, requiring data validation.\n- The table is linked to other tables (daily_store_sales and orders), which may increase privacy responsibilities.\n\n**Open questions for the owner**\n- What is the purpose of the table \"catalog.stores\"?\n- Who has access to store and employee data?\n- What is the retention period for data in the table?"
+  },
+  {
+   "object": "catalog.table:customer_addresses",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 6.48,
+   "body": "**ما يحتويه**\nالجدول يحتوي على معلومات عن مواقف العملاء في النظام Rawabi Retail، ويتعلق كل صف بموضوع بيانات شخصي.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل العنوان والمنطقة والرمز البريدي والهاتف والهوية غير المباشرة.\n- يوجد تعيينات معلقة لجميع الأعمدة، مما يستدعي مراجعة شاملة.\n- القيمة المكانية دقيقة وتتطلب موافقة، مع وجود 3.0% من الرموز البريدية فارغة.\n- الإحداثيات الجغرافية مُعلَّمة بمستوى NDMO 'سرية'، مما يستدعي مراجعة إضافية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من تخزين معلومات العنوان في هذا الجدول؟\n- هل يتم التحكم في الوصول إلى هذه البيانات بشكل مناسب؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table contains information about customer addresses in the Rawabi Retail system, and each row relates to a personal data subject.\n\n**Privacy points worth attention**\n- The table contains personal data such as address, district, postal code, and indirect identifiers.\n- All columns are pending review, requiring a comprehensive assessment.\n- Geographic data is precise and requires consent, with 3.0% of postal codes being empty.\n- Geolocation data is marked as NDMO 'secret', requiring additional review.\n\n**Open questions for the owner**\n- What is the purpose of storing address information in this table?\n- Is access to this data properly controlled?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:customer_contacts",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 6.52,
+   "body": "**ما يحتويه**\nالجدول \"crm.customer_contacts\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتعلق بالاتصالات الشخصية للعملاء، بما في ذلك الأسماء والأنواع المختلفة للاتصالات والملاحظات.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مباشرة مثل أسماء الاتصالات وتفاصيل الملاحظات.\n- يحتوي الجدول على معلومات تُعتبر سرية (NDMO confidential) وتحتاج إلى مراجعة.\n- يحتوي الجدول على ملاحظات غير موحدة بنسبة 11% مما قد يؤثر على جودة البيانات.\n- يحتوي الجدول على مفاتيح رئيسية وثانوية قد تُستخدم لربط البيانات مع جداول أخرى.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول \"crm.customer_contacts\"؟\n- من لديه الوصول إلى البيانات في الجدول؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول؟\n\n---\n\n**What it holds**\nThe table \"crm.customer_contacts\" in the system \"Rawabi Retail\" contains information related to customer contacts, including names, types of contacts, and notes.\n\n**Privacy points worth attention**\n- The table contains direct personal data such as contact names and notes.\n- The table contains confidential data (NDMO confidential) that requires review.\n- The table has 11% of notes in non-standard format, which may affect data quality.\n- The table contains primary and foreign keys that may be used to link data with other tables.\n\n**Open questions for the owner**\n- What is the purpose of the table \"crm.customer_contacts\"?\n- Who has access to the data in the table?\n- What is the retention period for the data in the table?"
+  },
+  {
+   "object": "catalog.table:customers",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 8.54,
+   "body": "**ما يحتويه**\nالجدول 'crm.customers' في النظام 'Rawabi Retail' يحتوي على بيانات شخصية لعملاء الشركة، بما في ذلك معلومات الهوية، والعنوان، والاتصالات، وPreferences.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مباشرة مثل 'national_id' و'mobile' و'email'، والتي قد تكون قابلة للتعرف على الأفراد.\n- يوجد عدد كبير من البيانات التي لم تُحدّث منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات.\n- يوجد 40% من السجلات بلا موافقة مسجلة، مما قد يشير إلى نقص في التوثيق.\n- البيانات مثل 'birth_date_hijri' و'profile' قد تتطلب مراجعة إضافية لتحديد ما إذا كانت تحتوي على بيانات حساسة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من الجدول 'crm.customers' وما نوع البيانات التي يتم تخزينها فيه؟\n- ما هي سياسات الوصول إلى البيانات الشخصية في الجدول؟\n- ما هي مدة الاحتفاظ بالبيانات الشخصية في الجدول وما هي الإجراءات المتبعة لحذفها؟\n\n---\n\n**What it holds**\nThe table 'crm.customers' in the system 'Rawabi Retail' contains personal data for the company's customers, including identity information, address, contact details, and preferences.\n\n**Privacy points worth attention**\n- The table contains direct personal data such as 'national_id', 'mobile', and 'email', which may be identifiable.\n- A large percentage of the records have not been updated for over 3 years, which may affect data accuracy.\n- 40% of the records have no recorded consent, indicating a possible lack of documentation.\n- Data such as 'birth_date_hijri' and 'profile' may require further review to determine if they contain sensitive data.\n\n**Open questions for the owner**\n- What is the purpose of the table 'crm.customers' and what type of personal data is stored in it?\n- What are the access policies for personal data in the table?\n- What is the retention period for personal data in the table and what are the procedures for deleting it?"
+  },
+  {
+   "object": "catalog.table:drivers",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 6.86,
+   "body": "**ما يحتويه**\nالجدول \"delivery.drivers\" في النظام \"Rawabi Retail\" يحتوي على بيانات شخصية لسائقي التوصيل، بما في ذلك الهويات والهاتف والiban.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مباشرة مثل رقم الهوية (iqama_no)، ورقم الترخيص (license_no)، ورقم الهاتف (mobile)، وiban (payout_iban)، وصور (photo_url).\n- جميع الأعمدة مُعلقة للتدقيق، ولا توجد إجراءات حماية محددة مُسجلة.\n- البيانات الشخصية مثل رقم الهوية قد تكون مرتبطة بسجلات أخرى في النظام.\n- البيانات المُعلقة للتدقيق قد تتضمن معلومات حساسة غير مُصنفة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من تخزين بيانات السائقين في هذا الجدول؟\n- هل يتم الوصول إلى هذه البيانات من قبل أطراف خارجية؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table \"delivery.drivers\" in the system \"Rawabi Retail\" contains personal data for delivery drivers, including identities, phone numbers, and iban.\n\n**Privacy points worth attention**\n- The table contains direct personal data such as iqama number, license number, mobile number, iban, and photo URL.\n- All columns are pending review, and no specific protection measures are registered.\n- Personal data such as iqama number may be linked to other records in the system.\n- The pending review data may include sensitive information not classified.\n\n**Open questions for the owner**\n- What is the purpose of storing driver data in this table?\n- Is this data accessed by external parties?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:shipments",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 4
+    }
+   },
+   "seconds": 7.75,
+   "body": "**ما يحتويه**\nالجدول \"delivery.shipments\" في النظام \"Rawabi Retail\" يحتوي على بيانات متعلقة بمرور الشحنات، بما في ذلك معلومات الموظفين والعملاء والعنوان والوقت.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مباشرة وحساسة، مثل أسماء العميل ورقم هاتفه وبيانات الموقع.\n- يوجد 3.6% من بيانات رقم هاتف العميل بصيغة غير موحدة، مما قد يؤدي إلى مشاكل في المعالجة.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من استخدام بيانات الموقع (drop_geo) في هذا الجدول؟\n- هل يتم تشفير أو تغطية بيانات رقم هاتف العميل قبل استخدامها في التحليل؟\n- ما هي سياسات الاحتفاظ بالبيانات في هذا الجدول؟\n\n---\n\n**What it holds**\nThe table \"delivery.shipments\" in the system \"Rawabi Retail\" contains data related to shipment tracking, including employee and customer information, address, and time.\n\n**Privacy points worth attention**\n- The table contains direct personal and sensitive data, such as customer names, phone numbers, and location data.\n- 3.6% of recipient_mobile data is in a non-standard format, which may cause processing issues.\n\n**Open questions for the owner**\n- What is the purpose of using location data (drop_geo) in this table?\n- Is customer phone number data encrypted or masked before being used in analysis?\n- What are the data retention policies for this table?"
+  },
+  {
+   "object": "catalog.table:tracking_points",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 1
+    }
+   },
+   "seconds": 7.69,
+   "body": "**ما يحتويه**\nالجدول \"delivery.tracking_points\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتبع مواقع الموظفين المرتبطة بحركة الشحنات.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل معرف الموظف وبيانات الموقع (الطول والعرض الجغرافي) التي قد تُستخدم لتحديد هوية الأفراد.\n- يوجد تعلقات مع جدول آخر (shipments) مما قد يؤدي إلى تجميع بيانات الموظفين مع معلومات الشحنات.\n- جميع الأعمدة مُعلقة للتدقيق، مما يشير إلى الحاجة إلى مراجعة شاملة لتحديد مستوى الحماية المناسب.\n- البيانات تُعتبر منخفضة القيمة، لكنها تُستخدم لأغراض تشغيلية فقط، مما قد يتطلب تقييمًا إضافيًا لضمان عدم الاستخدام غير المصرح به.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تتبع مواقع الموظفين في هذا الجدول؟\n- من يمكنه الوصول إلى بيانات تتبع الموقع في الجدول؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table \"delivery.tracking_points\" in the system \"Rawabi Retail\" contains information about employee location tracking related to shipment movements.\n\n**Privacy points worth attention**\n- The table contains personal data such as employee ID and location data (latitude and longitude) that could be used to identify individuals.\n- All columns are pending review, indicating the need for a comprehensive assessment to determine the appropriate level of protection.\n- The data is considered low value, but it is used for operational purposes only, which may require additional evaluation to ensure it is not used in unauthorized ways.\n\n**Open questions for the owner**\n- What is the purpose of tracking employee locations in this table?\n- Who can access the location tracking data in this table?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:supplier_invoices",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 1
+    }
+   },
+   "seconds": 5.77,
+   "body": "**ما يحتويه**\nالجدول يحتوي على معلومات مالية مرتبطة بالفواتير المقدمة من الموردين.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات تجارية غير شخصية، لكن بعض القيم غير موحدة أو فارغة.\n- يحتوي الجدول على مفاتيح رئيسيّة وثانوية، مما قد يؤدي إلى تجميع البيانات مع جداول أخرى.\n- بعض القيم مثل vat_amount قد تكون خارج النطاق المعقول.\n- جميع الأعمدة لم تُراجع بعد، مما قد يؤثر على التقييم الأمني.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول فواتير الموردين؟\n- من لديه الوصول إلى هذه البيانات؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table contains financial information related to invoices issued to suppliers.\n\n**Privacy points worth attention**\n- The table contains non-personal business data, but some values are not standardized or empty.\n- The table contains primary and foreign keys, which may lead to data aggregation with other tables.\n- Some values such as vat_amount may be out of the reasonable range.\n- All columns have not been reviewed yet, which may affect the security assessment.\n\n**Open questions for the owner**\n- Who has access to this data?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:suppliers",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 2
+    }
+   },
+   "seconds": 7.84,
+   "body": "**ما يحتويه**\nالجدول \"finance.suppliers\" في النظام \"Rawabi Retail\" يحتوي على معلومات متعلقة بالشركات الموردة، بما في ذلك أسماء الموردين، أرقام الهواتف، البريد الإلكتروني، وتفاصيل الدفع.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مباشرة مثل أسماء الأشخاص المسؤولين، أرقام الهواتف، والبريد الإلكتروني.\n- يوجد 11 عمودًا في حالة مراجعة، مما يشير إلى الحاجة إلى تقييم شامل.\n- يحتوي الجدول على أرقام القيمة المضافة (vat_number) ورقم المنشأة (cr_number) مع فراغات بنسبة 2.7% و2.0% على التوالي.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول \"finance.suppliers\"؟\n- من لديه الوصول إلى بيانات الموردين في الجدول؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول؟\n\n---\n\n**What it holds**\nThe table \"finance.suppliers\" in the system \"Rawabi Retail\" contains information related to supplier companies, including supplier names, phone numbers, email addresses, and payment details.\n\n**Privacy points worth attention**\n- The table contains direct personal data such as contact persons' names, phone numbers, and email addresses.\n- There are 11 columns in pending review, indicating the need for a comprehensive assessment.\n- The table contains VAT numbers (vat_number) and company registration numbers (cr_number) with 2.7% and 2.0% empty values, respectively.\n\n**Open questions for the owner**\n- What is the purpose of the table \"finance.suppliers\"?\n- Who has access to the supplier data in the table?\n- What is the retention period for the data in the table?"
+  },
+  {
+   "object": "catalog.table:departments",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 1
+    }
+   },
+   "seconds": 7.03,
+   "body": "**ما يحتويه**\nالجدول \"hr.departments\" في النظام \"Rawabi Retail\" يحتوي على معلومات تتعلق بالتوظيف، ويحتوي على 6 أعمدة، منها عمود واحد شخصي، وجميع الأعمدة معلقة للتدقيق.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي العمود head_emp_id على معلومات شخصية مباشرة ومرتبطة بموظفين، مما يستدعي مراجعة إضافية.\n- جميع الأعمدة معلقة للتدقيق، مما يشير إلى الحاجة إلى تقييم شامل لتحديد مستوى الحماية المناسب.\n- الجدول مرتبط بجدول employees عبر dept_id، مما قد يزيد من مسؤولية الحماية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول hr.departments؟\n- من لديه الوصول إلى بيانات الموظفين في هذا الجدول؟\n- ما هي مدة الاحتفاظ بالبيانات في هذا الجدول؟\n\n---\n\n**What it holds**\nThe table \"hr.departments\" in the system \"Rawabi Retail\" contains information related to employment, and has 6 columns, one of which is personal, and all columns are pending review.\n\n**Privacy points worth attention**\n- The column head_emp_id contains direct personal information linked to employees, requiring additional review.\n- All columns are pending review, indicating the need for a comprehensive assessment to determine appropriate protection levels.\n- The table is linked to the employees table via dept_id, which may increase protection responsibilities.\n- The PDPL and NDMO classifications are incomplete, which may affect the legal assessment.\n\n**Open questions for the owner**\n- What is the purpose of the hr.departments table?\n- Who has access to employee data in this table?\n- What is the retention period for data in this table?"
+  },
+  {
+   "object": "catalog.table:dependants",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 2,
+     "unsupported_name": 2
+    }
+   },
+   "seconds": 7.13,
+   "body": "**ما يحتويه**\nالجدول \"hr.dependants\" في النظام \"Rawabi Retail\" يحتوي على بيانات الأفراد التابعين لموظفي الشركة، بما في ذلك معلومات الأسرة والهوية.\n\n**نقاط خصوصية تستحق الانتباه**\n- يوجد تعلق مباشر مع جدول \"employees\" عبر مفتاح \"emp_id\"، مما قد يزيد من مسؤولية الخصوصية.\n- لا توجد قيود على البيانات، مما قد يعرضها للاستخدام غير المصرح به.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين بيانات الأفراد التابعين في هذا الجدول؟\n- من لديه الوصول إلى هذه البيانات وما هي سياسات الوصول المُطبقة؟\n- ما هي مدة الاحتفاظ بهذه البيانات وما هي سياسات التخلص منها؟\n\n---\n\n**What it holds**\nThe table \"hr.dependants\" in the system \"Rawabi Retail\" contains data about individuals dependent on employees, including family and identity information.\n\n**Privacy points worth attention**\n- There is a direct link to the \"employees\" table via the \"emp_id\" key, which may increase privacy responsibility.\n- There are no restrictions on the data, which may expose it to unauthorized use.\n\n**Open questions for the owner**\n- What is the purpose of storing dependent individuals' data in this table?\n- Who has access to this data and what are the access policies in place?\n- What is the retention period for this data and what are the data disposal policies?"
+  },
+  {
+   "object": "catalog.table:employees",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 9.06,
+   "body": "**ما يحتويه**\nالجدول \"hr.employees\" في النظام \"Rawabi Retail\" يحتوي على بيانات موظفي الشركة، بما في ذلك معلومات شخصية وحساسة مثل الهويات، والهاتف، والبريد الإلكتروني، والراتب، وبيانات الصحة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات حساسة مثل رقم الهوية الوطنية، ورقم الإقامة، ورقم الجواز، ورقم الiban، وبيانات الصحة.\n- يوجد تواصل مع جداول أخرى مثل \"departments\" و\"payroll\" و\"performance_reviews\"، مما قد يزيد من مساحة البيانات الشخصية.\n- يوجد 1.8% من قيم \"manager_emp_id\" فارغة، مما قد يؤثر على دقة البيانات.\n- يوجد 5.4% من قيم \"mobile\" بصيغة غير موحدة، و2.6% من قيم \"national_id\" لا تجتاز رقم التحقق.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين بيانات الموظفين في الجدول \"hr.employees\"؟\n- من لديه الوصول إلى بيانات الموظفين في الجدول \"hr.employees\"؟\n- ما هي مدة الاحتفاظ ببيانات الموظفين في الجدول \"hr.employees\"؟\n\n---\n\n**What it holds**\nThe table \"hr.employees\" in the system \"Rawabi Retail\" contains employee data of the company, including personal and sensitive information such as identities, phone numbers, email addresses, salary, and health data.\n\n**Privacy points worth attention**\n- The table contains sensitive data such as national ID, iqama number, passport number, iban, and health data.\n- There are relationships with other tables such as \"departments\" and \"payroll\", which may increase the scope of personal data.\n- 1.8% of \"manager_emp_id\" values are empty, which may affect data accuracy.\n- 5.4% of \"mobile\" values are in non-standard format, and 2.6% of \"national_id\" values fail the checksum.\n\n**Open questions for the owner**\n- What is the purpose of storing employee data in the table \"hr.employees\"?\n- Who has access to employee data in the table \"hr.employees\"?\n- What is the retention period for employee data in the table \"hr.employees\"?"
+  },
+  {
+   "object": "catalog.table:payroll",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 2
+    }
+   },
+   "seconds": 7.64,
+   "body": "**ما يحتويه**\nالجدول \"hr.payroll\" في النظام \"Rawabi Retail\" يحتوي على بيانات مالية مرتبطة بالموظفين، بما في ذلك الرواتب والخصومات والتحويلات المصرفية.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل رواتب الموظفين وخصوماتهم وتحويلاتهم المصرفية.\n- يوجد تعلق مباشر مع جدول \"employees\" عبر مفتاح \"emp_id\"، مما قد يزيد من مسؤولية الحماية.\n- البيانات المُعلقة تُصنف كسرية (secret) في NDMO، مما يتطلب إجراءات حماية إضافية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول \"hr.payroll\" وما البيانات التي تُستخدم في التحليل؟\n- ما هي سياسات الوصول إلى البيانات في الجدول \"hr.payroll\"؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول \"hr.payroll\"؟\n\n---\n\n**What it holds**\nThe table \"hr.payroll\" in the system \"Rawabi Retail\" contains financial data related to employees, including salaries, deductions, and bank transfers.\n\n**Privacy points worth attention**\n- The table contains personal data such as employee salaries, deductions, and bank transfers.\n- There is a direct link to the \"employees\" table via the \"emp_id\" key, which may increase protection responsibilities.\n- The pending data is classified as secret in NDMO, requiring additional protection measures.\n\n**Open questions for the owner**\n- What is the purpose of the \"hr.payroll\" table and what data is used in analysis?\n- What are the access policies for data in the \"hr.payroll\" table?\n- What is the retention period for data in the \"hr.payroll\" table?"
+  },
+  {
+   "object": "catalog.table:performance_reviews",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 2
+    }
+   },
+   "seconds": 7.07,
+   "body": "**ما يحتويه**\nالجدول \"hr.performance_reviews\" في النظام \"Rawabi Retail\" يحتوي على تقييمات الأداء للموظفين، ويُعتبر من البيانات الشخصية والسرية.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية وسرية، بما في ذلك تقييمات الأداء ونتائج التحقيق.\n- يحتوي الجدول على مفاتيح رئيسية وثانوية تُعتبر مُعرّفة مباشرة، مما قد يزيد من مخاطر التعرّف على الأفراد.\n- الجدول مرتبط بجدول \"employees\"، مما قد يُستخدم لربط بيانات الموظفين مع تقييماتهم.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول \"hr.performance_reviews\"؟\n- من لديه الوصول إلى البيانات في الجدول \"hr.performance_reviews\"؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table \"hr.performance_reviews\" in the system \"Rawabi Retail\" contains performance evaluations of employees, and is considered personal and secret data.\n\n**Privacy points worth attention**\n- The table contains personal and secret data, including performance evaluations and disciplinary actions.\n- The table contains primary and foreign keys that are considered direct identifiers, which may increase the risk of individual identification.\n- The table is linked to the \"employees\" table, which may be used to link employee data with their performance evaluations.\n\n**Open questions for the owner**\n- What is the purpose of the table \"hr.performance_reviews\"?\n- Who has access to the data in the table \"hr.performance_reviews\"?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:sick_leaves",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 1
+    }
+   },
+   "seconds": 7.51,
+   "body": "**ما يحتويه**\nالجدول \"hr.sick_leaves\" في النظام \"Rawabi Retail\" يحتوي على بيانات متعلقة بفترة الإجازات المرضية للموظفين، بما في ذلك التفاصيل الصحية والموافقة عليها.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات حساسة مرتبطة بالصحة، مثل أيام الإجازة المرضية وسببها ورقم التقرير الطبي.\n- يوجد تعلقات مع جدول \"employees\" عبر مفتاح \"emp_id\"، مما قد يؤدي إلى تجميع بيانات شخصية.\n- البيانات الحرة (free text) تحتوي على بيانات شخصية وحساسة، وقد تحتاج إلى تغطية قبل التحليل.\n- جميع الأعمدة معلقة للتدقيق، مما يشير إلى الحاجة إلى مراجعة شاملة.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين بيانات الإجازات المرضية في هذا الجدول؟\n- من لديه الوصول إلى هذه البيانات وما هي سياسات الوصول المتبعة؟\n- ما هي مدة الاحتفاظ بهذه البيانات وما هي سياسات التخلص منها؟\n\n---\n\n**What it holds**\nThe table \"hr.sick_leaves\" in the system \"Rawabi Retail\" contains data related to employees' sick leave periods, including health details and approval.\n\n**Privacy points worth attention**\n- The table contains sensitive health-related data, such as sick leave days, reasons, and medical report numbers.\n- There are relationships with the \"employees\" table via the \"emp_id\" key, which may lead to personal data aggregation.\n- All columns are pending review, indicating the need for a comprehensive audit.\n\n**Open questions for the owner**\n- What is the purpose of storing sick leave data in this table?\n- Who has access to this data and what are the access policies in place?\n- What is the retention period for this data and what are the data disposal policies?"
+  },
+  {
+   "object": "catalog.table:customers_2015",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 5.6,
+   "body": "**ما يحتويه**\nالجدول يحتوي على بيانات العملاء من عام 2015، ويشمل بيانات شخصية وحساسة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي على بيانات شخصية وحساسة مثل رقم الهوية وتاريخ الميلاد.\n- يحتوي على بيانات غير موحدة لـ تاريخ_الميلاد.\n- لا توجد إجراءات تقييدية أو حماية.\n- جميع السجلات لم تُحدّث منذ أكثر من 3 سنوات.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين بيانات العملاء من عام 2015؟\n- من لديه صلاحية الوصول إلى هذه البيانات؟\n- ما الأسباب التي تجعل البيانات لا تزال مُحتفظ بها رغم تجاوزها مدة الاحتفاظ؟\n\n---\n\n**What it holds**\nThe table contains customer data from 2015, including personal and sensitive information.\n\n**Privacy points worth attention**\n- Contains personal and sensitive data such as national ID and date of birth.\n- Contains non-standard formatted date of birth data.\n- No restrictions or safeguards are in place.\n- All records have not been updated for over 3 years.\n\n**Open questions for the owner**\n- What is the purpose of storing customer data from 2015?\n- Who has access to this data?\n- What are the reasons for keeping this data despite it having exceeded the retention period?"
+  },
+  {
+   "object": "catalog.table:pos_card_log",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 2
+    }
+   },
+   "seconds": 13.06,
+   "body": "**ما يحتويه**\nالجدول 'legacy.pos_card_log' في النظام 'Rawabi Retail' يحتوي على سجلات متعلقة بمعاملات بطاقات الائتمان، ويحتوي على بيانات شخصية ومستوى حماية عالٍ.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على أرقام بطاقات كاملة (محظورة)، مع فشل 2.2% من القيم في رقم التحقق.\n- يحتوي الجدول على بيانات شخصية مباشرة وغير مباشرة، مع عدم وجود غرض أو مالك موثق.\n- جميع الأعمدة معلقة للتدقيق، ولا توجد إجراءات حماية محددة.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين أرقام بطاقات الائتمان الكاملة في هذا الجدول؟\n- من هو المالك المسؤول عن هذا الجدول، وما هي سياسات الوصول إليه؟\n- ما هي مدة الاحتفاظ بهذه البيانات، وما هي الإجراءات المتبعة لحذفها؟\n\n---\n\n**What it holds**\nThe table 'legacy.pos_card_log' in the system 'Rawabi Retail' contains records related to credit card transactions, and includes personal data with a high level of protection.\n\n**Privacy points worth attention**\n- The table contains full card numbers (prohibited), with 2.2% of values failing the checksum.\n- The table contains direct and indirect personal identifiers, with no documented purpose or owner.\n- All columns are pending review, and there are no specific safeguards in place.\n\n**Open questions for the owner**\n- What is the purpose of storing full credit card numbers in this table?\n- Who is the owner of this table, and what are the access policies?\n- What is the retention period for this data, and what are the procedures for deletion?"
+  },
+  {
+   "object": "catalog.table:tmp_import_2019",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 1
+    }
+   },
+   "seconds": 21.19,
+   "body": "**ما يحتويه**\nالجدول يحتوي على بيانات شخصية تخص أشياء، مع وجود مراجعة معلقة على جميع الأعمدة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي على بيانات شخصية مع مستوى حماية مرتفع (NDMO secret) وتحتاج إلى مراجعة.\n- يوجد أعمدة تُعتبر مُعرِّفة مباشرة (direct identifier) مثل الاسم الكامل، رقم الهاتف، الهوية الوطنية، البريد الإلكتروني، والiban.\n- نسبة عالية من البيانات غير موحدة أو فارغة في بعض الأعمدة مثل col_08 وcol_04.\n- لا توجد إجراءات تقييدية أو حماية مُسجلة.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من هذه البيانات؟\n- من يملك هذه البيانات؟\n- ما مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table contains personal data relating to things, with pending reviews on all columns.\n\n**Privacy points worth attention**\n- Contains personal data with a high protection level (NDMO secret) requiring review.\n- High percentage of data is non-standard or empty in some columns such as col_08 and col_04.\n- No restrictions or safeguards are registered.\n\n**Open questions for the owner**\n- What is the purpose of this data?\n- Who owns this data?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:members",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 20.05,
+   "body": "**ما يحتويه**\nالجدول \"loyalty.members\" في النظام \"Rawabi Retail\" يحتوي على بيانات أعضاء برنامج الولاء، بما في ذلك معلومات شخصية مثل الهوية الوطنية، ورقم البطاقة، وبيانات الاتصال.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية منخفضة القيمة بسبب فشل 5.5% من قيم الهوية الوطنية في التحقق.\n- يحتوي الجدول على 8 أعمدة شخصية وجميعها تحتاج إلى مراجعة.\n- يحتوي الجدول على مفاتيح رئيسية وثانوية قد تُستخدم لتحديد الأفراد.\n- يحتوي الجدول على معلومات تُعتبر مباشرة أو غير مباشرة مُعرفة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول \"loyalty.members\"؟\n- من لديه الوصول إلى بيانات الأعضاء في الجدول؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول؟\n\n---\n\n**What it holds**\nThe table 'loyalty.members' in the system 'Rawabi Retail' contains data about loyalty program members, including personal information such as national ID, card number, and contact details.\n\n**Privacy points worth attention**\n- The table contains personal data with reduced value due to 5.5% of national ID values failing the checksum.\n- The table contains 8 personal columns, all of which require review.\n- The table contains primary and foreign keys that may be used to identify individuals.\n- The table contains information that is considered directly or indirectly identifying.\n\n**Open questions for the owner**\n- What is the purpose of the table 'loyalty.members'?\n- Who has access to the member data in the table?\n- What is the retention period for the data in the table?"
+  },
+  {
+   "object": "catalog.table:points_ledger",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 24.33,
+   "body": "**ما يحتويه**\nالجدول \"loyalty.points_ledger\" في النظام \"Rawabi Retail\" يحتوي على سجلات تتعلق بنقاط الولاء، ويُعتبر من البيانات الشخصية والسرية.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل member_id.\n- يوجد ارتباط مع جدول members عبر member_id، مما قد يزيد من مسؤولية الحماية.\n- يحتوي الجدول على بيانات تُعتبر سرية (NDMO confidential) دون وجود إجراءات حماية واضحة.\n- يوجد 1.0% من order_id غير موجودة، مما قد يؤثر على دقة البيانات.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول loyalty.points_ledger؟\n- من لديه الوصول إلى البيانات في هذا الجدول؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table \"loyalty.points_ledger\" in the system \"Rawabi Retail\" contains records related to loyalty points, and is considered personal and confidential data.\n\n**Privacy points worth attention**\n- The table contains personal data such as member_id.\n- There is a relationship with the members table via member_id, which may increase protection responsibilities.\n- The table contains confidential data (NDMO confidential) without clear protection measures.\n- 1.0% of order_id are missing, which may affect data accuracy.\n\n**Open questions for the owner**\n- What is the purpose of the loyalty.points_ledger table?\n- Who has access to the data in this table?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:audience_members",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 20.98,
+   "body": "**ما يحتويه**\nالجدول \"marketing.audience_members\" في النظام \"Rawabi Retail\" يحتوي على بيانات أفراد تُستخدم في الحملات التسويقية.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مباشرة مثل customer_id، email، وmobile.\n- يوجد 4.6% من البيانات في mobile بصيغة غير موحدة.\n- 1.0% من customer_id تشير إلى سجلات غير موجودة.\n- جميع الأعمدة مُعلقة للتدقيق.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الهدف من استخدام هذه البيانات في الحملات التسويقية؟\n- من لديه الوصول إلى هذه البيانات؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table \"marketing.audience_members\" in the system \"Rawabi Retail\" contains data of individuals used in marketing campaigns.\n\n**Privacy points worth attention**\n- The table contains direct personal identifiers such as customer_id, email, and mobile.\n- 4.6% of the mobile data is in a non-standard format.\n- 1.0% of customer_id point to missing records.\n- All columns are pending review.\n\n**Open questions for the owner**\n- What is the purpose of using this data in marketing campaigns?\n- Who has access to this data?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:campaigns",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 20.78,
+   "body": "**ما يحتويه**\nالجدول \"marketing.campaigns\" في النظام \"Rawabi Retail\" يحتوي على معلومات عن الحملات التسويقية، بما في ذلك معلومات عن الميزانية والقنوات والتواريخ.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على معلومات شخصية مثل معرف الموظف (created_by) والتي تُعتبر مُعرّفة مباشرة.\n- يوجد تعلّق مباشر مع جدول \"employees\" عبر معرف الموظف، مما قد يُعرض بيانات الموظفين للخطر.\n- جميع الأعمدة مُعلّقة للتدقيق، مما يشير إلى عدم وجود تقييم كافٍ لمستوى الحماية.\n- البيانات المُعلّقة تشمل معلومات تُعتبر منخفضة المستوى من حيث PDPL وNDMO، لكنها لا تزال تتطلب مراجعة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من تخزين معرف الموظف في جدول الحملات؟\n- هل توجد سياسات واضحة لتحديد مدة الاحتفاظ بالحملات؟\n- هل تم تقييم مستوى الحماية المطلوب لكل عمود قبل إدراجه في الجدول؟\n\n---\n\n**What it holds**\nThe table \"marketing.campaigns\" in the system \"Rawabi Retail\" contains information about marketing campaigns, including budget, channels, and dates.\n\n**Privacy points worth attention**\n- The table contains personal information such as employee ID (created_by), which is a direct identifier.\n- There is a direct link to the \"employees\" table via employee ID, which may expose employee data to risk.\n- All columns are pending review, indicating a lack of adequate privacy assessment.\n- The pending data includes information considered low-level under PDPL and NDMO, but still requires review.\n\n**Open questions for the owner**\n- What is the purpose of storing employee ID in the campaigns table?\n- Are there clear policies defining the retention period for campaigns?\n- Has the required level of protection been assessed for each column before adding it to the table?"
+  },
+  {
+   "object": "catalog.table:consents",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 1
+    }
+   },
+   "seconds": 21.72,
+   "body": "**ما يحتويه**\nالجدول \"marketing.consents\" في النظام \"Rawabi Retail\" يحتوي على بيانات الموافقات الخاصة بالعملاء، ويحتوي على 8 أعمدة منها 6 شخصية، وجميعها تحتاج إلى مراجعة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل customer_id وip_address، والتي قد تُستخدم لتحديد هوية الأفراد.\n- نسبة 15% من السجلات لا تحتوي على موافقة مسجلة، مما قد يعرض البيانات لخطر الاستخدام غير المصرح به.\n- نسبة 8% من القيم في العمود captured_at فارغة، مما قد يؤثر على موثوقية البيانات.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول \"marketing.consents\"؟\n- من لديه الوصول إلى بيانات الموافقات في هذا الجدول؟\n- ما هي سياسة الاحتفاظ بالبيانات في هذا الجدول؟\n\n---\n\n**What it holds**\nThe table 'marketing.consents' in the system 'Rawabi Retail' contains consent data for customers, with 8 columns, 6 of which are personal, and all require review.\n\n**Privacy points worth attention**\n- The table contains personal data such as customer_id and ip_address, which could be used to identify individuals.\n- All columns are marked as 'pending review', indicating that the review has not been completed.\n- 15% of the records do not have recorded consent, which may expose the data to unauthorized use.\n- 8% of the values in the captured_at column are empty, which may affect the reliability of the data.\n\n**Open questions for the owner**\n- What is the purpose of the table 'marketing.consents'?\n- Who has access to the consent data in this table?\n- What is the data retention policy for this table?"
+  },
+  {
+   "object": "catalog.table:daily_store_sales",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_name": 3
+    }
+   },
+   "seconds": 18.81,
+   "body": "**ما يحتويه**\nالجدول يحتوي على معلومات تتعلق ببيع المتاجر اليومي، بما في ذلك معرف المتجر، وتاريخ البيع، وعدد الطلبات، والgross_sales، وقيمة السلة المتوسطة.\n\n**نقاط خصوصية تستحق الانتباه**\n- الجدول يحتوي على مفاتيح أولية وخارجية، مما قد يُستخدم لربط البيانات مع جداول أخرى.\n- لا توجد بيانات شخصية أو حساسة في الأعمدة المُعلنة.\n- الجدول يحتوي على بيانات تجارية قد تُعتبر مُهملة من منظور الخصوصية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول daily_store_sales؟\n- من لديه الوصول إلى هذه البيانات؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table contains information related to daily store sales, including store ID, sales date, number of orders, gross sales, and average basket value.\n\n**Privacy points worth attention**\n- The table contains primary and foreign keys, which may be used to link data with other tables.\n- The table contains business data that may be considered irrelevant from a privacy perspective.\n\n**Open questions for the owner**\n- What is the purpose of the daily_store_sales table?\n- Who has access to this data?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:order_items",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 19.44,
+   "body": "**ما يحتويه**\nالجدول \"sales.order_items\" في النظام \"Rawabi Retail\" يحتوي على معلومات مرتبطة بالطلبات والشراء، بما في ذلك تفاصيل المنتجات والكميات والأسعار.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل product_id و quantity و unit_price و discount_pct و line_total.\n- يوجد تعلقات مع جداول أخرى (orders و products) قد تؤدي إلى تجميع بيانات شخصية.\n- جميع الأعمدة معلقة للتدقيق، مما يستدعي مراجعة شاملة.\n- يوجد 0.6% من قيم quantity خارج النطاق المعقول.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول sales.order_items؟\n- من لديه الوصول إلى البيانات في هذا الجدول؟\n- ما هي مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe table 'sales.order_items' in the system 'Rawabi Retail' contains information related to orders and purchases, including product details, quantities, and prices.\n\n**Privacy points worth attention**\n- The table contains personal data such as product_id, quantity, unit_price, discount_pct, and line_total.\n- There are relationships with other tables (orders and products) that could lead to personal data aggregation.\n- All columns are pending review, requiring a comprehensive audit.\n- 0.6% of quantity values are out of range.\n\n**Open questions for the owner**\n- What is the purpose of the table sales.order_items?\n- Who has access to the data in this table?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:orders",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "unsupported_number": 2
+    }
+   },
+   "seconds": 19.78,
+   "body": "**ما يحتويه**\nالجدول \"sales.orders\" في النظام \"Rawabi Retail\" يحتوي على بيانات الطلبات وتفاصيل المبيعات.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية مثل customer_id وsubtotal وdiscount_amount وvat_amount وtotal_amount وgift_message.\n- يحتوي الجدول على مفاتيح خارجية تربطه بجداول أخرى مثل customers وstores وcustomer_addresses.\n- يوجد 15 عمود في حالة مراجعة، مما يستدعي مراجعة شاملة لتحديد مستوى الحماية المناسب.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من جدول sales.orders؟\n- من لديه الوصول إلى بيانات الجدول؟\n- ما هي مدة الاحتفاظ بالبيانات في الجدول؟\n\n---\n\n**What it holds**\nThe table \"sales.orders\" in the system \"Rawabi Retail\" contains data on orders and sales details.\n\n**Privacy points worth attention**\n- The table contains personal data such as customer_id, subtotal, discount_amount, vat_amount, total_amount, and gift_message.\n- The table contains foreign keys linking it to other tables such as customers, stores, and customer_addresses.\n- There are 15 columns in pending review, requiring a comprehensive review to determine the appropriate level of protection.\n\n**Open questions for the owner**\n- What is the purpose of the table sales.orders?\n- Who has access to the data in the table?\n- What is the retention period for the data in the table?"
+  },
+  {
+   "object": "catalog.table:payments",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 22.24,
+   "body": "**ما يحتويه**\nالجدول 'sales.payments' في النظام 'Rawabi Retail' يحتوي على بيانات مالية تتعلق بعمليات الدفع، ويحتوي على 10 أعمدة، منها 3 شخصية، وجميعها تنتظر مراجعة.\n\n**نقاط خصوصية تستحق الانتباه**\n- تحتوي الأعمدة 'card_last4' و'card_token' على بيانات شخصية تُعتبر مُعرّفة غير مباشرة.\n- الجدول يحتوي على مراجع إلى جدول 'orders' عبر 'order_id'، مما قد يؤدي إلى تجميع بيانات شخصية.\n- جميع الأعمدة تنتظر مراجعة من فريق الخصوصية قبل تحديد مستوى الحماية المناسب.\n- البيانات الشخصية مثل 'amount' و'paid_at' قد تتطلب إجراءات حماية إضافية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض من تخزين بيانات الدفع في هذا الجدول؟\n- من لديه الوصول إلى بيانات الدفع، وما هي الإجراءات المتخذة لضمان سرية هذه البيانات؟\n- ما هي مدة الاحتفاظ بهذه البيانات، وما هي سياسة التخلص منها؟\n\n---\n\n**What it holds**\nThe table 'sales.payments' in the system 'Rawabi Retail' contains financial data related to payment transactions, with 10 columns, 3 of which are personal, and all are pending review.\n\n**Privacy points worth attention**\n- The columns 'card_last4' and 'card_token' contain personal data that is considered an indirect identifier.\n- The table references the 'orders' table via 'order_id', which may lead to the aggregation of personal data.\n- All columns are pending review by the privacy team before determining the appropriate level of protection.\n- Personal data such as 'amount' and 'paid_at' may require additional protective measures.\n\n**Open questions for the owner**\n- What is the purpose of storing payment data in this table?\n- Who has access to payment data, and what measures have been taken to ensure its confidentiality?\n- What is the retention period for this data, and what is the policy for its disposal?"
+  },
+  {
+   "object": "catalog.table:returns",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 19.33,
+   "body": "**ما يحتويه**\nالجدول 'sales.returns' في النظام 'Rawabi Retail' يحتوي على بيانات متعلقة بطلبات الإرجاع، بما في ذلك معلومات شخصية وحساسة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية وحساسة مثل رقم الآيبان وحساب البنوك.\n- يوجد تعلقات مع جداول أخرى قد تؤدي إلى تجميع بيانات شخصية.\n- القيمة المخفضة بسبب صيغة غير موحدة لرقم الآيبان وفشل بعض القيم في التحقق.\n- يوجد نص حر يحتوي بيانات شخصية ويحتاج إلى تغطية قبل التحليل.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين بيانات الإرجاع في هذا الجدول؟\n- من لديه الوصول إلى بيانات الإرجاع والحقول الشخصية؟\n- ما مدة الاحتفاظ بهذه البيانات؟\n\n---\n\n**What it holds**\nThe 'sales.returns' table in the 'Rawabi Retail' system contains data related to return requests, including personal and sensitive information.\n\n**Privacy points worth attention**\n- The table contains personal and sensitive data such as IBAN and bank account numbers.\n- There are relationships with other tables that may lead to the aggregation of personal data.\n- The value is reduced due to non-standard formatting of the IBAN and failed checksum for some values.\n- There is free text containing personal data that needs to be masked before analysis.\n\n**Open questions for the owner**\n- What is the purpose of storing return data in this table?\n- Who has access to return data and the personal fields?\n- What is the retention period for this data?"
+  },
+  {
+   "object": "catalog.table:ticket_messages",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 23.86,
+   "body": "**ما يحتويه**\nالجدول 'support.ticket_messages' في النظام 'Rawabi Retail' يحتوي على رسائل دعم تتعلق بأشياء، ويشمل بيانات شخصية وحساسة.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي العمود 'message_text' على بيانات شخصية حساسة مثل المالي والصحي وأرقام الهوية الرسمية.\n- العمود 'message_id' و'ticket_id' يربطان إلى جداول أخرى، مما قد يزيد من مساحة البيانات الشخصية.\n- جميع الأعمدة معلقة للتدقيق، مما يتطلب مراجعة شاملة قبل التصحيح.\n- لا توجد إجراءات تقييدية محددة على البيانات الحساسة.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين بيانات الأشياء في هذا الجدول؟\n- من لديه الوصول إلى البيانات الشخصية في هذا الجدول؟\n- ما مدة الاحتفاظ بالرسائل المتعلقة بالأشياء؟\n\n---\n\n**What it holds**\nThe table 'support.ticket_messages' in the system 'Rawabi Retail' contains support messages related to things, and includes personal and sensitive data.\n\n**Privacy points worth attention**\n- The 'message_text' column contains personal sensitive data such as financial, health, and official ID information.\n- The 'message_id' and 'ticket_id' columns link to other tables, which may expand the scope of personal data.\n- All columns are pending review, requiring a comprehensive review before correction.\n- There are no specific restriction measures on the sensitive data.\n\n**Open questions for the owner**\n- What is the purpose of storing data about things in this table?\n- Who has access to the personal data in this table?\n- What is the retention period for messages related to things?"
+  },
+  {
+   "object": "catalog.table:tickets",
+   "kind": "catalog.table",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 20.96,
+   "body": "**ما يحتويه**\nالجدول 'support.tickets' في النظام 'Rawabi Retail' يحتوي على تذاكر الدعم الخاصة بالعملاء، ويحتوي على بيانات شخصية وحساسة، مع وجود مراجع إلى جداول أخرى.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الجدول على بيانات شخصية وحساسة، بما في ذلك نص حر يحتوي على بيانات شخصية.\n- يوجد مراجع إلى جداول أخرى مثل 'customers' والتي قد تحتوي على بيانات شخصية.\n- البيانات الحساسة مثل 'body' مُعلنة كـ 'secret' في NDMO، لكن لا توجد إجراءات تقييدية.\n- 5.3% من 'customer_id' فارغة، مما قد يشير إلى مشكلة في جودة البيانات.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض من تخزين بيانات العملاء في هذا الجدول؟\n- هل يتم التحقق من صلاحيات الوصول إلى البيانات الشخصية والحساسة؟\n- ما هي سياسة الاحتفاظ بالبيانات في هذا الجدول؟\n\n---\n\n**What it holds**\nThe table 'support.tickets' in the system 'Rawabi Retail' contains support tickets for customers, including personal and sensitive data, with references to other tables.\n\n**Privacy points worth attention**\n- The table contains personal and sensitive data, including free text with personal information.\n- There are references to other tables such as 'customers' which may contain personal data.\n- Sensitive data like 'body' is marked as 'secret' in NDMO, but there are no restriction measures.\n- 5.3% of 'customer_id' is empty, which may indicate a data quality issue.\n\n**Open questions for the owner**\n- What is the purpose of storing customer data in this table?\n- Is access to personal and sensitive data being verified?\n- What is the data retention policy for this table?"
+  },
+  {
+   "object": "risk.activity:App personalisation",
+   "kind": "risk.activity",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 15.96,
+   "body": "**ما يقوم به**\nيحتوي هذا الكائن على أحداث التطبيق والطلبات التي تُستخدم لاقتراح المنتجات في تطبيق الجوال بناءً على التصفح والمشتريات.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي على بيانات شخصية مثل سلوك المستخدم، الموقع الجغرافي، معرف الجهاز، سجل الشراء، وبريد الإلكتروني.\n- يتم تحليل البيانات في منصة تحليلات سحابية مستضافة في أيرلندا.\n- لا توجد روابط بين مصادر بيانات مختلفة.\n- لا توجد إجراءات تلقائية للاتخاذ القرار.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض الدقيق من تخصيص تجربة التطبيق؟\n- هل يتم منح الوصول إلى البيانات فقط للفرق المعني؟\n- هل تم توثيق مدة الاحتفاظ بالبيانات بشكل كافٍ؟\n\n---\n\n**What it does**\nThis object contains app events and orders used to recommend products in the mobile app based on browsing and purchases.\n\n**Privacy points worth attention**\n- Contains personal data such as user behavior, geolocation, device ID, purchase history, and email.\n- Data is analyzed in a cloud analytics platform hosted in Ireland.\n- No links between datasets from different sources.\n- No automated decisions are involved.\n\n**Open questions for the owner**\n- What is the exact purpose of app personalization?\n- Is access to the data granted only to the relevant team?\n- Has the data retention period been properly documented?"
+  },
+  {
+   "object": "risk.activity:Home delivery with live tracking",
+   "kind": "risk.activity",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 6.55,
+   "body": "**ما يقوم به**\nالنشاط يتعامل مع توصيل الطلبات وعرض موقع السائق المباشر للعميل.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي على بيانات جغرافية شخصية من تطبيق السائقين وخرائط المسار.\n- يتم تجميع بيانات الموقع بشكل تلقائي من خلال هواتف السائقين.\n- لا توجد بيانات حساسة، لكن البيانات الجغرافية قد تُعتبر شخصية.\n- لا توجد ضمانات موثقة للنقل إلى خارج المملكة العربية السعودية.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض الدقيق من مشاركة بيانات الموقع مع مزود الخرائط؟\n- هل يتم التحقق من هوية السائقين قبل إرسال بيانات الموقع؟\n- هل تُستخدم بيانات الموقع لأغراض أخرى غير توصيل الطلبات؟\n\n---\n\n**What it does**\nThe processing activity involves delivering orders and showing customers the driver's live location.\n\n**Privacy points worth attention**\n- Contains personal geolocation data from driver apps and map routing.\n- Location data is collected automatically through driver phones.\n- No sensitive data, but geolocation may be considered personal.\n- No documented transfer safeguards for data sent outside Saudi Arabia.\n\n**Open questions for the owner**\n- What is the exact purpose of sharing location data with the map provider?\n- Is driver identity verified before sending location data?\n- Are location data used for purposes other than order delivery?"
+  },
+  {
+   "object": "risk.activity:Loyalty analytics",
+   "kind": "risk.activity",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 1
+    }
+   },
+   "seconds": 5.52,
+   "body": "**ما يقوم به**\nتحتوي المُعالجة على تحليل بيانات الأعضاء لتقسيمهم وتحديد العروض المناسبة لهم.\n\n**نقاط خصوصية تستحق الانتباه**\n- تتضمن البيانات الشخصية مثل البريد الإلكتروني والهاتف والنقاط والمستوى.\n- لا توجد إجراءات أمان مُعلنة.\n- لا توجد مراجعة مُعلنة من قبل أصحاب البيانات.\n- لا توجد معلومات عن مدة الاحتفاظ بالبيانات.\n\n**أسئلة مفتوحة للمالك**\n- ما هو عدد أصحاب البيانات المُعلنة؟\n- ما هي مدة الاحتفاظ بالبيانات؟\n\n---\n\n**What it does**\nThe processing activity contains analysis of member data to segment them and target appropriate offers.\n\n**Privacy points worth attention**\n- Includes personal data such as email, phone, points, and tier level.\n- No security measures are declared.\n- No data subject review is declared.\n- No information on data retention period is provided.\n\n**Open questions for the owner**\n- What is the legal basis for the processing?\n- What is the number of declared data subjects?\n- What is the data retention period?"
+  },
+  {
+   "object": "risk.activity:Monthly payroll",
+   "kind": "risk.activity",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 7.75,
+   "body": "**ما يقوم به**\nيحتوي هذا الكائن على معلومات مرتبطة بمسير الرواتب الشهري، بما في ذلك الرواتب والبدلات والاشتراكات المخصصة للتأمينات الاجتماعية.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي الملف على بيانات شخصية مثل الاسم الكامل والهوية الوطنية والiban، لكن لا توجد بيانات حساسة.\n- يتم تبادل الملف مع البنك المركزي والتأمينات الاجتماعية، مما يتطلب مراجعة إضافية للاتصالات.\n- الوصول محدود بالدور والاحتياج، لكن لا توجد إجراءات مراقبة مستمرة.\n- لا توجد روابط بين بيانات من مصادر مختلفة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الغرض الدقيق من مشاركة بيانات الرواتب مع البنك المركزي؟\n- هل يتم تقييم مدة الاحتفاظ بالبيانات بشكل دوري؟\n- هل تم توثيق جميع المراجعات المتعلقة بالوصول إلى البيانات؟\n\n---\n\n**What it does**\nThis object contains information related to the monthly payroll, including salaries, allowances, and contributions for social insurance.\n\n**Privacy points worth attention**\n- The file contains personal data such as full name, national ID, and IBAN, but no sensitive data.\n- The file is exchanged with the salary bank and social insurance, requiring additional review of communications.\n- Access is limited by role and need-to-know, but there is no ongoing monitoring.\n- There are no links between data from different sources.\n\n**Open questions for the owner**\n- What is the exact purpose of sharing payroll data with the salary bank?\n- Is the retention period of the data reviewed periodically?\n- Has all the review related to access to the data been documented?"
+  },
+  {
+   "object": "risk.activity:SMS marketing campaigns",
+   "kind": "risk.activity",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 7.18,
+   "body": "**ما يقوم به**\nتحتوي المذكرة على نشاط معالجة البيانات المرتبط بحملات التسويق بالرسائل النصية، حيث يتم إرسال رسائل ترويجية للعملاء الموافقين.\n\n**نقاط خصوصية تستحق الانتباه**\n- تتضمن البيانات الشخصية أرقام الهواتف وحالة الموافقة، ولا توجد بيانات حساسة.\n- تُربط البيانات مع مصادر مختلفة، مما يزيد من مخاطر التجميع.\n- يتم إرسال البيانات عبر بوابة رسائل تُعتبر جهة معالجة.\n- لا توجد إجراءات مراقبة مستمرة أو اتفاقيات مع جهات معالجة.\n\n**أسئلة مفتوحة للمالك**\n- ما الغرض الدقيق من استخدام بيانات المشتريات في بناء الشرائح؟\n- هل يتم التحقق من صلاحيات الوصول للمستخدمين في فريق التسويق؟\n- هل تم توثيق مدة الاحتفاظ بالبيانات بشكل دقيق؟\n\n---\n\n**What it does**\nThe object contains a data processing activity related to SMS marketing campaigns, where promotional messages are sent to opted-in customers.\n\n**Privacy points worth attention**\n- The personal data includes phone numbers and consent status, with no sensitive data.\n- The data is linked to different sources, increasing the risk of aggregation.\n- The data is sent through an SMS gateway, which is considered a processor.\n- There are no ongoing monitoring procedures or agreements with processors.\n\n**Open questions for the owner**\n- What is the exact purpose of using purchase data to build audiences?\n- Is access to the data verified for users in the marketing team?\n- Has the data retention period been accurately documented?"
+  },
+  {
+   "object": "risk.activity:CCTV in stores",
+   "kind": "risk.activity",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {}
+   },
+   "seconds": 8.21,
+   "body": "**ما يقوم به**\nيحتوي هذا الكائن على نشاط معالجة بيانات الكاميرات في الفروع لمنع السرقة وحماية الموظفين والعملاء.\n\n**نقاط خصوصية تستحق الانتباه**\n- يحتوي على بيانات شخصية غير حساسة مثل مقاطع الفيديو والسجلات الحوادث.\n- يتم توصيل البيانات إلى مُعالج أمني خارجي.\n- لا توجد تدابير محددة لتحديد فترة الاحتفاظ بالبيانات.\n- الوصول محدود إلى فريق الأمن فقط.\n\n**أسئلة مفتوحة للمالك**\n- ما هي فترة الاحتفاظ بالبيانات؟\n- هل يتم مراقبة استخدام البيانات بشكل مستمر؟\n- هل توجد سياسات واضحة لتحديد الغرض من معالجة البيانات؟\n\n---\n\n**What it does**\nThis object contains a processing activity of store CCTV cameras to prevent theft and protect staff and customers.\n\n**Privacy points worth attention**\n- Contains non-sensitive personal data such as CCTV footage and incident reports.\n- The data is linked to an external security processor.\n- No specific measures are declared for data retention period.\n- Access is limited to the Loss Prevention team only.\n\n**Open questions for the owner**\n- What is the data retention period?\n- Is the use of data continuously monitored?\n- Are there clear policies defining the purpose of data processing?"
+  },
+  {
+   "object": "risk.activity:Customer support tickets",
+   "kind": "risk.activity",
+   "approach": "qwen3:8b",
+   "generator": "model",
+   "fallback_reason": null,
+   "guard": {
+    "checked": 16,
+    "dropped": {
+     "legal_conclusion": 2
+    }
+   },
+   "seconds": 9.27,
+   "body": "**ما يقوم به**\nتذاكر دعم العملاء تُستخدم لرد طلبات العملاء عبر نظام التذاكر، حيث يكتب العملاء إلى مكتب المساعدة ويقوم الموظفون بالرد.\n\n**نقاط خصوصية تستحق الانتباه**\n- تحتوي التذاكر على بيانات شخصية بما في ذلك معلومات شخصية وبيانات حساسة مثل معلومات الصحة.\n- تُربط التذاكر ببيانات من قاعدة بيانات العملاء، مما يزيد من خطر التجميع.\n- لا توجد إجراءات محددة لحماية البيانات الحساسة.\n\n**أسئلة مفتوحة للمالك**\n- ما هو الهدف الدقيق من تخزين تذاكر الدعم؟\n- من يمكنه الوصول إلى بيانات العملاء في التذاكر؟\n- هل تم تقييم المخاطر المرتبطة بالبيانات الحساسة؟\n\n---\n\n**What it does**\nCustomer support tickets are used to respond to customer requests via a ticketing system, where customers write to the help desk and agents reply.\n\n**Privacy points worth attention**\n- The tickets contain personal data, including sensitive information such as health-related data.\n- Tickets are linked to data from the customer database, increasing the risk of data aggregation.\n- There are no specific safeguards for sensitive data.\n\n**Open questions for the owner**\n- What is the exact purpose of storing support tickets?\n- Who can access customer data in the tickets?\n- Has the risk related to sensitive data been assessed?"
+  }
+ ]
+}

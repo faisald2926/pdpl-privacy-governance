@@ -1,0 +1,64 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.77,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "من يستطيع الوصول إلى بياناتك الشخصية؟",
+    "field": "access_scope"
+   },
+   {
+    "quote": "سلطات الحدود والتأشيرات والهجرة في الدول الأوروبية التي تستخدم نظام EES",
+    "field": "recipients"
+   },
+   {
+    "quote": "سلطات تطبيق القانون في البلدان التي تستخدم نظام EES ويوروبول",
+    "field": "recipients"
+   },
+   {
+    "quote": "قد يتم نقل بياناتك، وفقًا لشروط صارمة، إلى بلد آخر",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "بلد من بلدان الاتحاد الأوروبي أو خارج الاتحاد الأوروبي",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "منظمة دولية (المدرجة في المرفق الأول من اللائحة (الاتحاد الأوروبي) 2017/2226 - منظمة تابعة للأمم المتحدة أو المنظمة الدولية للهجرة أو اللجنة الدولية للصليب الأحمر)",
+    "field": "recipients"
+   },
+   {
+    "quote": "العودة (المادة (41) (1) و(2)، والمادة 42)",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "لأغراض إنفاذ القانون أو كلاهما (المادة 41(6))",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "لن تكون شركات النقل قادرة إلا على التحقق مما إذا كان حاملو تأشيرات الإقامة القصيرة قد استخدموا بالفعل عدد مرات الدخول المُصرح لهم بها بموجب تأشيراتهم",
+    "field": "access_scope"
+   }
+  ],
+  "access_scope": "need_to_know",
+  "data_types": [
+   "passport_number",
+   "national_id",
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "geolocation",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "ip_address",
+   "device_id",
+   "username_or_account",
+   "consent_or_preference"
+  ]
+ }
+}

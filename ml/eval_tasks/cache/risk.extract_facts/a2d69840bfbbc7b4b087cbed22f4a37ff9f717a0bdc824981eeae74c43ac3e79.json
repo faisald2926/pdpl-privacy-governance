@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.49,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Payroll with IBANs",
+    "value": "employees"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "through a bank",
+    "value": "third_party"
+   },
+   {
+    "quote": "through a payroll processor",
+    "value": "third_party"
+   }
+  ]
+ }
+}

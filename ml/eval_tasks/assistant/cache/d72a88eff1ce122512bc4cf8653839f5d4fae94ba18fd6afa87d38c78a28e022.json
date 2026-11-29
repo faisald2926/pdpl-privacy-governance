@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "password", "category": "sensitive", "type_key": "password"}}], "seconds": 1.485, "prompt_tokens": 2124, "output_tokens": 34}

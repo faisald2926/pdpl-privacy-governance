@@ -1,0 +1,26 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 3.37,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity are both low, and no safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن الاحتمال والخطورة منخفضة، ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The use of data for marketing or profiling is a likelihood factor that contributes to the risk level.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف هو عامل احتمال يسهم في مستوى المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is a key factor in determining the risk level.",
+    "ar": "غرض معالجة البيانات غير متوفر، وهو عامل رئيسي في تحديد مستوى المخاطر."
+   }
+  ]
+ }
+}

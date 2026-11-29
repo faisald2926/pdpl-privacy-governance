@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.04,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تحفظ الموارد البشرية ديانة الموظفين",
+    "field": "data_types"
+   },
+   {
+    "quote": "لتخطيط الإجازات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يراها كل موظفي الموارد البشرية والإدارة",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "account_management",
+  "data_types": [
+   "employee_id",
+   "full_name",
+   "date_of_birth",
+   "national_id",
+   "nationality",
+   "gender",
+   "marital_status",
+   "job_info",
+   "performance_or_discipline",
+   "salary_income",
+   "email",
+   "phone",
+   "national_address",
+   "city_region",
+   "postal_code",
+   "iban",
+   "card_number",
+   "transaction_amount",
+   "purchase_history",
+   "loyalty_points"
+  ]
+ }
+}

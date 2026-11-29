@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.66,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"catalog.products\" في النظام \"Rawabi Retail\" يحتوي على معلومات حول المنتجات مثل الأسماء، الأسعار، والتصنيفات.",
+  "about_en": "The table \"catalog.products\" in the system \"Rawabi Retail\" contains information about products such as names, prices, and categories.",
+  "privacy_points_ar": [
+   "جميع الأعمدة غير شخصية، لكن بعضها يحتوي على بيانات مصنفة كسرية (NDMO confidential) مثل product_id و launched_on.",
+   "الجدول مرتبط بجدول آخر (catalog.categories) وجدول مبيعات (sales.order_items)، مما قد يزيد من مسؤولية الحماية.",
+   "جميع الأعمدة معلقة للتدقيق، مما يشير إلى الحاجة إلى مراجعة شاملة لتحديد مستوى الحماية المناسب.",
+   "الوصف باللغة الإنجليزية (description_en) وتفاصيل المنتج (specs) قد تتضمن معلومات إضافية تحتاج إلى تقييم."
+  ],
+  "privacy_points_en": [
+   "All columns are non-personal, but some are classified as confidential (NDMO confidential) such as product_id and launched_on.",
+   "The table is linked to another table (catalog.categories) and a sales table (sales.order_items), which may increase protection responsibilities.",
+   "All columns are pending review, indicating the need for a comprehensive review to determine the appropriate level of protection.",
+   "The English description (description_en) and product details (specs) may contain additional information that needs evaluation."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من الجدول \"catalog.products\"؟",
+   "من لديه الوصول إلى بيانات الجدول \"catalog.products\"؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول \"catalog.products\"؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table \"catalog.products\"?",
+   "Who has access to the data in the table \"catalog.products\"?",
+   "What is the retention period for the data in the table \"catalog.products\"?"
+  ]
+ }
+}

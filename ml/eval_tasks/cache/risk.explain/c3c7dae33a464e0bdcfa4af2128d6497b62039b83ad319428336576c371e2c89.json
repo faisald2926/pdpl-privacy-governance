@@ -1,0 +1,40 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.34,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the likelihood and severity of data exposure remain at moderate levels despite no safeguards being applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن احتمال وشدة تسرب البيانات ما زالاً في مستوى متوسط رغم عدم وجود إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-08"
+    ],
+    "en": "Financial data is involved, which could lead to direct financial loss.",
+    "ar": "البيانات المالية مُشاركة، والتي قد تؤدي إلى خسائر مالية مباشرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "Data is shared with other organizations or entities, increasing the risk of exposure.",
+    "ar": "البيانات مشاركة مع جهات أخرى، مما يزيد من مخاطر التسرب."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is accessed or transferred outside the Kingdom, which is assumed based on unknown information.",
+    "ar": "البيانات تُستخدَم أو تُنقل خارج المملكة، وهذا مفترض بناءً على معلومات غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of data processing is missing, which is required to finalize the assessment.",
+    "ar": "غرض معالجة البيانات غير متوفر، وهو ضروري لتحديد المخاطر بشكل نهائي."
+   }
+  ]
+ }
+}

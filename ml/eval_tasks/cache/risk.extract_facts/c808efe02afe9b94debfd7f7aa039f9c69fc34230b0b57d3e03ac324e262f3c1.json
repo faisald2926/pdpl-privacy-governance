@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.29,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "recipients",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "access_scope",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

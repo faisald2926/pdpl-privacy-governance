@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.81,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "video protection system",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "video recorded images (real time and recorded sequences) with time, date and location of people and vehicles",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "prevent, deter or manage possible threats to order and security",
+   "value": true
+  }
+ }
+}

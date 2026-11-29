@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.78,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "a US vendor",
+    "name": "US vendor",
+    "role": "processor",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "analysed by a US vendor",
+   "value": true
+  },
+  "transfer_countries": [
+   {
+    "quote": "US vendor",
+    "value": "United States"
+   }
+  ]
+ }
+}

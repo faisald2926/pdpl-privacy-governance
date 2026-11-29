@@ -1,0 +1,1 @@
+{"content": "لإجابة هذا السؤال، نحتاج إلى معرفة التقييم المتعلق بالنشاط \"التوصيل المنزلي\" من حيث المخاطر المتأصلة وال_residual. إليك الخطوات التي سنقوم بها:", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "التوصيل المنزلي"}}], "seconds": 1.879, "prompt_tokens": 2140, "output_tokens": 77}

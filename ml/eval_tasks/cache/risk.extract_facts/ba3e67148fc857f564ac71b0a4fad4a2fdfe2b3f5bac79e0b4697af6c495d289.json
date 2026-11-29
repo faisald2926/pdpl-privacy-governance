@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.22,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "children with hepatitis B and C",
+    "value": "patients"
+   },
+   {
+    "quote": "household contacts of infected children",
+    "value": "patients"
+   },
+   {
+    "quote": "infected children",
+    "value": "patients"
+   },
+   {
+    "quote": "childhood hepatitis B and C",
+    "value": "patients"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "from the providers of health and care services",
+    "value": "third_party"
+   },
+   {
+    "quote": "from laboratories that process hepatitis test results",
+    "value": "third_party"
+   }
+  ]
+ }
+}

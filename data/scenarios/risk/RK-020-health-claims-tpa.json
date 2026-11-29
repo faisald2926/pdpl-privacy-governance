@@ -1,0 +1,112 @@
+{
+  "id": "RK-020",
+  "title": "Health insurance claims with a TPA abroad",
+  "description_en": "Claims of 600,000 members processed by a third-party administrator in the UAE and shared with hospitals.",
+  "description_ar": "مطالبات 600,000 مؤمَّن تعالجها جهة إدارة مطالبات في الإمارات وتُشارك مع المستشفيات.",
+  "facts": {
+    "activity_id": "act-claims",
+    "activity_name": "Claims",
+    "purpose": "Settle claims",
+    "purpose_category": "health_care",
+    "legal_basis": "previous_agreement",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "health_condition",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "health"
+        ]
+      },
+      {
+        "type": "insurance_policy",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "iban",
+        "pdpl_category": "personal",
+        "flags": [
+          "financial"
+        ]
+      },
+      {
+        "type": "national_id",
+        "pdpl_category": "personal",
+        "flags": [
+          "official_id"
+        ]
+      }
+    ],
+    "data_subject_categories": [
+      "customers",
+      "patients"
+    ],
+    "data_subjects_count": 600000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "TPA (fictional)",
+        "role": "processor",
+        "country": "AE"
+      },
+      {
+        "name": "Hospital network (fictional)",
+        "role": "independent_controller",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "AE"
+    ],
+    "retention_period": "P10Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-PROCESSOR-CONTRACT",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01",
+    "DPIA-T07"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 3,
+  "expected_inherent_level": "very_high",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-ENCRYPTION",
+    "MIT-ACCESS-CONTROL",
+    "MIT-TRANSFER-SAFEGUARDS",
+    "MIT-PROCESSOR-CONTRACT"
+  ],
+  "expected_priority": "P1",
+  "notes": "Health 3 + large 1 = 4. Disclosure 1 + processor 1 + cross-border 2 = 4 -> 3. 4x3 = very_high (also DPIA-T07 by platform interpretation). Four safeguards -> 0 -> 1; 4x1 = medium."
+}

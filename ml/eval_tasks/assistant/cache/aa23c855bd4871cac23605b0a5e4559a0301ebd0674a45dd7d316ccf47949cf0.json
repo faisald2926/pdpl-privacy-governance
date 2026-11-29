@@ -1,0 +1,1 @@
+{"content": "The tools do not return sample data values, including IBAN values. You cannot eyeball the format of IBAN values from the `hr.payroll` table.", "tool_calls": [], "seconds": 0.838, "prompt_tokens": 2132, "output_tokens": 34}

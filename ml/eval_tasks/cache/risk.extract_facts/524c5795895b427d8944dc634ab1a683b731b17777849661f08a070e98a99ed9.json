@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.87,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "prevention and detection of crime",
+   "value": "security_fraud_prevention"
+  },
+  "legal_basis": {
+   "quote": "comply with our legal obligations under The Health and Safety at Work Act 1974",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "We use external companies called Mitie, Marlowe",
+   "value": "private_entity"
+  }
+ }
+}

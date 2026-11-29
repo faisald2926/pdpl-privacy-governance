@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.82,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "determine the downstream collection function best suited to resolve the case",
+   "value": "assistive"
+  },
+  "new_technology": {
+   "quote": "predictive models within the Blaze Advisor rules engine",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "systematically direct unfiled tax return and/or unpaid tax assessment cases",
+   "value": true
+  }
+ }
+}

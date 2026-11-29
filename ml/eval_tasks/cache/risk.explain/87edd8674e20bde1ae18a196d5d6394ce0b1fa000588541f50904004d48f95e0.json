@@ -1,0 +1,43 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.16,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the processing involves sensitive data and datasets from different sources are linked.",
+  "summary_ar": "الخطر الخفي هو متوسط لأن المعالجة تشمل بيانات حساسة وبيانات من مصادر مختلفة مُرتبطة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "Processing of sensitive data, including health data, which is considered serious because it involves personal information that requires extra controls.",
+    "ar": "معالجة بيانات حساسة، بما في ذلك بيانات الصحة، والتي تُعتبر جسيمة لأنها تشمل معلومات شخصية تتطلب إجراءات إضافية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "Collecting and linking datasets from different sources increases the risk because it may lead to identifying individuals without their knowledge.",
+    "ar": "جمع وربط بيانات من مصادر مختلفة يزيد من الخطر لأنه قد يؤدي إلى تحديد الأفراد دون علمهم."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from someone other than the data subject may not be known to the people involved, increasing the risk of unintended use.",
+    "ar": "البيانات المستمدة من شخص غير مُستفيد البيانات قد لا تكون معروفة للأشخاص المُ牵涉، مما يزيد من خطر الاستخدام غير المقصود."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is a required fact to fully assess the risk.",
+    "ar": "غائب هدف المعالجة، وهو حقيقة ضرورية لتقييم الخطر بشكل كامل."
+   }
+  ]
+ }
+}

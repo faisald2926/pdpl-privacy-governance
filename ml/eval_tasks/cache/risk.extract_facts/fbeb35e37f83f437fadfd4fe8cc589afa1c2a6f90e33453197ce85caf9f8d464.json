@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.72,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "1.5 million visitors",
+    "value": "website_visitors"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "1.5 million",
+   "value": 1500000
+  },
+  "large_scale": {
+   "quote": "1.5 million",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "US analytics provider",
+    "value": "third_party"
+   }
+  ]
+ }
+}

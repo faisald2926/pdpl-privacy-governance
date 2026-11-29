@@ -1,0 +1,37 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.07,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "sends weekly promotional SMS messages",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "opted in",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "about 80,000 loyalty members",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "SMS gateway provider is based in the UAE",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "SMS gateway provider is based in the UAE",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "marketing",
+  "legal_basis": "consent",
+  "data_subjects_count": 80000,
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "AE"
+  ]
+ }
+}

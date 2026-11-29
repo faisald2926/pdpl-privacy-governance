@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.69,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "AI-based DLP continuously scans",
+    "field": "new_technology"
+   },
+   {
+    "quote": "4,000 employees' emails",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "flags messages for review",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "employees' emails",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_subjects_count": 4000,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_types": [
+   "email"
+  ]
+ }
+}

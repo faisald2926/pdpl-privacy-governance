@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.42,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "you take your test",
+    "value": "customers"
+   },
+   {
+    "quote": "your driving instructor’s personal reference number",
+    "value": "customers"
+   },
+   {
+    "quote": "your theory test certificate pass number",
+    "value": "customers"
+   },
+   {
+    "quote": "payment details",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "if you have any",
+   "value": 1
+  },
+  "large_scale": {
+   "quote": "if you have any",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "you say you have any",
+    "value": "data_subject"
+   },
+   {
+    "quote": "provided by DVLA",
+    "value": "third_party"
+   },
+   {
+    "quote": "you take your test",
+    "value": "data_subject"
+   },
+   {
+    "quote": "you choose to give it",
+    "value": "data_subject"
+   },
+   {
+    "quote": "you take your test",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

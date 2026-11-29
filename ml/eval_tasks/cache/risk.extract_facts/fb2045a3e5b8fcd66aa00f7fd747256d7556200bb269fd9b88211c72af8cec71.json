@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.55,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Security staff review CCTV footage",
+    "field": "data_subjects"
+   },
+   {
+    "quote": "recordings are overwritten after 30 days",
+    "field": "retention_period"
+   },
+   {
+    "quote": "not shared with anyone outside the company",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "retention_period": "P30D",
+  "access_scope": "need_to_know",
+  "data_types": [
+   "geolocation",
+   "timestamp",
+   "photo"
+  ]
+ }
+}

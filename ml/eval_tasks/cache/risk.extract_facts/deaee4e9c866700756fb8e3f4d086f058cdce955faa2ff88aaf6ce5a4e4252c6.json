@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.44,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "أرفق الفريق ضمانات نقل رغم أن البيانات لا تخرج من المملكة",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "تسجيل في فعالية عبر جهة تذاكر محلية",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "أرفق الفريق ضمانات نقل رغم أن البيانات لا تخرج من المملكة",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "أرفق الفريق ضمانات نقل رغم أن البيانات لا تخرج من المملكة",
+   "value": false
+  }
+ }
+}

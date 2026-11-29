@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.97,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الإبلاغ عن الأمراض المُعدية والسرطان والأمراض الأخرى",
+    "value": "patients"
+   },
+   {
+    "quote": "الإبلاغ عن الولادات والوفيّات",
+    "value": "patients"
+   },
+   {
+    "quote": "الخدمات الصحية الأخرى أو وكالات إنفاذ القانون",
+    "value": "patients"
+   },
+   {
+    "quote": "سلامة طفل أو شاب صغير أو سلامته أو رفاهيته",
+    "value": "patients"
+   },
+   {
+    "quote": "المعلومات الصحية الخاصة بك مطلوبة كأدلة في المحكمة",
+    "value": "patients"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "الوكالات الحكومية",
+    "value": "third_party"
+   },
+   {
+    "quote": "الباحثين الذين يجرون مشاريع بحثية",
+    "value": "third_party"
+   },
+   {
+    "quote": "الخدمات الصحية الأخرى أو وكالات إنفاذ القانون",
+    "value": "third_party"
+   },
+   {
+    "quote": "التقيّد بمذكرة تقديم معلومات أو مذكرة تفتيش",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

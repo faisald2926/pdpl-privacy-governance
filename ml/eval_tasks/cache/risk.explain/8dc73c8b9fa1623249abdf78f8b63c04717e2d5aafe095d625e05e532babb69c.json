@@ -1,0 +1,67 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 10.03,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن مستوى المخاطر الأصلي كان مرتفع جداً ولم تُستخدم أي إجراءات وقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The data includes sensitive information, security/criminal data, or health data, which are considered severe risks.",
+    "ar": "تشمل البيانات معلومات حساسة أو بيانات الأمن/الجرائم أو بيانات الصحة، والتي تُعتبر مخاطر خطيرة."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The data may be transferred outside the Kingdom, retained indefinitely, or continuously monitored, which increases the risk.",
+    "ar": "قد تُنقل البيانات خارج المملكة أو تُحتفظ بها إلى الأبد أو تُراقب بشكل مستمر، مما يزيد المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-07",
+     "LIK-09"
+    ],
+    "en": "The use of new technology and marketing/profiling activities introduces unknown risks.",
+    "ar": "استخدام التكنولوجيا الجديدة واستخدام البيانات للتسويق أو التصنيف يُحدث مخاطر غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T04",
+     "DPIA-T05"
+    ],
+    "en": "The processing involves sensitive data, linking datasets, continuous monitoring, or new technologies, which are DPIA triggers.",
+    "ar": "المعالجة تشمل بيانات حساسة أو ربط قواعد بيانات أو مراقبة مستمرة أو استخدام تكنولوجيا جديدة، وهي محفزات لإجراء تقييم تأثير خاص."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Automated decisions and likely serious harm to privacy are also DPIA triggers.",
+    "ar": "القرارات الآلية والمخاطر المحتملة الخطيرة على الخصوصية هي أيضًا محفزات لإجراء تقييم تأثير خاص."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "recipients",
+     "data_subjects_count",
+     "transfers_outside_ksa"
+    ],
+    "en": "Missing facts such as purpose, recipients, number of individuals, and transfers outside the Kingdom are required to finalize the assessment.",
+    "ar": "الحقائق المفقودة مثل الغرض، والمستلمين، وعدد الأفراد، ونقل البيانات خارج المملكة مطلوبة لتحديد التقييم النهائي."
+   }
+  ]
+ }
+}

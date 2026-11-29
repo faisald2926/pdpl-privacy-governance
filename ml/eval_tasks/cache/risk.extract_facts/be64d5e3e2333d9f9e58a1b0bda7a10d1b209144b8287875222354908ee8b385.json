@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.46,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "provide better service",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "keep an accurate record of calls",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "we",
+   "value": "private_entity"
+  }
+ }
+}

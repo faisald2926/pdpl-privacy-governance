@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.83,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the processing of sensitive and health data remains at a medium risk even without safeguards.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو متوسط لأن معالجة البيانات الحساسة والصحية ما زالت تشكل مخاطر متوسطة حتى بدون إجراءات أمان.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Processing of sensitive data (as defined in PDPL Art. 1(11)) increases the severity of the risk.",
+    "ar": "معالجة البيانات الحساسة (بحسب المادة 1(11) من PDPL) تزيد من شدة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-04"
+    ],
+    "en": "Health data (PDPL Art. 1(13)) is being processed, which requires extra controls under Art. 23.",
+    "ar": "البيانات الصحية (المادة 1(13) من PDPL) تُعالج، والتي تتطلب إجراءات إضافية بموجب المادة 23."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "The likelihood is high because processors handle the data on the controller's behalf.",
+    "ar": "الاحتمال مرتفع لأن المُعالجين يتعاملون مع البيانات نيابة عن المُسيطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01"
+    ],
+    "en": "A DPIA is required because sensitive data is being processed.",
+    "ar": "يجب إجراء تقييم تأثير خاص (DPIA) لأن البيانات الحساسة تُعالج."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "No safeguards were applied, so the residual level is the same as the inherent level.",
+    "ar": "لم تُستخدم أي إجراءات أمان، لذلك مستوى المخاطر المتبقي هو نفسه مستوى المخاطر الأصلية."
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Review priority is P3, which means it is a medium priority for review.",
+    "ar": "مستوى الأولوية للتدقيق هو P3، مما يعني أن هذا يُعتبر أولوية متوسطة للتدقيق."
+   }
+  ]
+ }
+}

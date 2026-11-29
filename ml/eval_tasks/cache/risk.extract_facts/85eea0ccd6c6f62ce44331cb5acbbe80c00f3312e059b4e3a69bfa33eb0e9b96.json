@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.3,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "This system collects and maintains records associated with the operations of the Goddard Child Development Center",
+    "field": "data_types"
+   },
+   {
+    "quote": "Data within the Procare system contain information about children (name, date of birth, medical records, disabilities, attendance, etc.)",
+    "field": "data_types"
+   },
+   {
+    "quote": "Data within the Procare system contain information about parents (names, home address, payment information, etc.)",
+    "field": "data_types"
+   },
+   {
+    "quote": "Data within the Procare system contain information about employees (home information educational records, payroll information, etc.)",
+    "field": "data_types"
+   },
+   {
+    "quote": "This data is used for required State of Maryland child registration requirements for education institutions in managing educational records for certified pre-school and kindergarten programs",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers",
+   "employees",
+   "job_applicants",
+   "patients",
+   "students",
+   "business_contacts"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "medical_record_number",
+   "disability",
+   "national_address",
+   "phone",
+   "email",
+   "national_id",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "education",
+   "salary_income",
+   "employee_id",
+   "job_info"
+  ]
+ }
+}

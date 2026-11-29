@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.28,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات الرواتب الخاصة بـ 6328 موظف في نظام 'Rawabi Retail'.",
+  "about_en": "This table contains payroll data for 6328 employees in the 'Rawabi Retail' system.",
+  "privacy_points_ar": [
+   "حماية البيانات الشخصية الحساسة (مثل تفاصيل الحساب المصرفي).",
+   "التحقق من وجود روابط مع جداول أخرى تحتوي على بيانات حساسة.",
+   "التأكد من وجود ضوابط أمان مناسبة لحماية البيانات."
+  ],
+  "privacy_points_en": [
+   "Protect sensitive personal data (such as bank account details).",
+   "Check for links to other tables containing sensitive data.",
+   "Ensure appropriate security controls are in place to protect data."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات المفقودة أو غير الواضحة في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy for this table?",
+   "What data is missing or unclear in this table?"
+  ]
+ }
+}

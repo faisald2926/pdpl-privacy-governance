@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.5,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'catalog.categories' في نظام 'Rawabi Retail' يحتوي على 41 صفًا من البيانات غير الشخصية للأعمال.",
+  "about_en": "The 'catalog.categories' table in the 'Rawabi Retail' system contains 41 rows of non-personal business data.",
+  "privacy_points_ar": [
+   "عدد الأعمدة التي تحتاج إلى مراجعة: 5",
+   "لا توجد بيانات حساسة",
+   "لا توجد بيانات شخصية",
+   "لا توجد بيانات قيد المراجعة"
+  ],
+  "privacy_points_en": [
+   "Number of columns needing review: 5",
+   "No sensitive data",
+   "No personal data",
+   "No data under review"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات؟",
+   "ما هي البيانات المفقودة أو غير الواضحة؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy?",
+   "What data is missing or unclear?"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.74,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'catalog.products' في نظام 'Rawabi Retail' يحتوي على 1224 صفًا من بيانات غير شخصية تتعلق بالمنتجات في كتالوج الأعمال.",
+  "about_en": "The 'catalog.products' table in the 'Rawabi Retail' system contains 1224 rows of non-personal data related to products in the business catalog.",
+  "privacy_points_ar": [
+   "عدد الأعمدة التي لم يتم مراجعتها بعد: 13",
+   "لا توجد بيانات حساسة أو معلومات تعريفية شخصية في الجدول",
+   "الجدول يحتوي على مفاتيح خارجية تربط بجدولين آخرين"
+  ],
+  "privacy_points_en": [
+   "There are 13 columns that are still pending review",
+   "The table does not contain sensitive or personally identifiable data",
+   "The table has foreign keys that link to two other tables"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'catalog.products'؟",
+   "ما هي سياسة الاحتفاظ بالبيانات لهذا الجدول؟",
+   "ما هي البيانات التي لم يتم مراجعتها بعد في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'catalog.products' table?",
+   "What is the retention policy for this table?",
+   "What data in this table is still pending review?"
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 22.15,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is very high and the residual level after safeguards is medium. The review priority is P1 and a DPIA is required. DPIA triggers include processing of sensitive data, new technologies, automated decisions, and likely serious harm to privacy. Severity factors include sensitive data, health data, and large-scale processing. Likelihood factors include processors handling data on behalf of the controller, data being accessed outside the Kingdom, and new technology with less-known m",
+  "summary_ar": "المستوى الجوهري عالي جدًا والمستوى المتبقي بعد الإجراءات الوقائية متوسط. أولوية المراجعة P1 ويتطلب إجراء تقييم تأثير حماية البيانات. عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة، استخدام التقنيات الجديدة، اتخاذ القرارات الآلية، والأضرار المحتملة للخصوصية. عوامل الخطورة تشمل البيانات الحساسة، البيانات الصحية، والمعالجة واسعة النطاق. عوامل الاحتمالية تشمل المعالجين الذين يتعاملون مع البيانات نيابة عن المتحكم، البيانات التي يتم الوصول إليها خارج المملكة، والتكنولوجيا الجديدة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "DPIA triggers: Processing of sensitive data, new technologies, automated decisions, and likely serious harm to privacy.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة، استخدام التقنيات الجديدة، اتخاذ القرارات الآلية، والأضرار المحتملة للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-A1"
+    ],
+    "en": "Severity factors: Sensitive data as defined in PDPL Art. 1(11), Health data (PDPL Art. 1(13); extra controls in Art. 23), Large-scale processing: more people affected (threshold is a platform parameter).",
+    "ar": "عوامل الخطورة تشمل البيانات الحساسة كما هو معرف في المادة 1(11) من قانون حماية البيانات الشخصية، البيانات الصحية (المادة 1(13) من قانون حماية البيانات الشخصية؛ ضوابط إضافية في المادة 23)، والمعالجة واسعة النطاق: المزيد من الأشخاص يتأثرون (العتبة هي معلمة على المنصة)."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-07",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Likelihood factors: Processors handle the data on the controller's behalf, Data is transmitted or accessed outside the Kingdom, New technology with less-known failure modes, Encryption at rest and in transit, Role-based, need-to-know access with logging and periodic review, Documented safeguards for data transmission approved by the specialist, Processor agreement with IR Art. 17 clauses and periodic compliance checks, Pseudonymisation of direct identifiers, keys kept separately.",
+    "ar": "عوامل الاحتمالية تشمل المعالجين الذين يتعاملون مع البيانات نيابة عن المتحكم، البيانات التي يتم نقلها أو الوصول إليها خارج المملكة، التكنولوجيا الجديدة ذات أنماط الفشل الأقل معرفة، التشفير في حالة الراحة وأثناء النقل، الوصول بناءً على الأدوار، مع تسجيل دوري ومراجعة دورية، إجراءات آمنة موثقة لنقل البيانات معتمدة من قبل المتخصص، اتفاقية المعالج مع بنود IR Art. 17 وفحوصات الامتثال الدورية، التجهيل المباشر للمعرفات، المفاتيح محفوظة بشكل منفصل."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL",
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PROCESSOR-CONTRACT",
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Safeguards applied: Encryption at rest and in transit, Role-based, need-to-know access with logging and periodic review, Documented safeguards for data transmission approved by the specialist, Processor agreement with IR Art. 17 clauses and periodic compliance checks, Pseudonymisation of direct identifiers, keys kept separately.",
+    "ar": "الإجراءات الوقائية المطبقة: التشفير في حالة الراحة وأثناء النقل، الوصول بناءً على الأدوار، مع تسجيل دوري ومراجعة دورية، إجراءات آمنة موثقة لنقل البيانات معتمدة من قبل المتخصص، اتفاقية المعالج مع بنود IR Art. 17 وفحوصات الامتثال الدورية، التجهيل المباشر للمعرفات، المفاتيح محفوظة بشكل منفصل."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "DPIA triggers: Processing of sensitive data, new technologies, automated decisions, and likely serious harm to privacy.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة، استخدام التقنيات الجديدة، اتخاذ القرارات الآلية، والأضرار المحتملة للخصوصية."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-04",
+     "SEV-A1"
+    ],
+    "en": "Severity factors: Sensitive data as defined in PDPL Art. 1(11), Health data (PDPL Art. 1(13); extra controls in Art. 23), Large-scale processing: more people affected (threshold is a platform parameter).",
+    "ar": "عوامل الخطورة تشمل البيانات الحساسة كما هو معرف في المادة 1(11) من قانون حماية البيانات الشخصية، البيانات الصحية (المادة 1(13) من قانون حماية البيانات الشخصية؛ ضوابط إضافية في المادة 23)، والمعالجة واسعة النطاق: المزيد من الأشخاص يتأثرون (العتبة هي معلمة على المنصة)."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03",
+     "LIK-07",
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Likelihood factors: Processors handle the data on the controller's behalf, Data is transmitted or accessed outside the Kingdom, New technology with less-known failure modes, Encryption at rest and in transit, Role-based, need-to-know access with logging and periodic review, Documented safeguards for data transmission approved by the specialist, Processor agreement with IR Art. 17 clauses and periodic compliance checks, Pseudonymisation of direct identifiers, keys kept separately.",
+    "ar": "عوامل الاحتمالية تشمل المعالجين الذين يتعاملون مع البيانات نيابة عن المتحكم، البيانات التي يتم نقلها أو الوصول إليها خارج المملكة، التكنولوجيا الجديدة ذات أنماط الفشل الأقل معرفة، التشفير في حالة الراحة وأثناء النقل، الوصول بناءً على الأدوار، مع تسجيل دوري ومراجعة دورية، إجراءات آمنة موثقة لنقل البيانات معتمدة من قبل المتخصص، اتفاقية المعالج مع بنود IR Art. 17 وفحوصات الامتثال الدورية، التجهيل المباشر للمعرفات، المفاتيح محفوظة بشكل منفصل."
+   }
+  ]
+ }
+}

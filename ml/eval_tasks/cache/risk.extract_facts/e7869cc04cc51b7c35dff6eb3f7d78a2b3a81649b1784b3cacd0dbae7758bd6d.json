@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.72,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "مواقع 3,000 سائق",
+    "value": "geolocation"
+   }
+  ]
+ }
+}

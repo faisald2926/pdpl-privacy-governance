@@ -1,0 +1,65 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.68,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Linking datasets from different sources increases the risk because it can lead to more detailed personal information being combined.",
+    "ar": "ربط قواعد بيانات من مصادر مختلفة يزيد المخاطر لأنه يمكن أن يؤدي إلى دمج معلومات شخصية أكثر تفصيلًا."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05",
+     "continuous_monitoring"
+    ],
+    "en": "Continuous monitoring of individuals is a high-risk factor because it involves tracking people over time.",
+    "ar": "مراقبة الأفراد بشكل مستمر هي عامل مخاطر مرتفع لأنها تتضمن تتبع الأفراد على مدار الوقت."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07",
+     "new_technology"
+    ],
+    "en": "Using new technology increases the risk because it may have unknown failure modes that could affect privacy.",
+    "ar": "استخدام التكنولوجيا الجديدة يزيد المخاطر لأنها قد تحتوي على أوضاع فشل غير معروفة قد تؤثر على الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2",
+     "automated_decisions"
+    ],
+    "en": "Automated decisions without human review are a high-risk factor because they can affect people without transparency.",
+    "ar": "القرارات الآلية دون مراجعة بشرية هي عامل مخاطر مرتفع لأنها قد تؤثر على الأفراد دون شفافية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-09",
+     "serious_harm_likely"
+    ],
+    "en": "The risk is very high because there is a likelihood of serious harm to privacy, which is a key factor in the assessment.",
+    "ar": "المخاطر مرتفعة جداً لأن هناك احتمال كبير لضرر جسيم للخصوصية، وهو عامل رئيسي في التقييم."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "transfers_outside_ksa"
+    ],
+    "en": "Data being transferred or accessed outside the Kingdom increases the risk because it may not be adequately protected.",
+    "ar": "نقل البيانات أو الوصول إليها خارج المملكة يزيد المخاطر لأنها قد لا تكون محمية بشكل كافٍ."
+   }
+  ]
+ }
+}

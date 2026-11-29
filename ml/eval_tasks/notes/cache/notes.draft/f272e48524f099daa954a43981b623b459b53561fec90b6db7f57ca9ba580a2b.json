@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 15.96,
+ "ok": true,
+ "output": {
+  "about_ar": "يحتوي هذا الكائن على أحداث التطبيق والطلبات التي تُستخدم لاقتراح المنتجات في تطبيق الجوال بناءً على التصفح والمشتريات.",
+  "about_en": "This object contains app events and orders used to recommend products in the mobile app based on browsing and purchases.",
+  "privacy_points_ar": [
+   "يحتوي على بيانات شخصية مثل سلوك المستخدم، الموقع الجغرافي، معرف الجهاز، سجل الشراء، وبريد الإلكتروني.",
+   "يتم تحليل البيانات في منصة تحليلات سحابية مستضافة في أيرلندا.",
+   "لا توجد روابط بين مصادر بيانات مختلفة.",
+   "لا توجد إجراءات تلقائية للاتخاذ القرار."
+  ],
+  "privacy_points_en": [
+   "Contains personal data such as user behavior, geolocation, device ID, purchase history, and email.",
+   "Data is analyzed in a cloud analytics platform hosted in Ireland.",
+   "No links between datasets from different sources.",
+   "No automated decisions are involved."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض الدقيق من تخصيص تجربة التطبيق؟",
+   "هل يتم منح الوصول إلى البيانات فقط للفرق المعني؟",
+   "هل تم توثيق مدة الاحتفاظ بالبيانات بشكل كافٍ؟"
+  ],
+  "open_questions_en": [
+   "What is the exact purpose of app personalization?",
+   "Is access to the data granted only to the relevant team?",
+   "Has the data retention period been properly documented?"
+  ]
+ }
+}

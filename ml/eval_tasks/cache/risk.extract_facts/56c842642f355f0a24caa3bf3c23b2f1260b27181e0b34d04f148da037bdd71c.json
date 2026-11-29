@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.66,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "وسنقوم بعد ذلك بالتخلص من هذه البيانات بطريقة آمنة",
+   "value": "حتى تنتهي الحاجة إليها"
+  },
+  "access_scope": {
+   "quote": "من خلال منسوبي الهيئة، أو بوساطة مندوبيها",
+   "value": "need_to_know"
+  }
+ }
+}

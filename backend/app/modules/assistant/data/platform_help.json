@@ -1,0 +1,150 @@
+{
+  "version": "1",
+  "note": "Curated, bilingual answers about how Athar works. Written from docs/architecture.md and the module specs; keep them in step when those change.",
+  "topics": [
+    {
+      "key": "connection_pipeline",
+      "title": {"en": "How Athar connects to your database", "ar": "كيف تتصل منصة أثر بقاعدة بياناتك"},
+      "keywords": {
+        "en": ["connect", "connection", "database", "source", "scan", "pipeline", "how does athar", "how does mizan", "register", "introspect", "profile"],
+        "ar": ["يتصل", "اتصال", "قاعدة البيانات", "قواعد البيانات", "مصدر", "فحص", "مسح", "ربط", "تسجيل المصدر"]
+      },
+      "body": {
+        "en": "1. **Register the source**: an administrator or data steward records the system (owner, business description, environment, access limits and which roles may see its results). Connection secrets are encrypted at rest.\n2. **Test the connection**: Athar connects with the read-only role you supply and checks its privileges; a role that can write raises a warning.\n3. **Scan** (a background job with progress): it reads schemas, tables, columns, types, keys and estimated row counts, profiles each column (null rate, distinct ratio, lengths, value shapes) and reads a small sample per table. Raw values stay in memory only, for the validators; only masked samples are kept.\n4. **Classify**: rules (checksums, patterns, a bilingual name lexicon, profile and table context) and, when connected, the local AI each give signals; the referee decides the category, level and certainty.\n5. **Relate and group**: declared foreign keys are read and undeclared ones inferred (name similarity, then value overlap checked in the source); columns are grouped into domains, and each table gets quality and value scores.\n6. **Review**: anything uncertain goes to the review queue for a specialist.",
+        "ar": "1. **تسجيل المصدر**: يسجّل المسؤول أو أمين البيانات النظام (المالك، والوصف التشغيلي، والبيئة، وحدود الوصول، والأدوار التي يحق لها رؤية نتائجه). وتُحفظ بيانات الاتصال السرية مشفّرة.\n2. **اختبار الاتصال**: تتصل منصة أثر بحساب القراءة فقط الذي تزوده به وتتحقق من صلاحياته، وإذا كان الحساب قادرًا على الكتابة يظهر تنبيه.\n3. **الفحص** (مهمة في الخلفية تعرض تقدمها): يقرأ المخططات والجداول والأعمدة وأنواعها والمفاتيح وتقدير عدد الصفوف، ويحلل كل عمود (نسبة القيم الفارغة، ونسبة القيم المميزة، والأطوال، وأشكال القيم)، ويقرأ عيّنة صغيرة من كل جدول. تبقى القيم الأصلية في الذاكرة فقط لأغراض التحقق، ولا يُحفظ إلا نسخ مقنّعة منها.\n4. **التصنيف**: تعطي القواعد (أرقام التحقق، والأنماط، ومعجم الأسماء ثنائي اللغة، وخصائص العمود وسياق الجدول) والذكاء الاصطناعي المحلي إن كان متصلًا إشارات، ثم يقرر الحَكَم الفئة والمستوى ودرجة اليقين.\n5. **الربط والتجميع**: تُقرأ المفاتيح الأجنبية المعرّفة ويُستنتج غير المعرّف منها (تشابه الأسماء ثم تطابق القيم في المصدر)، وتُجمع الأعمدة في نطاقات، ويحصل كل جدول على درجات للجودة والقيمة.\n6. **المراجعة**: كل ما لم يُحسم بثقة يذهب إلى قائمة المراجعة ليبتّ فيه المختص."
+      }
+    },
+    {
+      "key": "read_only",
+      "title": {"en": "Read-only access to your systems", "ar": "الوصول للقراءة فقط إلى أنظمتك"},
+      "keywords": {
+        "en": ["read-only", "read only", "write", "modify", "change our data", "privileges", "permissions on the database", "safe", "touch"],
+        "ar": ["للقراءة فقط", "قراءة فقط", "يكتب", "يعدل", "يغير بياناتنا", "صلاحيات", "آمن"]
+      },
+      "body": {
+        "en": "Every database session Athar opens is read-only (`default_transaction_read_only` on) and has a statement timeout. When you test a connection, Athar also checks the role itself: superuser, tables it could write and CREATE privileges are reported, and a writable role is shown as a warning so you can replace it with a read-only one. Athar never copies your company's rows into its own database.",
+        "ar": "كل جلسة تفتحها منصة أثر على قاعدة البيانات تكون للقراءة فقط (مع تفعيل `default_transaction_read_only`) ولها مهلة محددة لكل استعلام. وعند اختبار الاتصال تفحص المنصة الحساب نفسه أيضًا: تذكر إن كان مستخدمًا خارقًا، والجداول التي يستطيع الكتابة فيها، وصلاحية الإنشاء، وتُظهر الحساب القادر على الكتابة كتنبيه حتى تستبدله بحساب للقراءة فقط. ولا تنسخ المنصة صفوف بيانات شركتك إلى قاعدة بياناتها."
+      }
+    },
+    {
+      "key": "stored_data",
+      "title": {"en": "What Athar stores, and what it never stores", "ar": "ما تحفظه منصة أثر وما لا تحفظه أبدًا"},
+      "keywords": {
+        "en": ["store", "stored", "keep", "retention", "sample", "samples", "copy", "never stored", "what do you save", "masked"],
+        "ar": ["يحفظ", "يخزن", "تخزين", "الاحتفاظ", "عينات", "عينة", "نسخ", "مقنعة", "مدة الاحتفاظ"]
+      },
+      "body": {
+        "en": "**Stored**: metadata (schemas, tables, columns, types, keys), column profiles, classifications with their reasons and basis, reviews and corrections, relationships, domains, quality and value scores, the risk register and assessments, and the audit log. Masked samples (identifiers keep at most their last two characters, secrets show nothing) are purged after the samples retention period (30 days by default).\n**Never stored**: your company's rows, raw sample values, or connection passwords in clear text (they are encrypted). Raw values are never sent to a model or written to a log.\nAssistant conversations keep your question only after masking, and expire after the assistant's retention period.",
+        "ar": "**ما يُحفظ**: البيانات الوصفية (المخططات والجداول والأعمدة وأنواعها والمفاتيح)، وخصائص الأعمدة، والتصنيفات مع أسبابها وأساسها، والمراجعات والتصحيحات، والعلاقات، والنطاقات، ودرجات الجودة والقيمة، وسجل الأنشطة وتقييماتها، وسجل التدقيق. أما العينات المقنّعة (لا يظهر من المعرّفات إلا آخر حرفين على الأكثر، ولا يظهر شيء من الأسرار) فتُحذف بعد انتهاء مدة الاحتفاظ بالعينات (30 يومًا افتراضيًا).\n**ما لا يُحفظ أبدًا**: صفوف بيانات شركتك، والقيم الأصلية للعينات، وكلمات مرور الاتصال بنص صريح (فهي مشفّرة). ولا تُرسل القيم الأصلية إلى أي نموذج ولا تُكتب في السجلات.\nوتحفظ محادثات المساعد سؤالك بعد إخفاء المعرّفات فقط، وتُحذف بعد انقضاء مدة الاحتفاظ الخاصة بالمساعد."
+      }
+    },
+    {
+      "key": "certainty_referee",
+      "title": {"en": "How certainty and the referee work", "ar": "كيف تعمل درجة اليقين والحَكَم"},
+      "keywords": {
+        "en": ["certainty", "confidence", "referee", "band", "calibrated", "uncertain", "how sure", "signals", "safe default", "high band"],
+        "ar": ["يقين", "اليقين", "ثقة", "الحكم", "حكم", "معاير", "غير مؤكد", "إشارات", "النطاق العالي"]
+      },
+      "body": {
+        "en": "Each column gets signals from several sources (checksum validators, patterns, the name lexicon, profiles, table context and, when connected, the local AI). A deterministic referee combines them:\n- checksum-validated evidence sets a floor that nothing can go below;\n- AI may only **raise** a category, never lower it;\n- strong sources that disagree mean the more severe label plus review;\n- no usable signal means the safe default plus review.\n**Certainty** is a probability that the category is right, from a calibrator fitted on held-out data; without one it is marked *uncalibrated*. The **high** band only makes an item eligible for bulk confirmation; a person still confirms it.",
+        "ar": "يحصل كل عمود على إشارات من عدة مصادر (أدوات التحقق من الأرقام، والأنماط، ومعجم الأسماء، وخصائص العمود، وسياق الجدول، والذكاء الاصطناعي المحلي عند اتصاله). ثم يجمعها حَكَم ثابت القواعد:\n- الدليل المتحقق منه بأرقام التحقق يضع حدًا أدنى لا يُنزل عنه؛\n- لا يستطيع الذكاء الاصطناعي إلا **رفع** الفئة، ولا يخفضها أبدًا؛\n- إذا اختلفت مصادر قوية يُؤخذ التصنيف الأشد ويُحال للمراجعة؛\n- إذا لم توجد إشارة صالحة يُطبق الخيار الآمن الافتراضي مع الإحالة للمراجعة.\n**درجة اليقين** احتمال أن تكون الفئة صحيحة، يحسبها معاير مُدرّب على بيانات مستقلة، وإن لم يتوفر تُوسم بأنها *غير معايرة*. والنطاق **العالي** يجعل العنصر مؤهلًا للتأكيد الجماعي فقط، ويبقى التأكيد بيد شخص."
+      }
+    },
+    {
+      "key": "local_ai",
+      "title": {"en": "What the local AI does, and what it may not do", "ar": "ما يفعله الذكاء الاصطناعي المحلي وما لا يحق له"},
+      "keywords": {
+        "en": ["ai", "model", "llm", "ollama", "qwen", "allam", "cloud", "local", "suggestion", "artificial intelligence"],
+        "ar": ["الذكاء الاصطناعي", "نموذج", "النموذج", "سحابي", "محلي", "اقتراح", "علام"]
+      },
+      "body": {
+        "en": "Athar runs its models locally (Ollama on the host); nothing is sent to a cloud service. A model only **suggests**: its output is marked as an AI suggestion with the model's name until a person confirms it. It never sees raw values, only names, types, profiles and masked shapes. If the AI is off, unreachable or answers outside the expected format, the rules decide on their own and the screen says so.",
+        "ar": "تشغّل منصة أثر نماذجها محليًا (Ollama على الخادم نفسه)، ولا يُرسل شيء إلى أي خدمة سحابية. والنموذج **يقترح** فقط: تُوسم مخرجاته بأنها اقتراح من الذكاء الاصطناعي مع اسم النموذج إلى أن يؤكدها شخص. ولا يرى النموذج القيم الأصلية أبدًا، بل الأسماء والأنواع والخصائص وأشكال القيم المقنّعة. وإذا كان الذكاء الاصطناعي متوقفًا أو تعذر الوصول إليه أو جاءت إجابته بغير الصيغة المطلوبة، تقرر القواعد وحدها وتوضح الشاشة ذلك."
+      }
+    },
+    {
+      "key": "risk_scoring",
+      "title": {"en": "How privacy risk is scored", "ar": "كيف تُحسب مخاطر الخصوصية"},
+      "keywords": {
+        "en": ["risk score", "scored", "scoring", "likelihood", "severity", "inherent", "residual", "risk level", "how is risk", "dpia", "triggers", "matrix"],
+        "ar": ["حساب المخاطر", "درجة المخاطر", "الاحتمالية", "الأثر", "الشدة", "المخاطر الكامنة", "المخاطر المتبقية", "مستوى المخاطر", "تقييم الأثر", "مصفوفة"]
+      },
+      "body": {
+        "en": "Each processing activity is scored by editable rules (each with a citation):\n- **inherent risk** = likelihood × severity, from the facts (data categories, volume, recipients, transfers, profiling, monitoring and so on);\n- **residual risk** = the same after the safeguards that are actually **evidenced**; planned safeguards only give a projected level;\n- **DPIA screening**: triggers decide whether a full impact assessment is required, and why.\nMissing information never lowers risk: an unknown factor counts as present, and the level stays provisional until it is answered. The result is a structured explanation, not a legal opinion; the privacy officer decides.",
+        "ar": "يُقيَّم كل نشاط معالجة بقواعد قابلة للتعديل، لكل منها مرجع:\n- **المخاطر الكامنة** = الاحتمالية × الأثر، وتُحسب من الحقائق (فئات البيانات، والحجم، والجهات المستلمة، والنقل، والتنميط، والمراقبة وغيرها)؛\n- **المخاطر المتبقية** = المخاطر نفسها بعد الضوابط **الموثقة بدليل** فعلًا، أما الضوابط المخطط لها فتعطي مستوى متوقعًا فقط؛\n- **فحص الحاجة لتقييم الأثر**: محفزات تحدد هل يلزم تقييم أثر كامل ولماذا.\nنقص المعلومات لا يخفض المخاطر أبدًا: العامل المجهول يُعامل كأنه موجود، ويبقى المستوى مؤقتًا حتى تُستكمل الإجابة. والنتيجة شرح منظم وليست رأيًا قانونيًا، والقرار لمسؤول الخصوصية."
+      }
+    },
+    {
+      "key": "assessment_workflow",
+      "title": {"en": "Assessment workflow, approval and staleness", "ar": "مسار التقييم والاعتماد وتقادمه"},
+      "keywords": {
+        "en": ["approve", "approval", "submit", "workflow", "returned", "stale", "re-review", "version", "draft"],
+        "ar": ["اعتماد", "يعتمد", "إرسال", "مسار", "أعيد", "متقادم", "إعادة المراجعة", "نسخة", "مسودة"]
+      },
+      "body": {
+        "en": "An assessment moves from **draft** to **submitted**, then the privacy officer **approves** it or **returns** it with a comment. Submitting is blocked while required facts are missing or AI-suggested answers are not yet confirmed. An approval stores a hash of its inputs: any later change (facts, data categories, safeguards or rules) makes it **stale**. When Discovery raises the sensitivity of a linked column, the assessment is flagged for **re-review** with a higher priority. Every version is kept.",
+        "ar": "ينتقل التقييم من **مسودة** إلى **مُرسل**، ثم **يعتمده** مسؤول الخصوصية أو **يعيده** مع ملاحظة. ويُمنع الإرسال ما دامت هناك حقائق مطلوبة ناقصة أو إجابات اقترحها الذكاء الاصطناعي ولم تُؤكد بعد. ويحفظ الاعتماد بصمة لمدخلاته، فأي تغيير لاحق (في الحقائق أو فئات البيانات أو الضوابط أو القواعد) يجعله **متقادمًا**. وإذا رفع الاكتشاف حساسية عمود مرتبط بالنشاط، يُعلَّم التقييم **لإعادة المراجعة** بأولوية أعلى. وتُحفظ كل النسخ."
+      }
+    },
+    {
+      "key": "roles",
+      "title": {"en": "Roles and who can do what", "ar": "الأدوار وصلاحيات كل دور"},
+      "keywords": {
+        "en": ["role", "roles", "who can", "permission", "permissions", "privacy officer", "data steward", "auditor", "product manager", "admin"],
+        "ar": ["دور", "الأدوار", "من يستطيع", "صلاحية", "الصلاحيات", "مسؤول الخصوصية", "أمين البيانات", "المدقق", "مدير المنتج", "المسؤول"]
+      },
+      "body": {
+        "en": "- **Administrator**: users, roles, modules and platform settings.\n- **Privacy officer**: the specialist; reviews classifications, approves or returns assessments, reads the audit log.\n- **Data steward**: registers and scans sources, reviews and corrects classifications.\n- **Product manager**: records processing activities and prepares their assessments.\n- **Auditor**: read-only, plus the audit log.\nAn administrator can change which permissions each role holds. The assistant always answers with the asking person's own permissions.",
+        "ar": "- **المسؤول**: المستخدمون والأدوار والوحدات وإعدادات المنصة.\n- **مسؤول الخصوصية**: المختص؛ يراجع التصنيفات، ويعتمد التقييمات أو يعيدها، ويطّلع على سجل التدقيق.\n- **أمين البيانات**: يسجّل المصادر ويفحصها، ويراجع التصنيفات ويصححها.\n- **مدير المنتج**: يسجّل أنشطة المعالجة ويُعد تقييماتها.\n- **المدقق**: اطلاع فقط، مع سجل التدقيق.\nويستطيع المسؤول تغيير صلاحيات كل دور. ويجيب المساعد دائمًا بصلاحيات الشخص الذي يسأل."
+      }
+    },
+    {
+      "key": "review_corrections",
+      "title": {"en": "Review queue and correction memory", "ar": "قائمة المراجعة وذاكرة التصحيحات"},
+      "keywords": {
+        "en": ["review", "queue", "correct", "correction", "confirm", "bulk", "memory", "pending"],
+        "ar": ["مراجعة", "قائمة المراجعة", "تصحيح", "تأكيد", "جماعي", "ذاكرة", "معلق", "بانتظار"]
+      },
+      "body": {
+        "en": "Items that need review, and anything outside the high band, wait in the review queue with their uncertainty shown, lowest certainty first. A reviewer accepts or corrects an item with a reason. A correction is remembered by the column's fingerprint and re-applied on the next scan, even on a copy of the same database; it is re-opened only if new, more severe hard evidence appears. Every column keeps its full history.",
+        "ar": "تنتظر العناصر التي تحتاج مراجعة، وكل ما هو خارج النطاق العالي، في قائمة المراجعة مع إظهار درجة عدم اليقين، والأقل يقينًا أولًا. ويقبل المراجع العنصر أو يصححه مع ذكر السبب. ويُحفظ التصحيح ببصمة العمود ويُعاد تطبيقه في الفحص التالي، حتى على نسخة أخرى من قاعدة البيانات نفسها، ولا يُعاد فتحه إلا إذا ظهر دليل قاطع جديد أشد. ويحتفظ كل عمود بسجله الكامل."
+      }
+    },
+    {
+      "key": "value_quality",
+      "title": {"en": "Data value, quality and usage restrictions", "ar": "قيمة البيانات وجودتها وقيود استخدامها"},
+      "keywords": {
+        "en": ["value", "quality", "restriction", "restrictions", "completeness", "validity", "uniqueness", "timeliness", "low value"],
+        "ar": ["قيمة", "جودة", "قيود", "قيد", "اكتمال", "صحة", "تفرد", "حداثة", "قيمة منخفضة"]
+      },
+      "body": {
+        "en": "Each table gets quality dimensions (completeness, validity against checksums and patterns, uniqueness, consistency, timeliness) and usage restrictions (special-category data, marketing without a consent basis, data past retention, prohibited card data and others). The value score (0 to 100) comes with a statement that says *why* value is reduced, for example the share of IDs failing their checksum.",
+        "ar": "يحصل كل جدول على أبعاد للجودة (الاكتمال، والصحة وفق أرقام التحقق والأنماط، والتفرد، والاتساق، والحداثة) وعلى قيود للاستخدام (بيانات من الفئات الخاصة، وتسويق دون أساس موافقة، وبيانات تجاوزت مدة الاحتفاظ، وبيانات بطاقات لا يجوز حفظها وغيرها). وتأتي درجة القيمة (من 0 إلى 100) مع عبارة توضح *سبب* انخفاضها، مثل نسبة أرقام الهوية التي لا تجتاز التحقق."
+      }
+    },
+    {
+      "key": "audit_log",
+      "title": {"en": "The audit log", "ar": "سجل التدقيق"},
+      "keywords": {
+        "en": ["audit", "log", "trail", "tamper", "history of changes", "who changed"],
+        "ar": ["تدقيق", "سجل", "أثر", "التلاعب", "من غير", "سجل التغييرات"]
+      },
+      "body": {
+        "en": "Every change is recorded in an append-only, hash-chained audit log: who, what, which record, a summary without data values, and when. A verifier checks that the chain is unbroken. The assistant records that a conversation happened and which tools it used, never the text of questions or answers.",
+        "ar": "يُسجَّل كل تغيير في سجل تدقيق لا يقبل إلا الإضافة ومتسلسل ببصمات: من قام بالتغيير، وما هو، وعلى أي سجل، مع ملخص خالٍ من قيم البيانات، ومتى. وتتحقق أداة من أن السلسلة لم تنقطع. ويسجّل المساعد أن محادثة جرت والأدوات التي استخدمها، ولا يسجّل نص الأسئلة أو الإجابات أبدًا."
+      }
+    },
+    {
+      "key": "assistant",
+      "title": {"en": "What this assistant can and cannot do", "ar": "ما يستطيعه هذا المساعد وما لا يستطيعه"},
+      "keywords": {
+        "en": ["assistant", "what can you", "who are you", "help", "limits", "can you", "legal advice", "your answers"],
+        "ar": ["المساعد", "ماذا تستطيع", "من أنت", "مساعدة", "حدود", "هل تستطيع", "استشارة قانونية", "إجاباتك"]
+      },
+      "body": {
+        "en": "The assistant answers questions about **your** catalog and risk register by looking them up with tools, and cites the records it used. It only uses the modules you are allowed to read. It does not show data values, does not invent facts it could not look up, and does not give legal conclusions such as \"compliant\" or \"lawful\": it explains the facts and leaves the decision to the privacy officer. Personal identifiers you type (e-mails, phone numbers, IDs, IBANs, card numbers) are masked before the model sees them. When the AI is unavailable, a rules-based router answers the most common questions and says so.",
+        "ar": "يجيب المساعد عن أسئلة تخص فهرس بيانات **منشأتك** وسجل مخاطرها بالبحث فيهما عبر أدوات، ويذكر السجلات التي اعتمد عليها. ولا يستخدم إلا الوحدات المسموح لك بالاطلاع عليها. ولا يعرض قيم البيانات، ولا يختلق حقائق لم يجدها، ولا يصدر أحكامًا قانونية مثل \"ممتثل\" أو \"نظامي\"، بل يشرح الحقائق ويترك القرار لمسؤول الخصوصية. وتُخفى المعرّفات الشخصية التي تكتبها (البريد الإلكتروني وأرقام الجوال والهوية والآيبان والبطاقات) قبل أن يراها النموذج. وعند تعذر الذكاء الاصطناعي يجيب موجّه قائم على القواعد عن الأسئلة الأكثر شيوعًا ويوضح ذلك."
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.86,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "utilize information from several commercial sources",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "These services are critical to the Individual Assistance programs",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "support fraud detection and prevention measures",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ensure data accuracy and consistency",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "information from LexisNexs supports identity verification",
+    "field": "data_types"
+   },
+   {
+    "quote": "LexisNexis is a third-party computer-assisted legal research database",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "LexisNexis uses publicly available information",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "information that is not publicly available",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "A limited number of FEMA staff will use LexisNexis",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "to verify survivor personally identifiable information",
+    "field": "data_types"
+   },
+   {
+    "quote": "to obtain necessary identifying data FEMA is otherwise lacking",
+    "field": "data_types"
+   }
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "data_types": [
+   "full_name",
+   "national_address",
+   "phone",
+   "national_id",
+   "passport_number",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "email",
+   "ip_address",
+   "geolocation"
+  ]
+ }
+}

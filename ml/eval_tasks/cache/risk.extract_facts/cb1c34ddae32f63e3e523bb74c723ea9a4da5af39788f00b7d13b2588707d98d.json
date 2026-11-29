@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.59,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "individuals seeking immigration",
+    "value": "customers"
+   },
+   {
+    "quote": "application",
+    "value": "customers"
+   }
+  ],
+  "large_scale": {
+   "quote": "immigration requests",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "individuals seeking immigration",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

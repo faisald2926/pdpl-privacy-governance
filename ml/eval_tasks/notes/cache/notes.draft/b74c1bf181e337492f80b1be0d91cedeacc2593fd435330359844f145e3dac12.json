@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 19.78,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"sales.orders\" في النظام \"Rawabi Retail\" يحتوي على بيانات الطلبات وتفاصيل المبيعات.",
+  "about_en": "The table \"sales.orders\" in the system \"Rawabi Retail\" contains data on orders and sales details.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مثل customer_id وsubtotal وdiscount_amount وvat_amount وtotal_amount وgift_message.",
+   "يحتوي الجدول على مفاتيح خارجية تربطه بجداول أخرى مثل customers وstores وcustomer_addresses.",
+   "يوجد 6 أعمدة شخصية و9 عمود غير شخصية، مع وجود عمود واحد فقط يحتوي على بيانات حساسة.",
+   "يوجد 15 عمود في حالة مراجعة، مما يستدعي مراجعة شاملة لتحديد مستوى الحماية المناسب."
+  ],
+  "privacy_points_en": [
+   "The table contains personal data such as customer_id, subtotal, discount_amount, vat_amount, total_amount, and gift_message.",
+   "The table contains foreign keys linking it to other tables such as customers, stores, and customer_addresses.",
+   "There are 6 personal columns and 9 non-personal columns, with only one column containing sensitive data.",
+   "There are 15 columns in pending review, requiring a comprehensive review to determine the appropriate level of protection."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول sales.orders؟",
+   "من لديه الوصول إلى بيانات الجدول؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the table sales.orders?",
+   "Who has access to the data in the table?",
+   "What is the retention period for the data in the table?"
+  ]
+ }
+}

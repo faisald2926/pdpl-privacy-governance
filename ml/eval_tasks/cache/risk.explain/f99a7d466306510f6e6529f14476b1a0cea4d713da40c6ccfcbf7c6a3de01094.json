@@ -1,0 +1,53 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.08,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the processing involves sensitive data and there is a likely serious harm to privacy.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك خطر جسيم على الخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T07"
+    ],
+    "en": "Processing of sensitive data and likely serious harm to privacy are the main reasons for the very high residual risk level.",
+    "ar": "المعالجة البيانات الحساسة والخطر الجسيم على الخصوصية هما الأسباب الرئيسية لمستوى المخاطر الخاصة المتبقي مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-03",
+     "SEV-05",
+     "SEV-08"
+    ],
+    "en": "The processing involves sensitive data, security/criminal data, credit data, and financial account or card data, which are all severe factors.",
+    "ar": "المعالجة تشمل بيانات حساسة، بيانات الأمن/الجرائم، بيانات الائتمان، وبيانات الحسابات أو البطاقات المالية، وهي جميعها عوامل جسيمة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-02",
+     "LIK-09"
+    ],
+    "en": "The data is disclosed to other controllers, handled by processors, and used for marketing or profiling, which increases the likelihood of harm.",
+    "ar": "البيانات تُكشف إلى مُعالجين آخرين، تُعالج بواسطة مُعالجين، وتُستخدم في التسويق أو التصنيف، مما يزيد من احتمال الضرر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which is assumed to increase the risk.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، وهو ما يُفترض أن يزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is a required fact for the final assessment.",
+    "ar": "غرض المعالجة غير متوفر، وهو حقيقة ضرورية لإجراء التقييم النهائي."
+   }
+  ]
+ }
+}

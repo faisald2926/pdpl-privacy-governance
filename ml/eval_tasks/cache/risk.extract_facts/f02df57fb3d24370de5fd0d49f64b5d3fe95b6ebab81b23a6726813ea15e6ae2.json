@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.54,
+ "ok": true,
+ "output": {
+  "links_datasets_from_different_sources": {
+   "quote": "We will share records containing personal data with a number of third parties for them to undertake matching on behalf of the Department for Work and Pensions",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "prevention and detection of fraud",
+   "value": false
+  }
+ }
+}

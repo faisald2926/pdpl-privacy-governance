@@ -1,0 +1,70 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 14.03,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخفي مرتفع جداً والخطر المتبقي مرتفع جداً لأن لا يوجد أي ضمانات أمان تم تطبيقها.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The processing of sensitive data, collecting or linking datasets from different sources, and large-scale processing of data of people lacking legal capacity, and processing requiring continuous monitoring are all factors that could lead to very high risk.",
+    "ar": "التعامل مع البيانات الحساسة، جمع أو مقارنة أو ربط بيانات من مصادر مختلفة، ومعالجة بيانات الأشخاص الذين لا يملكون قدرة قانونية كاملة على نطاق واسع، والمعالجة التي تتطلب مراقبة مستمرة هي عوامل قد تؤدي إلى خطر مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "DPIA-T06",
+     "DPIA-T07"
+    ],
+    "en": "Using new technologies, making decisions based on automated processing, and likely serious harm to privacy are also factors that could lead to very high risk.",
+    "ar": "استخدام التكنولوجيا الجديدة، اتخاذ قرارات بناءً على المعالجة الآلية، والخطر المحتمل لضرر جسيم للخصوصية هي عوامل أخرى قد تؤدي إلى خطر مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "Sensitive data, biometric or genetic data, security/criminal data, and health data are all factors that could lead to very high risk.",
+    "ar": "البيانات الحساسة، والبيانات البيومترية أو الجينية، والبيانات الأمنية أو الجنائية، والبيانات الصحية هي عوامل قد تؤدي إلى خطر مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-06",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "Credit data, data of minors or people lacking legal capacity, official identity numbers or documents, and financial account or card data are all factors that could lead to very high risk.",
+    "ar": "بيانات الائتمان، وبيانات الأطفال أو الأشخاص الذين لا يملكون قدرة قانونية كاملة، وبيانات الأرقام أو الوثائق الرسمية للهوية، وبيانات الحسابات أو البطاقات المالية هي عوامل قد تؤدي إلى خطر مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "SEV-09",
+     "SEV-A1",
+     "SEV-A2"
+    ],
+    "en": "Precise location data, large-scale processing, and decisions made solely by automated processing without human review are all factors that could lead to very high risk.",
+    "ar": "بيانات الموقع الدقيق، والمعالجة على نطاق واسع، واتخاذ القرارات فقط من خلال المعالجة الآلية دون مراجعة بشرية هي عوامل قد تؤدي إلى خطر مرتفع جداً."
+   },
+   {
+    "factor_ids": [
+     "access_scope",
+     "automated_decisions",
+     "collection_sources",
+     "continuous_monitoring"
+    ],
+    "en": "Missing facts such as internal access scope, automated decisions, data sources, and continuous monitoring are assumed to be unknown and could affect the risk level.",
+    "ar": "الحقائق المفقودة مثل نطاق الوصول الداخلي، واتخاذ القرارات الآلية، ومصادر البيانات، والمعالجة المستمرة مفترض أنها غير معروفة وقد تؤثر على مستوى الخطر."
+   }
+  ]
+ }
+}

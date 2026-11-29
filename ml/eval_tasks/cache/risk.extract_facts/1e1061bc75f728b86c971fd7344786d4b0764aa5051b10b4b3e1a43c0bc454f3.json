@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.19,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "خوادم داخل المملكة",
+    "name": "خوادم",
+    "role": "processor",
+    "country": "المملكة العربية السعودية"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "داخل المملكة",
+   "value": false
+  }
+ }
+}

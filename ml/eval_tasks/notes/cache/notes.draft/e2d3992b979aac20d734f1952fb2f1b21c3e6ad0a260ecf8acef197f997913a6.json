@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.03,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 32,861 rows of personal data and is part of the Rawabi Retail system in the Orders & commerce domain.",
+  "about_en": "This table contains 32,861 rows of personal data and is part of the Rawabi Retail system in the Orders & commerce domain.",
+  "privacy_points_ar": [
+   "Data subject: thing",
+   "Highest PDPL category: personal",
+   "Highest NDMO level: confidential",
+   "2 out of 6 columns are personal data"
+  ],
+  "privacy_points_en": [
+   "Data subject: thing",
+   "Highest PDPL category: personal",
+   "Highest NDMO level: confidential",
+   "2 out of 6 columns are personal data"
+  ],
+  "open_questions_ar": [
+   "What is the purpose of this table?",
+   "What is the access control policy for this table?",
+   "What is the retention policy for this table?"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the access control policy for this table?",
+   "What is the retention policy for this table?"
+  ]
+ }
+}

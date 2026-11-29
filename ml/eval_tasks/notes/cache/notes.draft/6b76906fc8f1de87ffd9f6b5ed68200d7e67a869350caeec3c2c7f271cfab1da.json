@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 33.11,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول 'app.app_users' في النظام 'Rawabi Retail' يحتوي على بيانات المستخدمين الشخصية والمرتبطة بحساباتهم.",
+  "about_en": "The table 'app.app_users' in the system 'Rawabi Retail' contains personal user data and related account information.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة مثل 'user_id' و'customer_id' و'username' و'password_hash' و'otp_seed'، مما يستدعي مراجعة دقيقة.",
+   "يوجد تعلقات مع جداول أخرى مثل 'customers' و'devices'، مما قد يزيد من مساحة البيانات الشخصية.",
+   "البيانات المعلقة للتحليل (pending review) تشير إلى الحاجة إلى مراجعة شاملة لتحديد مستوى الحماية المناسب.",
+   "نسبة من السجلات (0.8%) لم تُحدّث منذ أكثر من 3 سنوات، مما قد يؤثر على دقة البيانات."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal identifiers such as 'user_id', 'customer_id', 'username', 'password_hash', and 'otp_seed', requiring detailed review.",
+   "There are relationships with other tables such as 'customers' and 'devices', which may expand the scope of personal data.",
+   "The pending review status indicates the need for a comprehensive review to determine appropriate protection levels.",
+   "A percentage of records (0.8%) have not been updated in over 3 years, which may affect data accuracy."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول 'app.app_users' وما البيانات التي تُستخدم له؟",
+   "من لديه الوصول إلى البيانات في الجدول 'app.app_users'؟",
+   "ما هي مدة الاحتفاظ بالبيانات في الجدول 'app.app_users'؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the 'app.app_users' table and what data is it used for?",
+   "Who has access to the data in the 'app.app_users' table?",
+   "What is the retention period for data in the 'app.app_users' table?"
+  ]
+ }
+}

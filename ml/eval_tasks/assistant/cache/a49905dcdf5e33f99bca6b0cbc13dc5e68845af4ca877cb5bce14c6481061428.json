@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "ext_id", "table": "loyalty.members"}}], "seconds": 1.377, "prompt_tokens": 2149, "output_tokens": 29}

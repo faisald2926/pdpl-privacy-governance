@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.86,
+ "ok": true,
+ "output": {
+  "about_ar": "تذاكر دعم العملاء هي نشاط معالجة يستخدمه العملاء للتواصل مع مكتب المساعدة. يتم الرد على هذه التذاكر من قبل الوكلاء باستخدام نظام التذاكر.",
+  "about_en": "Customer support tickets are a processing activity used by customers to communicate with the help desk. The tickets are answered by agents using the ticketing tool.",
+  "privacy_points_ar": [
+   "1. البيانات الشخصية الحساسة: يحتوي نظام تذاكر دعم العملاء على بيانات شخصية حساسة مثل البريد الإلكتروني، الاسم الكامل، والنص الحر الذي يحتوي على معلومات مالية، صحية، رسمية، أو غير معروفة الأصل.",
+   "2. البيانات الشخصية: يحتوي النظام على 4 عناصر بيانات شخصية، منها 1 حساس.",
+   "3. عدم وجود إجراءات أمان: لا توجد إجراءات أمان موثقة لحماية البيانات الشخصية الحساسة."
+  ],
+  "privacy_points_en": [
+   "1. Sensitive personal data: The customer support tickets processing activity contains sensitive personal data such as email, full name, and free-text personal data that includes financial, health, official ID, or unknown origin information.",
+   "2. Personal data: The system contains 4 personal data elements, including 1 sensitive.",
+   "3. Lack of security measures: No documented security measures are in place to protect sensitive personal data."
+  ],
+  "open_questions_ar": [
+   "1. الغرض: ما هو الغرض من نشاط معالجة تذاكر دعم العملاء؟",
+   "2. الوصول: من لديه حق الوصول إلى البيانات الشخصية الحساسة؟",
+   "3. فترة الاحتفاظ: ما هي فترة الاحتفاظ بالبيانات الشخصية الحساسة؟"
+  ],
+  "open_questions_en": [
+   "1. Purpose: What is the purpose of the customer support tickets processing activity?",
+   "2. Access: Who has access to the sensitive personal data?",
+   "3. Retention period: What is the retention period for the sensitive personal data?"
+  ]
+ }
+}

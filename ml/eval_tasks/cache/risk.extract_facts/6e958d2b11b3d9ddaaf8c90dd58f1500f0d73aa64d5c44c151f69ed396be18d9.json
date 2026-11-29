@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.04,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "يمكن لكل الموظفين فتحها",
+   "value": "none"
+  },
+  "profiling": {
+   "quote": "سجلات المرضى بالتشخيص والأدوية",
+   "value": true
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "مشاركة مع شركات التأمين",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "يمكن لكل الموظفين فتحها",
+   "value": false
+  }
+ }
+}

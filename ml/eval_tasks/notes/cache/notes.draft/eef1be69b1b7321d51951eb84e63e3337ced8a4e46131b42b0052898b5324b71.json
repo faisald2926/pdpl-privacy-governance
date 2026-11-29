@@ -1,0 +1,30 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 8.82,
+ "ok": true,
+ "output": {
+  "about_ar": "جدول 'app.devices' في نظام 'Rawabi Retail' يحتوي على 3586 صفًا من البيانات المتعلقة بالأجهزة.",
+  "about_en": "The 'app.devices' table in the 'Rawabi Retail' system contains 3586 rows of data about devices.",
+  "privacy_points_ar": [
+   "1. يحتوي الجدول على بيانات شخصية حساسة (مثل 'push_token' و 'user_id') التي تصنف بأعلى مستوى من السرية (top_secret).",
+   "2. يحتوي الجدول على 3 أعمدة شخصية و 6 أعمدة غير شخصية، وجميعها في انتظار المراجعة.",
+   "3. نسبة 26% من السجلات لم تُحدّث منذ أكثر من 3 سنوات."
+  ],
+  "privacy_points_en": [
+   "1. The table contains sensitive personal data (such as 'push_token' and 'user_id') that are classified as top secret.",
+   "2. The table has 3 personal columns and 6 non-personal columns, all of which are pending review.",
+   "3. 26% of the records have not been updated for more than 3 years."
+  ],
+  "open_questions_ar": [
+   "1. ما هو الغرض من جدول 'app.devices'؟",
+   "2. ما هي سياسة الاحتفاظ بالبيانات في جدول 'app.devices'؟",
+   "3. ما هي الإجراءات الأمنية المفقودة في جدول 'app.devices'؟"
+  ],
+  "open_questions_en": [
+   "1. What is the purpose of the 'app.devices' table?",
+   "2. What is the data retention policy for the 'app.devices' table?",
+   "3. What missing security measures are in the 'app.devices' table?"
+  ]
+ }
+}

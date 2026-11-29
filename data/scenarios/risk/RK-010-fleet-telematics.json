@@ -1,0 +1,86 @@
+{
+  "id": "RK-010",
+  "title": "Driver telematics",
+  "description_en": "Continuous GPS tracking of 3,000 drivers by a telematics vendor in the UAE.",
+  "description_ar": "تتبع مستمر لمواقع 3,000 سائق عبر مزود تتبع في الإمارات.",
+  "facts": {
+    "activity_id": "act-fleet",
+    "activity_name": "Fleet telematics",
+    "purpose": "Track deliveries",
+    "purpose_category": "employment_hr",
+    "legal_basis": "legitimate_interest",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "geolocation",
+        "pdpl_category": "personal",
+        "flags": [
+          "location"
+        ]
+      },
+      {
+        "type": "employee_id",
+        "pdpl_category": "personal",
+        "flags": []
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "employees"
+    ],
+    "data_subjects_count": 3000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Telematics vendor (fictional)",
+        "role": "processor",
+        "country": "AE"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "AE"
+    ],
+    "retention_period": "P1Y",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": true,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-TRANSFER-SAFEGUARDS",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-PROCESSOR-CONTRACT",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T04"
+  ],
+  "expected_severity": 2,
+  "expected_likelihood": 3,
+  "expected_inherent_level": "medium",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-TRANSFER-SAFEGUARDS",
+    "MIT-PROCESSOR-CONTRACT"
+  ],
+  "expected_priority": "P3",
+  "notes": "Location 2. Processor 1 + cross-border 2 + monitoring 2 = 5 -> 3. 2x3 = medium. Safeguards -2 -> 3 points -> 2; 2x2 = medium."
+}

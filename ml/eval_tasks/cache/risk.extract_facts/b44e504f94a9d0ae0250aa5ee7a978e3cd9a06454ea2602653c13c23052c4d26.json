@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.78,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "the case management system sends limited biographic information to the TECSSVC database",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "ATLAS queries CBP TECS through the Enterprise Service Bus (ESB) using first name, last name, and date of birth",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "the case management system sends limited biographic information to the TECSSVC database",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "USCIS is developing a retention schedule for the records stored in USCIS ELIS",
+   "value": false
+  }
+ }
+}

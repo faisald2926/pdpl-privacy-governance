@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.07,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "patients' phones",
+    "value": "patients"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "the clinic's appointment app",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "CCTV in stores", "needs_attention": true}}], "seconds": 1.051, "prompt_tokens": 3313, "output_tokens": 30}

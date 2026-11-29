@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.2,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "identifying information",
+    "value": "full_name"
+   },
+   {
+    "quote": "passport number",
+    "value": "passport_number"
+   },
+   {
+    "quote": "national ID",
+    "value": "national_id"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "gender",
+    "value": "gender"
+   },
+   {
+    "quote": "nationality",
+    "value": "nationality"
+   },
+   {
+    "quote": "biometric data",
+    "value": "biometric"
+   },
+   {
+    "quote": "photo",
+    "value": "photo"
+   },
+   {
+    "quote": "criminal record",
+    "value": "criminal_record"
+   },
+   {
+    "quote": "travel records",
+    "value": "transaction_amount"
+   },
+   {
+    "quote": "directional travel",
+    "value": "transaction_amount"
+   },
+   {
+    "quote": "audit purposes",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

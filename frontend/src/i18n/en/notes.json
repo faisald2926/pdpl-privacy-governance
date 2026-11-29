@@ -1,0 +1,198 @@
+{
+  "nav": {
+    "label": "Notes"
+  },
+  "page": {
+    "title": "Notes",
+    "description": "Notes that people and the AI have left on tables, domains, sources, processing activities and assessments. AI drafts stay suggestions until a person confirms or edits them.",
+    "how_to_read": "Dashed cards are AI suggestions waiting for a person. Greyed cards belong to a module that is disabled or removed: they stay readable and cannot be changed.",
+    "stats": {
+      "total": "Notes you can see",
+      "unconfirmed": "AI suggestions to review",
+      "pinned": "Pinned",
+      "mine": "Written by you"
+    },
+    "tabs": {
+      "all": "All notes",
+      "queue": "AI suggestions to review",
+      "pinned": "Pinned",
+      "mine": "Mine"
+    },
+    "filters": {
+      "label": "Filter notes",
+      "module": "Module",
+      "any_module": "All modules",
+      "kind": "Object type",
+      "any_kind": "All types",
+      "type": "Note type",
+      "any_type": "People and AI",
+      "type_note": "Written by people",
+      "type_ai": "AI drafts",
+      "search": "Search notes",
+      "search_placeholder": "Search the text of notes…",
+      "clear": "Clear filters"
+    },
+    "empty": {
+      "all_title": "No notes yet",
+      "all_body": "Open a table, domain or activity and add a note, or ask the AI to draft one.",
+      "queue_title": "No AI suggestions waiting",
+      "queue_body": "Every AI-drafted note has been confirmed, edited or discarded.",
+      "pinned_title": "Nothing is pinned",
+      "pinned_body": "Pin a note to keep it at the top of its object's thread.",
+      "mine_title": "You have not written any notes",
+      "mine_body": "Notes you add appear here.",
+      "filtered_title": "No notes match these filters",
+      "filtered_body": "Change or clear the filters to see more."
+    },
+    "open_thread": "Open thread",
+    "open_object": "Open the item",
+    "thread_title": "Notes on {{name}}",
+    "load_error": "The notes could not be loaded."
+  },
+  "panel": {
+    "title": "Notes",
+    "count_one": "{{formatted}} note",
+    "count_other": "{{formatted}} notes",
+    "suggestions": "AI suggestions to review",
+    "pinned": "Pinned",
+    "others": "Notes",
+    "empty_title": "No notes yet",
+    "empty_body": "Add what reviewers should know about this item: owners, decisions, open questions.",
+    "empty_read_only": "There are no notes on this item.",
+    "no_access": "You do not have access to notes on this item.",
+    "not_found": "This item was not found, or you may not see it.",
+    "load_error": "The notes could not be loaded.",
+    "retry": "Try again"
+  },
+  "composer": {
+    "label": "Add a note",
+    "placeholder": "Write a note in Arabic or English…",
+    "help": "Light formatting: **bold**, *italic*, lines starting with “- ” become a list. Ctrl+Enter adds the note.",
+    "pin": "Pin to the top",
+    "submit": "Add note",
+    "added": "Note added",
+    "too_long": "A note can be at most {{max}} characters."
+  },
+  "note": {
+    "by": "{{name}}",
+    "unknown_author": "Unknown author",
+    "system": "Platform",
+    "edited": "edited",
+    "edited_at": "Edited {{when}}",
+    "pinned": "Pinned",
+    "ai_suggestion": "AI suggestion · {{model}}",
+    "ai_suggestion_short": "AI suggestion",
+    "template_draft": "Template draft",
+    "template_reason": "Drafted from the facts by a fixed template: {{reason}}",
+    "requested_by": "Requested by {{name}}",
+    "confirmed_by": "Confirmed by {{name}}",
+    "confirmed_ai": "AI draft confirmed by {{name}}",
+    "restricted": "Restricted: you may not see this item, so the note is hidden.",
+    "read_only": "Read-only",
+    "show_other_language": "Show the English version",
+    "show_other_language_ar": "Show the Arabic version",
+    "hide_other_language": "Hide the other version"
+  },
+  "actions": {
+    "menu": "Note actions",
+    "confirm": "Confirm",
+    "confirm_help": "A person checked this draft. It stops being an AI suggestion.",
+    "edit": "Edit",
+    "edit_and_confirm": "Save and confirm",
+    "save": "Save",
+    "cancel": "Cancel",
+    "discard": "Discard",
+    "delete": "Delete",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "history": "History",
+    "confirmed": "Note confirmed",
+    "saved": "Note saved",
+    "discarded": "Draft discarded",
+    "deleted": "Note removed",
+    "pinned": "Note pinned",
+    "unpinned": "Note unpinned",
+    "delete_title": "Remove this note?",
+    "delete_body": "The note leaves the thread now and is purged after the retention period. The change is kept in the audit log.",
+    "discard_title": "Discard this AI suggestion?",
+    "discard_body": "The draft is removed from the queue. You can draft a new one at any time."
+  },
+  "history": {
+    "title": "Note history",
+    "empty": "No history recorded.",
+    "actions": {
+      "created": "Written",
+      "drafted": "Drafted",
+      "edited": "Edited",
+      "confirmed": "Confirmed",
+      "pinned": "Pinned",
+      "unpinned": "Unpinned",
+      "deleted": "Removed",
+      "discarded": "Discarded",
+      "expired": "Removed by the retention rule"
+    },
+    "by": "by {{name}}",
+    "show_text": "Show the text at this point"
+  },
+  "ai": {
+    "draft": "Draft an AI note",
+    "drafting": "Drafting…",
+    "draft_source": "Draft a note on this source",
+    "draft_tables": "Draft notes for all its tables",
+    "drafted": "AI note drafted: review it before relying on it",
+    "drafted_template": "Template note drafted: {{reason}}",
+    "help_model": "The local model {{model}} drafts a note from the catalog and register facts only. It never sees data values. A person confirms it.",
+    "help_off": "AI is off, so a fixed template drafts the note from the facts. A person confirms it.",
+    "bulk_started": "Drafting notes for every table in the background",
+    "bulk_running": "Drafting notes… {{percent}}",
+    "bulk_done": "Drafted {{drafted}} notes; {{skipped}} tables already had a suggestion waiting",
+    "bulk_failed": "Drafting the notes did not finish. Try again later.",
+    "unavailable": "AI drafting is not available for this item."
+  },
+  "fallback": {
+    "ai_disabled": "AI is switched off",
+    "ai_unreachable": "the local model could not be reached",
+    "ai_timeout": "the local model took too long",
+    "ai_model_not_found": "the selected model is not installed",
+    "ai_request_rejected": "the local model refused the request",
+    "ai_server_error": "the local model had an error",
+    "ai_invalid_output": "the model's answer was not in the expected form",
+    "guard_rejected": "the model's answer failed the checks (unsupported names or numbers, or a legal conclusion)",
+    "demo_seed": "demo data, drafted without a model",
+    "unknown": "no model answer was used"
+  },
+  "target": {
+    "module_disabled": "The module is disabled, so these notes are read-only.",
+    "module_missing": "The module is not installed. Its notes are kept and can only be read.",
+    "kind_unknown": "The module no longer takes notes on this kind of item. Existing notes can only be read.",
+    "object_missing": "The item no longer exists. Its notes are kept and can only be read."
+  },
+  "kinds": {
+    "source": "Source",
+    "table": "Table",
+    "column": "Column",
+    "domain": "Data domain",
+    "activity": "Processing activity",
+    "assessment": "Risk assessment"
+  },
+  "badge": {
+    "label_one": "{{formatted}} note",
+    "label_other": "{{formatted}} notes",
+    "unconfirmed_one": "{{formatted}} AI suggestion to review",
+    "unconfirmed_other": "{{formatted}} AI suggestions to review",
+    "open": "Open notes"
+  },
+  "audit_actions": {
+    "created": "Note added",
+    "edited": "Note edited",
+    "drafted": "AI note drafted",
+    "confirmed": "AI note confirmed",
+    "pinned": "Note pinned",
+    "unpinned": "Note unpinned",
+    "deleted": "Note removed",
+    "discarded": "AI note discarded",
+    "seeded": "Demo note added",
+    "bulk_draft_requested": "AI notes requested for a source",
+    "bulk_drafted": "AI notes drafted for a source"
+  }
+}

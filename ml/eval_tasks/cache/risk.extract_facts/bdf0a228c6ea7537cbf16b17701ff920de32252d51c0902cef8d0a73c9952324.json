@@ -1,0 +1,10 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": []
+ },
+ "frontier_request": "r0043"
+}

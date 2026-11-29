@@ -1,0 +1,269 @@
+{
+ "task": "discovery.describe_domain",
+ "generated_at": "2026-11-26T23:10:55+00:00",
+ "source": "Rawabi Retail",
+ "primary_metric": "fields_kept (drafted fields in the right language, shown as drafted)",
+ "cache": {
+  "hits": 26,
+  "misses": 0,
+  "changed": 0
+ },
+ "results": {
+  "iKhalid/ALLaM:7b": {
+   "domains": 13,
+   "fields": 104,
+   "fields_kept": 78,
+   "fields_kept_share": 0.75,
+   "fields_wrong_language": 26,
+   "drafts_all_fields_kept": 3,
+   "drafts_not_stored": 0,
+   "invented_tables": 0,
+   "numbers_not_in_prompt": 0,
+   "errors": {},
+   "latency_s": {
+    "median": 6.82,
+    "max": 12.58
+   },
+   "per_domain": [
+    {
+     "domain": "business",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "commerce",
+     "kept": 5,
+     "wrong_language": [
+      "contents_en",
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "contact",
+     "kept": 6,
+     "wrong_language": [
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "employment",
+     "kept": 5,
+     "wrong_language": [
+      "contents_en",
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "family",
+     "kept": 5,
+     "wrong_language": [
+      "contents_en",
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "financial",
+     "kept": 5,
+     "wrong_language": [
+      "contents_en",
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "free_text",
+     "kept": 7,
+     "wrong_language": [
+      "contents_ar"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "health",
+     "kept": 5,
+     "wrong_language": [
+      "contents_en",
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "identity",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "location",
+     "kept": 6,
+     "wrong_language": [
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "online",
+     "kept": 5,
+     "wrong_language": [
+      "contents_en",
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "special",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "technical",
+     "kept": 5,
+     "wrong_language": [
+      "contents_en",
+      "boundaries_en",
+      "relations_en"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    }
+   ]
+  },
+  "qwen3:8b": {
+   "domains": 13,
+   "fields": 104,
+   "fields_kept": 103,
+   "fields_kept_share": 0.99,
+   "fields_wrong_language": 1,
+   "drafts_all_fields_kept": 12,
+   "drafts_not_stored": 0,
+   "invented_tables": 0,
+   "numbers_not_in_prompt": 0,
+   "errors": {},
+   "latency_s": {
+    "median": 7.1,
+    "max": 14.37
+   },
+   "per_domain": [
+    {
+     "domain": "business",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "commerce",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "contact",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "employment",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "family",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "financial",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "free_text",
+     "kept": 7,
+     "wrong_language": [
+      "contents_ar"
+     ],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "health",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "identity",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "location",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "online",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "special",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    },
+    {
+     "domain": "technical",
+     "kept": 8,
+     "wrong_language": [],
+     "invented_tables": 0,
+     "numbers_not_in_prompt": 0
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.65,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "يُحفظ دون تاريخ انتهاء",
+   "value": "indefinitely"
+  }
+ }
+}

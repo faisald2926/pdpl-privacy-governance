@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.09,
+ "ok": true,
+ "output": {
+  "profiling": {
+   "quote": "ensuring appropriate follow-up care is provided to those who telephone the Veterans Crisis Line",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "The SF VCL Medoraforce system will share data with the VA’s internal Suicide Data Repository (SDR) system",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "to provide information related to suicide to VA officials, congressional members, and the public",
+   "value": false
+  }
+ }
+}

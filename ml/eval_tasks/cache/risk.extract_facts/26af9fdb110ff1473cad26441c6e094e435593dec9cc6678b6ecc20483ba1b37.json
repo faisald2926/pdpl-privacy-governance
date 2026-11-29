@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.85,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "hosted by a processor",
+    "name": "processor",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "quote": "shared with insurers",
+    "name": "insurers",
+    "role": "independent_controller",
+    "country": null
+   }
+  ],
+  "access_scope": {
+   "quote": "every staff member can open them",
+   "value": "organisation_wide"
+  }
+ }
+}

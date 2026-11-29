@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "legacy.tmp_import_2019.col_04"}}], "seconds": 1.087, "prompt_tokens": 3466, "output_tokens": 31}

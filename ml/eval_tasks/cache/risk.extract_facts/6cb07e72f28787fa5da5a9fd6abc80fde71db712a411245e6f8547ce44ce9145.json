@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.47,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Smart meters stream consumption of one million households",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "readings are linked with billing data",
+    "field": "links_datasets_from_different_sources"
+   }
+  ],
+  "data_subjects_count": 1000000,
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "timestamp",
+   "geolocation",
+   "transaction_amount",
+   "full_name",
+   "national_address",
+   "phone",
+   "email",
+   "national_id",
+   "passport_number",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record"
+  ]
+ }
+}

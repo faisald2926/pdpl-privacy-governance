@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.17,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "الاسم",
+    "value": "full_name"
+   },
+   {
+    "quote": "تاريخ الميلاد",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "الحالة الصحية",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

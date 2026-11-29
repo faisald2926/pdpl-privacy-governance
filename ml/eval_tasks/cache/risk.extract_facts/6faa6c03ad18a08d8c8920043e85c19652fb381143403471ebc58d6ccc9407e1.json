@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.31,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "Salesforce – Veterans Crisis Line Medoraforce",
+    "name": "Salesforce",
+    "role": "processor",
+    "country": "United States"
+   },
+   {
+    "quote": "VA’s internal Suicide Data Repository (SDR) system",
+    "name": "VA’s Suicide Data Repository (SDR) system",
+    "role": "independent_controller",
+    "country": "United States"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "The SF VCL Medoraforce system will share data with the VA’s internal Suicide Data Repository (SDR) system",
+   "value": false
+  },
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "the VCL team",
+   "value": "team"
+  }
+ }
+}

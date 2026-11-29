@@ -1,0 +1,35 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.8,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the processing involves sensitive data and health data, which are considered serious risks.",
+  "summary_ar": "الخطر الخفي هو متوسط لأن المعالجة تشمل بيانات حساسة وبيانات صحية، والتي تُعتبر خطرًا جسيمًا.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-04"
+    ],
+    "en": "The processing involves sensitive data and health data, which are considered serious risks.",
+    "ar": "المعالجة تشمل بيانات حساسة وبيانات صحية، والتي تُعتبر خطرًا جسيمًا."
+   },
+   {
+    "factor_ids": [
+     "SEV-06"
+    ],
+    "en": "Data of minors or people lacking legal capacity may be involved, which requires additional safeguards.",
+    "ar": "قد تشمل البيانات بيانات أطفال أو أشخاص لا يمتلكون قدرة قانونية، والتي تتطلب إجراءات إضافية."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which is a required fact for the assessment.",
+    "ar": "غائب هدف المعالجة، وهو حقيقة مطلوبة للتحقيق."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "Mizan infers undeclared joins by using name similarity between columns and then checking for value overlap in the source data. It does not rely on declared foreign keys alone. \n\nFor Rawabi Retail, Mizan inferred **12** undeclared joins based on these methods.", "tool_calls": [], "seconds": 1.36, "prompt_tokens": 2594, "output_tokens": 57}

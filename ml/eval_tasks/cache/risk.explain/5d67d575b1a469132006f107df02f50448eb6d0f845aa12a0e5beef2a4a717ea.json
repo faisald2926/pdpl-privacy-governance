@@ -1,0 +1,66 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 16.11,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium (severity 4, likelihood 1, 1 likelihood points) and the residual level after safeguards is also Medium (severity 4, 1 likelihood point) with a review priority of P3 and a written DPIA required. DPIA triggers include Processing of sensitive data and the use of biometric or genetic data. The main reason for the residual level is the use of encryption at rest and in transit.",
+  "summary_ar": "مستوى الخطورة الأساسي هو متوسط (خطورة 4 من 4، احتمال 1 من 4، 1 نقطة احتمال) ومستوى الخطورة المتبقي بعد تطبيق الضمانات هو متوسط أيضًا (خطورة 4، 1 نقطة احتمال) مع أولوية مراجعة P3 وطلب إجراء تقييم تأثير حماية البيانات كتابيًا. عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة واستخدام البيانات الحيوية أو الجينية. السبب الرئيسي لمستوى الخطورة المتبقي هو استخدام التشفير أثناء الراحة وأثناء النقل.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-02",
+     "LIKE-02"
+    ],
+    "en": "DPIA triggers include Processing of sensitive data and the use of biometric or genetic data. The inherent level is Medium (severity 4, likelihood 1, 1 likelihood points) due to the sensitive nature of the data and the fact that harm cannot be undone. Likelihood factors include Processors handling the data on behalf of the controller.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة واستخدام البيانات الحيوية أو الجينية. مستوى الخطورة الأساسي هو متوسط (خطورة 4 من 4، احتمال 1 من 4، 1 نقطة احتمال) بسبب طبيعة البيانات الحساسة وحقيقة أن الضرر لا يمكن التراجع عنه. عوامل الاحتمال تشمل معالجي البيانات الذين يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Safeguards applied include encryption at rest and in transit.",
+    "ar": "تطبيق الضمانات يشمل التشفير أثناء الراحة وأثناء النقل."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-02",
+     "LIKE-02"
+    ],
+    "en": "DPIA triggers include Processing of sensitive data and the use of biometric or genetic data. The inherent level is Medium (severity 4, likelihood 1, 1 likelihood points) due to the sensitive nature of the data and the fact that harm cannot be undone. Likelihood factors include Processors handling the data on behalf of the controller.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة واستخدام البيانات الحيوية أو الجينية. مستوى الخطورة الأساسي هو متوسط (خطورة 4 من 4، احتمال 1 من 4، 1 نقطة احتمال) بسبب طبيعة البيانات الحساسة وحقيقة أن الضرر لا يمكن التراجع عنه. عوامل الاحتمال تشمل معالجي البيانات الذين يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-02",
+     "LIKE-02"
+    ],
+    "en": "DPIA triggers include Processing of sensitive data and the use of biometric or genetic data. The inherent level is Medium (severity 4, likelihood 1, 1 likelihood points) due to the sensitive nature of the data and the fact that harm cannot be undone. Likelihood factors include Processors handling the data on behalf of the controller.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة واستخدام البيانات الحيوية أو الجينية. مستوى الخطورة الأساسي هو متوسط (خطورة 4 من 4، احتمال 1 من 4، 1 نقطة احتمال) بسبب طبيعة البيانات الحساسة وحقيقة أن الضرر لا يمكن التراجع عنه. عوامل الاحتمال تشمل معالجي البيانات الذين يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-02",
+     "LIKE-02"
+    ],
+    "en": "DPIA triggers include Processing of sensitive data and the use of biometric or genetic data. The inherent level is Medium (severity 4, likelihood 1, 1 likelihood points) due to the sensitive nature of the data and the fact that harm cannot be undone. Likelihood factors include Processors handling the data on behalf of the controller.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات تشمل معالجة البيانات الحساسة واستخدام البيانات الحيوية أو الجينية. مستوى الخطورة الأساسي هو متوسط (خطورة 4 من 4، احتمال 1 من 4، 1 نقطة احتمال) بسبب طبيعة البيانات الحساسة وحقيقة أن الضرر لا يمكن التراجع عنه. عوامل الاحتمال تشمل معالجي البيانات الذين يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Safeguards applied include encryption at rest and in transit.",
+    "ar": "تطبيق الضمانات يشمل التشفير أثناء الراحة وأثناء النقل."
+   }
+  ]
+ }
+}

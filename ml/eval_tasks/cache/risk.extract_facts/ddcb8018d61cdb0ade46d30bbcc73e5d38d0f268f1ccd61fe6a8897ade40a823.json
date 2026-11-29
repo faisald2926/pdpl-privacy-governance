@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.23,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "from you through the use of CCTV",
+    "value": "website_visitors"
+   },
+   {
+    "quote": "from you through the use of activated body-worn video",
+    "value": "website_visitors"
+   },
+   {
+    "quote": "from you through the use of ANPR",
+    "value": "website_visitors"
+   },
+   {
+    "quote": "your name and address",
+    "value": "customers"
+   },
+   {
+    "quote": "vehicle registration number",
+    "value": "customers"
+   },
+   {
+    "quote": "driving licence number",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "from you through the use of CCTV",
+    "value": "data_subject"
+   },
+   {
+    "quote": "from you through the use of activated body-worn video",
+    "value": "data_subject"
+   },
+   {
+    "quote": "from you through the use of ANPR",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

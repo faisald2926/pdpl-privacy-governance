@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.25,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "عدادات ذكية",
+    "value": "device_id"
+   },
+   {
+    "quote": "الاستهلاك لمليون منزل",
+    "value": "transaction_amount"
+   },
+   {
+    "quote": "تُربط القراءات ببيانات الفوترة",
+    "value": "salary_income"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "personal data", "transfers_outside_ksa": true}}], "seconds": 0.838, "prompt_tokens": 3537, "output_tokens": 30}

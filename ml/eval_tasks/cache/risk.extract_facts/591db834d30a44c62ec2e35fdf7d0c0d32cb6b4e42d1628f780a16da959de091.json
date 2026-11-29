@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.27,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "الطلاب في المدارس الابتدائية",
+    "value": "students"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "من أولياء أمورهم عند التسجيل",
+    "value": "legal_guardian"
+   }
+  ]
+ }
+}

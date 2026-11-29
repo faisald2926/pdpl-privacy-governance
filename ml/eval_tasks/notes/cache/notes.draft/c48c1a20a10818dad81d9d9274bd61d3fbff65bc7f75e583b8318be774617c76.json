@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 6.05,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول يحتوي على معلومات تتعلق ببيع المنتجات في المتاجر على مدار الأيام، ويُستخدم لتحليل الأداء التجاري.",
+  "about_en": "The table contains information related to product sales in stores over days, and is used for analyzing commercial performance.",
+  "privacy_points_ar": [
+   "الجدول يحتوي على بيانات تجارية غير شخصية، لكن جميع الأعمدة لم تُراجع بعد.",
+   "يحتوي على مفاتيح رئيسية وثانوية تربطه بجدول آخر (stores)، مما قد يُستخدم لتحديد بيانات محددة.",
+   "البيانات تُعتبر منخفضة المخاطر، لكن المراجعة لم تُنهى بعد.",
+   "لا توجد إجراءات حماية محددة مُعلنة لحماية البيانات."
+  ],
+  "privacy_points_en": [
+   "The table contains non-personal business data, but all columns are pending review.",
+   "It contains primary and foreign keys that link it to another table (stores), which could be used to identify specific data.",
+   "The data is considered low risk, but the review has not been completed.",
+   "No specific protection measures are declared for the data."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من جدول المبيعات اليومية؟",
+   "من لديه الوصول إلى هذه البيانات؟",
+   "ما هي مدة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of the daily store sales table?",
+   "Who has access to this data?",
+   "What is the retention period for this data?"
+  ]
+ }
+}

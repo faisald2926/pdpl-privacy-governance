@@ -1,0 +1,57 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.13,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is low because strong safeguards like encryption, pseudonymisation, and transfer safeguards have been applied.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات الوقائية منخفض لأن إجراءات قوية مثل التشفير والتحويف وحماية نقل البيانات قد تم تطبيقها.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, which increases severity.",
+    "ar": "بيانات الموقع الدقيق تكشف عن الحركة والعادات، مما يزيد من مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects more people, increasing severity.",
+    "ar": "المعالجة الضخمة تؤثر على عدد أكبر من الأشخاص، مما يزيد من مستوى الخطورة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle data on the controller's behalf, increasing likelihood.",
+    "ar": "المنشئون يتعاملون مع البيانات نيابة عن المسيطر، مما يزيد من احتمال الحدوث."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, increasing likelihood.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال الحدوث."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of data increases likelihood.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف يزيد من احتمال الحدوث."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-TRANSFER-SAFEGUARDS",
+     "MIT-PSEUDONYMISATION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Strong safeguards like encryption, pseudonymisation, transfer safeguards, and access control reduce risk to low.",
+    "ar": "الإجراءات الوقائية القوية مثل التشفير والتحويف وحماية نقل البيانات وتحكم الوصول تقلل المخاطر إلى مستوى منخفض."
+   }
+  ]
+ }
+}

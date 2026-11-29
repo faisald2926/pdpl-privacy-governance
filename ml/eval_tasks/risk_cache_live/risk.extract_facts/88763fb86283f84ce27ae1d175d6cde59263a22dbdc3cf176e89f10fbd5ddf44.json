@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.73,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Patient records with diagnoses and medication",
+    "field": "data_types"
+   },
+   {
+    "quote": "for 300,000 patients",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "hosted by a processor",
+    "field": "recipients"
+   },
+   {
+    "quote": "shared with insurers",
+    "field": "recipients"
+   },
+   {
+    "quote": "every staff member can open them",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_types": [
+   "health_condition",
+   "medical_record_number",
+   "medication"
+  ]
+ }
+}

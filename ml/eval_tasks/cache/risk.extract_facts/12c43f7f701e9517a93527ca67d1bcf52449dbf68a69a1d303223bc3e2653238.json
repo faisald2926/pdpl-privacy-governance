@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.93,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "المساعدة عندما يصبح عمرك 18 سنة",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "بشرط أن تكون أنت موجودًا خلال المكالمة",
+   "value": "legitimate_interest"
+  },
+  "controller_type": {
+   "quote": "نظام رعاية ضحايا العبودية الحديثة MSVCC",
+   "value": "public_entity"
+  }
+ }
+}

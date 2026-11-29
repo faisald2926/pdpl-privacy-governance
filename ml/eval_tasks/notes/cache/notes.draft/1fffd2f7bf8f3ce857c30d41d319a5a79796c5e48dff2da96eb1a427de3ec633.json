@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "qwen3:8b",
+ "seconds": 7.75,
+ "ok": true,
+ "output": {
+  "about_ar": "الجدول \"delivery.shipments\" في النظام \"Rawabi Retail\" يحتوي على بيانات متعلقة بمرور الشحنات، بما في ذلك معلومات الموظفين والعملاء والعنوان والوقت.",
+  "about_en": "The table \"delivery.shipments\" in the system \"Rawabi Retail\" contains data related to shipment tracking, including employee and customer information, address, and time.",
+  "privacy_points_ar": [
+   "يحتوي الجدول على بيانات شخصية مباشرة وحساسة، مثل أسماء العميل ورقم هاتفه وبيانات الموقع.",
+   "يوجد جملة \"free text\" تحتوي على بيانات شخصية غير مخفية، مما قد يعرضها للخطر.",
+   "يوجد 3.6% من بيانات رقم هاتف العميل بصيغة غير موحدة، مما قد يؤدي إلى مشاكل في المعالجة.",
+   "البيانات الجغرافية (drop_geo) مصنفة كبيانات حساسة وتحت حماية مستوى \"secret\"."
+  ],
+  "privacy_points_en": [
+   "The table contains direct personal and sensitive data, such as customer names, phone numbers, and location data.",
+   "There is a \"free text\" field containing unmasked personal data, which may pose a risk.",
+   "3.6% of recipient_mobile data is in a non-standard format, which may cause processing issues.",
+   "The geolocation data (drop_geo) is classified as sensitive and protected at the \"secret\" level."
+  ],
+  "open_questions_ar": [
+   "ما الغرض من استخدام بيانات الموقع (drop_geo) في هذا الجدول؟",
+   "هل يتم تشفير أو تغطية بيانات رقم هاتف العميل قبل استخدامها في التحليل؟",
+   "ما هي سياسات الاحتفاظ بالبيانات في هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of using location data (drop_geo) in this table?",
+   "Is customer phone number data encrypted or masked before being used in analysis?",
+   "What are the data retention policies for this table?"
+  ]
+ }
+}

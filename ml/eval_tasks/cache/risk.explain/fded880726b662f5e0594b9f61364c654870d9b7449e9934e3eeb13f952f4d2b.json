@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.75,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "المخاطر الخصوصية المتبقية ما زالت مرتفعة جداً لأن المخاطر الأصلية كانت مرتفعة جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "Official identity numbers or documents increase the risk of identity fraud.",
+    "ar": "أرقام الهوية الرسمية أو الوثائق تزيد من خطر الاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals people's movements and habits.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن حركة الأشخاص وعاداتهم."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data obtained from third parties may not be known to data subjects.",
+    "ar": "البيانات المستمدة من طرف ثالث قد لا تكون معروفة للأشخاص."
+   },
+   {
+    "factor_ids": [
+     "LIK-04"
+    ],
+    "en": "No defined retention period means data may be kept indefinitely.",
+    "ar": "عدم وجود فترة احتفاظ محددة يعني أن البيانات قد تُحتفظ بها إلى الأبد."
+   },
+   {
+    "factor_ids": [
+     "LIK-05",
+     "LIK-06",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "Continuous monitoring, linking datasets, marketing, and broad access increase the risk.",
+    "ar": "المراقبة المستمرة، ربط البيانات، الاستخدام الإعلاني، والوصول الواسع تزيد من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-01",
+     "LIK-02",
+     "LIK-07"
+    ],
+    "en": "Data transfers, disclosures, processors, and new technology with unknown risks contribute to the high risk.",
+    "ar": "النقل البيانات، الإفصاح، المُعالجين، وتقنيات جديدة ذات مخاطر غير معروفة تساهم في المخاطر المرتفعة."
+   }
+  ]
+ }
+}

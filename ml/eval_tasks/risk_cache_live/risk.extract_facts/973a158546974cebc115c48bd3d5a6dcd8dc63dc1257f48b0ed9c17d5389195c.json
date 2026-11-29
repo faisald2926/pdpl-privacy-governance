@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.01,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Continuous GPS tracking",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "3,000 drivers",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "telematics vendor",
+    "field": "controller_type"
+   },
+   {
+    "quote": "UAE",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "Continuous GPS tracking",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "telematics vendor",
+    "field": "controller_type"
+   },
+   {
+    "quote": "UAE",
+    "field": "transfer_countries"
+   }
+  ],
+  "continuous_monitoring": true,
+  "data_types": [
+   "geolocation"
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 10.23,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium and the residual level is Low after applying safeguards. The review priority is P3 and a DPIA is required.",
+  "summary_ar": "مستوى الخطورة الأصلي متوسط والمستوى المتبقي منخفض بعد تطبيق الإجراءات الوقائية. الأولوية للمراجعة هي P3 ويتطلب إجراء تقييم تأثير حماية البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04",
+     "SEV-A1",
+     "LIK-02"
+    ],
+    "en": "DPIA triggers: Collecting, comparing or linking two or more datasets from different sources. Severity factors: Large-scale processing: more people affected (threshold is a platform parameter). Likelihood factors: Processors handle the data on the controller's behalf. Continuous monitoring of individuals. Datasets from different sources are linked.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات: جمع أو مقارنة أو ربط مجموعتين أو أكثر من البيانات من مصادر مختلفة. عوامل الخطورة: المعالجة على نطاق واسع: عدد أكبر من الأشخاص يتأثرون (الحد الأدنى هو معلمة المنصة). عوامل الاحتمالية: معالجي البيانات يتعاملون مع البيانات نيابة عن المتحكم. المراقبة المستمرة للأفراد. ربط مجموعات البيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Safeguards applied: Pseudonymisation of direct identifiers, keys kept separately. Role-based, need-to-know access with logging and periodic review.",
+    "ar": "الإجراءات الوقائية المطبقة: تحويل الأسماء المستعارة للمعرفات المباشرة، والاحتفاظ بالمفاتيح بشكل منفصل. الوصول بناءً على الأدوار، مع الحاجة إلى معرفة مع تسجيل دوري ومراجعة دورية."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Likelihood factors: Large-scale processing: more people affected (threshold is a platform parameter).",
+    "ar": "عوامل الاحتمالية: المعالجة على نطاق واسع: عدد أكبر من الأشخاص يتأثرون (الحد الأدنى هو معلمة المنصة)."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Likelihood factors: Processors handle the data on the controller's behalf.",
+    "ar": "عوامل الاحتمالية: معالجي البيانات يتعاملون مع البيانات نيابة عن المتحكم."
+   },
+   {
+    "factor_ids": [
+     "LIK-05"
+    ],
+    "en": "Likelihood factors: Continuous monitoring of individuals.",
+    "ar": "عوامل الاحتمالية: المراقبة المستمرة للأفراد."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "Likelihood factors: Datasets from different sources are linked.",
+    "ar": "عوامل الاحتمالية: ربط مجموعات البيانات من مصادر مختلفة."
+   }
+  ]
+ }
+}

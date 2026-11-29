@@ -1,0 +1,32 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.89,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "inspectors use the data to help them decide what to look at during the inspection",
+   "value": "assistive"
+  },
+  "profiling": {
+   "quote": "compare and comment on the performance of different groups of children",
+   "value": true
+  },
+  "continuous_monitoring": {
+   "quote": "none",
+   "value": false
+  },
+  "new_technology": {
+   "quote": "none",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "We get information about pupils from the Department for Education (DfE)",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "none",
+   "value": false
+  }
+ }
+}

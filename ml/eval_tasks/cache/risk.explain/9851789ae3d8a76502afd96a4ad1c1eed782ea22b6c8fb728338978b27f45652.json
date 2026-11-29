@@ -1,0 +1,19 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 2.66,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity and likelihood are both low, and there are no identified risks.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن مستوى الخطورة واحتمال حدوثها منخفضان، ولا توجد مخاطر محددة.",
+  "points": [
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the processing is missing, which means we cannot fully assess the risk. This is an assumed factor because the information is not provided.",
+    "ar": "غرض معالجة البيانات غير متوفر، مما يعني أنه لا يمكن تقييم المخاطر بشكل كامل. هذا عامل مفترض لأن المعلومات غير مقدمة."
+   }
+  ]
+ }
+}

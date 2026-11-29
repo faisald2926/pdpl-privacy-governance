@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "أرقام هويات الزوار",
+    "field": "national_id"
+   },
+   {
+    "quote": "وأسماؤهم",
+    "field": "full_name"
+   },
+   {
+    "quote": "وصورهم تُحفظ 90 يوماً",
+    "field": "photo"
+   },
+   {
+    "quote": "تُحفظ 90 يوماً",
+    "field": "retention_period"
+   },
+   {
+    "quote": "دون جهات مستلمة",
+    "field": "recipients"
+   },
+   {
+    "quote": "هويات الزوار وأسماؤهم",
+    "field": "data_subject_categories"
+   }
+  ],
+  "data_subject_categories": [
+   "other"
+  ],
+  "recipients": [],
+  "retention_period": "P90D",
+  "data_types": [
+   "national_id",
+   "full_name",
+   "photo"
+  ]
+ },
+ "frontier_request": "r0023"
+}

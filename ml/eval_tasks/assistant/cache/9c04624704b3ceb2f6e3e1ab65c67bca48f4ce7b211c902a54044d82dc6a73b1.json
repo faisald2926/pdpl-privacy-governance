@@ -1,0 +1,1 @@
+{"content": "National IDs are stored in the following tables:\n\n- `crm.customers.national_id`\n- `hr.employees.national_id`\n- `legacy.customers_2015.رقم_الهوية`\n- `legacy.tmp_import_2019.col_04`\n- `loyalty.members.cust_nid`\n- `sales.returns.ref_code`", "tool_calls": [], "seconds": 1.853, "prompt_tokens": 3875, "output_tokens": 79}

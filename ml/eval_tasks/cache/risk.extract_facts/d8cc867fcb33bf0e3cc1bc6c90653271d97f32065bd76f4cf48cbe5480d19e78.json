@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.24,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "data concerning health",
+    "value": "health_condition"
+   },
+   {
+    "quote": "incidences of cancer",
+    "value": "health_condition"
+   },
+   {
+    "quote": "mortality information",
+    "value": "health_condition"
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "RK-009",
+  "title": "Automated credit scoring",
+  "description_en": "Solely automated credit decisions for 500,000 applicants using credit-bureau data.",
+  "description_ar": "قرارات ائتمانية آلية بالكامل لـ500,000 متقدم باستخدام بيانات شركة المعلومات الائتمانية.",
+  "facts": {
+    "activity_id": "act-credit",
+    "activity_name": "Credit scoring",
+    "purpose": "Decide instalment limits",
+    "purpose_category": "service_delivery",
+    "legal_basis": "consent",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "credit_info",
+        "pdpl_category": "personal",
+        "flags": [
+          "credit",
+          "financial"
+        ]
+      },
+      {
+        "type": "salary_income",
+        "pdpl_category": "personal",
+        "flags": [
+          "financial"
+        ]
+      },
+      {
+        "type": "national_id",
+        "pdpl_category": "personal",
+        "flags": [
+          "official_id"
+        ]
+      },
+      {
+        "type": "full_name",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "customers"
+    ],
+    "data_subjects_count": 500000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Credit bureau (fictional)",
+        "role": "independent_controller",
+        "country": "SA"
+      }
+    ],
+    "transfers_outside_ksa": false,
+    "transfer_countries": [],
+    "retention_period": "P5Y",
+    "automated_decisions": "solely_automated",
+    "profiling": true,
+    "continuous_monitoring": false,
+    "new_technology": false,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": false
+  },
+  "mitigations": [
+    {
+      "id": "MIT-HUMAN-REVIEW",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T06"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 2,
+  "expected_inherent_level": "high",
+  "expected_residual_level": "medium",
+  "expected_applied_mitigations": [
+    "MIT-HUMAN-REVIEW",
+    "MIT-ENCRYPTION"
+  ],
+  "expected_priority": "P2",
+  "notes": "Credit floor 3 + large 1 + solely automated 1 = 5 -> capped 4. Disclosure 1 + profiling 1 = 2 -> 2. 4x2 = high. Human review -1 severity (3), encryption -1 point (1 -> level 1); 3x1 = medium."
+}

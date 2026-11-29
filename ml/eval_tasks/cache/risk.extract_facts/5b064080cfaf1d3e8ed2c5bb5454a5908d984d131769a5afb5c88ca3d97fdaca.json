@@ -1,0 +1,47 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Solely automated credit decisions",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "500,000 applicants",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "credit decisions for 500,000 applicants",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "using credit-bureau data",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "credit-bureau data",
+    "field": "credit_info"
+   },
+   {
+    "quote": "automated credit decisions",
+    "field": "profiling"
+   }
+  ],
+  "data_subject_categories": [
+   "customers"
+  ],
+  "data_subjects_count": 500000,
+  "collection_sources": [
+   "third_party"
+  ],
+  "automated_decisions": "solely_automated",
+  "profiling": true,
+  "data_types": [
+   "credit_info"
+  ]
+ },
+ "frontier_request": "r0030"
+}

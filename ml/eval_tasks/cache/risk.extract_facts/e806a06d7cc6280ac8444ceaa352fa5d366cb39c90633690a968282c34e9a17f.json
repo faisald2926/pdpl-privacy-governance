@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.21,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "Event sign-ups",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "transfer safeguards",
+    "value": "street_address"
+   },
+   {
+    "quote": "no data leaves the Kingdom",
+    "value": "street_address"
+   }
+  ]
+ }
+}

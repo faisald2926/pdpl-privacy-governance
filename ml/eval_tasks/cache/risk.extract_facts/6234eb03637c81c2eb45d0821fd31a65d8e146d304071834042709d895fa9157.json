@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.08,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "We will not use your personal data for automated decision-making",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "Your personal data is introduced by your organisation",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "access is given to different processors",
+    "field": "recipients"
+   },
+   {
+    "quote": "access by another entity ... to this data to ensure data quality and consistency is considered a ‘data transfer’",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "Support for special needs (yes/no) – this is collected",
+    "field": "data_types"
+   },
+   {
+    "quote": "Ultimately, we will delete data maximum 10 years after the end of the year of closure of the agreement",
+    "field": "retention_period"
+   },
+   {
+    "quote": "These agreements normally last 3-4 years",
+    "field": "retention_period"
+   }
+  ],
+  "automated_decisions": "none",
+  "data_types": [
+   "consent_or_preference"
+  ]
+ }
+}

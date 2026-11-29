@@ -1,0 +1,41 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.27,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "An NGO keeps records of 900 children",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "parents are unknown",
+    "field": "parent_unknown_indicator"
+   },
+   {
+    "quote": "reports to a ministry",
+    "field": "recipients"
+   }
+  ],
+  "data_subjects_count": 900,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "border_number"
+  ]
+ }
+}

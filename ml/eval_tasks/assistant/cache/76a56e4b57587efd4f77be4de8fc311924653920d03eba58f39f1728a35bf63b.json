@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "card number", "type_key": "card_number"}}], "seconds": 1.185, "prompt_tokens": 2140, "output_tokens": 29}

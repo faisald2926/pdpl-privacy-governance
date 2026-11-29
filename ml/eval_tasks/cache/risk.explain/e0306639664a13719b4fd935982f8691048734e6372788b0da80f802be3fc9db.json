@@ -1,0 +1,36 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.07,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is low because the likelihood of data exposure is reduced by safeguards, even though there is a medium inherent risk.",
+  "summary_ar": "مستوى المخاطر الخفية منخفض لأن احتمال تسرب البيانات تراجع بفضل الإجراءات الوقائية، رغم أن المخاطر الأصلية كانت متوسطة.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "The activity involves collecting, comparing, or linking datasets from different sources, which is a known privacy risk factor.",
+    "ar": "النشاط يتضمن جمع أو مقارنة أو ربط بيانات من مصادر مختلفة، وهو عامل معروف للمخاطر الخاصة."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-06",
+     "LIK-08",
+     "LIK-09"
+    ],
+    "en": "The data is disclosed to other entities, linked from different sources, obtained from third parties, and used for marketing or profiling, which increases the likelihood of risk.",
+    "ar": "البيانات تُكشف لجهات أخرى، وتم ربطها من مصادر مختلفة، وتم الحصول عليها من طرف ثالث، وتُستخدم لتسويق أو تحليل سلوك المستخدم، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-CONSENT-OPTOUT"
+    ],
+    "en": "Safeguards like per-purpose consent and easy opt-out for marketing or profiling have been applied, which reduces the risk.",
+    "ar": "تم تطبيق إجراءات وقائية مثل موافقة مخصصة لكل غرض وسهولة الانسحاب من الاستخدام التسويقي أو التحليل، مما يقلل المخاطر."
+   }
+  ]
+ }
+}

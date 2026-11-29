@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.07,
+ "ok": true,
+ "output": {
+  "retention_period": {
+   "quote": "السجل مُحتفظ به لمدة عام",
+   "value": "one year"
+  },
+  "access_scope": {
+   "quote": "السجل مُحتفظ به لمدة عام",
+   "value": "organisation_wide"
+  }
+ }
+}

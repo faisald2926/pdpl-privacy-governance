@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 6.26,
+ "ok": true,
+ "output": {
+  "meaning_en": "A person's family: marital status, dependants and minors.",
+  "meaning_ar": "عائلة الشخص: حالة الزواج، التبعات والأبناء الصغار.",
+  "contents_en": "7 elements in 4 tables (hr.dependants, crm.customer_contacts, crm.customers, hr.employees): family member / dependant details (4), marital status (2), minor / child indicator or child record (1).",
+  "contents_ar": "7 عناصر في 4 جداول (hr.dependants، crm.customer_contacts، crm.customers، hr.employees): تفاصيل العائلة / التبعات (4)، حالة الزواج (2)، مؤشر الأبناء الصغار أو سجل الأبناء (1).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 7 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوع ينتمي إلى هذا المجال؛ مفاتيح، الشفرات، و توقيتات الجداول التي تضم بيانات شخصية معظمها من هذا المجال. 7 عناصر شخصية، 0 حساسة.",
+  "relations_en": "Linked to Identity (in 4 shared tables); Contact (in 3 shared tables); Online & device (in 2 shared tables); Employment (in 2 shared tables).",
+  "relations_ar": "مرتبطة بعنصر الهوية (في 4 جداول مشتركة)؛ الاتصال (في 3 جداول مشتركة)؛ الإنترنت والأجهزة (في 2 جداول مشتركة)؛ العمل (في 2 جداول مشتركة)."
+ }
+}

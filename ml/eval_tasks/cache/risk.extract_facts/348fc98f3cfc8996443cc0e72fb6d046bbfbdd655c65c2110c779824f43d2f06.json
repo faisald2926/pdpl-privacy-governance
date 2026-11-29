@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.15,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "وجهة معالجة للرواتب",
+    "name": "وجهة معالجة للرواتب",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "يُصرف عبر بنك",
+   "value": false
+  },
+  "transfer_countries": [],
+  "access_scope": {
+   "quote": "وجهة معالجة للرواتب",
+   "value": "need_to_know"
+  }
+ }
+}

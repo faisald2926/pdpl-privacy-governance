@@ -1,0 +1,84 @@
+{
+  "id": "RK-011",
+  "title": "Face recognition in malls",
+  "description_en": "Face recognition at mall entrances for two million visitors, analysed by a US vendor; declared likely to cause serious harm.",
+  "description_ar": "التعرف على الوجه عند مداخل مجمعات تجارية لمليوني زائر، بتحليل مورد أمريكي؛ وأُعلن احتمال ضرر جسيم.",
+  "facts": {
+    "activity_id": "act-faces",
+    "activity_name": "Face recognition",
+    "purpose": "Detect banned persons",
+    "purpose_category": "security_fraud_prevention",
+    "legal_basis": "legitimate_interest",
+    "controller_type": "private_entity",
+    "data_categories": [
+      {
+        "type": "biometric",
+        "pdpl_category": "sensitive",
+        "flags": [
+          "biometric"
+        ]
+      },
+      {
+        "type": "photo",
+        "pdpl_category": "personal",
+        "flags": []
+      }
+    ],
+    "data_subject_categories": [
+      "public"
+    ],
+    "data_subjects_count": 2000000,
+    "large_scale": false,
+    "collection_sources": [
+      "data_subject"
+    ],
+    "recipients": [
+      {
+        "name": "Video analytics (fictional)",
+        "role": "processor",
+        "country": "US"
+      }
+    ],
+    "transfers_outside_ksa": true,
+    "transfer_countries": [
+      "US"
+    ],
+    "retention_period": "P30D",
+    "automated_decisions": "none",
+    "profiling": false,
+    "continuous_monitoring": true,
+    "new_technology": true,
+    "links_datasets_from_different_sources": false,
+    "access_scope": "team",
+    "serious_harm_likely": true
+  },
+  "mitigations": [
+    {
+      "id": "MIT-ENCRYPTION",
+      "evidenced": true
+    },
+    {
+      "id": "MIT-ACCESS-CONTROL",
+      "evidenced": true
+    }
+  ],
+  "expected_status": "complete",
+  "expected_missing_fields": [],
+  "expected_dpia_required": true,
+  "expected_dpia_triggers": [
+    "DPIA-T01",
+    "DPIA-T04",
+    "DPIA-T05",
+    "DPIA-T07"
+  ],
+  "expected_severity": 4,
+  "expected_likelihood": 4,
+  "expected_inherent_level": "very_high",
+  "expected_residual_level": "very_high",
+  "expected_applied_mitigations": [
+    "MIT-ENCRYPTION",
+    "MIT-ACCESS-CONTROL"
+  ],
+  "expected_priority": "P1",
+  "notes": "Biometric 4 (+large, capped). Processor 1 + cross-border 2 + monitoring 2 + new tech 1 = 6 -> 4. 4x4 = very_high. Two safeguards -> 4 points -> 3; 4x3 still very_high."
+}

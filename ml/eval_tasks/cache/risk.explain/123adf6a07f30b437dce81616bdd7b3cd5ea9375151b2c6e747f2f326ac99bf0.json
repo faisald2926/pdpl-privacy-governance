@@ -1,0 +1,26 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.44,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity is low and the likelihood is very low, even though the purpose of processing data is missing.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن مستوى الخطورة منخفض واحتمال حدوثه منخفض للغاية، حتى لو لم يتم تحديد هدف معالجة البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-07"
+    ],
+    "en": "The severity factor SEV-07 (identity-fraud risk) is present because the processing involves official identity numbers or documents, which could be used for identity fraud.",
+    "ar": "عوامل الخطورة SEV-07 (خطر الاحتيال على الهوية) موجودة لأن المعالجة تشمل أرقام الهويات أو الوثائق الرسمية، والتي يمكن استخدامها للاحتيال على الهوية."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is missing, which is a required factor for the final assessment. This is considered a missing fact.",
+    "ar": "هدف معالجة البيانات غير محدد، وهو عامل ضروري لإجراء التقييم النهائي. هذا يُعتبر حقيقة مفقودة."
+   }
+  ]
+ }
+}

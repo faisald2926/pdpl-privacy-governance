@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.21,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "تُربط القراءات ببيانات الفوترة",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "مليون منزل",
+   "value": 1000000
+  },
+  "large_scale": {
+   "quote": "مليون منزل",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "عدادات ذكية ترسل الاستهلاك",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

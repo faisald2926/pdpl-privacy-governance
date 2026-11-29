@@ -1,0 +1,70 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 11.37,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk remains very high because the inherent risk was already very high and no safeguards were applied.",
+  "summary_ar": "الخطر الخصوصي المتبقي ما يزال مرتفع جداً لأن الخطر الأصلي كان مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "DPIA-T02",
+     "DPIA-T03",
+     "DPIA-T04"
+    ],
+    "en": "The DPIA triggers are assumed because the answer is unknown. These include processing sensitive data, linking datasets, and monitoring people.",
+    "ar": "تم افتراض محفزات DPIA لأن الإجابة غير معروفة. هذه المحفزات تشمل معالجة البيانات الحساسة، وربط مجموعات بيانات مختلفة، ومراقبة الأشخاص."
+   },
+   {
+    "factor_ids": [
+     "SEV-01",
+     "SEV-02",
+     "SEV-03",
+     "SEV-04"
+    ],
+    "en": "The severity factors are assumed because the answer is unknown. These include sensitive data, biometric data, and health data.",
+    "ar": "تم افتراض عوامل الخطورة لأن الإجابة غير معروفة. هذه العوامل تشمل البيانات الحساسة، والبيانات البيومترية، والبيانات الصحية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-03",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The likelihood factors are assumed because the answer is unknown. These include data disclosure, transfers outside the Kingdom, and linking datasets.",
+    "ar": "تم افتراض عوامل الاحتمال لأن الإجابة غير معروفة. هذه العوامل تشمل إفصاح البيانات، والنقل خارج المملكة، وربط مجموعات بيانات."
+   },
+   {
+    "factor_ids": [
+     "purpose",
+     "legal_basis",
+     "data_categories",
+     "collection_sources"
+    ],
+    "en": "Missing facts include the purpose, legal basis, data categories, and data sources. These are needed to complete the assessment.",
+    "ar": "العوامل المفقودة تشمل الغرض، والأساس القانوني، وفئات البيانات، ومصادر جمع البيانات. هذه المعلومة ضرورية لإكمال التقييم."
+   },
+   {
+    "factor_ids": [
+     "data_subjects_count",
+     "transfers_outside_ksa",
+     "automated_decisions"
+    ],
+    "en": "Missing facts include the number of individuals, transfers outside the Kingdom, and automated decisions. These are needed to complete the assessment.",
+    "ar": "العوامل المفقودة تشمل عدد الأفراد، والنقل خارج المملكة، واتخاذ قرارات تلقائية. هذه المعلومة ضرورية لإكمال التقييم."
+   },
+   {
+    "factor_ids": [
+     "continuous_monitoring",
+     "new_technology",
+     "links_datasets_from_different_sources"
+    ],
+    "en": "Missing facts include continuous monitoring, new technology, and linking datasets from different sources. These are needed to complete the assessment.",
+    "ar": "العوامل المفقودة تشمل المراقبة المستمرة، والتكنولوجيا الجديدة، وربط مجموعات بيانات من مصادر مختلفة. هذه المعلومة ضرورية لإكمال التقييم."
+   }
+  ]
+ }
+}

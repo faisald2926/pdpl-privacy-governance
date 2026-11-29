@@ -1,0 +1,45 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.46,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "transfers_outside_ksa",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "automated_decisions",
+    "stated": true,
+    "quote": "يشارك المستشفى نتائج الفحوصات المخبرية"
+   },
+   {
+    "key": "profiling",
+    "stated": true,
+    "quote": "يشارك المستشفى نتائج الفحوصات المخبرية"
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": true,
+    "quote": "يشارك المستشفى نتائج الفحوصات المخبرية"
+   },
+   {
+    "key": "new_technology",
+    "stated": true,
+    "quote": "يشارك المستشفى نتائج الفحوصات المخبرية"
+   },
+   {
+    "key": "links_datasets_from_different_sources",
+    "stated": true,
+    "quote": "يشارك المستشفى نتائج الفحوصات المخبرية"
+   },
+   {
+    "key": "serious_harm_likely",
+    "stated": true,
+    "quote": "يشارك المستشفى نتائج الفحوصات المخبرية"
+   }
+  ]
+ }
+}

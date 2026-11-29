@@ -1,0 +1,46 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.84,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "leave of absence",
+    "value": "sick_leave"
+   },
+   {
+    "quote": "sickness absence",
+    "value": "sick_leave"
+   },
+   {
+    "quote": "family related leave",
+    "value": "sick_leave"
+   },
+   {
+    "quote": "physical or mental health",
+    "value": "health_condition"
+   },
+   {
+    "quote": "disability status",
+    "value": "disability"
+   },
+   {
+    "quote": "race or national or ethnic origin",
+    "value": "tribe_or_ethnicity"
+   },
+   {
+    "quote": "religious, philosophical or moral beliefs",
+    "value": "religion_or_belief"
+   },
+   {
+    "quote": "sexual life or sexual orientation",
+    "value": "political_opinion"
+   },
+   {
+    "quote": "trade union membership",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

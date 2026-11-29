@@ -1,0 +1,201 @@
+{
+  "brand": {
+    "name": "أثر",
+    "descriptor": "حوكمة البيانات الشخصية",
+    "tagline": "تتبّع بياناتك، وقيّم أثرها."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "main": "التنقل الرئيسي",
+    "dashboard": "نظرة عامة",
+    "modules": "الوحدات",
+    "no_modules": "لا توجد وحدات متاحة لك.",
+    "admin": "الإدارة",
+    "expand": "توسيع الشريط الجانبي",
+    "collapse": "طي الشريط الجانبي",
+    "users": "المستخدمون",
+    "roles": "الأدوار والصلاحيات",
+    "modules_admin": "الوحدات",
+    "audit": "سجل التدقيق",
+    "jobs": "المهام",
+    "settings": "الإعدادات",
+    "account": "الحساب",
+    "not_found": "الصفحة غير موجودة",
+    "skip_to_content": "انتقل إلى المحتوى",
+    "open_menu": "فتح قائمة التنقل"
+  },
+  "ai": {
+    "connected": "الذكاء الاصطناعي متصل: {{model}}",
+    "connected_short": "الذكاء الاصطناعي متصل",
+    "not_connected": "الذكاء الاصطناعي غير متصل — وضع القواعد فقط",
+    "rules_only": "القواعد فقط",
+    "rules_only_help": "يعتمد التصنيف والتقييم على القواعد المحددة فقط. تبقى النتائج صالحة وتُحال إلى المختص للمراجعة.",
+    "connected_models_zero": "الذكاء الاصطناعي المحلي متصل",
+    "connected_models_one": "الذكاء الاصطناعي المحلي متصل · نموذج واحد",
+    "connected_models_two": "الذكاء الاصطناعي المحلي متصل · نموذجان",
+    "connected_models_few": "الذكاء الاصطناعي المحلي متصل · {{formatted}} نماذج",
+    "connected_models_many": "الذكاء الاصطناعي المحلي متصل · {{formatted}} نموذجًا",
+    "connected_models_other": "الذكاء الاصطناعي المحلي متصل · {{formatted}} نموذج",
+    "provider_connected": "الذكاء الاصطناعي المحلي (Ollama) متصل",
+    "models_by_task": "النموذج المستخدم في كل مهمة:",
+    "not_installed": "غير مثبّت",
+    "missing_help": "المهمة التي لم يُثبَّت نموذجها تعود إلى قواعدها أو قوالبها حتى يُنزَّل النموذج أو يُختار غيره من الإعدادات.",
+    "connected_help": "كل ما يقدمه الذكاء الاصطناعي اقتراح تتحقق منه القواعد ويؤكده شخص."
+  },
+  "topbar": {
+    "switch_language": "Switch to English",
+    "theme": "المظهر",
+    "theme_light": "فاتح",
+    "theme_dark": "داكن",
+    "theme_system": "حسب النظام",
+    "user_menu": "قائمة الحساب",
+    "account": "الحساب",
+    "account_settings": "إعدادات الحساب",
+    "sign_out": "تسجيل الخروج"
+  },
+  "roles": {
+    "admin": "مسؤول المنصة",
+    "privacy_officer": "مسؤول الخصوصية",
+    "data_steward": "أمين البيانات",
+    "product_manager": "مدير المنتج",
+    "auditor": "المدقق"
+  },
+  "actions": {
+    "retry": "إعادة المحاولة",
+    "reload": "إعادة تحميل الصفحة",
+    "cancel": "إلغاء",
+    "save": "حفظ التغييرات",
+    "actions": "الإجراءات",
+    "done_copied": "نسختُه"
+  },
+  "forbidden": {
+    "title": "لا تملك صلاحية الوصول إلى هذه الصفحة",
+    "body": "لا يتضمن دورك الصلاحية التي تتطلبها هذه الصفحة. تواصل مع مسؤول المنصة إن كنت بحاجة إليها."
+  },
+  "unreachable": {
+    "title": "تعذّر الوصول إلى المنصة",
+    "body": "لم يتمكن التطبيق من الاتصال بالواجهة البرمجية للمنصة. تأكد من تشغيل خدمة api ثم أعد المحاولة."
+  },
+  "crash": {
+    "title": "توقفت هذه الصفحة عن العمل",
+    "body": "حدث خطأ غير متوقع أثناء عرض الصفحة. أعد تحميلها، وإن تكرر الأمر فأبلغ مسؤول المنصة.",
+    "update_title": "يتوفر إصدار جديد",
+    "update_body": "حُدّثت المنصة أثناء فتح هذه الصفحة. أعد التحميل للمتابعة."
+  },
+  "not_found": {
+    "title": "هذه الصفحة غير موجودة",
+    "body": "ربما كُتب العنوان بشكل خاطئ أو نُقلت الصفحة.",
+    "home": "الانتقال إلى النظرة العامة"
+  },
+  "modules": {
+    "status_hint": {
+      "ready": "جاهزة للاستخدام.",
+      "needs_setup": "الوحدة مثبتة لكنها لم تُهيّأ بعد.",
+      "degraded": "قابلة للاستخدام، لكن ينقصها اتصال اختياري.",
+      "disabled": "أوقف مسؤول المنصة هذه الوحدة.",
+      "unknown": "تعذّر تحميل الحالة."
+    },
+    "degraded_title": "تعمل بمعلومات منقوصة",
+    "missing_capabilities": "غير متصل:",
+    "needs_setup_title": "تحتاج إلى تهيئة",
+    "set_up": "تهيئة",
+    "not_installed_title": "هذه الوحدة غير مثبتة",
+    "not_installed_body": "لم تُبلغ المنصة عن هذه الوحدة، وربما أزيلت من هذا التثبيت.",
+    "disabled_title": "وحدة {{name}} متوقفة",
+    "manage_modules": "إدارة الوحدات",
+    "overview": {
+      "what_it_does": "ماذا تفعل",
+      "what_it_needs": "ما تحتاج إليه",
+      "what_it_produces": "ما تُنتجه",
+      "live_status": "الحالة الآن",
+      "status": "الحالة",
+      "detail": "التفاصيل",
+      "connections": "الارتباط بالوحدات الأخرى",
+      "connected": "متصل",
+      "not_connected": "غير متصل"
+    }
+  },
+  "capabilities": {
+    "catalog": {
+      "query": "فهرس البيانات (الاكتشاف)"
+    },
+    "risk": {
+      "query": "سجل المخاطر (تقييم المخاطر)"
+    }
+  },
+  "entities": {
+    "user": "مستخدم",
+    "role": "دور",
+    "module": "وحدة",
+    "settings": "الإعدادات",
+    "session": "جلسة",
+    "job": "مهمة",
+    "audit": "سجل التدقيق"
+  },
+  "audit_actions": {
+    "auth_login": "سجّل الدخول",
+    "auth_logout": "سجّل الخروج",
+    "auth_login_failed": "محاولة دخول فاشلة",
+    "auth_account_locked": "قُفل الحساب بعد محاولات دخول فاشلة",
+    "user_created": "أنشأ مستخدماً",
+    "user_updated": "عدّل مستخدماً",
+    "user_profile_updated": "عدّل ملفه الشخصي",
+    "user_password_changed": "غيّر كلمة المرور الخاصة به",
+    "user_password_reset": "أعاد تعيين كلمة مرور مستخدم",
+    "role_permissions_updated": "عدّل صلاحيات دور",
+    "module_enabled": "شغّل وحدة",
+    "module_disabled": "أوقف وحدة",
+    "platform_settings_updated": "عدّل إعدادات المنصة",
+    "retention_purged": "حذف بيانات انتهت مدة الاحتفاظ بها"
+  },
+  "job_kinds": {
+    "retention_purge": "حذف البيانات المنتهية مدة احتفاظها"
+  },
+  "ui": {
+    "loading": "جارٍ التحميل…",
+    "optional": "اختياري",
+    "close": "إغلاق",
+    "cancel": "إلغاء",
+    "dismiss": "إخفاء",
+    "type_to_confirm": "اكتب {{text}} للتأكيد",
+    "breadcrumbs": "مسار التنقل",
+    "pagination": "التنقل بين الصفحات",
+    "showing_range": "{{from}}–{{to}} من {{total}}",
+    "rows_per_page": "عدد الصفوف",
+    "previous_page": "الصفحة السابقة",
+    "next_page": "الصفحة التالية",
+    "page_of": "صفحة {{page}} من {{pages}}",
+    "bulk_actions": "إجراءات جماعية",
+    "selected_count_zero": "لم يُحدد شيء",
+    "selected_count_one": "عنصر واحد محدد",
+    "selected_count_two": "عنصران محددان",
+    "selected_count_few": "{{formatted}} عناصر محددة",
+    "selected_count_many": "{{formatted}} عنصراً محدداً",
+    "selected_count_other": "{{formatted}} عنصر محدد",
+    "clear_selection": "إلغاء التحديد",
+    "select_all": "تحديد كل صفوف هذه الصفحة",
+    "select_row": "تحديد الصف",
+    "no_results": "لا يوجد ما يُعرض",
+    "no_results_hint": "لا توجد سجلات هنا بعد.",
+    "copy": "نسخ",
+    "copied": "نُسخ",
+    "secret_once_warning": "هذه هي المرة الوحيدة التي يظهر فيها. انسخه الآن واحفظه في مكان آمن.",
+    "certainty": {
+      "label": "درجة اليقين",
+      "aria": "درجة اليقين {{value}}، {{band}}",
+      "uncalibrated": "غير معايَرة",
+      "uncalibrated_help": "لم تُجرَ معايرة لهذا النموذج بعد، لذا يأتي هذا الرقم من جدول افتراضي متحفّظ. اعتبره مؤشراً لا احتمالاً."
+    },
+    "step_state": {
+      "complete": "مكتملة",
+      "current": "الخطوة الحالية",
+      "upcoming": "لم تبدأ"
+    }
+  },
+  "platform": {
+    "module": {
+      "disabled_by_admin": "أوقف مسؤول المنصة هذه الوحدة.",
+      "disabled_by_config": "هذه الوحدة متوقفة في إعدادات الخادم (ENABLED_MODULES)."
+    }
+  }
+}

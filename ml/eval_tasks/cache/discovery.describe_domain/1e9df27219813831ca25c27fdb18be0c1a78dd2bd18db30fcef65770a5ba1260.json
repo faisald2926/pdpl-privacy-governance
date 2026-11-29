@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 7.29,
+ "ok": true,
+ "output": {
+  "meaning_en": "What a person buys: orders, amounts, purchase history and loyalty.",
+  "meaning_ar": "ما يشتريه الشخص: الطلبات، المبالغ، سجل الشراء ونقاط الولاء.",
+  "contents_en": "25 elements in 8 tables (sales.orders, sales.order_items, loyalty.members, legacy.pos_card_log, legacy.tmp_import_2019 (+3)): transaction / order amount (11), internal key / reference / status code (8), loyalty points / tier (3), purchase history / items bought (2), timestamp / audit date (1).",
+  "contents_ar": "25 عنصرًا في 8 جداول (sales.orders، sales.order_items، loyalty.members، legacy.pos_card_log، legacy.tmp_import_2019 (+3)): معاملات / مبالغ الطلبات (11)، مفتاح داخلي / مرجع / كود الحالة (8)، نقاط الولاء / مستوى الولاء (3)، سجل الشراء / العناصر المشتراة (2)، توقيت / تاريخ المراجعة (1).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 16 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوعه في هذا المجال؛ مفاتيح، كودات، وتوقيتات الجداول التي تضم بيانات شخصية رئيسية من هذا المجال. 16 عنصر شخصي، 0 عناصر حساسة.",
+  "relations_en": "Linked to Financial (in 5 shared tables); Identity (in 4 shared tables); Online & device (in 3 shared tables); Contact (in 2 shared tables).",
+  "relations_ar": "مرتبطة بالمالية (في 5 جداول مشتركة)؛ الهوية (في 4 جداول مشتركة)؛ الإنترنت والأجهزة (في 3 جداول مشتركة)؛ الاتصال (في 2 جداول مشتركة)."
+ }
+}

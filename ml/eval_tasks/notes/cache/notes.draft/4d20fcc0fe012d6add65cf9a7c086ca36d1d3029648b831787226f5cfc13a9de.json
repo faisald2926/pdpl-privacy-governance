@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.47,
+ "ok": true,
+ "output": {
+  "about_ar": "This table contains 1500 rows of personal data on individuals from 2015 in the Rawabi Retail system. The data is sensitive and secret.",
+  "about_en": "This table contains 1500 rows of personal data on individuals from 2015 in the Rawabi Retail system. The data is sensitive and secret.",
+  "privacy_points_ar": [
+   "لا يوجد غرض أو مالك موثق للسجلات.",
+   "100% من السجلات تجاوزت مدة الاحتفاظ (5 سنوات).",
+   "100% من السجلات لم تُحدّث منذ أكثر من 3 سنوات.",
+   "29% من تاريخ_الميلاد بصيغة غير قياسية."
+  ],
+  "privacy_points_en": [
+   "No documented purpose or owner for the records.",
+   "100% of the records have exceeded the 5-year retention period.",
+   "100% of the records have not been updated for more than 3 years.",
+   "29% of تاريخ_الميلاد is in a non-standard format."
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذه البيانات؟",
+   "من يملك هذه البيانات؟",
+   "ما هي سياسة الاحتفاظ بهذه البيانات؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this data?",
+   "Who owns this data?",
+   "What is the retention policy for this data?"
+  ]
+ }
+}

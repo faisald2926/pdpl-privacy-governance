@@ -1,0 +1,79 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 7.14,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "المعلومات الشخصية بما فيها اسمك وتاريخ ومكان ميلادك وجنسياتك",
+    "field": "data_types"
+   },
+   {
+    "quote": "عنوان المنزل وعنوان البريد الإلكتروني ورقم الهاتف",
+    "field": "data_types"
+   },
+   {
+    "quote": "الاسم الأول لوالديك",
+    "field": "data_types"
+   },
+   {
+    "quote": "بيانات وثيقة السفر",
+    "field": "data_types"
+   },
+   {
+    "quote": "مستوى تعليمك ومهنتك الحالية",
+    "field": "data_types"
+   },
+   {
+    "quote": "بلد الإقامة الأولى المقررة وعنوان وجهتك",
+    "field": "data_types"
+   },
+   {
+    "quote": "تفاصيل عن أي إدانات جنائية سابقة",
+    "field": "data_types"
+   },
+   {
+    "quote": "رحلات سابقة إلى مناطق الحرب أو النزاع",
+    "field": "data_types"
+   },
+   {
+    "quote": "ما إذا كان قد صدر بحقك مؤخرًا قرار بالعودة",
+    "field": "data_types"
+   },
+   {
+    "quote": "المعلومات الشخصية لفرد الأسرة الذي تربطه بهم روابط أسرية",
+    "field": "data_types"
+   },
+   {
+    "quote": "تحديد روابطهم الأسرية مع ذلك العضو في الأسرة",
+    "field": "data_types"
+   },
+   {
+    "quote": "اسم عائلته واسمه الأول واسم المنظمة أو الشركة (إن وجدت) وتفاصيل الاتصال بها",
+    "field": "data_types"
+   },
+   {
+    "quote": "معلومات عن علاقتهم بك وإثبات توقيعك مع هذا الشخص",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "national_address",
+   "email",
+   "phone",
+   "name_part",
+   "passport_number",
+   "education",
+   "job_info",
+   "criminal_record",
+   "geolocation",
+   "family_member",
+   "consent_or_preference"
+  ]
+ }
+}

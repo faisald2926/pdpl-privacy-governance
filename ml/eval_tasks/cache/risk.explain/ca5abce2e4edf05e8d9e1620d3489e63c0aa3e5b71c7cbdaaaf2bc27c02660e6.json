@@ -1,0 +1,58 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.41,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is Medium because the severity was reduced by safeguards, but the data still includes serious risks like credit and financial information.",
+  "summary_ar": "الخطر الخفي هو متوسط لأن مستوى الخطورة تراجع بفضل الإجراءات الأمنية، لكن البيانات تشمل مخاطر جسيمة مثل بيانات الائتمان والمعلومات المالية.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "Automated decisions without human review and decisions made solely by automated processing pose serious risks because they can affect people without human oversight.",
+    "ar": "القرارات الآلية دون مراجعة بشرية والقرارات التي تُتخذ فقط من خلال المعالجة الآلية تشكل مخاطر جسيمة لأنها قد تؤثر على الأشخاص دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "SEV-05",
+     "SEV-07",
+     "SEV-08"
+    ],
+    "en": "The data includes credit information, official identity details, and financial account data, which can lead to serious risks like identity fraud and direct financial loss.",
+    "ar": "تشمل البيانات بيانات الائتمان والمعلومات الرسمية للهوية والبيانات المالية للحسابات، والتي قد تؤدي إلى مخاطر جسيمة مثل الاحتيال الهوياتي وتعرض المال لخسائر مباشرة."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing of data affects more people, increasing the potential impact of a privacy breach.",
+    "ar": "معالجة البيانات على نطاق واسع تؤثر على عدد أكبر من الأشخاص، مما يزيد من تأثير خرق خصوصية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01",
+     "LIK-09"
+    ],
+    "en": "Data being shared with other entities and used for marketing or profiling increases the likelihood of privacy risks.",
+    "ar": "البيانات التي تُشارَك مع جهات أخرى وتُستخدم في التسويق أو التصنيف تزيد من احتمال حدوث مخاطر خصوصية."
+   },
+   {
+    "factor_ids": [
+     "MIT-HUMAN-REVIEW"
+    ],
+    "en": "Human review of automated decisions with a route to contest helps reduce the severity of the risk.",
+    "ar": "مراجعة البشر للقرارات الآلية مع وجود مسار للاعتراض تساعد في تقليل خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION"
+    ],
+    "en": "Encryption of data at rest and in transit helps protect the data from unauthorized access.",
+    "ar": "تشفير البيانات أثناء الراحة وخلال النقل يساعد في حماية البيانات من الوصول غير المصرح به."
+   }
+  ]
+ }
+}

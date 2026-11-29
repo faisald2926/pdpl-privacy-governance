@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.17,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "التعرف على الوجه",
+    "field": "data_types"
+   },
+   {
+    "quote": "مليوني زائر",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "تحليل مورد أمريكي",
+    "field": "recipients"
+   },
+   {
+    "quote": "احتمال ضرر جسيم",
+    "field": "serious_harm_likely"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "biometric",
+   "full_name",
+   "national_id",
+   "passport_number",
+   "phone",
+   "email",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "timestamp",
+   "public_info",
+   "unknown",
+   "free_text_personal",
+   "company_identifier",
+   "product_catalog",
+   "business_metric",
+   "internal_reference",
+   "minor_indicator",
+   "consent_or_preference"
+  ]
+ }
+}

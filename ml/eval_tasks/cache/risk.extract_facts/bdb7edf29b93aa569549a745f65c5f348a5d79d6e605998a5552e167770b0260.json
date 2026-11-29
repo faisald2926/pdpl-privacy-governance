@@ -1,0 +1,98 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 13.84,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Non-match images and biometric templates are deleted immediately and are not retained.",
+    "field": "data_types"
+   },
+   {
+    "quote": "Watchlist data and associated biometric templates are retained within the LFR system only for the authorised deployment period",
+    "field": "retention_period"
+   },
+   {
+    "quote": "All data held is derived from Home Office systems such as the Person Centric Data Platform (PCDP), ATLAS, Immigration and Biometrics System (IABS), Central Reference System (CRS), Initial Status Asses",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "Cameras will be used only to operate the LFR system and not for general CCTV purposes.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "No camera footage will be retained by IE following the deployment.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Images and biometric templates that do not generate an alert are deleted immediately and are not retained",
+    "field": "data_types"
+   },
+   {
+    "quote": "These systems have the means to meet these data subject rights where appropriate.",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "Cameras will be used only to operate the LFR system and not for general CCTV purposes.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "No camera footage will be retained by IE following the deployment.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "If any footage is generated during the deployment in error, this will be deleted by the LFR operators as soon as practicable and in any case within 24 hours.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "All data held is derived from Home Office systems such as the Person Centric Data Platform (PCDP), ATLAS, Immigration and Biometrics System (IABS), Central Reference System (CRS), Initial Status Asses",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "All data held is derived from Home Office systems such as the Person Centric Data Platform (PCDP), ATLAS, Immigration and Biometrics System (IABS), Central Reference System (CRS), Initial Status Asses",
+    "field": "data_types"
+   },
+   {
+    "quote": "Cameras will be used only to operate the LFR system and not for general CCTV purposes.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "No camera footage will be retained by IE following the deployment.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "If any footage is generated during the deployment in error, this will be deleted by the LFR operators as soon as practicable and in any case within 24 hours.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "All data held is derived from Home Office systems such as the Person Centric Data Platform (PCDP), ATLAS, Immigration and Biometrics System (IABS), Central Reference System (CRS), Initial Status Asses",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "All data held is derived from Home Office systems such as the Person Centric Data Platform (PCDP), ATLAS, Immigration and Biometrics System (IABS), Central Reference System (CRS), Initial Status Asses",
+    "field": "data_types"
+   },
+   {
+    "quote": "Cameras will be used only to operate the LFR system and not for general CCTV purposes.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "No camera footage will be retained by IE following the deployment.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "If any footage is generated during the deployment in error, this will be deleted by the LFR operators as soon as practicable and in any case within 24 hours.",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "data_types": [
+   "biometric",
+   "photo",
+   "geolocation",
+   "ip_address",
+   "timestamp"
+  ]
+ }
+}

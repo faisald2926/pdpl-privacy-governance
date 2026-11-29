@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "employees.residence_permit_number", "max_hops": 3}}], "seconds": 1.053, "prompt_tokens": 3461, "output_tokens": 33}

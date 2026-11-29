@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 4.82,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يتم جمع بيانات المتبرع التي يقوم صاحب البيانات الشخصية بتزويد الموقع / التطبيق بها عبر التسجيل بطريقة مباشرة",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "لا تقوم منظومة إحسان بجمع أي بيانات شخصية من صاحب البيانات بشكل غير مباشر",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "موافقة صاحب البيانات الشخصية، ويمكنه التراجع عن الموافقة في أي وقت ما لم يكن هناك أساس نظامي آخر",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "لا توجد مشاركة أو تبادل للبيانات الشخصية التي يتم جمعها من خلال مؤسسة إحسان مع جهات أخرى",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "full_name",
+   "email",
+   "phone",
+   "national_id",
+   "passport_number",
+   "date_of_birth",
+   "gender",
+   "nationality"
+  ]
+ }
+}

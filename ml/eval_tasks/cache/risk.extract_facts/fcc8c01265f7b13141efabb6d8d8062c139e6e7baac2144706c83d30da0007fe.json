@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Newsletter list",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "consent-based",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "names and emails",
+    "field": "full_name"
+   },
+   {
+    "quote": "names and emails",
+    "field": "email"
+   },
+   {
+    "quote": "sent through a local email service",
+    "field": "recipients"
+   },
+   {
+    "quote": "a local email service",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "purpose_category": "marketing",
+  "legal_basis": "consent",
+  "recipients": [
+   {
+    "name": "Local email service",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "data_types": [
+   "full_name",
+   "email"
+  ]
+ },
+ "frontier_request": "r0035"
+}

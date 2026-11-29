@@ -1,0 +1,14 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 0.64,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "تقييمات الأداء",
+    "value": "performance_or_discipline"
+   }
+  ]
+ }
+}

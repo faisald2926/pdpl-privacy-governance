@@ -1,0 +1,62 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 9.87,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the inherent risk was very high and no safeguards were applied.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي مرتفع جداً لأن مستوى المخاطر الأصلية مرتفع جداً ولم تُستخدم أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "LIK-06"
+    ],
+    "en": "The system may collect, compare, or link datasets from different sources, and datasets from different sources may be linked.",
+    "ar": "قد يقوم النظام بجمع أو مقارنة أو ربط بيانات من مصادر مختلفة، وقد يتم ربط بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "The system may involve processing that requires continuous monitoring of people, and there may be continuous monitoring of individuals.",
+    "ar": "قد يتضمن النظام معالجة تتطلب مراقبة مستمرة للأفراد، وقد يتم مراقبة الأفراد بشكل مستمر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "The system may use new technologies to process personal data, and the technology may have less-known failure modes.",
+    "ar": "قد يستخدم النظام تقنيات جديدة لمعالجة البيانات الشخصية، وقد تكون التقنية تحتوي على عيوب غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T06",
+     "SEV-A2"
+    ],
+    "en": "The system may make decisions based on automated processing, and decisions made solely by automated processing may affect people without human review.",
+    "ar": "قد يقوم النظام باتخاذ قرارات بناءً على معالجة تلقائية، وقد تؤثر قرارات تُتخذ فقط بواسطة معالجة تلقائية على الأفراد دون مراجعة بشرية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "LIK-04",
+     "LIK-09",
+     "LIK-10"
+    ],
+    "en": "There is likely serious harm to privacy, and data may be kept indefinitely, used for marketing or profiling, and accessed broadly within the organization.",
+    "ar": "من المرجح أن تحدث ضررًا جسيمًا للخصوصية، وقد يتم الاحتفاظ بالبيانات إلى الأبد، واستخدامها في التسويق أو التصنيف، والوصول إليها بشكل واسع داخل المنظمة."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "transfers_outside_ksa"
+    ],
+    "en": "Data may be transferred or accessed outside the Kingdom, which increases the risk.",
+    "ar": "قد يتم نقل البيانات أو الوصول إليها خارج المملكة، مما يزيد من المخاطر."
+   }
+  ]
+ }
+}

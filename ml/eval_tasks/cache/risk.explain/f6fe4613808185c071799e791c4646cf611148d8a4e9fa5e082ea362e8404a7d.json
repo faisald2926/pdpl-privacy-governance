@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.71,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is very high because the processing involves sensitive data and there is a high likelihood of serious harm to privacy.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات هو مرتفع جداً لأن المعالجة تشمل بيانات حساسة وهناك احتمال مرتفع لحدوث ضرر كبير للخصوصية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-01"
+    ],
+    "en": "Sensitive data is being processed, which increases the severity of the risk.",
+    "ar": "البيانات الحساسة يتم معالجتها، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-02"
+    ],
+    "en": "Biometric or genetic data is involved, which cannot be undone if mishandled.",
+    "ar": "البيانات البيومترية أو الجينية مُشاركة، والتي لا يمكن إصلاحها إذا تم إساءة استخدامها."
+   },
+   {
+    "factor_ids": [
+     "LIK-07"
+    ],
+    "en": "New technology is being used, which has unknown failure modes and increases the likelihood of risk.",
+    "ar": "تم استخدام تقنية جديدة، والتي تمتلك نماذج فشل غير معروفة وتزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is being used for marketing or profiling, which increases the likelihood of risk.",
+    "ar": "البيانات تُستخدم لتسويق أو تحليل سلوك الأفراد، مما يزيد من احتمال المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-10"
+    ],
+    "en": "Internal access is broad, which increases the likelihood of data exposure.",
+    "ar": "الوصول الداخلي واسع، مما يزيد من احتمال تسرب البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-08"
+    ],
+    "en": "Data is obtained from third parties, which increases the likelihood of data exposure.",
+    "ar": "البيانات تم الحصول عليها من طرف ثالث، مما يزيد من احتمال تسرب البيانات."
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.58,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "external companies called Mitie, Marlowe and some sub-contractors",
+    "name": "Mitie",
+    "role": "processor",
+    "country": "none"
+   },
+   {
+    "quote": "the police",
+    "name": "police",
+    "role": "public_entity",
+    "country": "none"
+   },
+   {
+    "quote": "Other agencies",
+    "name": "Other agencies",
+    "role": "public_entity",
+    "country": "none"
+   }
+  ],
+  "transfers_outside_ksa": {
+   "quote": "the National ANPR Data Centre",
+   "value": false
+  },
+  "transfer_countries": [],
+  "retention_period": {
+   "quote": "until the purpose ends",
+   "value": "until the purpose ends"
+  },
+  "access_scope": {
+   "quote": "Where CCTV images show evidence of a crime",
+   "value": "need_to_know"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.91,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is very high because the processing involves sensitive data, continuous monitoring, and new technologies, which are likely to cause serious harm.",
+  "summary_ar": "الخطر الخفي للخصوصية مرتفع جداً لأن المعالجة تشمل بيانات حساسة ومراقبة مستمرة وتقنيات جديدة، والتي من المرجح أن تؤدي إلى ضرر جسيم.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01"
+    ],
+    "en": "Processing sensitive data, such as biometric or genetic data, which cannot be undone if harmed.",
+    "ar": "المعالجة البيانات الحساسة، مثل البيانات البيومترية أو الجينية، والتي لا يمكن إصلاح ضررها إذا حدث."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "LIK-05"
+    ],
+    "en": "Continuous monitoring of individuals is required, increasing the likelihood of privacy harm.",
+    "ar": "تتطلب المراقبة المستمرة للأفراد، مما يزيد من احتمال ضرر الخصوصية."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T05",
+     "LIK-07"
+    ],
+    "en": "New technologies are being used, which have less-known failure modes and may increase risk.",
+    "ar": "تُستخدم تقنيات جديدة، والتي لديها نماذج فشل غير معروفة وقد تزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T07",
+     "SEV-02"
+    ],
+    "en": "The processing is likely to cause serious harm to privacy, especially with sensitive or irreversible data.",
+    "ar": "المعالجة من المرجح أن تؤدي إلى ضرر جسيم للخصوصية، خاصة مع البيانات الحساسة أو غير القابلة للإصلاح."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-03"
+    ],
+    "en": "Data is handled by processors on the controller's behalf and may be transferred outside the Kingdom, increasing risk.",
+    "ar": "البيانات تُدار بواسطة مُعالجي البيانات على حساب المُسيطر، وقد تُنقل خارج المملكة، مما يزيد من الخطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-ENCRYPTION",
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Encryption and access controls are applied, which reduce the risk but do not eliminate it completely.",
+    "ar": "تم تطبيق التشفير وتحكم الوصول، مما يقلل من الخطر لكنه لا يزيله تمامًا."
+   }
+  ]
+ }
+}

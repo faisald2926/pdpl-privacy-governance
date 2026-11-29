@@ -1,0 +1,131 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 13.96,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "الإفصاح عن المعلومات الصحية الخاصة بك إلى أطراف ثالثة",
+    "field": "recipients"
+   },
+   {
+    "quote": "وكالات حكومة الولاية وحكومة الكمنولث لأغراض الإبلاغ بموجب القانون",
+    "field": "recipients"
+   },
+   {
+    "quote": "الإبلاغ عن الأمراض المُعدية والسرطان والأمراض الأخرى التي يجب الإبلاغ عنها",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الإبلاغ عن الولادات والوفيّات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تقديم المعلومات الخاصة بمديكير",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الباحثين الذين يجرون مشاريع بحثية خاصة بالصالح العام",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الخدمات الصحية الأخرى أو وكالات إنفاذ القانون",
+    "field": "recipients"
+   },
+   {
+    "quote": "إذا قدّمتَ لنا معلومات تتعلق بجريمة خطيرة",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الإبلاغ عن الأمراض المُعدية والسرطان والأمراض الأخرى التي يجب الإبلاغ عنها",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الإبلاغ عن الولادات والوفيّات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الباحثين الذين يجرون مشاريع بحثية خاصة بالصالح العام",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الخدمات الصحية الأخرى أو وكالات إنفاذ القانون",
+    "field": "recipients"
+   },
+   {
+    "quote": "إذا قدّمتَ لنا معلومات تتعلق بجريمة خطيرة",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "الوكالات الأخرى، إذا كانت المعلومات تتعلق بسلامة طفل أو شاب صغير",
+    "field": "recipients"
+   },
+   {
+    "quote": "التقيّد بمذكرة تقديم معلومات أو مذكرة تفتيش إذا كانت المعلومات الصحية الخاصة بك مطلوبة كأدلة في المحكمة",
+    "field": "purpose_category"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "وكالات حكومة الولاية وحكومة الكمنولث",
+    "role": "public_entity",
+    "country": "SA"
+   },
+   {
+    "name": "الباحثين",
+    "role": "independent_controller",
+    "country": "SA"
+   },
+   {
+    "name": "الخدمات الصحية الأخرى أو وكالات إنفاذ القانون",
+    "role": "public_entity",
+    "country": "SA"
+   },
+   {
+    "name": "الوكالات الأخرى",
+    "role": "public_entity",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "none",
+  "profiling": false,
+  "continuous_monitoring": false,
+  "new_technology": false,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": true,
+  "data_types": [
+   "health_condition",
+   "medical_record_number",
+   "insurance_policy",
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "national_address",
+   "geolocation",
+   "email",
+   "phone",
+   "national_id",
+   "passport_number",
+   "iqama_number",
+   "biometric",
+   "photo",
+   "medical_record_number",
+   "medication",
+   "blood_type",
+   "disability",
+   "sick_leave"
+  ]
+ }
+}

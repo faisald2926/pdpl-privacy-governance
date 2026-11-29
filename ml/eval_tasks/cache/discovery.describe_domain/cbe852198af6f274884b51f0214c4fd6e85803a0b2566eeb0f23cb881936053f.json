@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.7,
+ "ok": true,
+ "output": {
+  "meaning_en": "Special categories under PDPL Art. 1(11): beliefs, origin, criminal records.",
+  "meaning_ar": "فئات خاصة تحت المادة 1(11) من قانون حماية البيانات الشخصية: المعتقدات، الأصل، السجلات الجنائية.",
+  "contents_en": "1 element in 1 table (hr.employees): religion / belief (1)",
+  "contents_ar": "عنصر واحد في جدول واحد (hr.employees): الدين / المعتقد (1)",
+  "boundaries_en": "Includes every element of this domain type; keys, codes, and timestamps of tables whose personal data is mostly from this domain. 1 element is personal, 1 sensitive.",
+  "boundaries_ar": "يشمل كل عنصر من نوع هذا المجال؛ مفاتيح، أكواد، وأوقات جداول معظمها من هذا المجال. 1 عنصر شخصي، 1 حساس.",
+  "relations_en": "Linked to Identity (in 1 shared table); Employment (in 1 shared table); Contact (in 1 shared table); Financial (in 1 shared table).",
+  "relations_ar": "مرتبط بالهوية (في جدول مشترك واحد); التوظيف (في جدول مشترك واحد); الاتصال (في جدول مشترك واحد); المالي (في جدول مشترك واحد)."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 5.07,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the likelihood remains high and the severity is low, despite no safeguards being applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن الاحتمال ما زال مرتفع والخطورة منخفضة رغم عدم وجود أي ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf increases the likelihood of data breaches.",
+    "ar": "العملاء الذين يتعاملون مع البيانات نيابة عن المُسيطر يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data being transferred or accessed outside the Kingdom increases the likelihood of exposure.",
+    "ar": "البيانات التي تُنقل أو تُستخرج خارج المملكة تزيد من احتمال التعرض."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data increases the likelihood of misuse.",
+    "ar": "استخدام البيانات لأغراض التسويق أو التصنيف يزيد من احتمال الاستخدام غير المشروع."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of processing data is missing, which blocks the final assessment.",
+    "ar": "غرض معالجة البيانات غير متوفر، مما يمنع إتمام التقييم النهائي."
+   }
+  ]
+ }
+}

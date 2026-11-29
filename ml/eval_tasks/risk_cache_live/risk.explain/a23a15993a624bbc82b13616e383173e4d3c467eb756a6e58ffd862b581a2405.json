@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.22,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the safeguards significantly reduce the likelihood and severity of data processing risks.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات الوقائية هو منخفض لأن الإجراءات الوقائية تقلل بشكل كبير من احتمال وشدة مخاطر معالجة البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects many people, which increases severity. This is a platform parameter.",
+    "ar": "المعالجة على نطاق واسع تؤثر على عدد كبير من الأشخاص، مما يزيد من شدة المخاطر. هذا هو معلمة منصة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The likelihood is high due to processors handling data on the controller's behalf, continuous monitoring, and linking datasets from different sources.",
+    "ar": "الاحتمال مرتفع بسبب معالجة البيانات من قبل المُعالجين على حساب المُسيطر، ومراقبة المستخدمين بشكل مستمر، وربط مجموعات بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers reduces the risk of re-identification.",
+    "ar": "تشفير الهويات المباشرة يقلل من مخاطر إعادة التعرف."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and periodic review limits unauthorized access.",
+    "ar": "الوصول بناءً على الأدوار مع تسجيل الأنشطة وفحص دوري يحد من الوصول غير المصرح به."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04"
+    ],
+    "en": "The processing involves linking datasets and continuous monitoring, which are DPIA triggers.",
+    "ar": "المعالجة تشمل ربط مجموعات بيانات ورصد المستخدمين بشكل مستمر، وهي محفزات لإجراء تقييم تأثير البيانات."
+   },
+   {
+    "factor_ids": [],
+    "en": "Retention period was assumed to be within legal limits, but it is not explicitly stated.",
+    "ar": "تم افتراض فترة الاحتفاظ ضمن الحدود القانونية، ولكنها غير مذكورة صراحة."
+   }
+  ]
+ }
+}

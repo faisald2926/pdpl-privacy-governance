@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.14,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "Security staff review CCTV footage",
+    "value": "public"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "CCTV footage from the warehouse cameras",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

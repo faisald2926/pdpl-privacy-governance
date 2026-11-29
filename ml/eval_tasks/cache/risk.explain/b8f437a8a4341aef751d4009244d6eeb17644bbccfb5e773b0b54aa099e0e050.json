@@ -1,0 +1,53 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.09,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level is high because the data is likely to be disclosed to other entities and there is a serious risk of large-scale processing.",
+  "summary_ar": "النiveau المتبقي مرتفع لأن البيانات مرجح أن تُكشف إلى جهات أخرى وهناك خطر جسيم لمعالجة كميات كبيرة من البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-01",
+     "SEV-A1"
+    ],
+    "en": "Data is disclosed to other controllers or entities, and large-scale processing is assumed (more people affected).",
+    "ar": "البيانات مُكشفة إلى جهات أخرى أو مُستلمة، وتم افتراض معالجة كميات كبيرة من البيانات (تأثير أكبر على الأفراد)."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "Marketing or profiling use of the data is involved.",
+    "ar": "يتم استخدام البيانات لأغراض التسويق أو التصنيف."
+   },
+   {
+    "factor_ids": [
+     "LIK-03",
+     "LIK-04",
+     "transfers_outside_ksa",
+     "retention_period"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, no defined retention period, and transfer outside the Kingdom are missing facts.",
+    "ar": "البيانات تُنقل أو تُستغل خارج المملكة، ولا يوجد فترة احتفاظ محددة، ونقل البيانات خارج المملكة هو معلوم غير محدد."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf.",
+    "ar": "الجهات المعالجة تُعالج البيانات نيابة عن المالك."
+   },
+   {
+    "factor_ids": [
+     "data_subjects_count",
+     "legal_basis",
+     "recipients"
+    ],
+    "en": "Number of individuals, legal basis, and recipients are missing facts.",
+    "ar": "عدد الأفراد، والأساس القانوني، ومستلمي البيانات هي معلومات غير محددة."
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.53,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "بيانات تعلم",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "250,000 طالب",
+    "value": "full_name"
+   },
+   {
+    "quote": "أولياء أمورهم",
+    "value": "family_member"
+   },
+   {
+    "quote": "مستضافة لدى منصة تعليمية",
+    "value": "geolocation"
+   }
+  ]
+ }
+}

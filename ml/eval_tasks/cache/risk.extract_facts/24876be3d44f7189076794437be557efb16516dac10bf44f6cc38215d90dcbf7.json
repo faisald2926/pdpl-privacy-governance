@@ -1,0 +1,153 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 25.74,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "The purpose of the processing of personal data is to collect data and information for a research project",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to collect data and information for a research project titled “Safeguarding Children and Young Adults online: Fieldwork research on illegal and otherwise harmful content online under the Digital",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "the participant’s voice will be processed as the interviews will be audio-recorded",
+    "field": "data_types"
+   },
+   {
+    "quote": "the participant’s voice will be processed as the interviews will be audio-recorded, for accuracy and note-taking purposes, upon consent",
+    "field": "data_types"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months",
+    "field": "retention_period"
+   },
+   {
+    "quote": "All data held by FRA and contractors will then be deleted",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Anonymised research material, e.g. reporting templates, will be kept indefinitely",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the participant’s voice will be processed as the interviews will be audio-recorded, for accuracy and note-taking purposes, upon consent",
+    "field": "data_types"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the personal data referred to in Section 2 above, as well as the consent forms and audio/video recordings, will be retained for 24 months after the final date of project implementation indicated in",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "email",
+   "phone",
+   "national_address",
+   "street_address",
+   "city_region",
+   "postal_code",
+   "geolocation",
+   "ip_address",
+   "device_id",
+   "online_behavior",
+   "username_or_account",
+   "consent_or_preference",
+   "free_text_personal",
+   "company_identifier",
+   "product_catalog",
+   "business_metric"
+  ]
+ }
+}

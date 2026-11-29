@@ -1,0 +1,22 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.2,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "التعرف على الوجه",
+    "value": "biometric"
+   },
+   {
+    "quote": "مليوني زائر",
+    "value": "full_name"
+   },
+   {
+    "quote": "تحليل مورد أمريكي",
+    "value": "online_behavior"
+   }
+  ]
+ }
+}

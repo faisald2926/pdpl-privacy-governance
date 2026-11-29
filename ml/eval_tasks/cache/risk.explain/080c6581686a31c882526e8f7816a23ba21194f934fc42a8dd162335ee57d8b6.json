@@ -1,0 +1,38 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 6.66,
+ "ok": true,
+ "output": {
+  "summary_en": "The inherent level is Medium and the residual level is Low after applying safeguards. The review priority is P3 and a DPIA is required.",
+  "summary_ar": "مستوى الخطورة المتوسط قبل تطبيق الإجراءات الأمنية ينخفض إلى مستوى منخفض بعد تطبيق الإجراءات الأمنية. الأولوية للمراجعة هي P3 ويتطلب إجراء تقييم تأثير حماية البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T04",
+     "DPIA-T05",
+     "DPIA-T06"
+    ],
+    "en": "DPIA triggers: Processing that by its nature requires continuous monitoring of people, Processing personal data using new technologies, Making decisions based on automated processing.",
+    "ar": "عوامل تشغيل تقييم تأثير حماية البيانات: المعالجة التي تتطلب مراقبة الأشخاص بشكل مستمر، معالجة البيانات الشخصية باستخدام تقنيات جديدة، اتخاذ القرارات بناءً على المعالجة الآلية."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-05",
+     "LIK-07"
+    ],
+    "en": "Severity factors: none, Likelihood factors: Processors handle the data on the controller's behalf, Continuous monitoring of individuals, New technology with less-known failure modes.",
+    "ar": "عوامل الخطورة: لا شيء، عوامل الاحتمالية: المعالجون يتعاملون مع البيانات نيابة عن المتحكم، المراقبة المستمرة للأفراد، تكنولوجيا جديدة ذات أنماط فشل غير معروفة."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL",
+     "MIT-PROCESSOR-CONTRACT"
+    ],
+    "en": "Safeguards applied: Role-based access control with logging and periodic review, Processor agreement with IR Art. 17 clauses and periodic compliance checks.",
+    "ar": "الإجراءات الأمنية المطبقة: التحكم في الوصول بناءً على الأدوار مع تسجيل دوري ومراجعات دورية، اتفاقية المعالج مع المادة 17 من القانون IR والفحوصات الدورية للامتثال."
+   }
+  ]
+ }
+}

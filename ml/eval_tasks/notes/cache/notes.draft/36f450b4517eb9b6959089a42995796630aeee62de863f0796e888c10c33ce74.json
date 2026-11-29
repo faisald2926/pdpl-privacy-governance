@@ -1,0 +1,32 @@
+{
+ "task": "notes.draft",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 4.35,
+ "ok": true,
+ "output": {
+  "about_ar": "هذه الجدول يحتوي على بيانات المدفوعات من نظام Rawabi Retail.",
+  "about_en": "This table contains payment data from the Rawabi Retail system.",
+  "privacy_points_ar": [
+   "حقول تحتوي على بيانات شخصية",
+   "حقول تحتوي على بيانات حساسة",
+   "حقول معلقة للمراجعة",
+   "حقول تحتوي على معرفات غير مباشرة"
+  ],
+  "privacy_points_en": [
+   "Columns containing personal data",
+   "Columns containing sensitive data",
+   "Columns pending review",
+   "Columns containing indirect identifiers"
+  ],
+  "open_questions_ar": [
+   "ما هو الغرض من هذا الجدول؟",
+   "ما هي سياسة الاحتفاظ بالبيانات؟",
+   "ما هي البيانات المفقودة من هذا الجدول؟"
+  ],
+  "open_questions_en": [
+   "What is the purpose of this table?",
+   "What is the data retention policy?",
+   "What data is missing from this table?"
+  ]
+ }
+}

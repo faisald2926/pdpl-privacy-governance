@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "iKhalid/ALLaM:7b",
+ "seconds": 5.26,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual level after safeguards is low due to pseudonymisation and documented safeguards.",
+  "summary_ar": "مستوى المخاطر المتبقي بعد تطبيق الإجراءات الأمنية هو منخفض بسبب استخدام التشفير الوثائقي.",
+  "points": [
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers, keys kept separately",
+    "ar": "استخدام التشفير الوثائقي للمعرفات المباشرة، مع الاحتفاظ بالمفاتيح منفصلة"
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "Documented safeguards for data transmissions",
+    "ar": "الإجراءات الأمنية الموثقة لنقل البيانات"
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affecting many people",
+    "ar": "معالجة واسعة النطاق تؤثر على عدد كبير من الأشخاص"
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle data on behalf of the controller",
+    "ar": "معالجة البيانات نيابة عن المتحكم"
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is accessed or transmitted outside the Kingdom",
+    "ar": "الوصول إلى البيانات أو نقلها خارج المملكة"
+   },
+   {
+    "factor_ids": [
+     "assumed"
+    ],
+    "en": "Assumed that the data is sensitive",
+    "ar": "افتراض أن البيانات حساسة"
+   }
+  ]
+ }
+}

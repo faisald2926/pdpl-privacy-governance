@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 5.61,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "نظام توظيف يرفض المرشحين آلياً",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "تحت درجة معينة باستخدام نموذج تعلم آلي جديد",
+    "field": "new_technology"
+   }
+  ],
+  "purpose_category": "employment_hr",
+  "legal_basis": "legitimate_interest",
+  "controller_type": "private_entity",
+  "data_subject_categories": [
+   "job_applicants"
+  ],
+  "data_subjects_count": 0,
+  "large_scale": false,
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [],
+  "transfers_outside_ksa": false,
+  "transfer_countries": [],
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "solely_automated",
+  "profiling": true,
+  "continuous_monitoring": false,
+  "new_technology": true,
+  "links_datasets_from_different_sources": false,
+  "access_scope": "need_to_know",
+  "serious_harm_likely": false,
+  "data_types": [
+   "job_info",
+   "performance_or_discipline",
+   "consent_or_preference",
+   "free_text_personal",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "full_name",
+   "name_part",
+   "date_of_birth",
+   "age",
+   "gender",
+   "nationality",
+   "marital_status",
+   "family_member",
+   "parent_unknown_indicator",
+   "tribe_or_ethnicity",
+   "religion_or_belief",
+   "political_opinion",
+   "criminal_record"
+  ]
+ }
+}

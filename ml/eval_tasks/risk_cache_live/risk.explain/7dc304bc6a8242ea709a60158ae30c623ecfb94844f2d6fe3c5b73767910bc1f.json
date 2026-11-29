@@ -1,0 +1,54 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 7.62,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Medium because the risk remains at severity 3 with likelihood 2, even after the safeguards are applied.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي هو متوسط لأن المخاطر تبقى عند مستوى الخطورة 3 مع احتمال 2 حتى بعد تطبيق الإجراءات الوقائية.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-09"
+    ],
+    "en": "Precise location data reveals movements and habits, increasing the severity of the risk.",
+    "ar": "بيانات الموقع الدقيقة تكشف عن الحركة والعادات، مما يزيد من خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects more people, contributing to the severity of the risk.",
+    "ar": "المعالجة الضخمة تؤثر على عدد أكبر من الأشخاص، مما يسهم في زيادة خطورة المخاطر."
+   },
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle data on the controller's behalf, increasing the likelihood of a breach.",
+    "ar": "المنشئون يتعاملون مع البيانات نيابة عن المسيطر، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, increasing the likelihood of a breach.",
+    "ar": "البيانات تُنقل أو تُستخرج خارج المملكة، مما يزيد من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "MIT-RETENTION-AUTOMATION"
+    ],
+    "en": "Automatic deletion enforces the retention schedule, reducing the risk.",
+    "ar": "الحذف التلقائي يُطبق جدول الاحتفاظ، مما يقلل من المخاطر."
+   },
+   {
+    "factor_ids": [
+     "MIT-TRANSFER-SAFEGUARDS"
+    ],
+    "en": "No documented transfer safeguards were applied, which could have reduced the risk further.",
+    "ar": "لم تُستخدم إجراءات وقائية موثقة للنقل، والتي كانت قد قللت من المخاطر بشكل أكبر."
+   }
+  ]
+ }
+}

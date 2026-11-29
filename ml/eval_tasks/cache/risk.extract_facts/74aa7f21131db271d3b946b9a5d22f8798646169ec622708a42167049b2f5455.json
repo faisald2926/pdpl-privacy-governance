@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.1,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "Any final decisions will be made by appropriately trained staff",
+   "value": "assistive"
+  },
+  "continuous_monitoring": {
+   "quote": "May contact you from a confidential number",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "May contact you from a confidential number",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "To protect your safety",
+   "value": true
+  }
+ }
+}

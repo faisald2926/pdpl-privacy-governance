@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.12,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "لـ120,000 مريض",
+    "value": "patients"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "لـ120,000 مريض",
+   "value": 120000
+  },
+  "large_scale": {
+   "quote": "لـ120,000 مريض",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "يعمل النموذج لدى مورد أمريكي",
+    "value": "third_party"
+   }
+  ]
+ }
+}

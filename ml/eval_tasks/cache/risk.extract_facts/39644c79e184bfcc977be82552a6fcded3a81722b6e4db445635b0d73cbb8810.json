@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.75,
+ "ok": true,
+ "output": {
+  "continuous_monitoring": {
+   "quote": "لا يمكن للتطبيق تتبع مكانك أو مراقبتك",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "تُستخدم مخرجات الاستطلاعات للأغراض المحددة لها",
+   "value": false
+  },
+  "serious_harm_likely": {
+   "quote": "بما لا يتعارض مع خصوصيتك",
+   "value": false
+  }
+ }
+}

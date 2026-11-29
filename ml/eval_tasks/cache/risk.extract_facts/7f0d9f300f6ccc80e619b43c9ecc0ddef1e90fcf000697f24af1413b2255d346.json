@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.4,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "السكانية، والاجتماعية، والاقتصادية، والبيئية، والثقافية",
+   "value": "research_statistics"
+  },
+  "controller_type": {
+   "quote": "الهيئة",
+   "value": "public_entity"
+  }
+ }
+}

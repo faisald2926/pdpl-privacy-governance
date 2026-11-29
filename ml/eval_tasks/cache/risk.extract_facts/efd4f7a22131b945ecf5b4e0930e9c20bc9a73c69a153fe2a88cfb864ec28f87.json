@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.23,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "بيانات تعلم 250,000 طالب",
+   "value": "service_delivery"
+  },
+  "controller_type": {
+   "quote": "منصة تعليمية",
+   "value": "private_entity"
+  }
+ }
+}

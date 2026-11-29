@@ -1,0 +1,16 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.22,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "قرارات ائتمانية آلية بالكامل",
+   "value": "analytics"
+  },
+  "controller_type": {
+   "quote": "استخدام بيانات شركة المعلومات الائتمانية",
+   "value": "private_entity"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.87,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "offender’s profile",
+    "value": "full_name"
+   },
+   {
+    "quote": "housing assignments",
+    "value": "national_address"
+   },
+   {
+    "quote": "medical care level",
+    "value": "health_condition"
+   },
+   {
+    "quote": "work detail",
+    "value": "job_info"
+   },
+   {
+    "quote": "case management information",
+    "value": "free_text_personal"
+   },
+   {
+    "quote": "education information",
+    "value": "education"
+   }
+  ]
+ }
+}

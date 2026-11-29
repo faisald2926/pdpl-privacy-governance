@@ -1,0 +1,18 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.09,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "voice and/or image of the participant",
+    "value": "biometric"
+   },
+   {
+    "quote": "voice and/or image of the participant",
+    "value": "photo"
+   }
+  ]
+ }
+}

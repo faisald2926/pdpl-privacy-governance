@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.86,
+ "ok": true,
+ "output": {
+  "purpose_category": {
+   "quote": "executing FEMA grants programs",
+   "value": "service_delivery"
+  },
+  "legal_basis": {
+   "quote": "under GRS 1.2, Item 010",
+   "value": "another_law"
+  },
+  "controller_type": {
+   "quote": "The Department of Homeland Security (DHS) Federal Emergency Management Agency (FEMA)",
+   "value": "public_entity"
+  }
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 16.28,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "We will use your data to provide direct evidence about the risks to health from low dose and/or low dose rate ionising radiation exposure typically received during occupational exposure.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "All personal identifiable information is planned to be retained until the end of the study when it will be deleted.",
+    "field": "retention_period"
+   },
+   {
+    "quote": "The following types of special category personal data are processed for the NRRW: data concerning health; information about incidences of cancer; mortality information.",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "The cancer incidence data is collected directly from the NHS Digital national cancer registration service for individuals who live in England or Wales and from National Records for Scotland for",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "The mortality information for individuals who live in England or Wales is obtained from the Office for National Statistics via an NHS Digital wide agreement for projects that have satisfied",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "For Scotland the data is provided to the study via National Records for Scotland.",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "The cohort is currently still open to new members and there are no plans to end recruitment for the foreseeable future.",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "This is a very long-term study that has been operating for over 40 years and has the possibility of collecting useful data for another 40 years.",
+    "field": "large_scale"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   },
+   {
+    "quote": "data concerning health; information about incidences of cancer; mortality information",
+    "field": "data_types"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "data_types": [
+   "health_condition",
+   "medical_record_number",
+   "criminal_record",
+   "health_condition",
+   "medical_record_number",
+   "criminal_record"
+  ]
+ }
+}

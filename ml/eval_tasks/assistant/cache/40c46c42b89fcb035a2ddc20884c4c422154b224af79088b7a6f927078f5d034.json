@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "legacy.customers_2015"}}], "seconds": 0.892, "prompt_tokens": 3461, "output_tokens": 27}

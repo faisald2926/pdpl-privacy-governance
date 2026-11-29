@@ -1,0 +1,20 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.57,
+ "ok": true,
+ "output": {
+  "recipients": [
+   {
+    "quote": "منصة بلدي",
+    "name": "منصة بلدي",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "access_scope": {
+   "quote": "يقبل المستفيد تلك التسجيلات الصوتية والكتابية باعتبارها بيّنه قطعية الدلالة على اثبات ما ورد فيها",
+   "value": "organisation_wide"
+  }
+ }
+}

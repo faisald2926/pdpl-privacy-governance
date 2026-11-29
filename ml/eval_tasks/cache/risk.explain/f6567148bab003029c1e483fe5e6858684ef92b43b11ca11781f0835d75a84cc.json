@@ -1,0 +1,33 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 4.68,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the likelihood and severity of data breaches are low, even though some factors related to data handling outside the Kingdom are present.",
+  "summary_ar": "مستوى المخاطر الخصوصية المتبقي منخفض لأن احتمال وشدة اختراق البيانات منخفضة، حتى مع وجود عوامل مرتبطة بمعالجة البيانات خارج المملكة.",
+  "points": [
+   {
+    "factor_ids": [
+     "LIK-02"
+    ],
+    "en": "Processors handle the data on the controller's behalf, which slightly increases the likelihood of a breach.",
+    "ar": "يقوم المُعالجين بمعالجة البيانات نيابة عن المُسيطر، مما يزيد قليلاً من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "LIK-03"
+    ],
+    "en": "Data is transferred or accessed outside the Kingdom, which slightly increases the likelihood of a breach.",
+    "ar": "تم نقل البيانات أو الوصول إليها خارج المملكة، مما يزيد قليلاً من احتمال اختراق البيانات."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of data processing is missing, which blocks the final assessment until this is answered.",
+    "ar": "غائب هدف معالجة البيانات، مما يمنع إتمام التقييم النهائي حتى يتم الإجابة عليه."
+   }
+  ]
+ }
+}

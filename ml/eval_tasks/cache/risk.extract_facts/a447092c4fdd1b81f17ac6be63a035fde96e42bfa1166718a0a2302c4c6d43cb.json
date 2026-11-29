@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.66,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "assessment and collection of taxes and duties",
+    "value": "customers"
+   },
+   {
+    "quote": "prevention or detection of crime",
+    "value": "public"
+   }
+  ],
+  "large_scale": {
+   "quote": "large amounts of data",
+   "value": true
+  },
+  "collection_sources": [
+   {
+    "quote": "the law allows us",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

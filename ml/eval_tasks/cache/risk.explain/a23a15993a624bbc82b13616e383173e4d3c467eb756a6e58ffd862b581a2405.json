@@ -1,0 +1,55 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 8.78,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the safeguards significantly reduce the likelihood and severity of data processing risks.",
+  "summary_ar": "مستوى المخاطر الخاصة بعد تطبيق الإجراءات الوقائية هو منخفض لأن الإجراءات الوقائية تقلل بشكل كبير من احتمال وشدة مخاطر معالجة البيانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "SEV-A1"
+    ],
+    "en": "Large-scale processing affects many people, which increases severity. This is a platform parameter.",
+    "ar": "معالجة البيانات على نطاق واسع تؤثر على عدد كبير من الأشخاص، مما يزيد من شدة المخاطر. هذا هو معلمة منصة."
+   },
+   {
+    "factor_ids": [
+     "LIK-02",
+     "LIK-05",
+     "LIK-06"
+    ],
+    "en": "The likelihood is high due to processors handling data on the controller's behalf, continuous monitoring, and linking datasets from different sources.",
+    "ar": "يكون الاحتمال مرتفع بسبب معالجة المُعالج للبيانات نيابة عن المُسيطر، ومراقبة الأفراد بشكل مستمر، وربط مجموعات بيانات من مصادر مختلفة."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation of direct identifiers reduces the risk of re-identification.",
+    "ar": "تُستخدم تشفير الهويات المباشرة مما يقلل من مخاطر إعادة التعرف."
+   },
+   {
+    "factor_ids": [
+     "MIT-ACCESS-CONTROL"
+    ],
+    "en": "Role-based access with logging and periodic review limits unauthorized access.",
+    "ar": "يتم منح الوصول بناءً على الأدوار مع تسجيل الأنشطة وفحص دوري مما يحد من الوصول غير المصرح به."
+   },
+   {
+    "factor_ids": [
+     "DPIA-T02",
+     "DPIA-T04"
+    ],
+    "en": "The processing involves linking datasets and continuous monitoring, which are DPIA triggers.",
+    "ar": "تتضمن المعالجة ربط مجموعات بيانات ورصد الأفراد بشكل مستمر، وهي محفزات لإجراء تقييم تأثير البيانات."
+   },
+   {
+    "factor_ids": [],
+    "en": "Retention period is assumed to be in line with legal requirements.",
+    "ar": "فترة الاحتفاظ بالبيانات مُفترض أنها تتوافق مع متطلبات القانون."
+   }
+  ]
+ }
+}

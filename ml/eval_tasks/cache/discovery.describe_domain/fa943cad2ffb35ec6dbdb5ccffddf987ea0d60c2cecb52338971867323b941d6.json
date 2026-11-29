@@ -1,0 +1,16 @@
+{
+ "task": "discovery.describe_domain",
+ "model": "qwen3:8b",
+ "seconds": 7.52,
+ "ok": true,
+ "output": {
+  "meaning_en": "Where a person lives or is: addresses, cities and precise coordinates.",
+  "meaning_ar": "أين يسكن الشخص أو يكون: العنوان، المدينة، والنقاط الدقيقة.",
+  "contents_en": "35 elements in 8 tables (crm.customer_addresses, delivery.shipments, delivery.tracking_points, crm.customers, app.events (+3)): internal key / reference / status code (9), precise geolocation (lat/long) (7), city / region / district (7), street address (4), national address / short address (4), timestamp / audit date (3).",
+  "contents_ar": "35 عنصرًا في 8 جداول (crm.customer_addresses، delivery.shipments، delivery.tracking_points، crm.customers، app.events (+3)): كود داخلي / مرجع / حالة (9)، الموقع الجغرافي الدقيق (lat/long) (7)، المدينة / المنطقة / الحي (7)، عنوان الشارع (4)، العنوان الوطني / العنوان القصير (4)، توقيت / تاريخ المراجعة (3).",
+  "boundaries_en": "Includes every element whose type belongs to this domain; keys, codes and timestamps of tables whose personal data is mostly from this domain. 23 elements are personal, 0 sensitive.",
+  "boundaries_ar": "تشمل كل عنصر من نوع يندرج ضمن هذا المجال؛ مفاتيح، الكودات، وتوقيتات الجداول التي تضم بيانات شخصية معظمها من هذا المجال. 23 عنصرًا شخصي، 0 عنصر حساس.",
+  "relations_en": "Linked to Identity (in 4 shared tables); Online & device (in 5 shared tables); Orders & commerce (in 2 shared tables); Contact (in 4 shared tables).",
+  "relations_ar": "مرتبطة بالهوية (في 4 جداول مشتركة)؛ الإنترنت والأجهزة (في 5 جداول مشتركة)؛ الطلبات والتجارة (في 2 جداول مشتركة)؛ الاتصال (في 4 جداول مشتركة)."
+ }
+}

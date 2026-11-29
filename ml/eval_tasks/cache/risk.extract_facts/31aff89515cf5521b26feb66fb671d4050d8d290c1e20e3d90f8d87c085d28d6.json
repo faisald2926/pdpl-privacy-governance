@@ -1,0 +1,25 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 1.75,
+ "ok": true,
+ "output": {
+  "answers": [
+   {
+    "key": "automated_decisions",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "continuous_monitoring",
+    "stated": false,
+    "quote": ""
+   },
+   {
+    "key": "serious_harm_likely",
+    "stated": false,
+    "quote": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.29,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "aviation passengers who are e-Passport holders",
+    "value": "customers"
+   }
+  ],
+  "data_subjects_count": {
+   "quote": "e-Passport holders who volunteer to help test",
+   "value": 0
+  },
+  "large_scale": {
+   "quote": "three-week long proof of concept",
+   "value": false
+  },
+  "collection_sources": [
+   {
+    "quote": "e-Passport holders who volunteer to help test",
+    "value": "data_subject"
+   }
+  ]
+ }
+}

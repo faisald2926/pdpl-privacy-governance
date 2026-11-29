@@ -1,0 +1,40 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.06,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk level is Low because the severity is low and the likelihood is moderate, but the risk is reduced due to the lack of safeguards.",
+  "summary_ar": "مستوى المخاطر الخاصة المتبقي منخفض لأن مستوى الخطورة منخفض واحتمال حدوثه متوسط، ولكن المخاطر تراجعت بسبب عدم وجود ضمانات.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T02"
+    ],
+    "en": "The data processing activity involves collecting, comparing, or linking two or more datasets from different sources, which is a trigger for a Data Protection Impact Assessment (DPIA).",
+    "ar": "تتضمن أنشطة معالجة البيانات جمع أو مقارنة أو ربط بيانات من مصادر مختلفة، وهو ما يُعتبر محفزًا لإجراء تقييم تأثير على الخصوصية (DPIA)."
+   },
+   {
+    "factor_ids": [
+     "LIK-06"
+    ],
+    "en": "The likelihood of the risk is moderate because datasets from different sources are linked.",
+    "ar": "احتمال حدوث المخاطر متوسط لأن البيانات من مصادر مختلفة مُرتبطة."
+   },
+   {
+    "factor_ids": [
+     "LIK-09"
+    ],
+    "en": "The data is used for marketing or profiling, which increases the likelihood of the risk.",
+    "ar": "تُستخدم البيانات لأغراض التسويق أو التصنيف، مما يزيد من احتمال حدوث المخاطر."
+   },
+   {
+    "factor_ids": [
+     "purpose"
+    ],
+    "en": "The purpose of the data processing is missing, which is a required fact to finalize the assessment.",
+    "ar": "غائب هدف معالجة البيانات، وهو حقيقة ضرورية لتحديد المخاطر بشكل نهائي."
+   }
+  ]
+ }
+}

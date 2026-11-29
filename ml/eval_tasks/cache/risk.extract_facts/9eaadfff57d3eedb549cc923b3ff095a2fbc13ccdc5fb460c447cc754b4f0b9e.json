@@ -1,0 +1,36 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.59,
+ "ok": true,
+ "output": {
+  "data_subject_categories": [
+   {
+    "quote": "بيانات التعريف الشخصية مثل الاسم",
+    "value": "customers"
+   },
+   {
+    "quote": "بيانات التواصل الخاصة بك مثل رقم الهاتف",
+    "value": "customers"
+   },
+   {
+    "quote": "النشاط الرقمي مثل أنشطة الحساب",
+    "value": "customers"
+   },
+   {
+    "quote": "سجلات التواصل مثل سجلات المكالمات الهاتفية بينك وبين الوزارة",
+    "value": "customers"
+   }
+  ],
+  "collection_sources": [
+   {
+    "quote": "قد نجمع أنواع مختلفة من البيانات الشخصية",
+    "value": "data_subject"
+   },
+   {
+    "quote": "بطرق مباشرة او غير مباشرة",
+    "value": "other_internal_system"
+   }
+  ]
+ }
+}

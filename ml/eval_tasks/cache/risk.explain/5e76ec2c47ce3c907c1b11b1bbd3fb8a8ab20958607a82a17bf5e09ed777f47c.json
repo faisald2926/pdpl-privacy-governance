@@ -1,0 +1,36 @@
+{
+ "task": "risk.explain",
+ "model": "qwen3:8b",
+ "seconds": 6.13,
+ "ok": true,
+ "output": {
+  "summary_en": "The residual privacy risk is medium because the data processed is sensitive and could cause serious harm, but safeguards like pseudonymisation have reduced the risk.",
+  "summary_ar": "المستوى المتبقي للخطر الخصوصي هو متوسط لأن البيانات المعالجة حساسة وقد تؤدي إلى ضرر جسيم، ولكن الإجراءات الوقائية مثل التشفير قد خفّضت هذا الخطر.",
+  "points": [
+   {
+    "factor_ids": [
+     "DPIA-T01",
+     "SEV-01",
+     "SEV-03",
+     "SEV-06"
+    ],
+    "en": "The data processed is sensitive and could cause serious harm because it includes security/criminal data, data about people's parents, and data of minors or people lacking legal capacity.",
+    "ar": "البيانات المعالجة حساسة وقد تؤدي إلى ضرر جسيم لأنها تشمل بيانات الأمن/الجرائم، وبيانات تُظهر أن الأباء غير معروفين، وبيانات أطفال أو أشخاص لا يملكون قدرة قانونية."
+   },
+   {
+    "factor_ids": [
+     "LIK-01"
+    ],
+    "en": "The data is shared with other organizations, which increases the risk of exposure.",
+    "ar": "البيانات مشاركة مع جهات أخرى، مما يزيد من خطر التعرض."
+   },
+   {
+    "factor_ids": [
+     "MIT-PSEUDONYMISATION"
+    ],
+    "en": "Pseudonymisation is used to reduce the risk by hiding direct identifiers, but the keys are kept separately, which is a safeguard.",
+    "ar": "تم استخدام التشفير لخفض الخطر من خلال إخفاء الهويات المباشرة، ولكن المفاتيح محفوظة بشكل منفصل، وهي إجراء وقائي."
+   }
+  ]
+ }
+}

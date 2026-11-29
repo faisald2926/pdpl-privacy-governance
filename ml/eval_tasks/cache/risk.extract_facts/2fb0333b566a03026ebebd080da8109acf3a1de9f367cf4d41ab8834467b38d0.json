@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.72,
+ "ok": true,
+ "output": {
+  "data_types": [
+   {
+    "quote": "final application",
+    "value": "username_or_account"
+   },
+   {
+    "quote": "full name",
+    "value": "full_name"
+   },
+   {
+    "quote": "date of birth",
+    "value": "date_of_birth"
+   },
+   {
+    "quote": "nationality",
+    "value": "nationality"
+   },
+   {
+    "quote": "email address",
+    "value": "email"
+   },
+   {
+    "quote": "phone number",
+    "value": "phone"
+   },
+   {
+    "quote": "national address",
+    "value": "national_address"
+   },
+   {
+    "quote": "online behavior",
+    "value": "online_behavior"
+   },
+   {
+    "quote": "video recording",
+    "value": "biometric"
+   },
+   {
+    "quote": "interviews",
+    "value": "free_text_personal"
+   }
+  ]
+ }
+}

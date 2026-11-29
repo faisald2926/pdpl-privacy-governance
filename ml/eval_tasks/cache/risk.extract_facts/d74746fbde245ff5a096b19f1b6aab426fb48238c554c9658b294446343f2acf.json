@@ -1,0 +1,24 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 3.07,
+ "ok": true,
+ "output": {
+  "automated_decisions": {
+   "quote": "سنتحقق مما إذا كان مبلغ السكن الذي تصرح به يتطابق مع المبلغ الذي أخبرنا ساكنك بدفعه",
+   "value": "none"
+  },
+  "continuous_monitoring": {
+   "quote": "لا يمكن للتطبيق تتبع مكانك أو مراقبتك",
+   "value": false
+  },
+  "links_datasets_from_different_sources": {
+   "quote": "سنتحقق مما إذا كان مبلغ السكن الذي تصرح به يتطابق مع المبلغ الذي أخبرنا ساكنك بدفعه",
+   "value": true
+  },
+  "serious_harm_likely": {
+   "quote": "إذا لم يتطابق المبلغان، فقد نتواصل معك ومع الساكن لتأكيد المبلغ الصحيح",
+   "value": false
+  }
+ }
+}

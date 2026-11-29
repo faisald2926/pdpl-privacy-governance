@@ -1,0 +1,193 @@
+{
+  "brand": {
+    "name": "Athar",
+    "descriptor": "Personal data governance",
+    "tagline": "Trace your data. Weigh its impact."
+  },
+  "nav": {
+    "home": "Home",
+    "main": "Main navigation",
+    "dashboard": "Overview",
+    "modules": "Modules",
+    "no_modules": "No modules are available to you.",
+    "admin": "Administration",
+    "expand": "Expand sidebar",
+    "collapse": "Collapse sidebar",
+    "users": "Users",
+    "roles": "Roles & permissions",
+    "modules_admin": "Modules",
+    "audit": "Audit log",
+    "jobs": "Jobs",
+    "settings": "Settings",
+    "account": "Account",
+    "not_found": "Page not found",
+    "skip_to_content": "Skip to content",
+    "open_menu": "Open navigation"
+  },
+  "ai": {
+    "connected": "AI connected: {{model}}",
+    "connected_short": "AI connected",
+    "not_connected": "AI not connected — rules-only mode",
+    "rules_only": "Rules only",
+    "rules_only_help": "Classification and scoring use deterministic rules only. Results stay valid and are sent to a specialist for review.",
+    "connected_models_one": "Local AI connected · {{formatted}} model",
+    "connected_models_other": "Local AI connected · {{formatted}} models",
+    "provider_connected": "Local AI (Ollama) connected",
+    "models_by_task": "Model used by each AI task:",
+    "not_installed": "not installed",
+    "missing_help": "A task whose model is not installed falls back to its rules or templates until the model is pulled or another is chosen in Settings.",
+    "connected_help": "Every AI output is a suggestion, checked by rules and confirmed by a person."
+  },
+  "topbar": {
+    "switch_language": "التبديل إلى العربية",
+    "theme": "Theme",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "theme_system": "System",
+    "user_menu": "Account menu",
+    "account": "Account",
+    "account_settings": "Account settings",
+    "sign_out": "Sign out"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "privacy_officer": "Privacy officer",
+    "data_steward": "Data steward",
+    "product_manager": "Product manager",
+    "auditor": "Auditor"
+  },
+  "actions": {
+    "retry": "Try again",
+    "reload": "Reload the page",
+    "cancel": "Cancel",
+    "save": "Save changes",
+    "actions": "Actions",
+    "done_copied": "I have copied it"
+  },
+  "forbidden": {
+    "title": "You don't have access to this page",
+    "body": "Your role does not include the permission this page needs. Ask an administrator if you need it."
+  },
+  "unreachable": {
+    "title": "The platform can't be reached",
+    "body": "The web app could not contact the platform API. Check that the api service is running, then try again."
+  },
+  "crash": {
+    "title": "This page stopped working",
+    "body": "Something unexpected happened while showing this page. Reload it; if it happens again, tell your administrator.",
+    "update_title": "A new version is available",
+    "update_body": "The platform was updated while this page was open. Reload to continue."
+  },
+  "not_found": {
+    "title": "This page doesn't exist",
+    "body": "The address may be mistyped, or the page was moved.",
+    "home": "Go to the overview"
+  },
+  "modules": {
+    "status_hint": {
+      "ready": "Ready to use.",
+      "needs_setup": "This module is installed but not configured yet.",
+      "degraded": "Usable, but an optional connection is missing.",
+      "disabled": "An administrator has turned this module off.",
+      "unknown": "Status could not be loaded."
+    },
+    "degraded_title": "Working with reduced information",
+    "missing_capabilities": "Not connected:",
+    "needs_setup_title": "Set-up needed",
+    "set_up": "Set up",
+    "not_installed_title": "This module isn't installed",
+    "not_installed_body": "The platform did not report this module. It may have been removed from this installation.",
+    "disabled_title": "{{name}} is turned off",
+    "manage_modules": "Manage modules",
+    "overview": {
+      "what_it_does": "What it does",
+      "what_it_needs": "What it needs",
+      "what_it_produces": "What it produces",
+      "live_status": "Live status",
+      "status": "Status",
+      "detail": "Detail",
+      "connections": "Connections to other modules",
+      "connected": "Connected",
+      "not_connected": "Not connected"
+    }
+  },
+  "capabilities": {
+    "catalog": {
+      "query": "Data catalog (Discovery)"
+    },
+    "risk": {
+      "query": "Risk register (Risk assessment)"
+    }
+  },
+  "entities": {
+    "user": "User",
+    "role": "Role",
+    "module": "Module",
+    "settings": "Settings",
+    "session": "Session",
+    "job": "Job",
+    "audit": "Audit log"
+  },
+  "audit_actions": {
+    "auth_login": "Signed in",
+    "auth_logout": "Signed out",
+    "auth_login_failed": "Failed sign-in",
+    "auth_account_locked": "Account locked after failed sign-ins",
+    "user_created": "Created a user",
+    "user_updated": "Updated a user",
+    "user_profile_updated": "Updated own profile",
+    "user_password_changed": "Changed own password",
+    "user_password_reset": "Reset a user's password",
+    "role_permissions_updated": "Changed role permissions",
+    "module_enabled": "Turned a module on",
+    "module_disabled": "Turned a module off",
+    "platform_settings_updated": "Changed platform settings",
+    "retention_purged": "Deleted data past its retention period"
+  },
+  "job_kinds": {
+    "retention_purge": "Retention purge"
+  },
+  "ui": {
+    "loading": "Loading…",
+    "optional": "Optional",
+    "close": "Close",
+    "cancel": "Cancel",
+    "dismiss": "Dismiss",
+    "type_to_confirm": "Type {{text}} to confirm",
+    "breadcrumbs": "Breadcrumb",
+    "pagination": "Pagination",
+    "showing_range": "{{from}}–{{to}} of {{total}}",
+    "rows_per_page": "Rows per page",
+    "previous_page": "Previous page",
+    "next_page": "Next page",
+    "page_of": "Page {{page}} of {{pages}}",
+    "bulk_actions": "Bulk actions",
+    "selected_count_one": "{{formatted}} selected",
+    "selected_count_other": "{{formatted}} selected",
+    "clear_selection": "Clear selection",
+    "select_all": "Select all rows on this page",
+    "select_row": "Select row",
+    "no_results": "Nothing to show",
+    "no_results_hint": "There are no records here yet.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "secret_once_warning": "This is the only time it will be shown. Copy it now and keep it somewhere safe.",
+    "certainty": {
+      "label": "Certainty",
+      "aria": "Certainty {{value}}, {{band}}",
+      "uncalibrated": "Uncalibrated",
+      "uncalibrated_help": "No calibration has been fitted for this model yet, so this number comes from a conservative default table. Treat it as a guide, not a probability."
+    },
+    "step_state": {
+      "complete": "Completed",
+      "current": "Current step",
+      "upcoming": "Not started"
+    }
+  },
+  "platform": {
+    "module": {
+      "disabled_by_admin": "An administrator turned this module off.",
+      "disabled_by_config": "This module is turned off in the server configuration (ENABLED_MODULES)."
+    }
+  }
+}

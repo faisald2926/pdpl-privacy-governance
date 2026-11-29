@@ -1,0 +1,27 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.32,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لا يُعرف إلا اسم النشاط وغرضه.",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يُفترض قيام كل العوامل وكل حالات تقييم الأثر حتى الإجابة،",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "ويُوقف التقييم.",
+    "field": "legal_basis"
+   }
+  ],
+  "purpose_category": "other",
+  "legal_basis": "undetermined",
+  "data_types": [
+   "unknown"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "risk.extract_facts",
+ "model": "qwen3:8b",
+ "seconds": 2.43,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تتبع مستمر",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "3,000 سائق",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "في الإمارات",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "مزود تتبع",
+    "field": "recipients"
+   }
+  ],
+  "continuous_monitoring": true,
+  "data_types": [
+   "geolocation"
+  ]
+ }
+}
