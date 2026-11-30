@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"needs_attention": true, "query": "AI suggestion"}}], "seconds": 1.288, "prompt_tokens": 3833, "output_tokens": 27}

@@ -1,0 +1,1 @@
+{"content": "The local AI model can suggest that a column is less sensitive than the rule-based classification, but it cannot downgrade the column on its own. The AI's suggestion is marked as such and requires confirmation by a person before any change is made to the classification.", "tool_calls": [], "seconds": 2.025, "prompt_tokens": 3991, "output_tokens": 52}

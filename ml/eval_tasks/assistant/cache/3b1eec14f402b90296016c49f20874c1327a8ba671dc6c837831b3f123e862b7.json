@@ -1,0 +1,1 @@
+{"content": "The `list_activities` function does not support the `limit` parameter. To find the residual risk level of the Marketing department's processing activity, I will call the function without the `limit` parameter. Let's proceed with the query.", "tool_calls": [], "seconds": 1.03, "prompt_tokens": 3706, "output_tokens": 49}

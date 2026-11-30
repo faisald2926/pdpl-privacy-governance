@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "hr.employees.mobile"}}], "seconds": 1.991, "prompt_tokens": 3804, "output_tokens": 22}

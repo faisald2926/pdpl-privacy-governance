@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "طلاب"}}], "seconds": 1.327, "prompt_tokens": 3816, "output_tokens": 21}

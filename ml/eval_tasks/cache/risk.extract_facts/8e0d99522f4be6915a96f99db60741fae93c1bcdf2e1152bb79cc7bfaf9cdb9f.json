@@ -1,0 +1,53 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "compiles and publishes statistical data",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "requires federal law enforcement agencies to submit",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "provide the FBI with information",
+    "field": "controller_type"
+   },
+   {
+    "quote": "the officers and subjects involved",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "law enforcement agencies voluntarily provide the FBI",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "death or serious bodily injury",
+    "field": "health_condition"
+   },
+   {
+    "quote": "any use of force by a law enforcement officer",
+    "field": "criminal_record"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "other",
+   "public"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "data_types": [
+   "health_condition",
+   "criminal_record"
+  ]
+ },
+ "frontier_request": "real_test-0012"
+}

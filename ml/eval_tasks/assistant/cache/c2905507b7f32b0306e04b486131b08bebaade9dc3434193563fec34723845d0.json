@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "support.ticket_messages", "to_table": "hr.employees", "max_hops": 3}}], "seconds": 1.701, "prompt_tokens": 3455, "output_tokens": 41}

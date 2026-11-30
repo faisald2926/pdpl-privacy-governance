@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"owner": "Marketing", "query": "targeted offers"}}], "seconds": 1.432, "prompt_tokens": 3958, "output_tokens": 25}

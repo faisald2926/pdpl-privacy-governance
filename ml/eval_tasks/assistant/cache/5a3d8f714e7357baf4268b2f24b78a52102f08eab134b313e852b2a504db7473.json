@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "finance.suppliers.iban"}}], "seconds": 0.835, "prompt_tokens": 4741, "output_tokens": 24}

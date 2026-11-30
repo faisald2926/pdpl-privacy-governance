@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "هل يسجّل سجل التدقيق نص الأسئلة التي أطرحها على المساعد؟"}}], "seconds": 1.0, "prompt_tokens": 3554, "output_tokens": 43}

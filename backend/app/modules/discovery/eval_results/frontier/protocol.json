@@ -35,6 +35,32 @@
   "cache_misses": 0,
   "reproducible": "`run_frontier.py restore` rebuilds the cache from ml/eval/frontier_answers/discovery.jsonl; re-scoring gave a byte-identical comparison"
  },
+ "round_2": {
+  "what": "the product after Phase 8: Discovery with the Phase-8 rules on gold_test, shifa_clinic, masar_fintech and the new frozen public_real_test; risk.extract_facts with the v1 (shipped) prompt on the new frozen real_descriptions_test and, re-scored, the 30 scenarios",
+  "answerer_agents": {
+   "count": 23,
+   "discovery": 18,
+   "risk_extract_facts": 5,
+   "model_reported": "claude-opus-5-5 (all 23)",
+   "tool_calls_observed": "20 agents one read plus one write per request; 3 agents one call more (12 for 10 requests; most likely the long file read in two parts; the calls were not inspected)"
+  },
+  "timestamps": {
+   "prompts_exported": "2026-11-29T16:04:47 (Discovery, pack discovery_p8), 2026-11-29T16:09:49 (Risk, pack risk_extract_facts_real_test)",
+   "answers_imported": "2026-11-29T16:13:13 (Discovery), 2026-11-29T16:13:18 (Risk)"
+  },
+  "requests": {
+   "discovery": "177 new requests, 936 columns (requests answered in round 1 were not asked again): public_real_test selective and every-column batches, public_real_dev selective batches (calibration fit), and one shifa_clinic batch the Phase-8 rules changed",
+   "risk_extract_facts": "50 requests: real_descriptions_test with the v1 prompt (the 60 scenario requests are round 1's, the v1 prompt is unchanged)"
+  },
+  "malformed_answers": "0 of 177 Discovery (936 of 936 columns answered), 0 of 50 Risk",
+  "scoring": {
+   "discovery": "frontier_p8.score_phase8: model alone on the four test sets; calibration re-fitted with the Phase-8 rules on gold_dev, qafila_logistics and public_real_dev (strength 0.6, policy stated); rules + frontier raise-only; rules + frontier with the shipped lowering rule (second opinion mizan-allam-ft:7b-q4km) only where every second-model request is cached",
+   "lowering": "measured on every set: 79 second-model requests for the frontier's lowering candidates, 45 from the Phase-8 cache and 34 (gold_test 6, shifa_clinic 1, masar_fintech 2, public_real_test 25) generated on 2026-11-30 08:33-08:36 by mizan-allam-ft:7b-q4km (the shipped second opinion, Ollama model id 49ce17b74ed8) with --second-online, under the shared GPU lock (held 08:29:26-08:36:43, model unloaded with ollama stop); the frontier answers stayed cache-only; the 79 second-model answers are archived in ml/eval/frontier_answers/second_opinion_mizan_allam_ft_7b_q4km.jsonl",
+   "risk": "risk_p8.py unchanged (output directory frontier/phase8), paired deltas with risk_compare.paired against the committed Phase-8 qwen3:8b runs",
+   "check": "the shipped Phase-8 configuration (rules + mizan-qwen3-ft:4b-q4km + safe lowering) re-scored offline from the copied caches matches its committed numbers exactly"
+  },
+  "not_measured": "assistant.chat (needs live tool calls); a lowering rule fitted for the frontier model; the frontier model as the second opinion"
+ },
  "differences_from_the_local_runs": [
   "no constrained decoding: Ollama enforces the JSON schema on local models; the frontier answers had to be valid without it (all were)",
   "no temperature control and no second sample: one answer per request",

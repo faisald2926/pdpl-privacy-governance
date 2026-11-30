@@ -1,0 +1,73 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "the defined enforcement purpose",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "exercise of lawful powers",
+    "field": "controller_type"
+   },
+   {
+    "quote": "retained only for the period necessary",
+    "field": "retention_period"
+   },
+   {
+    "quote": "reviewed by a trained officer/operator",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "live probe images captured during the deployment",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "The LFR system converts",
+    "field": "new_technology"
+   },
+   {
+    "quote": "subject to strict access controls",
+    "field": "access_scope"
+   },
+   {
+    "quote": "the individual’s name",
+    "field": "full_name"
+   },
+   {
+    "quote": "date of birth",
+    "field": "date_of_birth"
+   },
+   {
+    "quote": "nationality and facial image",
+    "field": "nationality"
+   },
+   {
+    "quote": "converts the facial image",
+    "field": "photo"
+   },
+   {
+    "quote": "into a biometric template for comparison",
+    "field": "biometric"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "retention_period": "until_purpose_ends",
+  "automated_decisions": "assistive",
+  "continuous_monitoring": true,
+  "new_technology": true,
+  "access_scope": "need_to_know",
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "nationality",
+   "photo",
+   "biometric"
+  ]
+ },
+ "frontier_request": "real_test-0045"
+}

@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "In its support of assessments and investigations",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "open FBI cases via the FCMS",
+    "field": "controller_type"
+   },
+   {
+    "quote": "persons relevant to, open FBI cases",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "photographs contained within government photograph systems",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "are 20 years old",
+    "field": "retention_period"
+   },
+   {
+    "quote": "automated FR software developed and built",
+    "field": "new_technology"
+   },
+   {
+    "quote": "compare the probe photograph against photographs",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "unclassified photographs of subjects",
+    "field": "photo"
+   },
+   {
+    "quote": "Department of Defense’s (DoD) biometric system",
+    "field": "biometric"
+   },
+   {
+    "quote": "criminal photographs maintained in Departments",
+    "field": "criminal_record"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "other"
+  ],
+  "collection_sources": [
+   "other_internal_system",
+   "third_party"
+  ],
+  "retention_period": "P20Y",
+  "new_technology": true,
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "photo",
+   "biometric",
+   "criminal_record"
+  ]
+ },
+ "frontier_request": "real_test-0049"
+}

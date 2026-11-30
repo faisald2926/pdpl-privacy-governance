@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "hr.employees.national_id", "max_hops": 3}}], "seconds": 1.11, "prompt_tokens": 3460, "output_tokens": 33}

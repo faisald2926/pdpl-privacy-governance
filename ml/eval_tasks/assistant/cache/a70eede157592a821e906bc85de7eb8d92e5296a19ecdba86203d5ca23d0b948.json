@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "sensitive data"}}], "seconds": 0.798, "prompt_tokens": 5792, "output_tokens": 22}

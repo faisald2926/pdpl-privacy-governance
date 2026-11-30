@@ -195,7 +195,18 @@ def cmd_fit_lowering(args: argparse.Namespace) -> int:
     labeler = CachingLabeler(
         args.model, base_url=args.ollama, timeout_s=args.timeout, offline=args.offline
     )
-    selection = fit_lowering(args.model, sets, labeler, args.second or [])
+    selection = fit_lowering(
+        args.model,
+        sets,
+        labeler,
+        args.second or [],
+        second_only=args.second_only,
+        save=not args.report,
+    )
+    if args.report:  # Phase 8 candidate D: the shipped calibrator is left untouched
+        _write(
+            Path(args.report), {"model": args.model, "second_only": args.second_only, **selection}
+        )
     print(f"chosen: {selection['chosen']}")
     if not args.offline:
         _unload(args.model, args.ollama)
@@ -433,6 +444,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     fl.add_argument("--set", action="append", choices=sorted(ALL_SETS))
     fl.add_argument("--second", action="append", help="candidate second-opinion models")
     fl.add_argument("--offline", action="store_true")
+    fl.add_argument(
+        "--second-only",
+        action="store_true",
+        help="only a second model, no self-consistency, sensitive never lowered",
+    )
+    fl.add_argument("--report", help="write the selection here and leave the calibrator as is")
     d = sub.add_parser("diagnose", help="each model alone (no rules) on the held-out sets")
     d.add_argument("--model", action="append", required=True)
     d.add_argument("--dataset", action="append", choices=sorted(ALL_SETS))

@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يجرون عمليات المسح الأمني",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "جمع المعلومات الشخصية الخاصة بك مسألة طوعية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "مرافق الاحتجاز التابعة لسلطات الهجرة",
+    "field": "controller_type"
+   },
+   {
+    "quote": "بطلب زيارتك لمرفق احتجاز",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "جمع المعلومات منك مباشرةً",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "موظفي شركة لتقديم الخدمات بالتعاقد",
+    "field": "recipients"
+   },
+   {
+    "quote": "قيد العمل بصورة متواصلة",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "التقاط صورتك وتسجيل صوتك",
+    "field": "photo"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "other"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "Contracted service provider company (visit assessment and security screening)",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "name": "Other areas of the Department",
+    "role": "public_entity",
+    "country": null
+   }
+  ],
+  "continuous_monitoring": true,
+  "data_types": [
+   "photo"
+  ]
+ },
+ "frontier_request": "real_test-0042"
+}

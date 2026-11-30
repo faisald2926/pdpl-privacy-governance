@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "How does Athar calculate inherent and residual privacy risk, and how does it treat facts nobody has answered yet?"}}], "seconds": 1.332, "prompt_tokens": 3450, "output_tokens": 41}

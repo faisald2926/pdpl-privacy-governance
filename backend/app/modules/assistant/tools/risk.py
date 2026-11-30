@@ -154,7 +154,12 @@ def unconfirmed_facts(activity: ActivityRef) -> list[str]:
     return sorted(p for p, basis in activity.fact_basis.items() if basis == "ai_suggested")
 
 
-def _activity_row(activity: ActivityRef, ref: AssessmentRef | None, lang: str) -> dict[str, Any]:
+def _activity_row(
+    activity: ActivityRef,
+    ref: AssessmentRef | None,
+    lang: str,
+    detail: AssessmentDetail | None = None,
+) -> dict[str, Any]:
     row: dict[str, Any] = {
         "activity": activity_name(activity, lang),
         "key": activity.key,
@@ -165,6 +170,20 @@ def _activity_row(activity: ActivityRef, ref: AssessmentRef | None, lang: str) -
     row["transfers_outside_ksa"] = abroad if abroad is not None else "unknown"
     if abroad:
         row["transfer_countries"] = _transfer_countries(activity)
+    recipients = _recipient_rows(activity)
+    if recipients:
+        row["recipients"] = recipients
+    unconfirmed = unconfirmed_facts(activity)
+    if unconfirmed:
+        row["unconfirmed_ai_suggestions"] = [fact_label(p, lang) for p in unconfirmed]
+    if detail is not None:
+        open_requests = [
+            _l10n(r.label, lang) or r.fact_path
+            for r in detail.evidence_requests
+            if r.status == "open"
+        ]
+        if open_requests:
+            row["open_evidence_requests"] = open_requests
     if ref is not None:
         row.update(
             {
@@ -241,13 +260,21 @@ def _filter_activities(
             # By meaning: purpose, systems, department, owner or recipients.
             hits = risk_index(ctx).search(args.query, kinds=("activity",), limit=8)
             by_id = {a.id: a for a in activities}
-            activities = [by_id[h.entry.id] for h in hits if h.entry.id in by_id]
-            notes.append(
-                f"no activity name contains '{args.query}': activities whose purpose, systems, "
-                "department, owner or recipients match"
-                if activities
-                else f"nothing in the register matches '{args.query}'"
-            )
+            matched = [by_id[h.entry.id] for h in hits if h.entry.id in by_id]
+            if matched:
+                activities = matched
+                notes.append(
+                    f"no activity name contains '{args.query}': activities whose purpose, "
+                    "systems, department, owner or recipients match"
+                )
+            else:
+                # Do not give up: the words may describe a property, not a name ("AI
+                # suggestions", "evidence requests"); the whole register is listed instead.
+                notes.append(
+                    f"no activity matches the words '{args.query}' by name or meaning: these are "
+                    "ALL the register's activities (not matches); answer from their fields, and "
+                    "if none has what was asked, say so"
+                )
     if args.owner:
         owned = [a for a in activities if _owner_matches(a.owner, args.owner)]
         if not owned:
@@ -318,7 +345,9 @@ def _list_activities(ctx: ToolContext, args: ListActivitiesArgs) -> ToolResult:
         activity_name(a, ctx.lang) for a in ctx.activities() if transfers_abroad(a) is None
     ]
     data: dict[str, Any] = {
-        "activities": [_activity_row(a, refs.get(a.id), ctx.lang) for a in activities[:30]],
+        "activities": [
+            _activity_row(a, refs.get(a.id), ctx.lang, _detail(ctx, a)) for a in activities[:30]
+        ],
         "count": len(activities),
         "register_total": len(ctx.activities()),
     }
@@ -430,7 +459,47 @@ def _detail(ctx: ToolContext, activity: ActivityRef) -> AssessmentDetail | None:
     risk = ctx.risk
     if risk is None or not activity.assessment_id:
         return None
-    return risk.assessment_detail(activity.assessment_id)
+    key = f"detail:{activity.assessment_id}"
+    if key not in ctx.cache:
+        ctx.cache[key] = risk.assessment_detail(activity.assessment_id)
+    detail: AssessmentDetail | None = ctx.cache[key]
+    return detail
+
+
+def _recipient_rows(activity: ActivityRef) -> list[str]:
+    out = []
+    for r in activity.facts.get("recipients") or []:
+        if isinstance(r, dict) and r.get("name"):
+            country = r.get("country")
+            out.append(f"{r['name']} ({country})" if country and country != "SA" else r["name"])
+    return out
+
+
+def _projection(detail: AssessmentDetail, lang: str) -> dict[str, Any]:
+    """The residual level once every planned safeguard is evidenced (the steps tab)."""
+    planned = [s for s in detail.steps if s.kind == "planned"]
+    if detail.projected_residual_level is None:
+        return {}
+    return {
+        "projected_residual_level_if_planned_safeguards_evidenced": level_word(
+            detail.projected_residual_level, lang
+        ),
+        "planned_safeguards_counted_in_projection": [_l10n(s.title, lang) for s in planned],
+    }
+
+
+def _step_rows(detail: AssessmentDetail, lang: str) -> list[dict[str, Any]]:
+    rows = []
+    for s in detail.steps:
+        row: dict[str, Any] = {"step": s.kind, "level": level_word(s.level, lang)}
+        if s.title is not None:
+            row["safeguard"] = _l10n(s.title, lang)
+        if s.kind in ("evidenced", "planned"):
+            row["level_change"] = s.level_change
+        if s.explanation is not None and s.kind in ("evidenced", "planned"):
+            row["effect"] = _l10n(s.explanation, lang)[:220]
+        rows.append(row)
+    return rows
 
 
 def _get_assessment(ctx: ToolContext, args: ActivityArgs) -> ToolResult:
@@ -443,9 +512,13 @@ def _get_assessment(ctx: ToolContext, args: ActivityArgs) -> ToolResult:
     lang = ctx.lang
     open_mitigations = [m for m in detail.mitigations if not m.evidenced]
     present = [t for t in detail.dpia_screening if t.present]
+    abroad = transfers_abroad(activity)
     data: dict[str, Any] = {
         "activity": activity_name(activity, lang),
         "owner": activity.owner,
+        "recipients": _recipient_rows(activity),
+        "transfers_outside_ksa": abroad if abroad is not None else "unknown",
+        **({"transfer_countries": _transfer_countries(activity)} if abroad else {}),
         "status": detail.status,
         "workflow_status": detail.workflow_status,
         "version": detail.version,
@@ -507,6 +580,7 @@ def _get_assessment(ctx: ToolContext, args: ActivityArgs) -> ToolResult:
     if detail.returned_comment:
         data["returned_comment"] = detail.returned_comment[:300]
     data["before_approval"] = _blockers(detail, activity, lang)
+    data.update(_projection(detail, lang))
     if detail.comparisons:
         latest = detail.comparisons[0]
         data["latest_change"] = {
@@ -585,6 +659,8 @@ def _compare(ctx: ToolContext, args: CompareArgs) -> ToolResult:
             "current_residual_level": level_word(detail.residual_level, ctx.lang),
             "comparisons_newest_first": rows,
             "count": len(detail.comparisons),
+            "steps_inherent_to_projected": _step_rows(detail, ctx.lang),
+            **_projection(detail, ctx.lang),
         },
         citations=_activity_citations(activity, ctx.lang, assessment_tab="steps")[::-1],
     )
@@ -708,10 +784,12 @@ TOOLS: list[Tool] = [
     Tool(
         "list_activities",
         "risk",
-        "List processing activities (the record of processing) with owner, department, inherent "
-        "and residual risk, workflow status, DPIA need and transfers outside the Kingdom. "
-        "Filters: words (name, purpose, systems, recipients), owner, transfers_outside_ksa, "
-        "minimum residual level, DPIA, needs attention, workflow status.",
+        "List processing activities (the record of processing) with owner, department, "
+        "recipients, inherent and residual risk, workflow status, DPIA need, transfers outside "
+        "the Kingdom, missing facts, unconfirmed AI suggestions and open evidence requests: use "
+        "it for questions across the register. Filters: words (name, purpose, systems, "
+        "recipients), owner, transfers_outside_ksa, minimum residual level, DPIA, needs "
+        "attention, workflow status.",
         ListActivitiesArgs,
         _list_activities,
         "activities",
@@ -732,9 +810,10 @@ TOOLS: list[Tool] = [
         "The risk assessment of an activity: inherent and residual levels, named risks with "
         "their factors, missing facts, unconfirmed AI suggestions, assumptions, safeguards "
         "(owner, due date, status, evidenced, overdue), DPIA triggers with their reason and "
-        "citation, evidence requests, staleness and re-review reasons. Use it for 'why is X high "
-        "risk', 'what would lower it', 'why is a DPIA required' and 'what is missing before "
-        "approval' (its before_approval list).",
+        "citation, evidence requests, staleness and re-review reasons, and the residual level "
+        "projected once the planned safeguards are evidenced. Use it for 'why is X high risk', "
+        "'what would lower it', 'why is a DPIA required' and 'what is missing before approval' "
+        "(its before_approval list).",
         ActivityArgs,
         _get_assessment,
         "assessment",
@@ -742,8 +821,10 @@ TOOLS: list[Tool] = [
     Tool(
         "compare_before_after",
         "risk",
-        "Stored before/after comparisons of an activity's risk (newest first): what changed, "
-        "the levels before and after, and the explanation.",
+        "Before/after of an activity's risk: the stored comparisons (newest first: what "
+        "changed, levels before and after, explanation) and the step walk from the inherent "
+        "level through each evidenced safeguard to the residual level, then each planned "
+        "safeguard to the projected level.",
         CompareArgs,
         _compare,
         "compare",

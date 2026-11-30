@@ -1,0 +1,1 @@
+{"content": "I could not find `hr.training_records`. The closest names are: `hr.departments`, `hr.dependants`, `hr.employees`, `hr.payroll`, `hr.performance_reviews`.", "tool_calls": [], "seconds": 0.685, "prompt_tokens": 4706, "output_tokens": 40}

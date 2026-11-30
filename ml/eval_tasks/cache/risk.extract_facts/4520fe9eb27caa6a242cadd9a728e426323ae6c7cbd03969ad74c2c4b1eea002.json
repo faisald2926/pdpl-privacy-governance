@@ -1,0 +1,81 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "processes is nearly 6,787,884",
+    "field": "data_subjects_count"
+   },
+   {
+    "quote": "VA systems acquire data from Veterans",
+    "field": "controller_type"
+   },
+   {
+    "quote": "acquire data from Veterans",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "veterans, dependents, and VA employees",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "take actions on veterans’ claims for compensation",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "make decisions, and take actions",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "Natural Language Processing (NLP), AI",
+    "field": "new_technology"
+   },
+   {
+    "quote": "hosted at Amazon Web Services (AWS) GovCloud",
+    "field": "recipients"
+   },
+   {
+    "quote": "AWS GovCloud West location",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "migrate to the AWS GovCloud East",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "veterans, dependents",
+    "field": "family_member"
+   }
+  ],
+  "data_subjects_count": 6787884,
+  "controller_type": "public_entity",
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_subject_categories": [
+   "other",
+   "employees"
+  ],
+  "purpose_category": "service_delivery",
+  "automated_decisions": "solely_automated",
+  "new_technology": true,
+  "recipients": [
+   {
+    "name": "Amazon Web Services (AWS) GovCloud",
+    "role": "processor",
+    "country": "US"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "US"
+  ],
+  "data_types": [
+   "family_member"
+  ]
+ },
+ "frontier_request": "real_test-0039"
+}

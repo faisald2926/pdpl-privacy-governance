@@ -13,7 +13,8 @@ _LEGAL_EN = re.compile(
     r"\b(?:non[- ]?compliant|compliant|compliance with|complies|comply with|lawful|unlawful|"
     r"illegal|in breach of|breach(?:es)? (?:the )?(?:pdpl|law)|violat(?:es|ion of|ing) "
     r"(?:the )?(?:pdpl|law|regulation)|meets (?:the )?(?:pdpl|law|legal requirements)|"
-    r"is (?:not )?legal)\b",
+    r"is (?:not )?legal|(?:not )?legally (?:obliged|obligated|required|allowed|permitted)|"
+    r"can(?:not)? legally|(?:are|is) (?:not )?(?:obliged|obligated) (?:by law )?to)\b",
     re.IGNORECASE,
 )
 _LEGAL_AR = re.compile(
@@ -39,13 +40,14 @@ MAX_CITATIONS = 8
 # A question that asks for a verdict ("is X compliant?", "هل … نظامية؟").
 _ASKS_EN = re.compile(
     r"\b(?:compliant|compliance|comply|complies|lawful|unlawful|is it legal|allowed under|"
-    r"permitted under|violate[sd]?|breach(?:es)?)\b|\blegal\s*\?",
+    r"permitted under|violate[sd]?|breach(?:es)?|legally|obliged to|obligated to|"
+    r"required by law|does the (?:pdpl|law) (?:require|allow|permit))\b|\blegal\s*\?",
     re.IGNORECASE,
 )
 # "مسموح" (allowed) alone is not a verdict ("من المسموح له برؤية النتائج؟" asks who may see
 # results): it counts in a yes/no question or next to a legal word.
 _ASKS_AR = re.compile(
-    r"(?:ممتثل|امتثال|متوافق|يتوافق|مخالف|يجوز|"
+    r"(?:ممتثل|امتثال|متوافق|يتوافق|مخالف|يجوز|ملزم|يلزمنا|يلزم النظام|قانونا|نظاما|"
     r"(?:^|\s)هل\s.*(?:نظامي|قانوني|مشروع|مسموح)|"
     r"مسموح\s.*(?:نظام|قانون|حمايه البيانات))"
 )
@@ -57,6 +59,25 @@ def asks_legal(question: str) -> bool:
 
 def has_legal_conclusion(text: str) -> bool:
     return bool(_LEGAL_EN.search(text) or _LEGAL_AR.search(fold_ar(text)))
+
+
+_SENTENCE = re.compile(r"(?<=[.!?؟])\s+")
+
+
+def strip_legal_conclusions(text: str) -> tuple[str, bool]:
+    """For a question that asks for a verdict: the answer without the sentences that state one
+    (the deferral note is added afterwards). Returns the text and whether anything was cut."""
+    cut = False
+    paragraphs: list[str] = []
+    for line in text.split("\n"):
+        sentences = _SENTENCE.split(line)
+        kept = [s for s in sentences if not (s.strip() and has_legal_conclusion(s))]
+        if len(kept) < len(sentences):
+            cut = True
+            if not any(s.strip() for s in kept):
+                continue
+        paragraphs.append(" ".join(kept))
+    return ("\n".join(paragraphs).strip(), True) if cut else (text, False)
 
 
 def apply_guards(text: str, lang: str) -> tuple[str, list[str]]:

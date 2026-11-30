@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "hr.employees.religion"}}], "seconds": 1.47, "prompt_tokens": 4610, "output_tokens": 25}

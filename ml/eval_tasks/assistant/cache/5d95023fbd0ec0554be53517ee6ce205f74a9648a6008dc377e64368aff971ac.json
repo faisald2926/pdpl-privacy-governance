@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "support.ticket_messages"}}], "seconds": 1.362, "prompt_tokens": 3550, "output_tokens": 22}

@@ -1,0 +1,43 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "تقديم الرعاية الصحية المناسبة لك",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "حرصاً على تأمين المعالجة المناسبة لك",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "والجهات التي قدمت لك الرعاية الصحية سابقاً",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "معلومات عن صحتك ونتائج الفحوصات المخبرية",
+    "field": "health_condition"
+   },
+   {
+    "quote": "ومعلومات عن أدويتك",
+    "field": "medication"
+   }
+  ],
+  "purpose_category": "health_care",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "collection_sources": [
+   "data_subject",
+   "third_party"
+  ],
+  "data_types": [
+   "health_condition",
+   "medication"
+  ]
+ },
+ "frontier_request": "real_test-0006"
+}

@@ -1,0 +1,1 @@
+{"content": "<tool_call>\n{\"name\": \"search_columns\", `query` = \"full payment card numbers\"}\n<tool_call>\n{\"name\": \"search_columns\", \"arguments\": {\"query\": \"full payment card numbers\"}}\n</tool_call>", "tool_calls": [], "seconds": 1.042, "prompt_tokens": 4600, "output_tokens": 42}

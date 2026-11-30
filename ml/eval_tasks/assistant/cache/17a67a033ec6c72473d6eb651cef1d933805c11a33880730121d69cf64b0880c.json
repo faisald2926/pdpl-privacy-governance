@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "hr.sick_leaves"}}], "seconds": 0.99, "prompt_tokens": 3450, "output_tokens": 24}

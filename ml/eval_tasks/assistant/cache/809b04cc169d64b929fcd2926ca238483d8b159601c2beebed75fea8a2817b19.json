@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"owner": "Digital team", "status": "planned,in_progress,implemented", "open_only": false}}], "seconds": 1.067, "prompt_tokens": 3443, "output_tokens": 38}

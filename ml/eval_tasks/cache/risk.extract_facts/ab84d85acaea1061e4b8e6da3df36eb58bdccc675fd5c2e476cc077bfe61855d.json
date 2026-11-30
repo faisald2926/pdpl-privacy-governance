@@ -1,0 +1,73 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "plan and carry out our inspections",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Section 537A of the Education Act 1996",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "information about pupils",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "from the Department for Education (DfE)",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "We hold it for 3 years",
+    "field": "retention_period"
+   },
+   {
+    "quote": "a unique number for each pupil",
+    "field": "internal_reference"
+   },
+   {
+    "quote": "academic performance",
+    "field": "education"
+   },
+   {
+    "quote": "age; distance from home to school",
+    "field": "age"
+   },
+   {
+    "quote": "ethnicity; first language",
+    "field": "tribe_or_ethnicity"
+   },
+   {
+    "quote": "special educational needs and disabilities",
+    "field": "disability"
+   },
+   {
+    "quote": "looked after children",
+    "field": "minor_indicator"
+   }
+  ],
+  "purpose_category": "other",
+  "legal_basis": "another_law",
+  "data_subject_categories": [
+   "students",
+   "minors"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "retention_period": "P3Y",
+  "data_types": [
+   "internal_reference",
+   "education",
+   "age",
+   "tribe_or_ethnicity",
+   "disability",
+   "minor_indicator"
+  ]
+ },
+ "frontier_request": "real_test-0009"
+}

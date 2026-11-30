@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "How does Mizan handle missing facts in risk assessments and how are risk levels determined?"}}], "seconds": 1.577, "prompt_tokens": 3578, "output_tokens": 36}

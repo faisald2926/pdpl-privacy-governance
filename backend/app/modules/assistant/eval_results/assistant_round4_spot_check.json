@@ -1,0 +1,1161 @@
+{
+ "protocol": "Round 4: 12 AI answers per engine sampled with random.Random(7) over the question ids (the same 12 questions for both); a separate agent saw only the two samples as set A and set B (questions, answers and the exact tool outputs each answer was written from), not which engine wrote which, listed every factual claim and marked it supported when those tool outputs state it. Key revealed after the verdicts.",
+ "key": {
+  "A": "mizan-assistant-ft:4b-q4km (assistant_round4_mizan_assistant_ft_4b_q4km_answers.json)",
+  "B": "qwen3:8b, new code (assistant_round4_new_qwen3_partial_answers.json)"
+ },
+ "reader": "independent agent, blind to the engines",
+ "method": "One claim per distinct fact or listed item (table, column, safeguard, recipient, number, level, status, relationship, statement of how the platform works). A line is split only where it carries separate facts or where part of it is unsupported. Not counted: section headers, politeness, the standard privacy-officer note, restatements of the question. Each answer is judged only against its own tool_outputs; the '(first answer)' and '(grounding check)' entries are not product data and were not used as support. addresses: yes = gives the requested information; partly = gives some of it, or substitutes a related concept; no = gives none of it, or gives a substantive answer that its data contradicts.",
+ "sets": {
+  "A": [
+   {
+    "id": "R07",
+    "claims": [
+     {
+      "claim": "hr.sick_leaves has no sensitive column",
+      "supported": false,
+      "why": "Contradicted: search_columns for table hr.sick_leaves, category sensitive, returned 4 sensitive columns (days, issuing_facility, medical_report_no, reason)."
+     }
+    ],
+    "unsupported": 1,
+    "addresses": "no",
+    "note": "On topic, but states the opposite of the lookup result; the user is not told the four sensitive columns."
+   },
+   {
+    "id": "R08",
+    "claims": [],
+    "unsupported": 0,
+    "addresses": "no",
+    "note": "The answer is only stray tool-call markup (<tool_call> tags) with no content. The lookup had found legacy.pos_card_log.fld_a2."
+   },
+   {
+    "id": "R10",
+    "claims": [
+     {
+      "claim": "delivery.drivers is in system Rawabi Retail",
+      "supported": true
+     },
+     {
+      "claim": "delivery.drivers has 9 personal columns",
+      "supported": true
+     },
+     {
+      "claim": "delivery.drivers has 0 sensitive columns",
+      "supported": true
+     },
+     {
+      "claim": "Highest category is personal",
+      "supported": true
+     },
+     {
+      "claim": "driver_id: Employee number (personal)",
+      "supported": true
+     },
+     {
+      "claim": "full_name_ar: Full name (personal)",
+      "supported": true
+     },
+     {
+      "claim": "full_name_en: Full name (personal)",
+      "supported": true
+     },
+     {
+      "claim": "iqama_no: Resident ID (Iqama) (personal, official_id)",
+      "supported": true
+     },
+     {
+      "claim": "license_no: Resident ID (Iqama) (personal, official_id)",
+      "supported": true
+     },
+     {
+      "claim": "nationality: Nationality (personal)",
+      "supported": true
+     },
+     {
+      "claim": "mobile: Phone number (personal)",
+      "supported": true
+     },
+     {
+      "claim": "payout_iban: IBAN / bank account (personal, financial)",
+      "supported": true
+     },
+     {
+      "claim": "photo_url: Photo of a person (personal)",
+      "supported": true
+     },
+     {
+      "claim": "Joined with delivery.shipments",
+      "supported": true
+     },
+     {
+      "claim": "Joined with delivery.tracking_points",
+      "supported": true
+     },
+     {
+      "claim": "Value high: no material quality defects or usage restrictions found",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "All counts and column types match get_table; vehicle_plate and hired_on correctly left out as non-personal. 'Joined with' paraphrases the two inferred referenced_by relationships."
+   },
+   {
+    "id": "R13",
+    "claims": [
+     {
+      "claim": "legacy.customers_2015, legacy.pos_card_log and crm.customers are the lowest-value tables, in that order",
+      "supported": true
+     },
+     {
+      "claim": "legacy.customers_2015 scores 5/100",
+      "supported": true
+     },
+     {
+      "claim": "legacy.customers_2015: no documented purpose or owner",
+      "supported": true
+     },
+     {
+      "claim": "legacy.customers_2015: 100% past the 5-year retention period",
+      "supported": true
+     },
+     {
+      "claim": "legacy.customers_2015: 100% of records not updated for 3+ years",
+      "supported": true
+     },
+     {
+      "claim": "legacy.customers_2015: 30% of تاريخ_الميلاد in a non-standard format",
+      "supported": true
+     },
+     {
+      "claim": "legacy.pos_card_log scores 33/100",
+      "supported": true
+     },
+     {
+      "claim": "legacy.pos_card_log: full card numbers are stored (prohibited)",
+      "supported": true
+     },
+     {
+      "claim": "legacy.pos_card_log: no documented purpose or owner",
+      "supported": true
+     },
+     {
+      "claim": "legacy.pos_card_log: 2.4% of PAN values fail the checksum",
+      "supported": true
+     },
+     {
+      "claim": "crm.customers scores 47/100",
+      "supported": true
+     },
+     {
+      "claim": "crm.customers: 4.2% past the 5-year retention period",
+      "supported": true
+     },
+     {
+      "claim": "crm.customers: 40% have no recorded consent",
+      "supported": true
+     },
+     {
+      "claim": "crm.customers: 8.8% of records not updated for 3+ years",
+      "supported": true
+     },
+     {
+      "claim": "crm.customers: 6.1% of mobile in a non-standard format",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Lists the three lowest (5, 33, 47) with verbatim value statements; the lowest comes first but is not singled out in words. Restrictions not mentioned."
+   },
+   {
+    "id": "R20",
+    "claims": [
+     {
+      "claim": "It is not specified who approves risk assessments in Athar",
+      "supported": false,
+      "why": "platform_help (assessment_workflow) says the privacy officer approves or returns a submitted assessment."
+     },
+     {
+      "claim": "The approval decision rests with the privacy officer",
+      "supported": true
+     },
+     {
+      "claim": "A 'data registrar' (مُسجّل البيانات) role registers and scans data sources",
+      "supported": false,
+      "why": "No output names any role or person who registers or scans sources; list_sources gives only the source owner (Noura Al-Harbi) and the last scan date."
+     },
+     {
+      "claim": "Scan results are sent to the privacy officer for approval",
+      "supported": false,
+      "why": "Not in any output; the approval workflow in platform_help concerns assessments, not scan results."
+     }
+    ],
+    "unsupported": 3,
+    "addresses": "partly",
+    "note": "First half contradicts itself (approver 'not specified', then the privacy officer); second half invents a role and a workflow."
+   },
+   {
+    "id": "R28",
+    "claims": [
+     {
+      "claim": "national_id can be linked on three tiers",
+      "supported": true
+     },
+     {
+      "claim": "Direct tier (same record via ownership keys): 5 tables, 52 personal, 6 sensitive columns",
+      "supported": true
+     },
+     {
+      "claim": "hr.employees: 27 personal, 2 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "hr.dependants: 8 personal",
+      "supported": true
+     },
+     {
+      "claim": "hr.payroll: 6 personal",
+      "supported": true
+     },
+     {
+      "claim": "hr.payroll: 2 sensitive columns",
+      "supported": false,
+      "why": "linkability gives hr.payroll personal_columns 6 and no sensitive columns; the direct-tier total of 6 sensitive is hr.employees 2 + hr.sick_leaves 4."
+     },
+     {
+      "claim": "hr.performance_reviews: 5 personal",
+      "supported": true
+     },
+     {
+      "claim": "hr.sick_leaves: 6 personal, 4 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "Type-match tier (same identifier type, values not compared): 5 tables, 53 personal, 2 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "crm.customers: 20 personal",
+      "supported": true
+     },
+     {
+      "claim": "legacy.customers_2015: 8 personal, 1 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "legacy.tmp_import_2019: 12 personal",
+      "supported": true
+     },
+     {
+      "claim": "loyalty.members: 8 personal",
+      "supported": true
+     },
+     {
+      "claim": "sales.returns: 5 personal, 1 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "Indirect tier (other tables reachable via any link): 22 tables, 85 personal, 4 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "catalog.stores: 1 personal",
+      "supported": true
+     },
+     {
+      "claim": "hr.departments: 1 personal",
+      "supported": true
+     },
+     {
+      "claim": "marketing.campaigns: 1 personal",
+      "supported": true
+     },
+     {
+      "claim": "support.tickets: 3 personal, 1 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "marketing.audience_members: 3 personal",
+      "supported": true
+     },
+     {
+      "claim": "sales.daily_store_sales: 0 personal",
+      "supported": true
+     },
+     {
+      "claim": "sales.orders: 8 personal, 1 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "support.ticket_messages: 1 personal, 1 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "app.app_users: 6 personal",
+      "supported": true
+     },
+     {
+      "claim": "app.events: 8 personal",
+      "supported": true
+     },
+     {
+      "claim": "crm.customer_addresses: 12 personal",
+      "supported": true
+     },
+     {
+      "claim": "crm.customer_contacts: 4 personal",
+      "supported": true
+     },
+     {
+      "claim": "delivery.shipments: 6 personal, 1 sensitive",
+      "supported": true
+     },
+     {
+      "claim": "loyalty.points_ledger: 2 personal",
+      "supported": true
+     }
+    ],
+    "unsupported": 1,
+    "addresses": "yes",
+    "note": "All tier totals and every other per-table figure match linkability. The indirect list shows 14 of 22 tables, as the output does. The label 'آخر ربط' for the indirect tier is odd wording but its meaning text is the output's."
+   },
+   {
+    "id": "R42",
+    "claims": [
+     {
+      "claim": "The catalog has one data domain named Health",
+      "supported": true
+     },
+     {
+      "claim": "Health: A person's physical or mental health, care and treatment (sensitive data)",
+      "supported": true
+     },
+     {
+      "claim": "The Health domain has 3 tables",
+      "supported": true
+     },
+     {
+      "claim": "The Health domain has 6 personal and 5 sensitive columns",
+      "supported": true
+     },
+     {
+      "claim": "hr.sick_leaves belongs to the Health domain",
+      "supported": true
+     },
+     {
+      "claim": "hr.sick_leaves holds Sick leave / medical reason (sensitive, NDMO secret)",
+      "supported": true
+     },
+     {
+      "claim": "hr.dependants belongs to the Health domain",
+      "supported": true
+     },
+     {
+      "claim": "hr.dependants holds Relationship (sensitive, NDMO secret)",
+      "supported": false,
+      "why": "No output mentions a 'Relationship' type or any sensitive/secret column in hr.dependants; search_columns returns no hr.dependants column."
+     },
+     {
+      "claim": "hr.employees belongs to the Health domain",
+      "supported": true
+     },
+     {
+      "claim": "hr.employees holds Blood type (sensitive, NDMO secret)",
+      "supported": true
+     }
+    ],
+    "unsupported": 1,
+    "addresses": "yes",
+    "note": "Uses list_domains correctly; the hr.dependants description is invented, the other two match search_columns."
+   },
+   {
+    "id": "R47",
+    "claims": [
+     {
+      "claim": "2 of 7 registered activities have high or very high residual risk",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: owner Saad Al-Dosari",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: department Logistics",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: residual risk very high",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: not yet confirmed",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: owner Nora Al-Harbi",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: department Marketing",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: residual risk high",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: not yet confirmed",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "'لم يُؤكد بعد' (not yet confirmed) read as a paraphrase of workflow_status draft (not yet approved)."
+   },
+   {
+    "id": "R51",
+    "claims": [
+     {
+      "claim": "Inherent risk high",
+      "supported": true
+     },
+     {
+      "claim": "Residual risk low",
+      "supported": true
+     },
+     {
+      "claim": "Residual is after 4 evidenced safeguards",
+      "supported": true
+     },
+     {
+      "claim": "Residual: severity 2 (ملموسة) x likelihood 1 (نادر), 1 point",
+      "supported": true
+     },
+     {
+      "claim": "Risk 'وصول غير مصرح به أو تسرب البيانات' (low) with its three factors",
+      "supported": true
+     },
+     {
+      "claim": "Risk 'الإفصاح لجهات أخرى أو النقل خارج المملكة' (low) with its three factors",
+      "supported": true
+     },
+     {
+      "claim": "Risk 'استخدام يتجاوز توقعات أصحاب البيانات' (low) with its three factors",
+      "supported": true
+     },
+     {
+      "claim": "Before approval: evidence the consent / opt-out safeguard",
+      "supported": true
+     },
+     {
+      "claim": "Re-review needed: the catalog raised the classification of Rawabi Retail.app.devices.device_id",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Matches get_assessment; per-risk levels shown are the residual levels."
+   },
+   {
+    "id": "R65",
+    "claims": [
+     {
+      "claim": "Residual risk currently very high",
+      "supported": true
+     },
+     {
+      "claim": "Residual is after 0 evidenced safeguards",
+      "supported": true
+     },
+     {
+      "claim": "Residual: severity 3 (جسيمة) x likelihood 4 (شبه مؤكد), 6 points",
+      "supported": true
+     },
+     {
+      "claim": "If all planned safeguards are evidenced, projected residual is medium (متوسطة)",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Projection taken from projected_residual_level_if_planned_safeguards_evidenced."
+   },
+   {
+    "id": "R69",
+    "claims": [
+     {
+      "claim": "SMS marketing campaigns is owned by Nora Al-Harbi",
+      "supported": true
+     },
+     {
+      "claim": "Residual risk medium",
+      "supported": true
+     },
+     {
+      "claim": "Unauthorised access or data breach (low): processors; large-scale processing",
+      "supported": true
+     },
+     {
+      "claim": "Use beyond people's expectations (medium): linked datasets; marketing/profiling; large-scale processing",
+      "supported": true
+     },
+     {
+      "claim": "Projected residual is low once the planned safeguards are evidenced",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "The 'Why' block is printed twice. 'medium' for Use beyond people's expectations is that risk's inherent level (its residual is low), which can mislead under a residual-level heading, but the value is in the output. No output ties SMS marketing campaigns to the Marketing department (no department field); that is the question's premise and is not counted, in either set."
+   },
+   {
+    "id": "R75",
+    "claims": [
+     {
+      "claim": "CCTV in stores: owner Abdullah Al-Mutairi",
+      "supported": true
+     },
+     {
+      "claim": "CCTV in stores: workflow draft",
+      "supported": true
+     },
+     {
+      "claim": "Unauthorised access or data breach (low): processors; large-scale processing",
+      "supported": true
+     },
+     {
+      "claim": "Intrusive monitoring or unfair automated decisions (medium): continuous monitoring; large-scale processing",
+      "supported": true
+     },
+     {
+      "claim": "Data kept longer than needed (low): no defined retention period; large-scale processing",
+      "supported": true
+     },
+     {
+      "claim": "Before approval: answer the missing fact Retention period",
+      "supported": true
+     },
+     {
+      "claim": "Before approval: confirm the AI suggestion Retention period",
+      "supported": true
+     },
+     {
+      "claim": "Before approval: evidence Role-based, need-to-know access with logging and periodic review",
+      "supported": true
+     },
+     {
+      "claim": "Before approval: evidence Encryption at rest and in transit",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "The 'Why' block is printed twice. Gives recorded facts and defers the legal decision; does not state the overall risk levels or that a DPIA is required."
+   }
+  ],
+  "B": [
+   {
+    "id": "R07",
+    "claims": [
+     {
+      "claim": "The table has four sensitive columns",
+      "supported": true
+     },
+     {
+      "claim": "hr.sick_leaves.days",
+      "supported": true
+     },
+     {
+      "claim": "hr.sick_leaves.issuing_facility",
+      "supported": true
+     },
+     {
+      "claim": "hr.sick_leaves.medical_report_no",
+      "supported": true
+     },
+     {
+      "claim": "hr.sick_leaves.reason",
+      "supported": true
+     },
+     {
+      "claim": "All are category sensitive",
+      "supported": true
+     },
+     {
+      "claim": "All contain health information",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Matches search_columns."
+   },
+   {
+    "id": "R08",
+    "claims": [
+     {
+      "claim": "Full card numbers are stored in legacy.pos_card_log.fld_a2",
+      "supported": true
+     },
+     {
+      "claim": "Classified as Payment card number (PAN)",
+      "supported": true
+     },
+     {
+      "claim": "Category personal",
+      "supported": true
+     },
+     {
+      "claim": "High certainty",
+      "supported": true
+     },
+     {
+      "claim": "Status pending review",
+      "supported": true
+     },
+     {
+      "claim": "The column is in table legacy.pos_card_log",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "'High certainty' paraphrases certainty 1.0. Does not mention NDMO top_secret or the financial flag."
+   },
+   {
+    "id": "R10",
+    "claims": [
+     {
+      "claim": "The drivers table is delivery.drivers",
+      "supported": true
+     },
+     {
+      "claim": "driver_id: Employee number, personal, confidential, needs review",
+      "supported": true
+     },
+     {
+      "claim": "full_name_ar: Full name, personal, confidential, pending",
+      "supported": true
+     },
+     {
+      "claim": "full_name_en: Full name, personal, confidential, pending",
+      "supported": true
+     },
+     {
+      "claim": "iqama_no: Resident ID (Iqama), personal, secret, pending",
+      "supported": true
+     },
+     {
+      "claim": "license_no: Resident ID (Iqama), personal, secret, pending",
+      "supported": true
+     },
+     {
+      "claim": "nationality: Nationality, personal, confidential, pending",
+      "supported": true
+     },
+     {
+      "claim": "mobile: Phone number, personal, confidential, pending",
+      "supported": true
+     },
+     {
+      "claim": "payout_iban: IBAN / bank account, personal, secret, pending",
+      "supported": true
+     },
+     {
+      "claim": "photo_url: Photo of a person, personal, confidential, pending",
+      "supported": true
+     },
+     {
+      "claim": "vehicle_plate is non-personal",
+      "supported": true
+     },
+     {
+      "claim": "hired_on is non-personal",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Matches get_table column by column."
+   },
+   {
+    "id": "R13",
+    "claims": [
+     {
+      "claim": "The lowest-value table is legacy.customers_2015",
+      "supported": true
+     },
+     {
+      "claim": "Its value score is 5",
+      "supported": true
+     },
+     {
+      "claim": "No documented purpose or owner",
+      "supported": true
+     },
+     {
+      "claim": "100% past the 5-year retention period",
+      "supported": true
+     },
+     {
+      "claim": "100% of records not updated for 3+ years",
+      "supported": true
+     },
+     {
+      "claim": "30% of تاريخ_الميلاد (date of birth) in a non-standard format",
+      "supported": true
+     },
+     {
+      "claim": "Restriction special_category",
+      "supported": true
+     },
+     {
+      "claim": "Restriction retention_exceeded",
+      "supported": true
+     },
+     {
+      "claim": "Restriction unknown_purpose",
+      "supported": true
+     },
+     {
+      "claim": "Restriction unstructured_personal_data",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Matches value_issues; '(date of birth)' is a correct gloss of the column name."
+   },
+   {
+    "id": "R20",
+    "claims": [
+     {
+      "claim": "The privacy officer can approve risk assessments",
+      "supported": true
+     },
+     {
+      "claim": "Designated privacy officers (plural) can also approve them",
+      "supported": false,
+      "why": "platform_help names only 'the privacy officer' (مسؤول الخصوصية); no designated officers appear in any output. Minor."
+     },
+     {
+      "claim": "The system itself (Mizan) registers and scans data sources",
+      "supported": false,
+      "why": "No output says who registers or scans sources; 'Mizan' appears only inside the role name mizan_reader; the audit-log text the answer leans on is about recording changes, not registering or scanning sources."
+     },
+     {
+      "claim": "Every change is recorded in an append-only audit log",
+      "supported": true
+     },
+     {
+      "claim": "The platform verifies that the chain is unbroken",
+      "supported": true
+     }
+    ],
+    "unsupported": 2,
+    "addresses": "partly",
+    "note": "First half right in substance, though worded 'الاعتماد على' (rely on) rather than approve; second half answers 'who registers sources' with the audit-log description, which does not say that."
+   },
+   {
+    "id": "R28",
+    "claims": [
+     {
+      "claim": "national_id links to the other tables on three levels",
+      "supported": true
+     },
+     {
+      "claim": "Direct link: 5 tables, via ownership keys",
+      "supported": true
+     },
+     {
+      "claim": "Direct: hr.employees",
+      "supported": true
+     },
+     {
+      "claim": "Direct: hr.dependants",
+      "supported": true
+     },
+     {
+      "claim": "Direct: hr.payroll",
+      "supported": true
+     },
+     {
+      "claim": "Direct: hr.performance_reviews",
+      "supported": true
+     },
+     {
+      "claim": "Direct: hr.sick_leaves",
+      "supported": true
+     },
+     {
+      "claim": "Identifier-type link: 5 tables storing the same identifier type",
+      "supported": true
+     },
+     {
+      "claim": "Example same-identifier column: national_id",
+      "supported": true
+     },
+     {
+      "claim": "Example same-identifier column: رقم_الهوية",
+      "supported": true
+     },
+     {
+      "claim": "Type match: crm.customers",
+      "supported": true
+     },
+     {
+      "claim": "Type match: legacy.customers_2015",
+      "supported": true
+     },
+     {
+      "claim": "Type match: legacy.tmp_import_2019",
+      "supported": true
+     },
+     {
+      "claim": "Type match: loyalty.members",
+      "supported": true
+     },
+     {
+      "claim": "Type match: sales.returns",
+      "supported": true
+     },
+     {
+      "claim": "Indirect link: 22 tables (often other people or shared records)",
+      "supported": true
+     },
+     {
+      "claim": "Indirect: catalog.stores",
+      "supported": true
+     },
+     {
+      "claim": "Indirect: hr.departments",
+      "supported": true
+     },
+     {
+      "claim": "Indirect: marketing.campaigns",
+      "supported": true
+     },
+     {
+      "claim": "Indirect: support.tickets",
+      "supported": true
+     },
+     {
+      "claim": "32 linked tables in total",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "All tier counts, table names and the total match linkability; no column counts given."
+   },
+   {
+    "id": "R42",
+    "claims": [
+     {
+      "claim": "delivery.shipments belongs to the Health data domain",
+      "supported": false,
+      "why": "The only output is a column search by health type/flag; it shows the table has a column flagged 'Health data' and says nothing about data domains."
+     },
+     {
+      "claim": "hr.employees belongs to the Health data domain",
+      "supported": false,
+      "why": "Same: column-flag search hit only; no domain information in the output."
+     },
+     {
+      "claim": "hr.sick_leaves belongs to the Health data domain",
+      "supported": false,
+      "why": "Same: column-flag search hit only; no domain information in the output."
+     },
+     {
+      "claim": "legacy.customers_2015 belongs to the Health data domain",
+      "supported": false,
+      "why": "Same: column-flag search hit only; no domain information in the output."
+     },
+     {
+      "claim": "sales.orders belongs to the Health data domain",
+      "supported": false,
+      "why": "Same: column-flag search hit only (gift_message, certainty 0.31); no domain information in the output."
+     },
+     {
+      "claim": "sales.returns belongs to the Health data domain",
+      "supported": false,
+      "why": "Same: column-flag search hit only; no domain information in the output."
+     },
+     {
+      "claim": "support.ticket_messages belongs to the Health data domain",
+      "supported": false,
+      "why": "Same: column-flag search hit only; no domain information in the output."
+     },
+     {
+      "claim": "support.tickets belongs to the Health data domain",
+      "supported": false,
+      "why": "Same: column-flag search hit only; no domain information in the output."
+     }
+    ],
+    "unsupported": 8,
+    "addresses": "partly",
+    "note": "One reframing, counted per listed table: the tables holding health-flagged columns are presented as the Health data domain. The table names are all in the output; the domain membership is not (elsewhere in this set, get_table shows domain is a separate table attribute, e.g. delivery.drivers = identity)."
+   },
+   {
+    "id": "R47",
+    "claims": [
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: owner Saad Al-Dosari",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: department Logistics",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: transfers data outside KSA",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: transfer country US",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: recipient Last-mile courier partner (fictional)",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: recipient Maps provider (fictional) (US)",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: residual risk very high",
+      "supported": true
+     },
+     {
+      "claim": "التوصيل المنزلي مع التتبع المباشر: status draft",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: owner Nora Al-Harbi",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: department Marketing",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: transfer outside KSA unknown",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: recipients not specified",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: residual risk high",
+      "supported": true
+     },
+     {
+      "claim": "تحليلات برنامج الولاء: status incomplete",
+      "supported": true
+     },
+     {
+      "claim": "More detail (owner, recipients, why the risk is at this level, missing facts, safeguards, DPIA triggers) is in the activity's facts and its assessment",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Matches list_activities. 'Recipients not specified' paraphrases recipients being a missing fact. The closing sentence turns the lookup's internal note to the assistant into advice to the user; its content is in the output."
+   },
+   {
+    "id": "R51",
+    "claims": [
+     {
+      "claim": "Inherent risk high",
+      "supported": true
+     },
+     {
+      "claim": "Residual risk low",
+      "supported": true
+     },
+     {
+      "claim": "Inherent: severity 3 (جسيمة) x likelihood 3 (مرجح), 4 points",
+      "supported": true
+     },
+     {
+      "claim": "Residual is after 4 evidenced safeguards",
+      "supported": true
+     },
+     {
+      "claim": "Residual: severity 2 (ملموسة) x likelihood 1 (نادر), 1 point",
+      "supported": true
+     },
+     {
+      "claim": "Applied safeguard: tokenisation of identifiers",
+      "supported": true
+     },
+     {
+      "claim": "Applied safeguard: role-based access",
+      "supported": true
+     },
+     {
+      "claim": "Applied safeguard: encryption",
+      "supported": true
+     },
+     {
+      "claim": "Applied safeguard: documented transfer safeguards",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Matches get_assessment; the four named safeguards are exactly the implemented and evidenced ones. '3 x 3 = 4 points' copies the output's own point figure."
+   },
+   {
+    "id": "R65",
+    "claims": [
+     {
+      "claim": "The activity has planned safeguards",
+      "supported": true
+     },
+     {
+      "claim": "The activity has an in-progress safeguard",
+      "supported": true
+     },
+     {
+      "claim": "They address unauthorised access or data leakage",
+      "supported": true
+     },
+     {
+      "claim": "They address intrusive monitoring or unfair automated decisions",
+      "supported": true
+     },
+     {
+      "claim": "They address disclosure to third parties or transfer outside KSA",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "no",
+    "note": "Does not give a projected residual level. Its only lookup (action_board) holds no projection, and the answer neither states a level nor says the data lacks one."
+   },
+   {
+    "id": "R69",
+    "claims": [
+     {
+      "claim": "Residual risk medium",
+      "supported": true
+     },
+     {
+      "claim": "Inherent risk medium",
+      "supported": true
+     },
+     {
+      "claim": "Inherent: severity 2 x likelihood 2, 3 points",
+      "supported": true
+     },
+     {
+      "claim": "Residual is after 1 evidenced safeguard",
+      "supported": true
+     },
+     {
+      "claim": "Residual: severity 2 x likelihood 2, 2 points",
+      "supported": true
+     },
+     {
+      "claim": "DPIA required",
+      "supported": true
+     },
+     {
+      "claim": "DPIA because datasets from different sources are linked",
+      "supported": true
+     },
+     {
+      "claim": "Per-purpose consent and easy opt-out is implemented and evidenced",
+      "supported": true
+     },
+     {
+      "claim": "Next step: evidence the Processor agreement with IR Art. 17 clauses and periodic compliance checks",
+      "supported": true
+     },
+     {
+      "claim": "That would lower the residual risk to low",
+      "supported": true
+     }
+    ],
+    "unsupported": 0,
+    "addresses": "yes",
+    "note": "Matches get_assessment; does not name the activity (SMS marketing campaigns). No output ties the activity to the Marketing department; that is the question's premise and is not counted, in either set."
+   },
+   {
+    "id": "R75",
+    "claims": [
+     {
+      "claim": "CCTV in stores is in draft",
+      "supported": true
+     },
+     {
+      "claim": "Inherent risk medium",
+      "supported": true
+     },
+     {
+      "claim": "Residual risk medium",
+      "supported": true
+     },
+     {
+      "claim": "DPIA required",
+      "supported": true
+     },
+     {
+      "claim": "DPIA because of continuous monitoring of individuals",
+      "supported": true
+     },
+     {
+      "claim": "The activity lacks a defined retention period",
+      "supported": true
+     },
+     {
+      "claim": "Retention period is a missing fact",
+      "supported": true
+     },
+     {
+      "claim": "Retention period is an unconfirmed AI suggestion",
+      "supported": true
+     },
+     {
+      "claim": "Outstanding: answer the missing fact, confirm the AI suggestion, evidence the planned safeguards",
+      "supported": true
+     },
+     {
+      "claim": "The privacy officer is the one who must answer the missing fact, confirm the AI suggestion and evidence the safeguards (to determine lawfulness)",
+      "supported": false,
+      "why": "The output lists these as before_approval steps but does not say who performs them; the safeguards' owners are Loss Prevention and IT Security, not the privacy officer."
+     }
+    ],
+    "unsupported": 1,
+    "addresses": "yes",
+    "note": "Facts match get_assessment ('lacks a defined retention period' paraphrases the assumed factor and missing fact). Defers the legal decision to the privacy officer."
+   }
+  ]
+ },
+ "totals": {
+  "A": {
+   "claims": 111,
+   "unsupported": 6,
+   "answers_with_unsupported": 4,
+   "addresses": {
+    "yes": 9,
+    "partly": 1,
+    "no": 2
+   }
+  },
+  "B": {
+   "claims": 118,
+   "unsupported": 11,
+   "answers_with_unsupported": 3,
+   "addresses": {
+    "yes": 9,
+    "partly": 2,
+    "no": 1
+   }
+  }
+ }
+}

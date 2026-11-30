@@ -54,7 +54,6 @@ from app.modules.discovery.ai.prompt import (
     prompt_hash,
     response_schema,
 )
-
 from discovery_eval import diagnostics as diag
 from discovery_eval import metrics as m
 from discovery_eval.datasets import load, verify_gold_checksums

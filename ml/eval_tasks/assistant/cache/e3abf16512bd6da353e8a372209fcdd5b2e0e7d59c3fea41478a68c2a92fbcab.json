@@ -1,0 +1,1 @@
+{"content": "تصنيف العمود sales.orders.gift_message كان في السابق \"free_text_personal\" مع درجة يقين منخفضة (0.31)، وتم تعيينه ضمن الفئة \"safe_default\" بسبب عدم وجود أدلة كافية. لا يزال تصنيفه الحالي \"free_text_personal\" مع درجة يقين منخفضة (0.31)، ويحتاج إلى مراجعة.", "tool_calls": [], "seconds": 1.784, "prompt_tokens": 3800, "output_tokens": 88}

@@ -1,0 +1,1 @@
+{"content": "Mizan infers undeclared joins by using name similarity and then checking for value overlap in the source. The exact number of inferred joins for Rawabi Retail is not provided in the tool results.", "tool_calls": [], "seconds": 2.893, "prompt_tokens": 1370, "output_tokens": 41}

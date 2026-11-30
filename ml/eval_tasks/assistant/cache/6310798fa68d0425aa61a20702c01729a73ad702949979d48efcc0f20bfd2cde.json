@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "كاميرات المراقبة في الفروع"}}], "seconds": 0.968, "prompt_tokens": 3466, "output_tokens": 30}

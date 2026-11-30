@@ -16,6 +16,7 @@ from pydantic import BaseModel, ConfigDict, ValidationError
 
 from app.core.contracts.catalog import (
     CatalogExploreQuery,
+    CatalogHistoryQuery,
     CatalogInsightQuery,
     ColumnDetail,
     RelationshipRef,
@@ -35,7 +36,7 @@ from app.modules.assistant.text import Lang
 
 ToolModule = Literal["discovery", "risk", "assistant"]
 # An extra capability extension a tool needs beyond the module's explore extension.
-Extension = Literal["insight", "actions"]
+Extension = Literal["insight", "actions", "history"]
 # Why a module's tools are not offered: the module is off or missing, the user may not read it,
 # or its provider has no explore extension yet.
 Unavailable = Literal["module_off", "no_permission", "explore_missing"]
@@ -91,11 +92,18 @@ class ToolContext:
         provider: object = self.risk
         return provider if isinstance(provider, RiskActionQuery) else None
 
+    def history(self) -> CatalogHistoryQuery | None:
+        """The catalog provider's review-history extension, when it offers one."""
+        provider: object = self.catalog
+        return provider if isinstance(provider, CatalogHistoryQuery) else None
+
     def has_extension(self, extension: Extension | None) -> bool:
         if extension == "insight":
             return self.insight() is not None
         if extension == "actions":
             return self.actions() is not None
+        if extension == "history":
+            return self.history() is not None
         return True
 
     def _cat(self) -> CatalogExploreQuery:

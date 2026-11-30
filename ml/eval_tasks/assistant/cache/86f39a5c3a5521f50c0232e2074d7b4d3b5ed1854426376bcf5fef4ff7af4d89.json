@@ -1,0 +1,1 @@
+{"content": "The `national_id` column is ambiguous as it exists in multiple tables. The closest matches are:\n\n- `crm.customers.national_id`\n- `hr.employees.national_id`\n\nPlease specify which table you are referring to for the exact classification.", "tool_calls": [], "seconds": 1.053, "prompt_tokens": 3500, "output_tokens": 52}

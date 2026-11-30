@@ -1,0 +1,45 @@
+{
+ "n": 84,
+ "kind_counts_a": {
+  "answer": 70,
+  "clarify": 8,
+  "deferral": 4,
+  "refusal": 2
+ },
+ "kind_counts_b": {
+  "answer": 70,
+  "clarify": 8,
+  "deferral": 4,
+  "refusal": 2
+ },
+ "kind_agreement": 1.0,
+ "kind_kappa": 1.0,
+ "status_counts": {
+  "facts": 33,
+  "agree": 51
+ },
+ "full_agreement": 0.607,
+ "fact_agreement_one_way": {
+  "answer_questions": 70,
+  "a_groups_confirmed_by_b": [
+   161,
+   161
+  ],
+  "questions_all_a_confirmed": 70,
+  "b_groups_found_in_a": [
+   145,
+   194
+  ],
+  "questions_all_b_in_a": 37
+ },
+ "adjudication": {
+  "facts_kept": 161,
+  "facts_dropped": 0,
+  "cands_kept": 21,
+  "cands_dropped": 0,
+  "cites_a": 58,
+  "cites_kept": 58,
+  "cites_dropped": 0,
+  "cites_b_only": 18
+ }
+}

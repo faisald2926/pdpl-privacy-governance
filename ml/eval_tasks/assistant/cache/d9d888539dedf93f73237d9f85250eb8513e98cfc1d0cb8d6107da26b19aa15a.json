@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "كيف تؤثر تغييرات تصنيف البيانات على تقييم المخاطر؟"}}], "seconds": 1.85, "prompt_tokens": 3996, "output_tokens": 38}

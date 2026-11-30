@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "sales.returns.ref_code"}}], "seconds": 1.08, "prompt_tokens": 3440, "output_tokens": 24}

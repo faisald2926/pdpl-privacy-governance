@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "Home Office systems such as the Person Centric",
+    "field": "controller_type"
+   },
+   {
+    "quote": "All data held is derived from Home Office systems",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "in any event within 24 hours",
+    "field": "retention_period"
+   },
+   {
+    "quote": "processes live camera images",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "During deployment, the LFR system processes",
+    "field": "new_technology"
+   },
+   {
+    "quote": "biometric templates are deleted immediately",
+    "field": "biometric"
+   },
+   {
+    "quote": "live camera images within the authorised Zone",
+    "field": "photo"
+   }
+  ],
+  "controller_type": "public_entity",
+  "collection_sources": [
+   "other_internal_system"
+  ],
+  "retention_period": "P1D",
+  "continuous_monitoring": true,
+  "new_technology": true,
+  "data_types": [
+   "biometric",
+   "photo"
+  ]
+ },
+ "frontier_request": "real_test-0041"
+}

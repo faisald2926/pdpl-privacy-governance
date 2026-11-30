@@ -1,0 +1,1 @@
+{"content": "<tool_call>\n{\"name\": \"action_board\", \"arguments\": {\"owner\":\"Digital team\",\"status\":\"in_progress\"}}\n</tool_call>", "tool_calls": [], "seconds": 0.887, "prompt_tokens": 1263, "output_tokens": 25}

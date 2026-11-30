@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "compare_before_after", "arguments": {"activity": "rawabi-sms-campaigns"}}], "seconds": 1.027, "prompt_tokens": 5313, "output_tokens": 27}

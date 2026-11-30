@@ -1,0 +1,81 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "If you visit our website",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "to improve services on the site",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "any Inland Revenue website",
+    "field": "controller_type"
+   },
+   {
+    "quote": "Microsoft Clarity, Google Analytics, Coveo, Sitecore and Cloudflare",
+    "field": "recipients"
+   },
+   {
+    "quote": "capture and track website activity",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "date and time our site was accessed",
+    "field": "timestamp"
+   },
+   {
+    "quote": "pages accessed and the documents downloaded",
+    "field": "online_behavior"
+   },
+   {
+    "quote": "internet address from which our site was accessed",
+    "field": "ip_address"
+   },
+   {
+    "quote": "location (city) the site was accessed from",
+    "field": "city_region"
+   }
+  ],
+  "purpose_category": "analytics",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "website_visitors"
+  ],
+  "recipients": [
+   {
+    "name": "Microsoft Clarity",
+    "role": "processor"
+   },
+   {
+    "name": "Google Analytics",
+    "role": "processor"
+   },
+   {
+    "name": "Coveo",
+    "role": "processor"
+   },
+   {
+    "name": "Sitecore",
+    "role": "processor"
+   },
+   {
+    "name": "Cloudflare",
+    "role": "processor"
+   }
+  ],
+  "continuous_monitoring": true,
+  "data_types": [
+   "timestamp",
+   "online_behavior",
+   "ip_address",
+   "city_region"
+  ]
+ },
+ "frontier_request": "real_test-0001"
+}

@@ -456,6 +456,8 @@ def _get_table(ctx: ToolContext, args: GetTableArgs) -> ToolResult:
     citations = [cite.table(table.id, table_label(table))]
     if table.value_score is not None:
         citations.append(cite.value(table.id, table_label(table)))
+    # The columns too: the answer's mentions decide which of them are cited.
+    citations.extend(cite.column(c.id, column_label(c)) for c in columns[:60])
     return ToolResult(data=_resolved(data, args.table, table_label(table)), citations=citations)
 
 
@@ -506,6 +508,15 @@ def _get_column(ctx: ToolContext, args: GetColumnArgs) -> ToolResult:
     }
     if ctx.risk is not None:
         data["used_by_activities"] = _activities_using(ctx, [column.id])
+    provider = ctx.history()
+    if provider is not None:
+        events = [
+            e
+            for e in provider.column_history(column.id, viewer_roles=ctx.viewer_roles)
+            if e.action != "classified"
+        ]
+        if events:
+            data["review_history"] = [_history_row(e, lang) for e in events[:4]]
     citations = [cite.column(column.id, column_label(column))]
     if table is not None:
         citations.append(cite.table(table.id, table_label(table)))
@@ -576,6 +587,7 @@ def _search_columns(ctx: ToolContext, args: SearchColumnsArgs) -> ToolResult:  #
                     hint="use 'query' with plain words, e.g. query='passwords'",
                 )
     words: list[str] = []
+    by_meaning = False  # the words were read as a type or flag by similarity, not by name
     if args.query:
         found = concept_types(args.query)
         flags = concept_flags(args.query)
@@ -583,6 +595,7 @@ def _search_columns(ctx: ToolContext, args: SearchColumnsArgs) -> ToolResult:  #
             # Search by meaning: "religion" is the type religion_or_belief, "medical" a flag.
             found = match_types(args.query)
             flags = match_flags(args.query) if not found else []
+            by_meaning = bool(found or flags)
         types.extend(t for t in found if t not in types)
         if not found and not flags:
             words = [w for w in args.query.lower().replace("_", " ").split() if len(w) > 1]
@@ -638,11 +651,26 @@ def _search_columns(ctx: ToolContext, args: SearchColumnsArgs) -> ToolResult:  #
     }
     if len(columns) > len(shown):
         data["truncated"] = True
+    if by_meaning and columns and not broadened:
+        kinds = " / ".join(
+            [type_name(t, ctx.lang) for t in types] + [flag_label(f, ctx.lang) for f in flags]
+        )
+        data["read_as"] = kinds
+        data["note"] = (
+            f"the words '{args.query}' were read by similarity as the kind of data: {kinds}. "
+            "If that is not what was asked, say that no column of the asked kind was found and "
+            "mention these only as the closest"
+        )
     if broadened:
         data["broadened"] = broadened
+        if args.query and "closest column names" in broadened[-1]:
+            # Not a match at all: say so in the field names, so it cannot be read as an answer.
+            data["exact_matches"] = 0
+            data["closest_columns_not_a_match"] = data.pop("columns")
+            data.pop("tables", None)
         data["note"] = (
-            "nothing matched exactly; these are the closest: say so, do not present them as "
-            "an exact match"
+            f"no column holds '{args.query or args.type_key}' exactly; start the answer by "
+            "saying none was found, then name these only as the closest"
         )
     if not columns:
         query = args.query or args.type_key or ""
@@ -1162,6 +1190,129 @@ def flag_label(flag: str, lang: str) -> str:
     return names[lang] if names else flag
 
 
+# ---------------------------------------------------------------- review_history (Phase 8)
+class ReviewHistoryArgs(ToolArgs):
+    column: str | None = Field(
+        default=None,
+        description="One column (schema.table.column): its full history. Omit for the "
+        "corrections, confirmations and reclassifications across the catalog.",
+    )
+    limit: int = Field(default=20, ge=1, le=60)
+
+
+HISTORY_ACTIONS = {
+    "en": {
+        "classified": "classified by the scan",
+        "reclassified": "reclassified by a later scan",
+        "confirmed": "confirmed by a reviewer",
+        "corrected": "corrected by a specialist",
+        "memory_applied": "a remembered specialist correction was applied",
+    },
+    "ar": {
+        "classified": "صنّفه الفحص",
+        "reclassified": "أعاد فحص لاحق تصنيفه",
+        "confirmed": "أكّده مراجع",
+        "corrected": "صحّحه مختص",
+        "memory_applied": "طُبّق تصحيح محفوظ لمختص",
+    },
+}
+
+
+def _state(state: dict[str, Any] | None, lang: str) -> dict[str, Any] | None:
+    if not state:
+        return None
+    out: dict[str, Any] = {}
+    if state.get("type_key"):
+        out["type"] = state["type_key"]
+        out["type_name"] = type_name(state["type_key"], lang)
+    for key in ("pdpl_category", "ndmo_level", "band"):
+        if state.get(key):
+            out[key] = state[key]
+    if state.get("special_flags"):
+        out["flags"] = state["special_flags"]
+    return out
+
+
+def _history_row(event: Any, lang: str) -> dict[str, Any]:
+    words = HISTORY_ACTIONS["ar" if lang == "ar" else "en"]
+    row: dict[str, Any] = {
+        "column": event.column,
+        "date": event.at.date().isoformat(),
+        "action": event.action,
+        "what": words.get(event.action, event.action),
+    }
+    if event.actor:
+        row["by"] = event.actor
+    before, after = _state(event.before, lang), _state(event.after, lang)
+    if before:
+        row["before"] = before
+    if after:
+        row["after"] = after
+    if event.reason:
+        row["reason"] = event.reason[:300]
+    return row
+
+
+def _review_history(ctx: ToolContext, args: ReviewHistoryArgs) -> ToolResult:
+    provider = ctx.history()
+    if provider is None:
+        return error_result("tool_unavailable", module="discovery", reason="explore_missing")
+    lang = ctx.lang
+    if args.column:
+        column, candidates = resolve_column(ctx, args.column)
+        if column is None:
+            return _not_found(ctx, "column", args.column, [column_label(c) for c in candidates])
+        events = provider.column_history(column.id, viewer_roles=ctx.viewer_roles)
+        data: dict[str, Any] = {
+            "column": column_label(column),
+            "current": _column_row(column, lang),
+            "review_status": column.review_status,
+            "history_newest_first": [_history_row(e, lang) for e in events[: args.limit]],
+        }
+        return ToolResult(
+            data=_resolved(data, args.column, column_label(column)),
+            citations=[cite.column(column.id, column_label(column))],
+        )
+    events = provider.review_events(limit=args.limit, viewer_roles=ctx.viewer_roles)
+    memory = provider.correction_memory(viewer_roles=ctx.viewer_roles)
+    by_label = {column_label(c): c for c in ctx.all_columns()}
+    counts: dict[str, int] = {}
+    for e in provider.review_events(limit=500, viewer_roles=ctx.viewer_roles):
+        counts[e.action] = counts.get(e.action, 0) + 1
+    data = {
+        "specialist_corrections_in_memory": [
+            {
+                "column": m.column,
+                "corrected_to": _state(
+                    {
+                        "type_key": m.type_key,
+                        "pdpl_category": m.pdpl_category,
+                        "special_flags": m.special_flags,
+                    },
+                    lang,
+                ),
+                "reason": m.reason[:300],
+                **({"by": m.corrected_by} if m.corrected_by else {}),
+                **({"date": m.at.date().isoformat()} if m.at else {}),
+                "applied_to": m.applied_to[:10],
+            }
+            for m in memory
+        ],
+        "changes_after_first_classification": counts,
+        "recent_newest_first": [_history_row(e, lang) for e in events],
+        "meaning": "corrected = a specialist changed the classification (kept in memory and "
+        "re-applied on rescans); confirmed = a reviewer accepted it; reclassified = a later "
+        "scan changed it",
+    }
+    citations: list[cite.Citation] = []
+    for label in [m.column for m in memory] + [e.column for e in events]:
+        col = by_label.get(label)
+        if col is not None:
+            citations.append(cite.column(col.id, label))
+    label = "Review queue" if lang == "en" else "قائمة المراجعة"
+    return ToolResult(data=data, citations=[*citations[:12], cite.review_queue(label)])
+
+
 TOOLS: list[Tool] = [
     Tool(
         "list_sources",
@@ -1285,5 +1436,18 @@ TOOLS: list[Tool] = [
         ValueIssuesArgs,
         _value_issues,
         "value",
+    ),
+    Tool(
+        "review_history",
+        "discovery",
+        "Review history: for one column, every recorded change of its classification (scan, "
+        "reclassification, reviewer confirmation, specialist correction) with who, when, before "
+        "and after, and the reason. Without a column: the specialist corrections kept in memory "
+        "(which column, corrected to what, why, by whom, where re-applied) and the recent "
+        "confirmations, corrections and reclassifications across the catalog.",
+        ReviewHistoryArgs,
+        _review_history,
+        "review",
+        extension="history",
     ),
 ]

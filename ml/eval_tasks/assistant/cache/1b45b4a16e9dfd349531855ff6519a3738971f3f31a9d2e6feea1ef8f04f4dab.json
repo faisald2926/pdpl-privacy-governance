@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"max_hops": 3, "from_table": "legacy.customers_2015", "to_table": "crm.customers"}}], "seconds": 1.032, "prompt_tokens": 3453, "output_tokens": 46}

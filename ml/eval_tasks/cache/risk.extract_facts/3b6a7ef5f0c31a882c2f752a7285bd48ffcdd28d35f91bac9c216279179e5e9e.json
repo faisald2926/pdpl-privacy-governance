@@ -1,0 +1,78 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "carry out analysis for the purposes of monitoring",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "to the EUAA",
+    "field": "controller_type"
+   },
+   {
+    "quote": "transmitted by the Member State competent authority/ies",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "pseudonymised personal data relating to applicants",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "kept until the adoption of the recommendations",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Nationality or statelessness status",
+    "field": "nationality"
+   },
+   {
+    "quote": "Region of residence in the country of origin",
+    "field": "city_region"
+   },
+   {
+    "quote": "Sex",
+    "field": "gender"
+   },
+   {
+    "quote": "Age group, indicated by decade",
+    "field": "age"
+   },
+   {
+    "quote": "explicitly identified as minors",
+    "field": "minor_indicator"
+   },
+   {
+    "quote": "Family status, including unaccompanied child",
+    "field": "family_member"
+   },
+   {
+    "quote": "Assessment on vulnerabilities, including medical status",
+    "field": "health_condition"
+   }
+  ],
+  "purpose_category": "analytics",
+  "controller_type": "public_entity",
+  "collection_sources": [
+   "third_party"
+  ],
+  "data_subject_categories": [
+   "other",
+   "minors"
+  ],
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "nationality",
+   "city_region",
+   "gender",
+   "age",
+   "minor_indicator",
+   "family_member",
+   "health_condition"
+  ]
+ },
+ "frontier_request": "real_test-0023"
+}

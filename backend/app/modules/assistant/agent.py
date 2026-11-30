@@ -46,6 +46,15 @@ class Limits:
     max_steps: int = 6
     time_budget_s: float = 90.0
     call_timeout_s: float = 60.0
+    # Run the router's lookups first and give their results to the model as its first step
+    # (code plans the obvious lookups; the model checks them, looks up more and writes).
+    planned_lookups: bool = True
+
+
+# Router outcomes whose lookups are not a plan for the question: a search of the whole
+# question's words (nothing recognised) or no lookup at all.
+_NOT_A_PLAN = frozenset({"clarify", "not_found", "unknown", "unavailable", "clarify_activity"})
+MAX_PLANNED_LOOKUPS = 3
 
 
 @dataclass
@@ -59,6 +68,7 @@ class Answer:
     flags: list[str] = field(default_factory=list)
     stopped: bool = False
     intent: str | None = None
+    planned: list[str] = field(default_factory=list)  # lookups the router ran for the model
 
     @property
     def tools(self) -> list[str]:
@@ -274,6 +284,36 @@ def answer(  # noqa: PLR0912, PLR0915 - one readable loop
             streamed.clear()
             emit("reset", {})
 
+    planned: list[Any] = []
+    if limits.planned_lookups and tools:
+        # The router's lookups for this question, as if the model had made them: the model
+        # sees their results first and decides whether they answer the question.
+        names = {t.name for t in tools}
+        routed = route(ctx, question, lambda *_: None)
+        planned = [
+            lookup
+            for lookup in routed.lookups
+            if lookup.result.ok and lookup.tool in names and routed.intent not in _NOT_A_PLAN
+        ][:MAX_PLANNED_LOOKUPS]
+        if planned:
+            messages.append(
+                {
+                    "role": "assistant",
+                    "content": "",
+                    "tool_calls": [
+                        {"function": {"name": p.tool, "arguments": p.args}} for p in planned
+                    ],
+                }
+            )
+            for p in planned:
+                index = steps.start(p.tool)
+                steps.finish(index, "done")
+                successful_tools += 1
+                collected.extend(p.result.citations)
+                text = _compact(p.result.data)
+                tool_texts.append(text)
+                messages.append({"role": "tool", "tool_name": p.tool, "content": text})
+
     try:
         for step in range(limits.max_steps):
             remaining = limits.time_budget_s - (time.monotonic() - started)
@@ -337,8 +377,17 @@ def answer(  # noqa: PLR0912, PLR0915 - one readable loop
                 on_delta=on_delta,
                 reset=reset,
             )
+            verdict_cut = False
+            if guards.asks_legal(question):
+                # A verdict question: no sentence that states a verdict is shown, whatever
+                # the model wrote (the facts stay; the deferral note follows).
+                stripped, verdict_cut = guards.strip_legal_conclusions(content)
+                if verdict_cut and stripped.strip():
+                    content = stripped
             final, flags = guards.apply_guards(content, ctx.lang)
             flags.extend(grounding_flags)
+            if verdict_cut:
+                flags.append("verdict_removed")
             if guards.asks_legal(question) and "legal_guard" not in flags:
                 # A question that asks for a legal verdict always gets the deferral, even
                 # when the model's answer did not use a verdict word.
@@ -353,6 +402,7 @@ def answer(  # noqa: PLR0912, PLR0915 - one readable loop
                 citations=guards.choose_citations(final, collected),
                 steps=steps.rows,
                 flags=flags,
+                planned=[p.tool for p in planned],
             )
         raise AiError("ai_step_limit")
     except ChatCancelledError:

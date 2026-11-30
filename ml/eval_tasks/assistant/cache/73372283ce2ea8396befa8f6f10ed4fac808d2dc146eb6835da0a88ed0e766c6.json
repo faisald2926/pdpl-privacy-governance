@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "تحليلات برنامج الولاء"}}], "seconds": 0.795, "prompt_tokens": 3468, "output_tokens": 26}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"activity": "كاميرات المراقبة في الفروع", "open_only": true, "overdue_only": false}}], "seconds": 1.118, "prompt_tokens": 3471, "output_tokens": 42}

@@ -1,0 +1,68 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "for the security of staff",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "The Department for Work and Pensions",
+    "field": "controller_type"
+   },
+   {
+    "quote": "staff, visitors, contractors",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "share footage with the police",
+    "field": "recipients"
+   },
+   {
+    "quote": "deleted 30 days after it’s recorded",
+    "field": "retention_period"
+   },
+   {
+    "quote": "uses CCTV and body worn cameras",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "Only authorised members of staff can access",
+    "field": "access_scope"
+   },
+   {
+    "quote": "Most CCTV footage",
+    "field": "photo"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "employees",
+   "other",
+   "public"
+  ],
+  "recipients": [
+   {
+    "name": "Police",
+    "role": "public_entity",
+    "country": null
+   },
+   {
+    "name": "Other organisations",
+    "role": "other",
+    "country": null
+   }
+  ],
+  "retention_period": "P30D",
+  "continuous_monitoring": true,
+  "access_scope": "need_to_know",
+  "data_types": [
+   "photo"
+  ]
+ },
+ "frontier_request": "real_test-0020"
+}

@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "train our staff and improve customer service",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "improve customer service",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "we record most calls to our contact centres",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "a minimum of 10 years after the date",
+    "field": "retention_period"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "retention_period": "P10Y"
+ },
+ "frontier_request": "real_test-0025"
+}

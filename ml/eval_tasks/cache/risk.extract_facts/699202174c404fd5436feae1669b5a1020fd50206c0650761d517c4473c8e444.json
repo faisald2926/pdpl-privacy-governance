@@ -1,0 +1,74 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "identity verification and fraud detection services",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "required by partner agencies for identity verification",
+    "field": "controller_type"
+   },
+   {
+    "quote": "services of LexisNexis and Socure",
+    "field": "recipients"
+   },
+   {
+    "quote": "a self-photograph of the user",
+    "field": "photo"
+   },
+   {
+    "quote": "compare a picture of the applicant’s face",
+    "field": "biometric"
+   },
+   {
+    "quote": "leverage AI for document authentication",
+    "field": "new_technology"
+   },
+   {
+    "quote": "to conduct risk scoring",
+    "field": "profiling"
+   },
+   {
+    "quote": "combine AI with expert human reviewers",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "not to exceed one year",
+    "field": "retention_period"
+   },
+   {
+    "quote": "accessible only by Login.gov’s fraud operations team",
+    "field": "access_scope"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "recipients": [
+   {
+    "name": "LexisNexis",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "name": "Socure",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "new_technology": true,
+  "profiling": true,
+  "automated_decisions": "assistive",
+  "retention_period": "P1Y",
+  "access_scope": "team",
+  "data_types": [
+   "photo",
+   "biometric"
+  ]
+ },
+ "frontier_request": "real_test-0029"
+}

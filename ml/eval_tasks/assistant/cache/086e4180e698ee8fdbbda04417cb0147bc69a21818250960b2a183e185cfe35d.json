@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "delivery.drivers"}}], "seconds": 0.642, "prompt_tokens": 3588, "output_tokens": 22}

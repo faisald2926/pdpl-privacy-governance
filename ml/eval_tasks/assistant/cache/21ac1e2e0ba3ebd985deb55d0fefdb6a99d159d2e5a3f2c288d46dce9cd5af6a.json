@@ -1,0 +1,1 @@
+{"content": "هل ترغب في معرفة تصنيف العمود \"iban\" في أحد الجداول التالية؟  \n- finance.suppliers.iban  \n- hr.employees.iban  \n- hr.payroll.iban  \n\nيرجى تحديد الجدول الذي تود معرفة تصنيف العمود \"iban\" فيه.", "tool_calls": [], "seconds": 1.266, "prompt_tokens": 3680, "output_tokens": 64}

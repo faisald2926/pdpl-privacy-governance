@@ -41,7 +41,38 @@ def quantile(values: list[float], q: float) -> float:
     return ordered[low] + (ordered[high] - ordered[low]) * (position - low)
 
 
+def compare(pairs: list[str]) -> None:
+    """Paired comparison of runs on the same questions: `file.json:engine` against each other
+    (the first is the reference): correct counts, Wilson intervals, the difference in points
+    and the exact McNemar test on the discordant questions."""
+    runs = []
+    for spec in pairs:
+        name, _, engine = spec.partition(":")
+        data = json.loads((RESULTS / name).read_text("utf-8"))
+        runs.append((spec, {r["id"]: r for r in data[engine or "ai"]}))
+    ref_name, ref = runs[0]
+    out: dict[str, object] = {}
+    for name, rows in runs:
+        k = sum(r["judge"]["correct"] for r in rows.values())
+        out[name] = {"correct": f"{k}/{len(rows)}", "pct": round(100 * k / len(rows), 1),
+                     "ci95": wilson(k, len(rows))}
+        if name != ref_name:
+            ids = sorted(set(rows) & set(ref))
+            b = sum(1 for i in ids if rows[i]["judge"]["correct"] and not ref[i]["judge"]["correct"])
+            c = sum(1 for i in ids if ref[i]["judge"]["correct"] and not rows[i]["judge"]["correct"])
+            out[name]["vs_" + ref_name] = {
+                "only_this": b,
+                "only_reference": c,
+                "delta_points": round(100 * (b - c) / len(ids), 1),
+                "mcnemar_exact_p": round(mcnemar_exact(b, c), 3),
+            }
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
+
 def main() -> None:
+    if len(sys.argv) > 2 and sys.argv[1] == "compare":
+        compare(sys.argv[2:])
+        return
     name = sys.argv[1] if len(sys.argv) > 1 else "assistant_round3_answers.json"
     data = json.loads((RESULTS / name).read_text("utf-8"))
     out: dict[str, object] = {}

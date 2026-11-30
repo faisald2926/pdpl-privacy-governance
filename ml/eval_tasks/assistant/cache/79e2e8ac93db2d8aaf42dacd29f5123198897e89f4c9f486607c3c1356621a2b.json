@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_activity", "arguments": {"activity": "legacy.pos_card_log"}}], "seconds": 0.695, "prompt_tokens": 3934, "output_tokens": 22}

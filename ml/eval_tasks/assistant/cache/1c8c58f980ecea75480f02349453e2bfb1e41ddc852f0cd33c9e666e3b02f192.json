@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "hr.training_records"}}], "seconds": 0.827, "prompt_tokens": 4608, "output_tokens": 22}

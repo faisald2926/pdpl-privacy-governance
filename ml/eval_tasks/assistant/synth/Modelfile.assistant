@@ -1,0 +1,29 @@
+# Ollama model: mizan-assistant-ft:4b-q4km (Phase 8, assistant.chat)
+# Qwen3-4B-Instruct-2507 + a QLoRA adapter trained on tool-use conversations about three
+# synthetic companies (never the Rawabi test company), merged and quantised to Q4_K_M. Build
+# (Windows host, from the folder holding the GGUF):
+#   ollama create mizan-assistant-ft:4b-q4km -f Modelfile
+# The weights are not in git; docs/evaluation-assistant.md says how to rebuild them.
+FROM ./mizan-assistant-ft-4b-q4_k_m.gguf
+
+# The assistant does not use this template: its client (RawToolChatModel in
+# backend/app/modules/assistant/llm.py) renders Qwen3's tool-calling chat template itself
+# (chat_format.py, identical to the HF template the model was trained on) and calls
+# /api/generate with raw: true. Ollama 0.40 refuses `tools` for a model with a custom template
+# ("tools param requires --jinja flag"), and its own tool rendering is not the HF text. This
+# plain ChatML template only serves `ollama run` without tools.
+TEMPLATE """{{- range $i, $m := .Messages }}<|im_start|>{{ $m.Role }}
+{{ $m.Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+PARAMETER temperature 0
+PARAMETER num_ctx 8192
+PARAMETER num_predict 1024
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"
+
+LICENSE """Base model: Qwen3-4B-Instruct-2507 (Qwen team, Alibaba Cloud), Apache License 2.0.
+Fine-tuned for Mizan Privacy's assistant on tool-use conversations generated from fictional
+synthetic company databases and hand-written risk scenarios (data/synthetic, data/scenarios).
+No real personal data."""

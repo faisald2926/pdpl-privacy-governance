@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "crm.customers.national_id"}}], "seconds": 0.658, "prompt_tokens": 3527, "output_tokens": 25}

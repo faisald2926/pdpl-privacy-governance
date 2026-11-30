@@ -1,0 +1,179 @@
+{
+ "kind": "isotonic",
+ "model": "frontier-reference",
+ "task": "discovery.classify_column",
+ "x": [
+  0.0,
+  0.541935,
+  0.545902,
+  0.8,
+  0.99
+ ],
+ "y": [
+  0.22388059701492538,
+  0.223881,
+  0.295775,
+  0.954225352112676,
+  1.0
+ ],
+ "n_samples": 535,
+ "ai_strength": 0.6,
+ "category_policy": "stated",
+ "prompt_version": "discovery.classify_column/v1",
+ "fitted_on": [
+  "gold_dev",
+  "qafila_logistics",
+  "public_real_dev"
+ ],
+ "fitted_at": "2026-11-30T08:45:42",
+ "selection": {
+  "criterion": "train/dev PDPL accuracy, then type accuracy, then fewer over-flags, then the earlier entry",
+  "chosen": {
+   "policy": "stated",
+   "strength": 0.6,
+   "pdpl_accuracy": 0.5813,
+   "type_accuracy": 0.5028,
+   "over_flag_rate": 0.5598,
+   "sensitive_recall": 1.0,
+   "personal_or_sensitive_recall": 1.0,
+   "review_share": 0.9178,
+   "ece_train_dev": 0.1006
+  },
+  "grid": [
+   {
+    "policy": "stated",
+    "strength": 0.4,
+    "pdpl_accuracy": 0.5813,
+    "type_accuracy": 0.4991,
+    "over_flag_rate": 0.5598,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.1351
+   },
+   {
+    "policy": "stated",
+    "strength": 0.5,
+    "pdpl_accuracy": 0.5813,
+    "type_accuracy": 0.4991,
+    "over_flag_rate": 0.5598,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9196,
+    "ece_train_dev": 0.069
+   },
+   {
+    "policy": "stated",
+    "strength": 0.6,
+    "pdpl_accuracy": 0.5813,
+    "type_accuracy": 0.5028,
+    "over_flag_rate": 0.5598,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.1006
+   },
+   {
+    "policy": "stated",
+    "strength": 0.7,
+    "pdpl_accuracy": 0.5514,
+    "type_accuracy": 0.4935,
+    "over_flag_rate": 0.6005,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.0512
+   },
+   {
+    "policy": "type",
+    "strength": 0.4,
+    "pdpl_accuracy": 0.5794,
+    "type_accuracy": 0.4991,
+    "over_flag_rate": 0.5623,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.1775
+   },
+   {
+    "policy": "type",
+    "strength": 0.5,
+    "pdpl_accuracy": 0.5794,
+    "type_accuracy": 0.4991,
+    "over_flag_rate": 0.5623,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.1572
+   },
+   {
+    "policy": "type",
+    "strength": 0.6,
+    "pdpl_accuracy": 0.5794,
+    "type_accuracy": 0.5028,
+    "over_flag_rate": 0.5623,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.1111
+   },
+   {
+    "policy": "type",
+    "strength": 0.7,
+    "pdpl_accuracy": 0.5495,
+    "type_accuracy": 0.4935,
+    "over_flag_rate": 0.6031,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9364,
+    "ece_train_dev": 0.1018
+   },
+   {
+    "policy": "max",
+    "strength": 0.4,
+    "pdpl_accuracy": 0.5794,
+    "type_accuracy": 0.4991,
+    "over_flag_rate": 0.5623,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.17
+   },
+   {
+    "policy": "max",
+    "strength": 0.5,
+    "pdpl_accuracy": 0.5794,
+    "type_accuracy": 0.4991,
+    "over_flag_rate": 0.5623,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.155
+   },
+   {
+    "policy": "max",
+    "strength": 0.6,
+    "pdpl_accuracy": 0.5794,
+    "type_accuracy": 0.5028,
+    "over_flag_rate": 0.5623,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9178,
+    "ece_train_dev": 0.0984
+   },
+   {
+    "policy": "max",
+    "strength": 0.7,
+    "pdpl_accuracy": 0.5495,
+    "type_accuracy": 0.4935,
+    "over_flag_rate": 0.6031,
+    "sensitive_recall": 1.0,
+    "personal_or_sensitive_recall": 1.0,
+    "review_share": 0.9364,
+    "ece_train_dev": 0.0994
+   }
+  ]
+ },
+ "agreement_band": null,
+ "lowering": null
+}

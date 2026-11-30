@@ -1,0 +1,77 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "used for required State of Maryland child registration",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "required State of Maryland child registration requirements",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "a non-appropriated fund instrumentality of NASA",
+    "field": "controller_type"
+   },
+   {
+    "quote": "contain information about children",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "parents (names, home address",
+    "field": "full_name"
+   },
+   {
+    "quote": "name, date of birth",
+    "field": "date_of_birth"
+   },
+   {
+    "quote": "date of birth, medical records",
+    "field": "health_condition"
+   },
+   {
+    "quote": "medical records, disabilities",
+    "field": "disability"
+   },
+   {
+    "quote": "names, home address, payment information",
+    "field": "street_address"
+   },
+   {
+    "quote": "home information educational records",
+    "field": "education"
+   },
+   {
+    "quote": "payroll information",
+    "field": "salary_income"
+   },
+   {
+    "quote": "child registration requirements",
+    "field": "minor_indicator"
+   }
+  ],
+  "purpose_category": "legal_compliance",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "minors",
+   "other",
+   "employees"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "health_condition",
+   "disability",
+   "street_address",
+   "education",
+   "salary_income",
+   "minor_indicator"
+  ]
+ },
+ "frontier_request": "real_test-0033"
+}

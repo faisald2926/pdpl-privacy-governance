@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_tables", "arguments": {"min_category": "personal", "without_primary_key": true}}], "seconds": 0.901, "prompt_tokens": 3441, "output_tokens": 28}

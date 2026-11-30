@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "إحداثيات الموقع الدقيقة"}}], "seconds": 1.113, "prompt_tokens": 3449, "output_tokens": 25}

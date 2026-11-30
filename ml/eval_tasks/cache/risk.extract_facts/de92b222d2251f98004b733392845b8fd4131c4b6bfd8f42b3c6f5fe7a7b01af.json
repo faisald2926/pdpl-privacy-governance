@@ -1,0 +1,88 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "يجب عليك تقديم بياناتك الشخصية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "البلدان الأوروبية التي تستخدم نظام EES",
+    "field": "controller_type"
+   },
+   {
+    "quote": "تصل فيها إلى الحدود الخارجية",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "سيجمع النظام أيضًا معلوماتك الشخصية من",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "نظام معلومات وتصاريح السفر الأوروبي (ETIAS)",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "خدمة المطابقة البيومترية المشتركة",
+    "field": "new_technology"
+   },
+   {
+    "quote": "الاسم الكامل",
+    "field": "full_name"
+   },
+   {
+    "quote": "تاريخ الميلاد",
+    "field": "date_of_birth"
+   },
+   {
+    "quote": "البيانات المدرجة في وثيقة (وثائق) سفرك",
+    "field": "passport_number"
+   },
+   {
+    "quote": "تاريخ ومكان كل دخول وخروج",
+    "field": "timestamp"
+   },
+   {
+    "quote": "صوره الوجه",
+    "field": "photo"
+   },
+   {
+    "quote": "إنشاء قوالب بيومترية وتخزينها",
+    "field": "biometric"
+   },
+   {
+    "quote": "من أفراد عائلة أحد مواطني الاتحاد الأوروبي",
+    "field": "family_member"
+   },
+   {
+    "quote": "حالة تصريح السفر الخاص بك",
+    "field": "internal_reference"
+   }
+  ],
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "collection_sources": [
+   "data_subject",
+   "other_internal_system"
+  ],
+  "links_datasets_from_different_sources": true,
+  "new_technology": true,
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "passport_number",
+   "timestamp",
+   "photo",
+   "biometric",
+   "family_member",
+   "internal_reference"
+  ]
+ },
+ "frontier_request": "real_test-0013"
+}

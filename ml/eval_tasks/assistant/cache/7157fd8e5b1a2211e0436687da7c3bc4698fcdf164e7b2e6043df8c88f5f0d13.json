@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "card", "min_residual_level": "low"}}], "seconds": 0.689, "prompt_tokens": 4051, "output_tokens": 25}

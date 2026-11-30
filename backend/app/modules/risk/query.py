@@ -10,6 +10,7 @@ from __future__ import annotations
 import uuid
 from collections.abc import Sequence
 from datetime import date
+from typing import Any
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
@@ -23,6 +24,7 @@ from app.core.contracts.risk import (
     ActivityRef,
     AssessmentRef,
     AssessmentStatus,
+    AssessmentStepRef,
     ComparisonRef,
     DpiaTriggerRef,
     EvidenceRequestRef,
@@ -59,7 +61,7 @@ from app.modules.risk.views import (
     reason_text,
     requests_of,
 )
-from app.modules.risk.visuals import action_board
+from app.modules.risk.visuals import action_board, assessment_steps
 
 # The contract uses the rules' level keys (low | medium | high | very_high).
 _CONTRACT_LEVELS: dict[str, RiskLevel] = {level: level for level in RISK_LEVELS}
@@ -290,7 +292,32 @@ class RiskQueryService:
                 for r in requests_of(self.session, activity.id)
             ],
             returned_comment=assessment.returned_comment,
+            **self._steps(assessment),
         )
+
+    def _steps(self, assessment: Assessment) -> dict[str, Any]:
+        """The before/after walk of the assessment page, when it can be built."""
+        try:
+            walk = assessment_steps(self.session, assessment)
+        except Exception:  # noqa: BLE001 - optional context; the detail stands without it
+            return {}
+        steps = []
+        for step in walk.steps:
+            level = _level(step.level)
+            if level is None:
+                continue
+            steps.append(
+                AssessmentStepRef(
+                    kind=step.kind,
+                    level=level,
+                    title=step.title,
+                    owner=step.owner,
+                    status=step.status,
+                    level_change=step.level_change,
+                    explanation=step.explanation,
+                )
+            )
+        return {"steps": steps, "projected_residual_level": _level(walk.projected_level)}
 
     # ------------------------------------------------------------------ RiskActionQuery
     def action_board(self) -> ActionBoardRef:

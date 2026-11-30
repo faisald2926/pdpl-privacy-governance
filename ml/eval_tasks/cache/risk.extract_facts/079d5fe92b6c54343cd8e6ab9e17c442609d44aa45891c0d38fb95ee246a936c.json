@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "موافقة صاحب البيانات الشخصية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "بيانات المتبرع",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "يقوم صاحب البيانات الشخصية بتزويد الموقع",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "لا توجد مشاركة أو تبادل للبيانات الشخصية",
+    "field": "recipients"
+   }
+  ],
+  "legal_basis": "consent",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": []
+ },
+ "frontier_request": "real_test-0017"
+}

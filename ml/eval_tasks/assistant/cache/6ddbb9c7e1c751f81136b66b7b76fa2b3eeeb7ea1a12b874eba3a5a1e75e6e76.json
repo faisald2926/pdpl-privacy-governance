@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "legacy.pos_card_log.fld_a2"}}], "seconds": 0.553, "prompt_tokens": 4601, "output_tokens": 27}

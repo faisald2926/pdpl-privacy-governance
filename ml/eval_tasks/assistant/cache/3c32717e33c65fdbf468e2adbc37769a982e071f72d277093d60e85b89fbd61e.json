@@ -1,0 +1,1 @@
+{"content": "I could not find `sales.returns.bank_account_number`. The closest names are: `sales.returns.refund_iban`, `sales.daily_store_sales.gross_sales`, `sales.daily_store_sales.sales_date`, `legacy.pos_card_log.fld_a2`, `sales.returns.return_id`.", "tool_calls": [], "seconds": 0.92, "prompt_tokens": 4745, "output_tokens": 61}

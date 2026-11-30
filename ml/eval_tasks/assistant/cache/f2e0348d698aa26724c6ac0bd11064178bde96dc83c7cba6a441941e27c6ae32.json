@@ -1,0 +1,1 @@
+{"content": "<tool_call>\n{\"name\": \"list_domains\", \"arguments\": {\"source\": \"الجداول الموزعة على أجهزة عدالة\"}\n</tool_call>", "tool_calls": [], "seconds": 0.855, "prompt_tokens": 4463, "output_tokens": 32}

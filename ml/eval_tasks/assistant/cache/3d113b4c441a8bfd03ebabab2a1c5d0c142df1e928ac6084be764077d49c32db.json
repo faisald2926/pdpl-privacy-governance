@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "CCTV in stores", "workflow_status": "approved"}}], "seconds": 0.955, "prompt_tokens": 3446, "output_tokens": 31}

@@ -1,0 +1,1 @@
+{"content": "The tables that belong to the Health data domain are:\n\n- `hr.sick_leaves`\n- `hr.dependants`\n- `hr.employees`", "tool_calls": [], "seconds": 0.791, "prompt_tokens": 3556, "output_tokens": 32}

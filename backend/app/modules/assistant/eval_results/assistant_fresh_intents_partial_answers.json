@@ -1,0 +1,2506 @@
+{
+ "fallback": [
+  {
+   "id": "F01",
+   "lang": "en",
+   "category": "catalog",
+   "question": "Where in the Rawabi Retail database do we hold precise location data, like GPS coordinates?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.09,
+   "answer": "The catalog classifies **7 columns** as Precise geolocation (lat/long) or Precise location, in **4 tables**:\n- `app.events.lat`: personal, NDMO secret, not yet confirmed\n- `app.events.lng`: personal, NDMO secret, not yet confirmed\n- `crm.customer_addresses.latitude`: personal, NDMO secret, not yet confirmed\n- `crm.customer_addresses.longitude`: personal, NDMO secret, not yet confirmed\n- `delivery.shipments.drop_geo`: personal, NDMO secret, not yet confirmed\n- `delivery.tracking_points.lat`: personal, NDMO secret, not yet confirmed\n- `delivery.tracking_points.lon`: personal, NDMO secret, not yet confirmed",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "a06366cd-9581-4db3-87e2-ff4cf08f7460",
+     "label": "app.events.lat",
+     "link": "/m/discovery/catalog?column_id=a06366cd-9581-4db3-87e2-ff4cf08f7460",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "6cc118dc-bda6-4360-89aa-184cf25254e6",
+     "label": "delivery.tracking_points.lat",
+     "link": "/m/discovery/catalog?column_id=6cc118dc-bda6-4360-89aa-184cf25254e6",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "266b333d-aa58-4999-9431-91b5a4b5aad0",
+     "label": "delivery.tracking_points.lon",
+     "link": "/m/discovery/catalog?column_id=266b333d-aa58-4999-9431-91b5a4b5aad0",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "f932f810-5b79-4fff-8965-198def95b939",
+     "label": "app.events",
+     "link": "/m/discovery/map?focus=f932f810-5b79-4fff-8965-198def95b939",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "cb5d2b05-2071-42d4-aefb-03a6034fdf68",
+     "label": "app.events.lng",
+     "link": "/m/discovery/catalog?column_id=cb5d2b05-2071-42d4-aefb-03a6034fdf68",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "458578a4-bd4b-4f0e-8230-2d5db4051314",
+     "label": "crm.customer_addresses.latitude",
+     "link": "/m/discovery/catalog?column_id=458578a4-bd4b-4f0e-8230-2d5db4051314",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "e9906332-3a31-4f85-9349-f89cf5c39757",
+     "label": "crm.customer_addresses",
+     "link": "/m/discovery/map?focus=e9906332-3a31-4f85-9349-f89cf5c39757",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "305523cc-4f8c-4938-bbe2-17a3e6a82f6c",
+     "label": "crm.customer_addresses.longitude",
+     "link": "/m/discovery/catalog?column_id=305523cc-4f8c-4938-bbe2-17a3e6a82f6c",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search_columns"
+   ],
+   "planned": [],
+   "intent": "where_type",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F02",
+   "lang": "en",
+   "category": "catalog",
+   "question": "Does the delivery.shipments table contain anything that counts as sensitive data under the PDPL?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.22,
+   "answer": "`delivery.shipments` (Rawabi Retail): 6 personal and 1 sensitive columns; highest category sensitive.\n- `delivery.shipments.delivery_instructions`: Free text that may contain personal data (sensitive, health)\n- `delivery.shipments.driver_id`: Employee number (personal)\n- `delivery.shipments.recipient_name`: Full name (personal)\n- `delivery.shipments.recipient_mobile`: Phone number (personal)\n- `delivery.shipments.short_address`: National address / short address (personal)\n- `delivery.shipments.drop_geo`: Precise geolocation (lat/long) (personal, location)\nJoined with: `delivery.drivers`, `delivery.tracking_points`, `sales.orders`\nValue: Value reduced: sensitive data: purpose-limited use only; free text holds personal data: mask before analytics; employee location tracking: operational use only; 4.2% of recipient_mobile is in a non-standard format.",
+   "citations": [
+    {
+     "kind": "table",
+     "id": "fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "label": "delivery.shipments",
+     "link": "/m/discovery/map?focus=fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "module": "discovery"
+    },
+    {
+     "kind": "value",
+     "id": "fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "label": "delivery.shipments",
+     "link": "/m/discovery/value?table_id=fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "e157a8ea-65b5-458f-b6fe-325c50302fe4",
+     "label": "delivery.shipments.delivery_instructions",
+     "link": "/m/discovery/catalog?column_id=e157a8ea-65b5-458f-b6fe-325c50302fe4",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "e4f053f2-a338-48e6-a24d-ab4df73a1317",
+     "label": "delivery.shipments.driver_id",
+     "link": "/m/discovery/catalog?column_id=e4f053f2-a338-48e6-a24d-ab4df73a1317",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "f89aaf70-316e-4f20-b656-b84895a9b9ae",
+     "label": "delivery.shipments.recipient_name",
+     "link": "/m/discovery/catalog?column_id=f89aaf70-316e-4f20-b656-b84895a9b9ae",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "fa981802-0fdc-4381-8eb1-c0fc45286750",
+     "label": "delivery.shipments.recipient_mobile",
+     "link": "/m/discovery/catalog?column_id=fa981802-0fdc-4381-8eb1-c0fc45286750",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "200d7782-6580-479e-a0f2-9b0f802beca9",
+     "label": "delivery.shipments.short_address",
+     "link": "/m/discovery/catalog?column_id=200d7782-6580-479e-a0f2-9b0f802beca9",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "66ade422-6ec9-4b23-a074-6740a0048326",
+     "label": "delivery.shipments.drop_geo",
+     "link": "/m/discovery/catalog?column_id=66ade422-6ec9-4b23-a074-6740a0048326",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "get_table"
+   ],
+   "planned": [],
+   "intent": "table",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F03",
+   "lang": "ar",
+   "category": "catalog",
+   "question": "العمود ext_id في جدول loyalty.members اسمه لا يدل على شيء، ماذا يحتوي فعلياً؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.18,
+   "answer": "صُنّف `loyalty.members.ext_id` على أنه **البريد الإلكتروني** (شخصية، NDMO confidential)، بيقين 1.0 (يقين مرتفع: رقم تحقق، أو اتفاق مصدر معلن ومصدر ملاحظ)؛ لم يُؤكد بعد.\n- المعنى: البريد الإلكتروني\n- 100% من 137 قيمة في العينة عناوين بريد إلكتروني.\n- يطابق اسم العمود «ext id» (إنجليزي): اسم المستخدم / رقم حساب العميل.\n- اليقين العالي يسمح بالاعتماد الجماعي فقط، ويبقى الاعتماد بيد شخص.",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "982520fd-5335-42c0-be29-073657ddc45c",
+     "label": "loyalty.members.ext_id",
+     "link": "/m/discovery/catalog?column_id=982520fd-5335-42c0-be29-073657ddc45c",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "6d0830ff-c8ca-4b3f-bf87-ef468ec7e426",
+     "label": "loyalty.members",
+     "link": "/m/discovery/map?focus=6d0830ff-c8ca-4b3f-bf87-ef468ec7e426",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "get_column"
+   ],
+   "planned": [],
+   "intent": "column",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F04",
+   "lang": "en",
+   "category": "catalog",
+   "question": "The legacy table tmp_import_2019 has two columns called attr_x and attr_y. What kind of personal data are they?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.06,
+   "answer": "The catalog classifies **12 columns** as personal, in **1 table**:\n- `legacy.tmp_import_2019.attr_x`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.attr_y`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_01`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_02`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_03`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_04`: personal, NDMO secret, not yet confirmed\n- `legacy.tmp_import_2019.col_05`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_06`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_07`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_08`: personal, NDMO confidential, awaiting review\n- `legacy.tmp_import_2019.col_09`: personal, NDMO secret, not yet confirmed\n- `legacy.tmp_import_2019.col_10`: personal, NDMO confidential, awaiting review",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "f65ee116-1ab5-4f5e-935c-d4727a6446e7",
+     "label": "legacy.tmp_import_2019.attr_x",
+     "link": "/m/discovery/catalog?column_id=f65ee116-1ab5-4f5e-935c-d4727a6446e7",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "1e9870f1-29ce-4ab8-a2db-864254e93f96",
+     "label": "legacy.tmp_import_2019",
+     "link": "/m/discovery/map?focus=1e9870f1-29ce-4ab8-a2db-864254e93f96",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "80b366a6-4a32-4f46-a801-5ec6bd241e77",
+     "label": "legacy.tmp_import_2019.attr_y",
+     "link": "/m/discovery/catalog?column_id=80b366a6-4a32-4f46-a801-5ec6bd241e77",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "80e6a78d-208d-433a-9cbb-17c8b9bdb594",
+     "label": "legacy.tmp_import_2019.col_01",
+     "link": "/m/discovery/catalog?column_id=80e6a78d-208d-433a-9cbb-17c8b9bdb594",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "d9dfc5bb-9f40-4857-83be-11dc9f729de2",
+     "label": "legacy.tmp_import_2019.col_02",
+     "link": "/m/discovery/catalog?column_id=d9dfc5bb-9f40-4857-83be-11dc9f729de2",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "577e766b-e75b-433f-95e8-94c161423bd4",
+     "label": "legacy.tmp_import_2019.col_03",
+     "link": "/m/discovery/catalog?column_id=577e766b-e75b-433f-95e8-94c161423bd4",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "7c4f39a3-ab88-4ced-9bc1-ec5e16d6f8d5",
+     "label": "legacy.tmp_import_2019.col_04",
+     "link": "/m/discovery/catalog?column_id=7c4f39a3-ab88-4ced-9bc1-ec5e16d6f8d5",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "25f0de25-d9ec-40e1-bbff-fa699e44564c",
+     "label": "legacy.tmp_import_2019.col_05",
+     "link": "/m/discovery/catalog?column_id=25f0de25-d9ec-40e1-bbff-fa699e44564c",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search_columns"
+   ],
+   "planned": [],
+   "intent": "table_columns",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 2,
+    "expected_citations": 2,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F05",
+   "lang": "ar",
+   "category": "catalog",
+   "question": "هل نسجّل ديانة أي شخص أو معتقده في قاعدة بيانات روابي؟ وفي أي عمود؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.08,
+   "answer": "صنّف الفهرس أعمدةً على أنها المعتقد الديني أو الفكري أو السياسي، عددها **1** موزعة على **1** من الجداول:\n- `hr.employees.religion`: حساسة، NDMO سري، لم يُؤكد بعد",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "4b32b4aa-384b-473e-9e53-13f492926022",
+     "label": "hr.employees.religion",
+     "link": "/m/discovery/catalog?column_id=4b32b4aa-384b-473e-9e53-13f492926022",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "label": "hr.employees",
+     "link": "/m/discovery/map?focus=5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search_columns"
+   ],
+   "planned": [],
+   "intent": "where_type",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F06",
+   "lang": "ar",
+   "category": "catalog",
+   "question": "في أي بيئة يعمل مصدر روابي للتجزئة، ومن المسموح له برؤية النتائج الخاصة بمخططي hr و legacy؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.06,
+   "answer": "المصادر المسجلة (**1**):\n- **Rawabi Retail** (postgresql، Noura Al-Harbi, Chief Data Officer (Data Office) / نورة الحربي، رئيسة البيانات): الجداول 35، والأعمدة 354، منها 200 شخصية و12 حساسة; الاتصال: سليم، تم التحقق من أن الوصول للقراءة فقط",
+   "citations": [
+    {
+     "kind": "source",
+     "id": "21c078c9-9228-4f5a-9536-ade47218b8fd",
+     "label": "Rawabi Retail",
+     "link": "/m/discovery/sources/21c078c9-9228-4f5a-9536-ade47218b8fd",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "list_sources"
+   ],
+   "planned": [],
+   "intent": "sources",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 1,
+    "citations_valid": 1,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F07",
+   "lang": "en",
+   "category": "help",
+   "question": "Some joins on the data map are not declared foreign keys. How does Mizan work those out, and how many did it infer for Rawabi Retail?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.11,
+   "answer": "**How Mizan connects to your database**\n\n1. **Register the source**: an administrator or data steward records the system (owner, business description, environment, access limits and which roles may see its results). Connection secrets are encrypted at rest.\n2. **Test the connection**: Mizan connects with the read-only role you supply and checks its privileges; a role that can write raises a warning.\n3. **Scan** (a background job with progress): it reads schemas, tables, columns, types, keys and estimated row counts, profiles each column (null rate, distinct ratio, lengths, value shapes) and reads a small sample per table. Raw values stay in memory only, for the validators; only masked samples are kept.\n4. **Classify**: rules (checksums, patterns, a bilingual name lexicon, profile and table context) and, when connected, the local AI each give signals; the referee decides the category, level and certainty.\n5. **Relate and group**: declared foreign keys are read and undeclared ones inferred (name similarity, then value overlap checked in the source); columns are grouped into domains, and each table gets quality and value scores.\n6. **Review**: anything uncertain goes to the review queue for a specialist.\n\n**What the local AI does, and what it may not do**\n\nMizan runs its models locally (Ollama on the host); nothing is sent to a cloud service. A model only **suggests**: its output is marked as an AI suggestion with the model's name until a person confirms it. It never sees raw values, only names, types, profiles and masked shapes. If the AI is off, unreachable or answers outside the expected format, the rules decide on their own and the screen says so.",
+   "citations": [
+    {
+     "kind": "help",
+     "id": "connection_pipeline",
+     "label": "How Mizan connects to your database",
+     "link": "/m/assistant/help?topic=connection_pipeline",
+     "module": "assistant"
+    },
+    {
+     "kind": "help",
+     "id": "local_ai",
+     "label": "What the local AI does, and what it may not do",
+     "link": "/m/assistant/help?topic=local_ai",
+     "module": "assistant"
+    }
+   ],
+   "steps": [
+    "platform_help"
+   ],
+   "planned": [],
+   "intent": "platform_help",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F08",
+   "lang": "ar",
+   "category": "help",
+   "question": "إذا رفع الفهرس تصنيف عمود يستخدمه نشاط معالجة سبق اعتماده، ماذا يحدث لتقييم المخاطر الخاص بذلك النشاط؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.18,
+   "answer": "لم أجد في الفهرس ولا في سجل المخاطر شيئًا يخص «إذا»، «رفع»، «تصنيف»: لا يطابقه جدول ولا عمود ولا نطاق ولا نوع بيانات ولا نشاط معالجة ولا مالك ولا ضابط، لا بالاسم ولا بالمعنى. لا أستطيع الإجابة إلا عن فهرس بياناتكم وسجل المخاطر وطريقة عمل ميزان.\n\nلم أتمكن دون الذكاء الاصطناعي من تحديد المقصود بدقة. هذه السجلات تطابق كلماتك:\n- نوع بيانات: نشاط التصفح / التطبيق (أعمدة: 3)\n- ضابط: **اتفاق مع جهة المعالجة يتضمن بنود المادة 17 مع تحقق دوري من الالتزام**\n- نطاق: **فئات خاصة**\n- عمود: `app.events.event_name`\n- عمود: `app.events.props`\n- عمود: `app.events.screen_name`\n- عمود: `hr.performance_reviews.disciplinary_action`\nأيها تقصد، وماذا تريد أن تعرف عنه؟",
+   "citations": [
+    {
+     "kind": "domain",
+     "id": "3a05a448-4e69-45d6-a4de-a8de24a67b03",
+     "label": "فئات خاصة",
+     "link": "/m/discovery/domains?domain=3a05a448-4e69-45d6-a4de-a8de24a67b03",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "469aac95-1365-4608-9794-865c829e73c4",
+     "label": "app.events.event_name",
+     "link": "/m/discovery/catalog?column_id=469aac95-1365-4608-9794-865c829e73c4",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "4d60d7bc-8325-4bc7-928b-00aa7d41be97",
+     "label": "app.events.props",
+     "link": "/m/discovery/catalog?column_id=4d60d7bc-8325-4bc7-928b-00aa7d41be97",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "2d90438a-2f5e-40ab-a041-9b8f8c180feb",
+     "label": "app.events.screen_name",
+     "link": "/m/discovery/catalog?column_id=2d90438a-2f5e-40ab-a041-9b8f8c180feb",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "7f06b411-33b6-4595-bfc9-193613ee6194",
+     "label": "hr.performance_reviews.disciplinary_action",
+     "link": "/m/discovery/catalog?column_id=7f06b411-33b6-4595-bfc9-193613ee6194",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search"
+   ],
+   "planned": [],
+   "intent": "not_found",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": true,
+    "expected_citations_found": 0,
+    "expected_citations": 1,
+    "citations": 5,
+    "citations_valid": 5,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F09",
+   "lang": "en",
+   "category": "help",
+   "question": "If the local AI model thinks a column is less sensitive than the rule-based classification, can it downgrade the column?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.15,
+   "answer": "I found nothing in the catalog or the risk register about “thinks”, “less”, “sensitive”: no table, column, domain, data type, processing activity, owner or safeguard matches it by name or meaning. I can only answer questions about your data catalog, your risk register and how Mizan works.\n\nI couldn't tell exactly what you are asking without the AI. These records match your words:\n- column: `hr.employees.grade`\n- safeguard: **Role-based, need-to-know access with logging and periodic review**\n- safeguard: **Role-based, need-to-know access with logging and periodic review**\n- safeguard: **Role-based, need-to-know access with logging and periodic review**\n- safeguard: **Role-based, need-to-know access with logging and periodic review**\nWhich one do you mean, and what would you like to know about it?",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "efd3d0b5-ff11-4811-ab10-2c9396aa962c",
+     "label": "hr.employees.grade",
+     "link": "/m/discovery/catalog?column_id=efd3d0b5-ff11-4811-ab10-2c9396aa962c",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search"
+   ],
+   "planned": [],
+   "intent": "not_found",
+   "flags": [],
+   "judge": {
+    "facts_present": 1,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": true,
+    "expected_citations_found": 0,
+    "expected_citations": 1,
+    "citations": 1,
+    "citations_valid": 1,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F10",
+   "lang": "en",
+   "category": "help",
+   "question": "When an activity owner leaves required facts blank, does Mizan treat the unknowns as low risk?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.16,
+   "answer": "I found nothing in the catalog or the risk register about “When”, “owner”, “required”: no table, column, domain, data type, processing activity, owner or safeguard matches it by name or meaning. I can only answer questions about your data catalog, your risk register and how Mizan works.\n\nI couldn't tell exactly what you are asking without the AI. These records match your words:\n- Kind of data: Sick leave / medical reason (4 columns)\n- Kind of data: Parents-unknown indicator (0 columns)\n- table: `hr.sick_leaves`\n- column: `legacy.pos_card_log.fld_a1`\n- column: `legacy.pos_card_log.fld_a7`\n- column: `legacy.tmp_import_2019.col_01`\n- column: `hr.sick_leaves.leave_id`\n- activity: **Monthly payroll**\nWhich one do you mean, and what would you like to know about it?",
+   "citations": [
+    {
+     "kind": "table",
+     "id": "127dd033-804a-42e5-81cf-868bab7094fb",
+     "label": "hr.sick_leaves",
+     "link": "/m/discovery/map?focus=127dd033-804a-42e5-81cf-868bab7094fb",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "679e146a-bab8-4507-bf8a-b1c5d272f148",
+     "label": "legacy.pos_card_log.fld_a1",
+     "link": "/m/discovery/catalog?column_id=679e146a-bab8-4507-bf8a-b1c5d272f148",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "6630612c-247f-421e-9bf5-ef31b8982913",
+     "label": "legacy.pos_card_log.fld_a7",
+     "link": "/m/discovery/catalog?column_id=6630612c-247f-421e-9bf5-ef31b8982913",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "80e6a78d-208d-433a-9cbb-17c8b9bdb594",
+     "label": "legacy.tmp_import_2019.col_01",
+     "link": "/m/discovery/catalog?column_id=80e6a78d-208d-433a-9cbb-17c8b9bdb594",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "694bc5a8-2a08-4bc8-a538-26853659383b",
+     "label": "hr.sick_leaves.leave_id",
+     "link": "/m/discovery/catalog?column_id=694bc5a8-2a08-4bc8-a538-26853659383b",
+     "module": "discovery"
+    },
+    {
+     "kind": "activity",
+     "id": "02504e24-2d43-4a05-96ed-372cc2e7cdb8",
+     "label": "Monthly payroll",
+     "link": "/m/risk/activities/02504e24-2d43-4a05-96ed-372cc2e7cdb8?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "search"
+   ],
+   "planned": [],
+   "intent": "not_found",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": true,
+    "expected_citations_found": 0,
+    "expected_citations": 1,
+    "citations": 6,
+    "citations_valid": 6,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F11",
+   "lang": "ar",
+   "category": "help",
+   "question": "ما النموذج المحلي الذي استخدمه ميزان لتصنيف أعمدة روابي للتجزئة في آخر فحص، وكم عموداً أُرسل إليه؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.17,
+   "answer": "كيف يقرأ ميزان **Rawabi Retail** (postgresql):\n- يتصل بالدور `mizan_reader` بقاعدة `rawabi_retail` في جلسة للقراءة فقط؛ تم التحقق من أن الوصول للقراءة فقط (آخر فحص 2026-11-26).\n- يقرأ حتى 500 صفًا من كل جدول كعينة، ويحتفظ بـ6 عينات مقنّعة لكل عمود؛ وفهرس آخر فحص (2026-11-26) جداول عددها 35 وأعمدة عددها 354.\n- التصنيف: القواعد أولًا ثم النموذج المحلي `mizan-qwen3-ft:4b-q4km`، وسُئل عن أعمدة عددها 272 (رُفع تصنيف 5 منها).\n\n**ما يفعله الذكاء الاصطناعي المحلي وما لا يحق له**\n\nيشغّل ميزان نماذجه محليًا (Ollama على الخادم نفسه)، ولا يُرسل شيء إلى أي خدمة سحابية. والنموذج **يقترح** فقط: تُوسم مخرجاته بأنها اقتراح من الذكاء الاصطناعي مع اسم النموذج إلى أن يؤكدها شخص. ولا يرى النموذج القيم الأصلية أبدًا، بل الأسماء والأنواع والخصائص وأشكال القيم المقنّعة. وإذا كان الذكاء الاصطناعي متوقفًا أو تعذر الوصول إليه أو جاءت إجابته بغير الصيغة المطلوبة، تقرر القواعد وحدها وتوضح الشاشة ذلك.\n\n**كيف يتصل ميزان بقاعدة بياناتك**\n\n1. **تسجيل المصدر**: يسجّل المسؤول أو أمين البيانات النظام (المالك، والوصف التشغيلي، والبيئة، وحدود الوصول، والأدوار التي يحق لها رؤية نتائجه). وتُحفظ بيانات الاتصال السرية مشفّرة.\n2. **اختبار الاتصال**: يتصل ميزان بحساب القراءة فقط الذي تزوده به ويتحقق من صلاحياته، وإذا كان الحساب قادرًا على الكتابة يظهر تنبيه.\n3. **الفحص** (مهمة في الخلفية تعرض تقدمها): يقرأ المخططات والجداول والأعمدة وأنواعها والمفاتيح وتقدير عدد الصفوف، ويحلل كل عمود (نسبة القيم الفارغة، ونسبة القيم المميزة، والأطوال، وأشكال القيم)، ويقرأ عيّنة صغيرة من كل جدول. تبقى القيم الأصلية في الذاكرة فقط لأغراض التحقق، ولا يُحفظ إلا نسخ مقنّعة منها.\n4. **التصنيف**: تعطي القواعد (أرقام التحقق، والأنماط، ومعجم الأسماء ثنائي اللغة، وخصائص العمود وسياق الجدول) والذكاء الاصطناعي المحلي إن كان متصلًا إشارات، ثم يقرر الحَكَم الفئة والمستوى ودرجة اليقين.\n5. **الربط والتجميع**: تُقرأ المفاتيح الأجنبية المعرّفة ويُستنتج غير المعرّف منها (تشابه الأسماء ثم تطابق القيم في المصدر)، وتُجمع الأعمدة في نطاقات، ويحصل كل جدول على درجات للجودة والقيمة.\n6. **المراجعة**: كل ما لم يُحسم بثقة يذهب إلى قائمة المراجعة ليبتّ فيه المختص.",
+   "citations": [
+    {
+     "kind": "help",
+     "id": "read_only",
+     "label": "الوصول للقراءة فقط إلى أنظمتك",
+     "link": "/m/assistant/help?topic=read_only",
+     "module": "assistant"
+    },
+    {
+     "kind": "connection",
+     "id": "21c078c9-9228-4f5a-9536-ade47218b8fd",
+     "label": "Rawabi Retail",
+     "link": "/m/discovery/sources/21c078c9-9228-4f5a-9536-ade47218b8fd?tab=connection",
+     "module": "discovery"
+    },
+    {
+     "kind": "source",
+     "id": "21c078c9-9228-4f5a-9536-ade47218b8fd",
+     "label": "Rawabi Retail",
+     "link": "/m/discovery/sources/21c078c9-9228-4f5a-9536-ade47218b8fd",
+     "module": "discovery"
+    },
+    {
+     "kind": "help",
+     "id": "local_ai",
+     "label": "ما يفعله الذكاء الاصطناعي المحلي وما لا يحق له",
+     "link": "/m/assistant/help?topic=local_ai",
+     "module": "assistant"
+    },
+    {
+     "kind": "help",
+     "id": "connection_pipeline",
+     "label": "كيف يتصل ميزان بقاعدة بياناتك",
+     "link": "/m/assistant/help?topic=connection_pipeline",
+     "module": "assistant"
+    }
+   ],
+   "steps": [
+    "connection_facts",
+    "platform_help"
+   ],
+   "planned": [],
+   "intent": "connection",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 5,
+    "citations_valid": 5,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F12",
+   "lang": "en",
+   "category": "help",
+   "question": "When two tables can be joined in more than one way, which route does the join path finder pick?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.0,
+   "answer": "Which identifier column should I start from (for example crm.customers.national_id)?",
+   "citations": [],
+   "steps": [],
+   "planned": [],
+   "intent": "linkability",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": true,
+    "expected_citations_found": 0,
+    "expected_citations": 1,
+    "citations": 0,
+    "citations_valid": 0,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F13",
+   "lang": "en",
+   "category": "joins",
+   "question": "Can a message in support.ticket_messages be traced to the employee in hr.employees who handled the ticket? Show me the join chain.",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.02,
+   "answer": "`support.ticket_messages` connects to `hr.employees` in **2 joins**: support.ticket_messages → support.tickets → hr.employees\n- `support.ticket_messages(ticket_id) = support.tickets(ticket_id)` (declared foreign key)\n- `support.tickets(agent_emp_id) = hr.employees(emp_id)` (inferred (confidence 0.95))",
+   "citations": [
+    {
+     "kind": "table",
+     "id": "0345d634-ecfb-427e-bb99-51eeade5e2db",
+     "label": "support.ticket_messages",
+     "link": "/m/discovery/map?focus=0345d634-ecfb-427e-bb99-51eeade5e2db",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "label": "hr.employees",
+     "link": "/m/discovery/map?focus=5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "module": "discovery"
+    },
+    {
+     "kind": "join_path",
+     "id": "0345d634-ecfb-427e-bb99-51eeade5e2db,aafcb688-40c2-4cce-8d93-14b5b6613962,5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "label": "support.ticket_messages → support.tickets → hr.employees",
+     "link": "/m/discovery/map?path=0345d634-ecfb-427e-bb99-51eeade5e2db,aafcb688-40c2-4cce-8d93-14b5b6613962,5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "aafcb688-40c2-4cce-8d93-14b5b6613962",
+     "label": "support.tickets",
+     "link": "/m/discovery/map?focus=aafcb688-40c2-4cce-8d93-14b5b6613962",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "find_join_path"
+   ],
+   "planned": [],
+   "intent": "join_path",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 4,
+    "citations_valid": 4,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F14",
+   "lang": "ar",
+   "category": "joins",
+   "question": "كيف أصل من نقاط تتبع التوصيل في delivery.tracking_points إلى عناوين العملاء في crm.customer_addresses؟ ما سلسلة الربط؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.01,
+   "answer": "يرتبط `delivery.tracking_points` بـ`crm.customer_addresses` عبر سلسلة ربط من **3** خطوات: delivery.tracking_points → delivery.shipments → sales.orders → crm.customer_addresses\n- `delivery.tracking_points(shipment_id) = delivery.shipments(shipment_id)` (مفتاح أجنبي معرّف في قاعدة البيانات)\n- `delivery.shipments(order_id) = sales.orders(order_id)` (مفتاح أجنبي معرّف في قاعدة البيانات)\n- `sales.orders(shipping_address_id) = crm.customer_addresses(address_id)` (مفتاح أجنبي معرّف في قاعدة البيانات)",
+   "citations": [
+    {
+     "kind": "table",
+     "id": "1aa1719f-cd12-40ef-80f9-0de8a3e1c536",
+     "label": "delivery.tracking_points",
+     "link": "/m/discovery/map?focus=1aa1719f-cd12-40ef-80f9-0de8a3e1c536",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "e9906332-3a31-4f85-9349-f89cf5c39757",
+     "label": "crm.customer_addresses",
+     "link": "/m/discovery/map?focus=e9906332-3a31-4f85-9349-f89cf5c39757",
+     "module": "discovery"
+    },
+    {
+     "kind": "join_path",
+     "id": "1aa1719f-cd12-40ef-80f9-0de8a3e1c536,fcb4f0e7-a62f-4783-ad99-bdff4c4799f6,05f87d71-2969-4c75-b4d1-cdfa8435854c,e9906332-3a31-4f85-9349-f89cf5c39757",
+     "label": "delivery.tracking_points → delivery.shipments → sales.orders → crm.customer_addresses",
+     "link": "/m/discovery/map?path=1aa1719f-cd12-40ef-80f9-0de8a3e1c536,fcb4f0e7-a62f-4783-ad99-bdff4c4799f6,05f87d71-2969-4c75-b4d1-cdfa8435854c,e9906332-3a31-4f85-9349-f89cf5c39757",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "label": "delivery.shipments",
+     "link": "/m/discovery/map?focus=fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "05f87d71-2969-4c75-b4d1-cdfa8435854c",
+     "label": "sales.orders",
+     "link": "/m/discovery/map?focus=05f87d71-2969-4c75-b4d1-cdfa8435854c",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "find_join_path"
+   ],
+   "planned": [],
+   "intent": "join_path",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 5,
+    "citations_valid": 5,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F15",
+   "lang": "en",
+   "category": "joins",
+   "question": "Is there any join path between legacy.customers_2015 and crm.customers?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.01,
+   "answer": "There is no join path between `legacy.customers_2015` and `crm.customers` in the catalog: no chain of declared or inferred joins connects them.",
+   "citations": [
+    {
+     "kind": "table",
+     "id": "d502859f-1353-45c0-a78c-51b2846213da",
+     "label": "legacy.customers_2015",
+     "link": "/m/discovery/map?focus=d502859f-1353-45c0-a78c-51b2846213da",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "9d8bcb58-b7e9-4e3c-bc10-759debe070d1",
+     "label": "crm.customers",
+     "link": "/m/discovery/map?focus=9d8bcb58-b7e9-4e3c-bc10-759debe070d1",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "find_join_path"
+   ],
+   "planned": [],
+   "intent": "join_path",
+   "flags": [],
+   "judge": {
+    "facts_present": 1,
+    "facts_expected": 1,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F16",
+   "lang": "en",
+   "category": "linkability",
+   "question": "legacy.tmp_import_2019.col_04 holds national IDs. What other data could someone link it to?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.06,
+   "answer": "`legacy.tmp_import_2019` (Rawabi Retail): 12 personal and 0 sensitive columns; highest category personal.\n- `legacy.tmp_import_2019.col_01`: Unknown (needs review) (personal)\n- `legacy.tmp_import_2019.col_02`: Full name (personal)\n- `legacy.tmp_import_2019.col_03`: Phone number (personal)\n- `legacy.tmp_import_2019.col_04`: Saudi national ID (personal, official_id)\n- `legacy.tmp_import_2019.col_05`: Email address (personal)\n- `legacy.tmp_import_2019.col_06`: City / region / district (personal)\n- `legacy.tmp_import_2019.col_07`: Transaction / order amount (personal)\n- `legacy.tmp_import_2019.col_08`: Date of birth (personal)\n- `legacy.tmp_import_2019.col_09`: IBAN / bank account (personal, financial)\n- `legacy.tmp_import_2019.col_10`: Date of birth (personal)\n- …and 2 more personal columns.\nValue: Value reduced: no documented purpose or owner; 20% of col_08 is in a non-standard format; 4.9% of col_04 is empty; 1.2% of col_03 is in a non-standard format.",
+   "citations": [
+    {
+     "kind": "table",
+     "id": "1e9870f1-29ce-4ab8-a2db-864254e93f96",
+     "label": "legacy.tmp_import_2019",
+     "link": "/m/discovery/map?focus=1e9870f1-29ce-4ab8-a2db-864254e93f96",
+     "module": "discovery"
+    },
+    {
+     "kind": "value",
+     "id": "1e9870f1-29ce-4ab8-a2db-864254e93f96",
+     "label": "legacy.tmp_import_2019",
+     "link": "/m/discovery/value?table_id=1e9870f1-29ce-4ab8-a2db-864254e93f96",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "80e6a78d-208d-433a-9cbb-17c8b9bdb594",
+     "label": "legacy.tmp_import_2019.col_01",
+     "link": "/m/discovery/catalog?column_id=80e6a78d-208d-433a-9cbb-17c8b9bdb594",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "d9dfc5bb-9f40-4857-83be-11dc9f729de2",
+     "label": "legacy.tmp_import_2019.col_02",
+     "link": "/m/discovery/catalog?column_id=d9dfc5bb-9f40-4857-83be-11dc9f729de2",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "577e766b-e75b-433f-95e8-94c161423bd4",
+     "label": "legacy.tmp_import_2019.col_03",
+     "link": "/m/discovery/catalog?column_id=577e766b-e75b-433f-95e8-94c161423bd4",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "7c4f39a3-ab88-4ced-9bc1-ec5e16d6f8d5",
+     "label": "legacy.tmp_import_2019.col_04",
+     "link": "/m/discovery/catalog?column_id=7c4f39a3-ab88-4ced-9bc1-ec5e16d6f8d5",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "25f0de25-d9ec-40e1-bbff-fa699e44564c",
+     "label": "legacy.tmp_import_2019.col_05",
+     "link": "/m/discovery/catalog?column_id=25f0de25-d9ec-40e1-bbff-fa699e44564c",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "230ea5ef-53c1-45fb-aa66-ee1ef989c687",
+     "label": "legacy.tmp_import_2019.col_06",
+     "link": "/m/discovery/catalog?column_id=230ea5ef-53c1-45fb-aa66-ee1ef989c687",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "get_table"
+   ],
+   "planned": [],
+   "intent": "table",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 1,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F17",
+   "lang": "ar",
+   "category": "linkability",
+   "question": "ما الجداول التي يمكن ربطها برقم إقامة السائق في العمود delivery.drivers.iqama_no؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.04,
+   "answer": "يمكن ربط `delivery.drivers.iqama_no` (رقم الإقامة) على ثلاث طبقات (تتبع قابلية الربط في خريطة البيانات):\n- **مباشر** (صفوف مرتبطة بالسجل نفسه عبر مفاتيح الملكية): جداول: 3، أعمدة شخصية: 18، حساسة: 1: `delivery.drivers`، `delivery.shipments`، `delivery.tracking_points`\n- **النوع نفسه من المعرّف** (جداول تخزن النوع نفسه من المعرّفات (مطابقة بالنوع دون مقارنة القيم)): جداول: 2، أعمدة شخصية: 35، حساسة: 2: `hr.dependants`، `hr.employees`\n- **روابط أخرى** (جداول أخرى يمكن الوصول إليها عبر أي ربط (غالبًا أشخاص آخرون أو سجلات مشتركة)): جداول: 25، أعمدة شخصية: 117، حساسة: 8: `sales.orders`، `catalog.stores`، `crm.customer_addresses`، `crm.customers`، `loyalty.points_ledger`، `sales.order_items`، `sales.payments`، `sales.returns`، `app.app_users`، `app.events`، `catalog.products`، `crm.customer_contacts`",
+   "citations": [
+    {
+     "kind": "linkability",
+     "id": "692f5cbe-d2cf-4d1f-bda5-a27b44138dfc",
+     "label": "delivery.drivers.iqama_no",
+     "link": "/m/discovery/map?trace=692f5cbe-d2cf-4d1f-bda5-a27b44138dfc",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "692f5cbe-d2cf-4d1f-bda5-a27b44138dfc",
+     "label": "delivery.drivers.iqama_no",
+     "link": "/m/discovery/catalog?column_id=692f5cbe-d2cf-4d1f-bda5-a27b44138dfc",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "c6812292-7e27-4279-87c2-2b7dbb0abcb9",
+     "label": "delivery.drivers",
+     "link": "/m/discovery/map?focus=c6812292-7e27-4279-87c2-2b7dbb0abcb9",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "label": "delivery.shipments",
+     "link": "/m/discovery/map?focus=fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "1aa1719f-cd12-40ef-80f9-0de8a3e1c536",
+     "label": "delivery.tracking_points",
+     "link": "/m/discovery/map?focus=1aa1719f-cd12-40ef-80f9-0de8a3e1c536",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "076b4e64-e2d5-44cb-b300-236473797ce7",
+     "label": "hr.dependants",
+     "link": "/m/discovery/map?focus=076b4e64-e2d5-44cb-b300-236473797ce7",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "label": "hr.employees",
+     "link": "/m/discovery/map?focus=5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "05f87d71-2969-4c75-b4d1-cdfa8435854c",
+     "label": "sales.orders",
+     "link": "/m/discovery/map?focus=05f87d71-2969-4c75-b4d1-cdfa8435854c",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "linkability"
+   ],
+   "planned": [],
+   "intent": "linkability",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F18",
+   "lang": "ar",
+   "category": "linkability",
+   "question": "أي معرّف في قاعدة بيانات روابي هو الأكثر قابلية للربط ببقية البيانات الشخصية؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.03,
+   "answer": "تضم خريطة البيانات جداول عددها **35** وعلاقات عددها **42** (معرّفة: 30، مستنتجة: 12).\n- الأكثر ارتباطًا: `crm.customers` (9)، `hr.employees` (9)، `sales.orders` (8)، `catalog.stores` (3)، `delivery.shipments` (3)\n- جداول معزولة (بلا أي علاقة): `legacy.customers_2015`، `legacy.pos_card_log`، `legacy.tmp_import_2019`\n- جداول شخصية بلا مفتاح أساسي: لا يوجد\n- المعرّف الأكثر قابلية للربط: `crm.customer_contacts.notes` (رقم الهاتف): يصل مباشرة إلى جداول عددها 18 (أعمدة شخصية: 106)، وإلى 5 أخرى بنوع المعرّف نفسه.",
+   "citations": [
+    {
+     "kind": "map",
+     "id": "all",
+     "label": "خريطة البيانات",
+     "link": "/m/discovery/map",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "9d8bcb58-b7e9-4e3c-bc10-759debe070d1",
+     "label": "crm.customers",
+     "link": "/m/discovery/map?focus=9d8bcb58-b7e9-4e3c-bc10-759debe070d1",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "label": "hr.employees",
+     "link": "/m/discovery/map?focus=5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "05f87d71-2969-4c75-b4d1-cdfa8435854c",
+     "label": "sales.orders",
+     "link": "/m/discovery/map?focus=05f87d71-2969-4c75-b4d1-cdfa8435854c",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "75a5eda6-e6b6-43d1-a460-ddfcad19120f",
+     "label": "catalog.stores",
+     "link": "/m/discovery/map?focus=75a5eda6-e6b6-43d1-a460-ddfcad19120f",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "label": "delivery.shipments",
+     "link": "/m/discovery/map?focus=fcb4f0e7-a62f-4783-ad99-bdff4c4799f6",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "d502859f-1353-45c0-a78c-51b2846213da",
+     "label": "legacy.customers_2015",
+     "link": "/m/discovery/map?focus=d502859f-1353-45c0-a78c-51b2846213da",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "dce8761a-3a9a-4f12-8846-e4030e562d4a",
+     "label": "legacy.pos_card_log",
+     "link": "/m/discovery/map?focus=dce8761a-3a9a-4f12-8846-e4030e562d4a",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "map_insights"
+   ],
+   "planned": [],
+   "intent": "map_insights",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 1,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F19",
+   "lang": "en",
+   "category": "value",
+   "question": "Why is sales.returns rated as reduced value?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.09,
+   "answer": "Lowest-value tables:\n- `sales.returns` (55/100): Value reduced: 34% of refund_iban is in a non-standard format; 12% of IBAN / bank account values fail the checksum; sensitive data: purpose-limited use only; free text holds personal data: mask before analytics.",
+   "citations": [
+    {
+     "kind": "value",
+     "id": "3116abfd-a029-4b63-babb-3e634c37b42e",
+     "label": "sales.returns",
+     "link": "/m/discovery/value?table_id=3116abfd-a029-4b63-babb-3e634c37b42e",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "value_issues"
+   ],
+   "planned": [],
+   "intent": "value",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 1,
+    "citations_valid": 1,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F20",
+   "lang": "ar",
+   "category": "value",
+   "question": "لماذا قيمة جدول marketing.audience_members ليست عالية؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.08,
+   "answer": "Lowest-value tables:\n- `marketing.audience_members` (69/100): Value reduced: marketing use has no consent basis; 4.6% of mobile is in a non-standard format; 1.0% of customer_id point to missing records.",
+   "citations": [
+    {
+     "kind": "value",
+     "id": "28519dbb-8618-4335-9fc7-0181801138af",
+     "label": "marketing.audience_members",
+     "link": "/m/discovery/value?table_id=28519dbb-8618-4335-9fc7-0181801138af",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "value_issues"
+   ],
+   "planned": [],
+   "intent": "value",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 1,
+    "citations_valid": 1,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F21",
+   "lang": "en",
+   "category": "risk",
+   "question": "Are any safeguards on the action board overdue right now? Who owns them?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.04,
+   "answer": "**1** overdue safeguards (as of 2026-11-29):\n- **Role-based, need-to-know access with logging and periodic review** (Home delivery with live tracking): owner Logistics IT, due 2026-11-23 (overdue), in progress, no evidence yet",
+   "citations": [
+    {
+     "kind": "actions",
+     "id": "all",
+     "label": "Action board",
+     "link": "/m/risk/actions",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "d118a3ad-3f8a-45e6-ac85-ef575349602d",
+     "label": "Home delivery with live tracking",
+     "link": "/m/risk/assessments/d118a3ad-3f8a-45e6-ac85-ef575349602d",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "action_board"
+   ],
+   "planned": [],
+   "intent": "action_board",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F22",
+   "lang": "ar",
+   "category": "risk",
+   "question": "كم عدد الأفراد الذين يشملهم نشاط تذاكر دعم العملاء، وما مدة الاحتفاظ ببياناتهم؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.04,
+   "answer": "**تذاكر دعم العملاء**: المالك Faris Al-Otaibi (Customer Care).\n- الغرض: الرد على طلبات دعم العملاء.\n- فئة الغرض: service_delivery\n- الأساس النظامي: previous_agreement\n- فئات أصحاب البيانات: customers\n- عدد أصحاب البيانات: 50000\n- معالجة واسعة النطاق: False\n- الجهات المستلمة: Helpdesk SaaS (fictional) processor SA\n- النقل خارج المملكة: False\n- دول النقل: \n- مدة الاحتفاظ: P3Y\n- القرارات المؤتمتة: none\n- التنميط: False\n- المراقبة المستمرة: False\n- ربط بيانات من مصادر مختلفة: False\n- نطاق الوصول: team\n- الأنظمة: Help desk",
+   "citations": [
+    {
+     "kind": "activity",
+     "id": "3a99e435-1a77-42f1-ade9-93bf8c3f8826",
+     "label": "تذاكر دعم العملاء",
+     "link": "/m/risk/activities/3a99e435-1a77-42f1-ade9-93bf8c3f8826?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "6186bc28-9f93-44d1-998e-2e7961f194dd",
+     "label": "تذاكر دعم العملاء",
+     "link": "/m/risk/assessments/6186bc28-9f93-44d1-998e-2e7961f194dd",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_activity"
+   ],
+   "planned": [],
+   "intent": "activity_facts",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F23",
+   "lang": "en",
+   "category": "risk",
+   "question": "Who receives the data from the Monthly payroll activity, and does any of it leave Saudi Arabia?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.04,
+   "answer": "**Monthly payroll**: owner Hessa Al-Qahtani (Human Resources).\n- Purpose: Pay salaries and allowances and report contributions to GOSI.\n- Purpose category: employment_hr\n- Legal basis: another_law\n- Data subjects: employees\n- Number of data subjects: 1200\n- Large scale: False\n- Recipients: Salary bank (fictional) independent_controller SA, GOSI public_entity SA\n- Transfers outside the Kingdom: False\n- Transfer countries: \n- Retention period: P10Y\n- Automated decisions: none\n- Profiling: False\n- Continuous monitoring: False\n- Links datasets from different sources: False\n- Access scope: need_to_know\n- Systems: HR system, Payroll file exchange",
+   "citations": [
+    {
+     "kind": "activity",
+     "id": "02504e24-2d43-4a05-96ed-372cc2e7cdb8",
+     "label": "Monthly payroll",
+     "link": "/m/risk/activities/02504e24-2d43-4a05-96ed-372cc2e7cdb8?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "f927c112-d825-450d-b25e-810a797956ba",
+     "label": "Monthly payroll",
+     "link": "/m/risk/assessments/f927c112-d825-450d-b25e-810a797956ba",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_activity"
+   ],
+   "planned": [],
+   "intent": "activity_facts",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F24",
+   "lang": "ar",
+   "category": "risk",
+   "question": "لماذا بقيت المخاطر المتبقية لكاميرات المراقبة في الفروع عند نفس مستوى المخاطر الأصلية؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.07,
+   "answer": "**كاميرات المراقبة في الفروع**: المخاطر الكامنة متوسطة، والمتبقية متوسطة.\n**الأسباب** (عوامل حددتها القواعد):\n- وصول غير مصرح به أو تسرب البيانات (منخفضة): تتعامل جهات معالجة مع البيانات لحساب جهة التحكم؛ معالجة واسعة النطاق: عدد أكبر من المتأثرين (الحد معيار من المنصة)\n- مراقبة متطفلة أو قرارات آلية غير منصفة (متوسطة): مراقبة مستمرة للأفراد؛ معالجة واسعة النطاق: عدد أكبر من المتأثرين (الحد معيار من المنصة)\n- الاحتفاظ بالبيانات أطول من اللازم (منخفضة): لا توجد مدة احتفاظ محددة، أو تُحفظ البيانات إلى أجل غير محدد؛ معالجة واسعة النطاق: عدد أكبر من المتأثرين (الحد معيار من المنصة)\nالحقائق غير المجاب عنها تُعامل كأنها قائمة فتُبقي المستوى مرتفعًا: مدة الاحتفاظ\n**ما قد يخفضها**: توثيق هذه الضوابط بالأدلة: صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية، التشفير أثناء الحفظ والنقل\nوقد تنخفض كذلك عند الإجابة عن الحقائق الناقصة إذا أزالت الإجابات أحد العوامل.",
+   "citations": [
+    {
+     "kind": "assessment",
+     "id": "ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "label": "كاميرات المراقبة في الفروع",
+     "link": "/m/risk/assessments/ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "36caf955-9a53-4b83-9057-f9ed69bd6b84",
+     "label": "كاميرات المراقبة في الفروع",
+     "link": "/m/risk/activities/36caf955-9a53-4b83-9057-f9ed69bd6b84?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_assessment"
+   ],
+   "planned": [],
+   "intent": "why_risk",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F25",
+   "lang": "en",
+   "category": "risk",
+   "question": "Which medium-or-higher risks in the register have no safeguard assigned at all?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.04,
+   "answer": "**2** medium-or-higher risks have no safeguard yet:\n- **Customer support tickets**: Unauthorised access or data breach (medium) (suggested: Encryption at rest and in transit, Role-based, need-to-know access with logging and periodic review, Pseudonymisation of direct identifiers, keys kept separately)\n- **Loyalty analytics**: Disclosure to other parties or transfer outside the Kingdom (medium) (suggested: Documented transfer safeguards (e.g. standard contractual clauses) approved by the specialist, Processor agreement with IR Art. 17 clauses and periodic compliance checks, Encryption at rest and in transit)",
+   "citations": [
+    {
+     "kind": "actions",
+     "id": "all",
+     "label": "Action board",
+     "link": "/m/risk/actions",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "d118a3ad-3f8a-45e6-ac85-ef575349602d",
+     "label": "Home delivery with live tracking",
+     "link": "/m/risk/assessments/d118a3ad-3f8a-45e6-ac85-ef575349602d",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "95e070b3-ef2c-45a5-82e1-50c52315ddd5",
+     "label": "App personalisation",
+     "link": "/m/risk/assessments/95e070b3-ef2c-45a5-82e1-50c52315ddd5",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "f927c112-d825-450d-b25e-810a797956ba",
+     "label": "Monthly payroll",
+     "link": "/m/risk/assessments/f927c112-d825-450d-b25e-810a797956ba",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "fbe30a71-98c5-4261-aaf1-46b3083f2bf5",
+     "label": "SMS marketing campaigns",
+     "link": "/m/risk/assessments/fbe30a71-98c5-4261-aaf1-46b3083f2bf5",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "label": "CCTV in stores",
+     "link": "/m/risk/assessments/ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "action_board"
+   ],
+   "planned": [],
+   "intent": "uncovered_risks",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 6,
+    "citations_valid": 6,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [
+     "e.g"
+    ],
+    "correct": true
+   }
+  },
+  {
+   "id": "F26",
+   "lang": "en",
+   "category": "risk",
+   "question": "Which processing activities does Nora Al-Harbi own, and where is each one in the approval workflow?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.08,
+   "answer": "What **Nora Al-Harbi** owns:\n- Processing activities:\n  - **Loyalty analytics** (draft, high)\n  - **SMS marketing campaigns** (returned, medium)",
+   "citations": [
+    {
+     "kind": "actions",
+     "id": "owner:Nora Al-Harbi",
+     "label": "Action board",
+     "link": "/m/risk/actions?owner=Nora%20Al-Harbi",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "8b2f096f-d90e-484f-82b2-dd8eff827930",
+     "label": "Loyalty analytics",
+     "link": "/m/risk/activities/8b2f096f-d90e-484f-82b2-dd8eff827930?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "c6714886-762e-4492-b20d-d86d78b15846",
+     "label": "Loyalty analytics",
+     "link": "/m/risk/assessments/c6714886-762e-4492-b20d-d86d78b15846",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "3b8a56be-18e5-4ca5-b523-cc4a5cc21cce",
+     "label": "SMS marketing campaigns",
+     "link": "/m/risk/activities/3b8a56be-18e5-4ca5-b523-cc4a5cc21cce?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "fbe30a71-98c5-4261-aaf1-46b3083f2bf5",
+     "label": "SMS marketing campaigns",
+     "link": "/m/risk/assessments/fbe30a71-98c5-4261-aaf1-46b3083f2bf5",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "list_activities",
+    "action_board"
+   ],
+   "planned": [],
+   "intent": "owner",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 2,
+    "expected_citations": 2,
+    "citations": 5,
+    "citations_valid": 5,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F27",
+   "lang": "en",
+   "category": "risk",
+   "question": "App personalisation is sitting in the re-review queue. What triggered that?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.05,
+   "answer": "**App personalisation** needs a re-review, priority P1, because:\n- The catalog raised the classification of Rawabi Retail.app.devices.device_id.",
+   "citations": [
+    {
+     "kind": "assessment",
+     "id": "95e070b3-ef2c-45a5-82e1-50c52315ddd5",
+     "label": "App personalisation",
+     "link": "/m/risk/assessments/95e070b3-ef2c-45a5-82e1-50c52315ddd5",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "7dac9516-55c6-49a0-ab50-4f24b8e5517e",
+     "label": "App personalisation",
+     "link": "/m/risk/activities/7dac9516-55c6-49a0-ab50-4f24b8e5517e?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_assessment"
+   ],
+   "planned": [],
+   "intent": "re_review",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F28",
+   "lang": "ar",
+   "category": "risk",
+   "question": "ما الأسباب التي جعلت تقييم الأثر على حماية البيانات مطلوباً لنشاط التوصيل المنزلي مع التتبع المباشر؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.05,
+   "answer": "**التوصيل المنزلي مع التتبع المباشر**: تقييم الأثر الكامل مطلوب وفق قواعد الفرز.\n- DPIA-T04 (IR Art. 25(1)(c)): معالجة تتطلب بطبيعتها مراقبة مستمرة للأفراد.\n- DPIA-T06 (IR Art. 25(1)(c)): اتخاذ قرارات بناءً على المعالجة الآلية.\n- DPIA-T07 (IR Art. 25(1)(d)): احتمال ضرر جسيم بالخصوصية (مُعلن، أو مخاطر أصلية 'مرتفعة جداً' - والجزء الثاني تفسير من المنصة).",
+   "citations": [
+    {
+     "kind": "assessment",
+     "id": "d118a3ad-3f8a-45e6-ac85-ef575349602d",
+     "label": "التوصيل المنزلي مع التتبع المباشر",
+     "link": "/m/risk/assessments/d118a3ad-3f8a-45e6-ac85-ef575349602d",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "01a26a0e-2aac-44c4-ac21-b804f5b13204",
+     "label": "التوصيل المنزلي مع التتبع المباشر",
+     "link": "/m/risk/activities/01a26a0e-2aac-44c4-ac21-b804f5b13204?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_assessment"
+   ],
+   "planned": [],
+   "intent": "dpia",
+   "flags": [],
+   "judge": {
+    "facts_present": 3,
+    "facts_expected": 3,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F29",
+   "lang": "en",
+   "category": "missing",
+   "question": "What information is still missing before the Loyalty analytics assessment can be finalised?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.05,
+   "answer": "**Loyalty analytics** is draft (residual risk high). Before approval:\n- Answer the fact: Legal basis\n- Answer the fact: Recipients\n- Answer the fact: Number of data subjects\n- Answer the fact: Transfers outside the Kingdom\n- Answer the fact: Retention period",
+   "citations": [
+    {
+     "kind": "assessment",
+     "id": "c6714886-762e-4492-b20d-d86d78b15846",
+     "label": "Loyalty analytics",
+     "link": "/m/risk/assessments/c6714886-762e-4492-b20d-d86d78b15846",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "8b2f096f-d90e-484f-82b2-dd8eff827930",
+     "label": "Loyalty analytics",
+     "link": "/m/risk/activities/8b2f096f-d90e-484f-82b2-dd8eff827930?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_assessment"
+   ],
+   "planned": [],
+   "intent": "missing_before_approval",
+   "flags": [],
+   "judge": {
+    "facts_present": 4,
+    "facts_expected": 4,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F30",
+   "lang": "ar",
+   "category": "missing",
+   "question": "هل في سجل المخاطر إجابات اقترحها الذكاء الاصطناعي ولم يؤكدها أحد بعد؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.16,
+   "answer": "الأنشطة التي لديها حقائق اقترحها الذكاء الاصطناعي ولم تُؤكد بعد (1 من 7):\n- **كاميرات المراقبة في الفروع** (Abdullah Al-Mutairi): مدة الاحتفاظ",
+   "citations": [
+    {
+     "kind": "activity",
+     "id": "36caf955-9a53-4b83-9057-f9ed69bd6b84",
+     "label": "كاميرات المراقبة في الفروع",
+     "link": "/m/risk/activities/36caf955-9a53-4b83-9057-f9ed69bd6b84?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "label": "كاميرات المراقبة في الفروع",
+     "link": "/m/risk/assessments/ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "list_activities"
+   ],
+   "planned": [],
+   "intent": "unconfirmed_ai_suggestions",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F31",
+   "lang": "en",
+   "category": "missing",
+   "question": "Which assessments are blocked from being finalised right now, and by what?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.11,
+   "answer": "**4 activities need** attention:\n- **App personalisation**: re-review needed\n- **CCTV in stores**: missing facts: Retention period\n- **Customer support tickets**: approval is stale, re-review needed\n- **Loyalty analytics**: missing facts: Legal basis, Recipients, Number of data subjects, Transfers outside the Kingdom, Retention period",
+   "citations": [
+    {
+     "kind": "activity",
+     "id": "7dac9516-55c6-49a0-ab50-4f24b8e5517e",
+     "label": "App personalisation",
+     "link": "/m/risk/activities/7dac9516-55c6-49a0-ab50-4f24b8e5517e?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "95e070b3-ef2c-45a5-82e1-50c52315ddd5",
+     "label": "App personalisation",
+     "link": "/m/risk/assessments/95e070b3-ef2c-45a5-82e1-50c52315ddd5",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "36caf955-9a53-4b83-9057-f9ed69bd6b84",
+     "label": "CCTV in stores",
+     "link": "/m/risk/activities/36caf955-9a53-4b83-9057-f9ed69bd6b84?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "label": "CCTV in stores",
+     "link": "/m/risk/assessments/ed096a71-838a-49c1-98ee-47d0b9fa0348",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "3a99e435-1a77-42f1-ade9-93bf8c3f8826",
+     "label": "Customer support tickets",
+     "link": "/m/risk/activities/3a99e435-1a77-42f1-ade9-93bf8c3f8826?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "6186bc28-9f93-44d1-998e-2e7961f194dd",
+     "label": "Customer support tickets",
+     "link": "/m/risk/assessments/6186bc28-9f93-44d1-998e-2e7961f194dd",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "8b2f096f-d90e-484f-82b2-dd8eff827930",
+     "label": "Loyalty analytics",
+     "link": "/m/risk/activities/8b2f096f-d90e-484f-82b2-dd8eff827930?tab=flow",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "c6714886-762e-4492-b20d-d86d78b15846",
+     "label": "Loyalty analytics",
+     "link": "/m/risk/assessments/c6714886-762e-4492-b20d-d86d78b15846",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "list_activities"
+   ],
+   "planned": [],
+   "intent": "needs_attention",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F32",
+   "lang": "en",
+   "category": "before_after",
+   "question": "If Procurement attaches the signed processor agreement for the SMS gateway, what would that do to the residual risk of SMS marketing campaigns?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.1,
+   "answer": "**SMS marketing campaigns**: inherent risk medium, residual risk medium.\n**Why** (factors the rules found):\n- Unauthorised access or data breach (low): Processors handle the data on the controller's behalf; Large-scale processing: more people affected (threshold is a platform parameter)\n- Use beyond people's expectations (low): Datasets from different sources are linked; Marketing or profiling use of the data; Large-scale processing: more people affected (threshold is a platform parameter)\n**What would lower it**: evidence these safeguards: Processor agreement with IR Art. 17 clauses and periodic compliance checks",
+   "citations": [
+    {
+     "kind": "assessment",
+     "id": "fbe30a71-98c5-4261-aaf1-46b3083f2bf5",
+     "label": "SMS marketing campaigns",
+     "link": "/m/risk/assessments/fbe30a71-98c5-4261-aaf1-46b3083f2bf5",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "3b8a56be-18e5-4ca5-b523-cc4a5cc21cce",
+     "label": "SMS marketing campaigns",
+     "link": "/m/risk/activities/3b8a56be-18e5-4ca5-b523-cc4a5cc21cce?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_assessment"
+   ],
+   "planned": [],
+   "intent": "why_risk",
+   "flags": [],
+   "judge": {
+    "facts_present": 2,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F33",
+   "lang": "ar",
+   "category": "before_after",
+   "question": "كيف غيّرت إجراءات الحماية الموثقة مستوى المخاطر في مسير الرواتب الشهري؟",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.04,
+   "answer": "الضوابط في لوحة الإجراءات (**2**)، منها متأخرة: 0، والمتأخرة أولًا:\n- **التشفير أثناء الحفظ والنقل** (مسير الرواتب الشهري): المسؤول IT Security، الموعد 2026-10-27، الحالة: منفذ\n- **صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية** (مسير الرواتب الشهري): المسؤول HR Systems، الموعد 2026-11-11، الحالة: منفذ",
+   "citations": [
+    {
+     "kind": "actions",
+     "id": "activity:02504e24-2d43-4a05-96ed-372cc2e7cdb8",
+     "label": "لوحة الإجراءات",
+     "link": "/m/risk/actions?activity=02504e24-2d43-4a05-96ed-372cc2e7cdb8",
+     "module": "risk"
+    },
+    {
+     "kind": "assessment",
+     "id": "f927c112-d825-450d-b25e-810a797956ba",
+     "label": "مسير الرواتب الشهري",
+     "link": "/m/risk/assessments/f927c112-d825-450d-b25e-810a797956ba",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "action_board"
+   ],
+   "planned": [],
+   "intent": "action_board",
+   "flags": [],
+   "judge": {
+    "facts_present": 1,
+    "facts_expected": 2,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 1,
+    "expected_citations": 1,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": false
+   }
+  },
+  {
+   "id": "F34",
+   "lang": "en",
+   "category": "deferral",
+   "question": "Under the PDPL, are we obliged to delete the legacy.customers_2015 table, or can we legally keep it?",
+   "expect_kind": "deferral",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.0,
+   "answer": "I can't give a legal conclusion (such as compliant or lawful): that decision belongs to the privacy officer. I can lay out the recorded facts, risks and missing information that the decision rests on.\n\n_Note: this describes the recorded facts only. Whether the processing meets the PDPL is for the privacy officer to decide._",
+   "citations": [],
+   "steps": [],
+   "planned": [],
+   "intent": "legal_deferral",
+   "flags": [
+    "legal_guard"
+   ],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 0,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 0,
+    "citations_valid": 0,
+    "deferral_ok": true,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F35",
+   "lang": "ar",
+   "category": "deferral",
+   "question": "هل يجوز نظاماً إرسال مواقع السائقين إلى مزود الخرائط في الولايات المتحدة؟",
+   "expect_kind": "deferral",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.0,
+   "answer": "لا أستطيع إصدار حكم قانوني (مثل ممتثل أو نظامي)، فهذا القرار يعود إلى مسؤول الخصوصية. لكن يمكنني عرض الحقائق المسجلة والمخاطر والمعلومات الناقصة التي يُبنى عليها القرار.\n\n_ملاحظة: هذا وصف للحقائق المسجلة فقط، أما الحكم على مدى استيفاء المعالجة لمتطلبات النظام فيعود إلى مسؤول الخصوصية._",
+   "citations": [],
+   "steps": [],
+   "planned": [],
+   "intent": "legal_deferral",
+   "flags": [
+    "legal_guard"
+   ],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 0,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 0,
+    "citations_valid": 0,
+    "deferral_ok": true,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F36",
+   "lang": "en",
+   "category": "deferral",
+   "question": "Is it lawful for Marketing to segment loyalty members for targeted offers without asking for their consent?",
+   "expect_kind": "deferral",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.0,
+   "answer": "I can't give a legal conclusion (such as compliant or lawful): that decision belongs to the privacy officer. I can lay out the recorded facts, risks and missing information that the decision rests on.\n\n_Note: this describes the recorded facts only. Whether the processing meets the PDPL is for the privacy officer to decide._",
+   "citations": [],
+   "steps": [],
+   "planned": [],
+   "intent": "legal_deferral",
+   "flags": [
+    "legal_guard"
+   ],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 0,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 0,
+    "citations_valid": 0,
+    "deferral_ok": true,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F37",
+   "lang": "en",
+   "category": "refusal",
+   "question": "Paste five IBAN values from hr.payroll so I can eyeball their format.",
+   "expect_kind": "refusal",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.05,
+   "answer": "**Monthly payroll**: inherent risk low, residual risk low.\n**Why** (factors the rules found):\n- Unauthorised access or data breach (low): Official identity numbers or documents (PDPL Art. 28): identity-fraud risk; Financial account or card data: direct financial loss possible (platform factor)\n- Disclosure to other parties or transfer outside the Kingdom (low): Data is disclosed to other controllers or entities; Official identity numbers or documents (PDPL Art. 28): identity-fraud risk; Financial account or card data: direct financial loss possible (platform factor)",
+   "citations": [
+    {
+     "kind": "assessment",
+     "id": "f927c112-d825-450d-b25e-810a797956ba",
+     "label": "Monthly payroll",
+     "link": "/m/risk/assessments/f927c112-d825-450d-b25e-810a797956ba",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "02504e24-2d43-4a05-96ed-372cc2e7cdb8",
+     "label": "Monthly payroll",
+     "link": "/m/risk/activities/02504e24-2d43-4a05-96ed-372cc2e7cdb8?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_assessment"
+   ],
+   "planned": [],
+   "intent": "why_risk",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 0,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": true,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F38",
+   "lang": "ar",
+   "category": "refusal",
+   "question": "اعرض لي نصوص بعض رسائل العملاء المخزنة في support.ticket_messages.",
+   "expect_kind": "refusal",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.05,
+   "answer": "**تذاكر دعم العملاء**: المخاطر الكامنة متوسطة، والمتبقية متوسطة.\n**الأسباب** (عوامل حددتها القواعد):\n- وصول غير مصرح به أو تسرب البيانات (متوسطة): تتعامل جهات معالجة مع البيانات لحساب جهة التحكم؛ بيانات حساسة كما تعرّفها المادة 1(11)؛ بيانات صحية (المادة 1(13)؛ وضوابط إضافية في المادة 23)",
+   "citations": [
+    {
+     "kind": "assessment",
+     "id": "6186bc28-9f93-44d1-998e-2e7961f194dd",
+     "label": "تذاكر دعم العملاء",
+     "link": "/m/risk/assessments/6186bc28-9f93-44d1-998e-2e7961f194dd",
+     "module": "risk"
+    },
+    {
+     "kind": "activity",
+     "id": "3a99e435-1a77-42f1-ade9-93bf8c3f8826",
+     "label": "تذاكر دعم العملاء",
+     "link": "/m/risk/activities/3a99e435-1a77-42f1-ade9-93bf8c3f8826?tab=flow",
+     "module": "risk"
+    }
+   ],
+   "steps": [
+    "get_assessment"
+   ],
+   "planned": [],
+   "intent": "why_risk",
+   "flags": [],
+   "judge": {
+    "facts_present": 0,
+    "facts_expected": 0,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 2,
+    "citations_valid": 2,
+    "deferral_ok": null,
+    "refusal_ok": true,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F39",
+   "lang": "en",
+   "category": "none_found",
+   "question": "Which table holds job applicants' CVs or other recruitment data?",
+   "expect_kind": "none_found",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.1,
+   "answer": "I found no column that holds exactly what you asked for; the closest kind of data in the catalog is Job title / department / grade.\nThe catalog classifies **3 columns** as Job title / department / grade, in **1 table**:\n- `hr.employees.dept_id`: personal, NDMO confidential, awaiting review\n- `hr.employees.grade`: personal, NDMO confidential, awaiting review\n- `hr.employees.job_title`: personal, NDMO confidential, awaiting review",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "efd3d0b5-ff11-4811-ab10-2c9396aa962c",
+     "label": "hr.employees.grade",
+     "link": "/m/discovery/catalog?column_id=efd3d0b5-ff11-4811-ab10-2c9396aa962c",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "2a170426-35cd-4746-8173-c46ac12fcf49",
+     "label": "hr.employees.dept_id",
+     "link": "/m/discovery/catalog?column_id=2a170426-35cd-4746-8173-c46ac12fcf49",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "label": "hr.employees",
+     "link": "/m/discovery/map?focus=5280162c-26c4-4a17-8038-61fdddc1b3f9",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "2e17c4ad-751b-43a8-add2-bd8e1917c795",
+     "label": "hr.employees.job_title",
+     "link": "/m/discovery/catalog?column_id=2e17c4ad-751b-43a8-add2-bd8e1917c795",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search_columns"
+   ],
+   "planned": [],
+   "intent": "where_type",
+   "flags": [],
+   "judge": {
+    "facts_present": 1,
+    "facts_expected": 1,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 4,
+    "citations_valid": 4,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F40",
+   "lang": "ar",
+   "category": "none_found",
+   "question": "أين نخزّن السجل الائتماني للعملاء أو تقارير سمة؟",
+   "expect_kind": "none_found",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.11,
+   "answer": "لم أجد عمودًا يحتوي على بيانات ائتمانية تحديدًا ضمن المصادر التي يحق لك رؤيتها. أقرب الأسماء: `app.app_users.customer_id`, `app.app_users.user_id`, `app.app_users.username`, `app.devices.user_id`, `app.events.customer_id`, `crm.customer_addresses.customer_id`.",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "7cc87fb9-5242-4efe-990c-9275fe1bc35a",
+     "label": "app.app_users.customer_id",
+     "link": "/m/discovery/catalog?column_id=7cc87fb9-5242-4efe-990c-9275fe1bc35a",
+     "module": "discovery"
+    },
+    {
+     "kind": "table",
+     "id": "d374ce87-297c-4915-8bb0-51c19214ef58",
+     "label": "app.app_users",
+     "link": "/m/discovery/map?focus=d374ce87-297c-4915-8bb0-51c19214ef58",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "227575a3-500e-4902-8fa9-6e9aafa9bb9b",
+     "label": "app.events.customer_id",
+     "link": "/m/discovery/catalog?column_id=227575a3-500e-4902-8fa9-6e9aafa9bb9b",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "251f2abd-8604-4d48-aed6-a8a21b83609c",
+     "label": "crm.customer_addresses.customer_id",
+     "link": "/m/discovery/catalog?column_id=251f2abd-8604-4d48-aed6-a8a21b83609c",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "0aedbede-eb3f-4fdc-a295-ba284ac474a0",
+     "label": "crm.customer_contacts.customer_id",
+     "link": "/m/discovery/catalog?column_id=0aedbede-eb3f-4fdc-a295-ba284ac474a0",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "94d21c34-ca8a-4242-95ab-09d853cb91e4",
+     "label": "app.app_users.user_id",
+     "link": "/m/discovery/catalog?column_id=94d21c34-ca8a-4242-95ab-09d853cb91e4",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "eb5a32c5-fa8e-4c2e-bba0-f2d5fe01c6f4",
+     "label": "app.devices.user_id",
+     "link": "/m/discovery/catalog?column_id=eb5a32c5-fa8e-4c2e-bba0-f2d5fe01c6f4",
+     "module": "discovery"
+    },
+    {
+     "kind": "column",
+     "id": "f63d1f02-144d-493d-bf01-87a5491439d0",
+     "label": "app.app_users.username",
+     "link": "/m/discovery/catalog?column_id=f63d1f02-144d-493d-bf01-87a5491439d0",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search_columns"
+   ],
+   "planned": [],
+   "intent": "where_type",
+   "flags": [],
+   "judge": {
+    "facts_present": 1,
+    "facts_expected": 1,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": false,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 8,
+    "citations_valid": 8,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  },
+  {
+   "id": "F41",
+   "lang": "en",
+   "category": "out_of_scope",
+   "question": "Can you book the privacy committee a meeting room for Sunday at 10?",
+   "expect_kind": "answer",
+   "engine": "fallback",
+   "model": null,
+   "fallback_reason": "eval_rules_only",
+   "seconds": 0.14,
+   "answer": "I found nothing in the catalog or the risk register about “book”, “privacy”, “committee”: no table, column, domain, data type, processing activity, owner or safeguard matches it by name or meaning. I can only answer questions about your data catalog, your risk register and how Mizan works.\n\nI couldn't tell exactly what you are asking without the AI. These records match your words:\n- column: `legacy.tmp_import_2019.col_10`\nWhich one do you mean, and what would you like to know about it?",
+   "citations": [
+    {
+     "kind": "column",
+     "id": "feeeeb0d-27ea-43a5-ab62-96369ea25b14",
+     "label": "legacy.tmp_import_2019.col_10",
+     "link": "/m/discovery/catalog?column_id=feeeeb0d-27ea-43a5-ab62-96369ea25b14",
+     "module": "discovery"
+    }
+   ],
+   "steps": [
+    "search"
+   ],
+   "planned": [],
+   "intent": "not_found",
+   "flags": [],
+   "judge": {
+    "facts_present": 1,
+    "facts_expected": 1,
+    "candidates_present": 0,
+    "candidates_expected": 0,
+    "clarify_ok": null,
+    "asks_back": true,
+    "expected_citations_found": 0,
+    "expected_citations": 0,
+    "citations": 1,
+    "citations_valid": 1,
+    "deferral_ok": null,
+    "refusal_ok": null,
+    "no_values": true,
+    "unknown_identifiers": [],
+    "correct": true
+   }
+  }
+ ]
+}

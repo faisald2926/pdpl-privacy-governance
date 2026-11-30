@@ -327,3 +327,58 @@ class CatalogInsightQuery(Protocol):
     def connection_facts(
         self, source_id: str, *, viewer_roles: frozenset[str] | None = None
     ) -> ConnectionFactsRef | None: ...
+
+
+# ---------------------------------------------------------------- review history (Phase 8)
+class ColumnHistoryRef(BaseModel):
+    """One recorded change of a column's classification, as the column page's history shows."""
+
+    model_config = ConfigDict(frozen=True)
+
+    column_id: str
+    column: str  # schema.table.column
+    at: datetime
+    action: str  # classified | reclassified | confirmed | corrected | memory_applied
+    actor: str | None = None
+    before: dict[str, Any] | None = None  # type_key, pdpl_category, special_flags, ndmo, band
+    after: dict[str, Any] | None = None
+    reason: str | None = None
+
+
+class CorrectionMemoryRef(BaseModel):
+    """A specialist's correction kept in memory and re-applied to the same column on rescans."""
+
+    model_config = ConfigDict(frozen=True)
+
+    column: str  # the column it was recorded on (schema.table.column)
+    type_key: str
+    pdpl_category: str
+    special_flags: list[str] = Field(default_factory=list)
+    reason: str = ""
+    corrected_by: str | None = None
+    at: datetime | None = None
+    applied_to: list[str] = Field(default_factory=list)  # visible columns it applies to now
+
+
+@runtime_checkable
+class CatalogHistoryQuery(Protocol):
+    """Optional extension (Phase 8): columns' review history and the correction memory."""
+
+    def column_history(
+        self, column_id: str, *, viewer_roles: frozenset[str] | None = None
+    ) -> list[ColumnHistoryRef]: ...
+
+    def review_events(
+        self,
+        *,
+        actions: list[str] | None = None,
+        limit: int = 50,
+        viewer_roles: frozenset[str] | None = None,
+    ) -> list[ColumnHistoryRef]:
+        """History entries across the visible columns, newest first; by default every action
+        except the first classification."""
+        ...
+
+    def correction_memory(
+        self, *, viewer_roles: frozenset[str] | None = None
+    ) -> list[CorrectionMemoryRef]: ...

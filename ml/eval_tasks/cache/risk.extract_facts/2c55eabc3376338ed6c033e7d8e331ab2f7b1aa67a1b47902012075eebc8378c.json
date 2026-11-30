@@ -1,0 +1,63 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "معونة دعم الإسكان منا أيضا",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "إذا لم يكن الشخص الساكن عندك هو أحد عملائنا",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "سنسألك عن: الاسم والعنوان",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "يتطابق مع المبلغ الذي أخبرنا ساكنك بدفعه",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "اسم الساكن",
+    "field": "full_name"
+   },
+   {
+    "quote": "الاسم والعنوان",
+    "field": "street_address"
+   },
+   {
+    "quote": "تاريخ ميلاد الساكن",
+    "field": "date_of_birth"
+   },
+   {
+    "quote": "باسمه الأول، والحرف الأول من اسم العائلة",
+    "field": "name_part"
+   },
+   {
+    "quote": "مبلغ مدفوعات السكن مع الغير",
+    "field": "transaction_amount"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers",
+   "other"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "full_name",
+   "street_address",
+   "date_of_birth",
+   "name_part",
+   "transaction_amount"
+  ]
+ },
+ "frontier_request": "real_test-0015"
+}

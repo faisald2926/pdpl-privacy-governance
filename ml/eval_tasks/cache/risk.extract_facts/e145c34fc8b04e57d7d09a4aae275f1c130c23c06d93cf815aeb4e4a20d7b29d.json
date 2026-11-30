@@ -1,0 +1,76 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لأغراض الإبلاغ بموجب القانون",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "يتيح القانون أو يفرض الإفصاح",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "الخدمات الصحية الأخرى",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "وكالات حكومة الولاية وحكومة الكمنولث",
+    "field": "recipients"
+   },
+   {
+    "quote": "المعلومات الصحية الخاصة بك",
+    "field": "health_condition"
+   },
+   {
+    "quote": "المعلومات الخاصة بمديكير",
+    "field": "insurance_policy"
+   }
+  ],
+  "purpose_category": "legal_compliance",
+  "legal_basis": "another_law",
+  "data_subject_categories": [
+   "patients"
+  ],
+  "recipients": [
+   {
+    "name": "State and Commonwealth government agencies",
+    "role": "public_entity",
+    "country": null
+   },
+   {
+    "name": "Researchers with Human Research Ethics Committee approval",
+    "role": "independent_controller",
+    "country": null
+   },
+   {
+    "name": "Other health services",
+    "role": "independent_controller",
+    "country": null
+   },
+   {
+    "name": "Law enforcement agencies such as the police",
+    "role": "public_entity",
+    "country": null
+   },
+   {
+    "name": "Other agencies concerned with child or young person safety and wellbeing",
+    "role": "public_entity",
+    "country": null
+   },
+   {
+    "name": "Courts (subpoena or search warrant)",
+    "role": "public_entity",
+    "country": null
+   }
+  ],
+  "data_types": [
+   "health_condition",
+   "insurance_policy"
+  ]
+ },
+ "frontier_request": "real_test-0048"
+}

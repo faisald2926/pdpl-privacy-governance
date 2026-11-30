@@ -401,8 +401,12 @@ def render_owner(
     lines = [_t(lang, f"What **{name}** owns:", f"ما يملكه **{name}**:")]
     rows = (activities or {}).get("activities", [])
     if rows:
-        names = _join([r["activity"] for r in rows], lang)
-        lines.append(_t(lang, f"- Processing activities: {names}", f"- أنشطة المعالجة: {names}"))
+        lines.append(_t(lang, "- Processing activities:", "- أنشطة المعالجة:"))
+        for r in rows[:8]:
+            state = _sep(lang).join(
+                str(x) for x in (r.get("workflow_status"), r.get("residual_level")) if x
+            )
+            lines.append(f"  - **{r['activity']}**" + (f" ({state})" if state else ""))
     else:
         lines.append(_t(lang, "- No processing activity.", "- لا يملك نشاط معالجة."))
     items = (board or {}).get("safeguards", [])
@@ -509,13 +513,152 @@ def render_not_found(words: list[str], closest: str, lang: Lang) -> str:
         f"لم أجد في الفهرس ولا في سجل المخاطر شيئًا يخص {asked}: لا يطابقه جدول ولا عمود ولا "
         "نطاق ولا نوع بيانات ولا نشاط معالجة ولا مالك ولا ضابط، لا بالاسم ولا بالمعنى.",
     )
+    text += " " + _t(
+        lang,
+        "I can only answer questions about your data catalog, your risk register and how "
+        "Athar works.",
+        "لا أستطيع الإجابة إلا عن فهرس بياناتكم وسجل المخاطر وطريقة عمل منصة أثر.",
+    )
     if closest:
         text += "\n\n" + closest
-    else:
-        text += " " + _t(
-            lang,
-            "I can only answer questions about your data catalog, your risk register and how "
-            "Athar works.",
-            "لا أستطيع الإجابة إلا عن فهرس بياناتكم وسجل المخاطر وطريقة عمل منصة أثر.",
-        )
     return text
+
+
+# ---------------------------------------------------------------- Phase 8 intents
+def _state_text(state: dict[str, Any] | None, lang: Lang) -> str:
+    if not state:
+        return "?"
+    parts = [str(state.get("type_name") or state.get("type") or "?")]
+    if state.get("pdpl_category"):
+        parts.append(str(state["pdpl_category"]))
+    if state.get("flags"):
+        parts.append("/".join(state["flags"]))
+    return _sep(lang).join(parts)
+
+
+def render_history(data: dict[str, Any], lang: Lang) -> str:
+    """The review_history tool: one column's history, or corrections across the catalog."""
+    lines: list[str]
+    if "history_newest_first" in data:
+        events = [e for e in data["history_newest_first"] if e["action"] != "classified"]
+        lines = [
+            _t(
+                lang,
+                f"Review history of `{data['column']}` (now {data['review_status']}):",
+                f"سجل مراجعة `{data['column']}` (الحالة الآن: {data['review_status']}):",
+            )
+        ]
+        for e in events or data["history_newest_first"][:1]:
+            line = f"- {e['date']}: {e['what']}"
+            if e.get("by"):
+                line += _t(lang, f" by {e['by']}", f" بواسطة {e['by']}")
+            if e.get("before") or e.get("after"):
+                line += (
+                    f" ({_state_text(e.get('before'), lang)} → {_state_text(e.get('after'), lang)})"
+                )
+            if e.get("reason"):
+                line += f": {e['reason']}"
+            lines.append(line)
+        return "\n".join(lines)
+    lines = []
+    memory = data.get("specialist_corrections_in_memory", [])
+    if memory:
+        lines.append(
+            _t(
+                lang,
+                "Specialist corrections kept in the correction memory:",
+                "تصحيحات المختصين المحفوظة في ذاكرة التصحيح:",
+            )
+        )
+        for m in memory:
+            line = f"- `{m['column']}` → {_state_text(m.get('corrected_to'), lang)}"
+            if m.get("by"):
+                line += _t(lang, f", by {m['by']}", f"، بواسطة {m['by']}")
+            if m.get("reason"):
+                line += f": {m['reason']}"
+            lines.append(line)
+    else:
+        lines.append(
+            _t(
+                lang,
+                "No specialist correction is recorded in the correction memory.",
+                "لا يوجد تصحيح لمختص مسجل في ذاكرة التصحيح.",
+            )
+        )
+    recent = [e for e in data.get("recent_newest_first", []) if e["action"] != "memory_applied"]
+    if recent:
+        lines.append(
+            _t(lang, "Other recorded changes (newest first):", "تغييرات أخرى مسجلة (الأحدث أولًا):")
+        )
+        for e in recent[:8]:
+            lines.append(
+                f"- `{e['column']}`: {e['what']} ({_state_text(e.get('before'), lang)} → "
+                f"{_state_text(e.get('after'), lang)})"
+            )
+    return "\n".join(lines)
+
+
+def render_register(data: dict[str, Any], lang: Lang, field: str) -> str:
+    """Activities of the register that have `field` (open evidence requests or unconfirmed AI
+    suggestions), from list_activities."""
+    rows = [a for a in data.get("activities", []) if a.get(field)]
+    what = {
+        "open_evidence_requests": (
+            "open evidence requests",
+            "طلبات أدلة مفتوحة",
+        ),
+        "unconfirmed_ai_suggestions": (
+            "AI-suggested facts not yet confirmed",
+            "حقائق اقترحها الذكاء الاصطناعي ولم تُؤكد بعد",
+        ),
+    }[field]
+    if not rows:
+        return _t(
+            lang,
+            f"No activity in the register has {what[0]}.",
+            f"لا يوجد نشاط في السجل لديه {what[1]}.",
+        )
+    total = data.get("register_total", len(rows))
+    lines = [
+        _t(
+            lang,
+            f"Activities with {what[0]} ({len(rows)} of {total}):",
+            f"الأنشطة التي لديها {what[1]} ({len(rows)} من {total}):",
+        )
+    ]
+    for a in rows:
+        lines.append(f"- **{a['activity']}** ({a.get('owner', '')}): {_join(a[field], lang)}")
+    return "\n".join(lines)
+
+
+def render_projection(data: dict[str, Any], lang: Lang) -> str:
+    """What would lower an assessment's residual level: the planned safeguards and the
+    projected level (get_assessment)."""
+    projected = data.get("projected_residual_level_if_planned_safeguards_evidenced")
+    planned = data.get("planned_safeguards_counted_in_projection", [])
+    head = _t(
+        lang,
+        f"**{data['activity']}**: residual risk now {data.get('residual_level')}.",
+        f"**{data['activity']}**: المخاطر المتبقية الآن {data.get('residual_level')}.",
+    )
+    if not projected:
+        return (
+            head
+            + " "
+            + _t(
+                lang,
+                "No planned safeguard is recorded, so no lower level is projected.",
+                "لا يوجد ضابط مخطط له مسجل، لذا لا يُتوقع مستوى أدنى.",
+            )
+        )
+    return (
+        head
+        + " "
+        + _t(
+            lang,
+            f"Once the planned safeguards are implemented with evidence "
+            f"({_join(planned, lang)}), the projected residual risk is **{projected}**.",
+            f"بعد تنفيذ الضوابط المخططة مع أدلتها ({_join(planned, lang)})، تصبح المخاطر "
+            f"المتبقية المتوقعة **{projected}**.",
+        )
+    )

@@ -1,0 +1,57 @@
+{
+ "examples": 1208,
+ "by_split": {
+  "train": 1007,
+  "dev": 201
+ },
+ "by_company": {
+  "Nawras Telecom": 354,
+  "Manara Schools": 360,
+  "Public schemas (BIRD dev)": 267,
+  "Qafila Logistics": 201,
+  "generic": 26
+ },
+ "by_lang": {
+  "en": 637,
+  "ar": 571
+ },
+ "by_category": {
+  "where_type": 152,
+  "table": 149,
+  "value": 49,
+  "table_sensitive": 13,
+  "column": 247,
+  "joins": 32,
+  "linkability": 55,
+  "map": 20,
+  "connection": 18,
+  "sources": 6,
+  "review": 13,
+  "history": 19,
+  "domains": 14,
+  "not_found": 40,
+  "clarify_column": 26,
+  "refusal": 14,
+  "activities_filter": 17,
+  "activity_facts": 43,
+  "projected": 30,
+  "missing": 35,
+  "compare": 31,
+  "legal": 29,
+  "why": 32,
+  "actions": 22,
+  "dpia": 29,
+  "evidence_one": 26,
+  "register_evidence": 7,
+  "register_ai": 7,
+  "owner": 7,
+  "help": 20,
+  "out_of_scope": 6
+ },
+ "plan_covered_by_router": 898,
+ "with_planned_lookups": 1175,
+ "skipped": {
+  "help": 2
+ },
+ "seed": 20261129
+}

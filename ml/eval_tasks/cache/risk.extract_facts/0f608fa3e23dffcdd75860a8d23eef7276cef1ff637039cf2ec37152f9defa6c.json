@@ -1,0 +1,100 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "إما بطرق مباشرة او غير مباشرة",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "بينك وبين الوزارة",
+    "field": "controller_type"
+   },
+   {
+    "quote": "بيانات التعريف الشخصية مثل الاسم",
+    "field": "full_name"
+   },
+   {
+    "quote": "وتاريخ الميلاد",
+    "field": "date_of_birth"
+   },
+   {
+    "quote": "والجنس والجنسية",
+    "field": "gender"
+   },
+   {
+    "quote": "والجنسية وتفاصيل الهوية",
+    "field": "nationality"
+   },
+   {
+    "quote": "سواء هوية وطنية",
+    "field": "national_id"
+   },
+   {
+    "quote": "أو إقامة أو جواز السفر",
+    "field": "iqama_number"
+   },
+   {
+    "quote": "أو جواز السفر",
+    "field": "passport_number"
+   },
+   {
+    "quote": "رقم الهاتف ورقم الجوال",
+    "field": "phone"
+   },
+   {
+    "quote": "والبريد الإلكتروني والفاكس",
+    "field": "email"
+   },
+   {
+    "quote": "والعنوان الوطني",
+    "field": "national_address"
+   },
+   {
+    "quote": "تاريخ ووقت الوصول",
+    "field": "timestamp"
+   },
+   {
+    "quote": "وعنوان الـ (IP)",
+    "field": "ip_address"
+   },
+   {
+    "quote": "واستخدامك لموقعنا وخدماتنا",
+    "field": "online_behavior"
+   },
+   {
+    "quote": "وسجلات الرسائل والبريد الإلكتروني",
+    "field": "free_text_personal"
+   },
+   {
+    "quote": "رقم تعريف المستخدم",
+    "field": "username_or_account"
+   }
+  ],
+  "controller_type": "public_entity",
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_types": [
+   "full_name",
+   "date_of_birth",
+   "gender",
+   "nationality",
+   "national_id",
+   "iqama_number",
+   "passport_number",
+   "phone",
+   "email",
+   "national_address",
+   "timestamp",
+   "ip_address",
+   "online_behavior",
+   "free_text_personal",
+   "username_or_account"
+  ]
+ },
+ "frontier_request": "real_test-0003"
+}

@@ -1,0 +1,1 @@
+{"content": "The join path finder picks the shortest chain of joins between the two tables, with each join's columns and whether it is a declared foreign key or inferred.", "tool_calls": [], "seconds": 1.443, "prompt_tokens": 3818, "output_tokens": 32}

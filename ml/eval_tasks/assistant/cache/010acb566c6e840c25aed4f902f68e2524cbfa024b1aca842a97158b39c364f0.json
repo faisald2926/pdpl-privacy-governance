@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "delivery.tracking_points", "to_table": "crm.customer_addresses", "max_hops": 3}}], "seconds": 2.047, "prompt_tokens": 3470, "output_tokens": 42}

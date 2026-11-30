@@ -256,7 +256,7 @@ def test_unavailable_modules_offer_no_tools() -> None:
         ("Which activities send data outside the Kingdom?", "transfers", "IE", "activity"),
         (
             "Why is loyalty analytics high risk, and what would lower it?",
-            "why_risk",
+            "projected",
             "high",
             "assessment",
         ),
@@ -315,7 +315,7 @@ def run_agent(
         history=[],
         model=model,
         model_unavailable="ai_disabled" if model is None else None,
-        limits=kw.pop("limits", Limits()),
+        limits=kw.pop("limits", Limits(planned_lookups=False)),
         emit=lambda e, d: events.append((e, d)),
         cancel=kw.pop("cancel", threading.Event()),
     )
@@ -424,7 +424,9 @@ def test_agent_without_model_uses_the_router() -> None:
 
 def test_agent_step_cap_ends_in_fallback() -> None:
     model = FakeChatModel([call("list_sources"), call("list_sources"), say("")])
-    answer, _ = run_agent(model, "Which sources are registered?", limits=Limits(max_steps=3))
+    answer, _ = run_agent(
+        model, "Which sources are registered?", limits=Limits(max_steps=3, planned_lookups=False)
+    )
     assert answer.engine == "fallback"
     assert answer.fallback_reason == "ai_invalid_output"
     # The last step offers no tools, so the model has to answer.
@@ -433,7 +435,11 @@ def test_agent_step_cap_ends_in_fallback() -> None:
 
 def test_agent_time_budget_is_a_hard_cap() -> None:
     model = FakeChatModel([])
-    answer, _ = run_agent(model, "Which sources are registered?", limits=Limits(time_budget_s=1))
+    answer, _ = run_agent(
+        model,
+        "Which sources are registered?",
+        limits=Limits(time_budget_s=1, planned_lookups=False),
+    )
     assert answer.engine == "fallback"
     assert answer.fallback_reason == "ai_timeout"
     assert model.calls == []

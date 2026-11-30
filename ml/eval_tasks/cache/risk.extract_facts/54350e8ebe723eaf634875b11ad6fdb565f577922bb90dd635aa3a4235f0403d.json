@@ -1,0 +1,33 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "used to conduct research informing the future",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "NASA's Human Research Program (HRP)",
+    "field": "controller_type"
+   },
+   {
+    "quote": "to become a ground study subject",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "used in conjunction with additional information collected",
+    "field": "links_datasets_from_different_sources"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "other"
+  ],
+  "links_datasets_from_different_sources": true
+ },
+ "frontier_request": "real_test-0024"
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "قائمة الجمهور التسويقي"}}], "seconds": 0.699, "prompt_tokens": 3605, "output_tokens": 26}

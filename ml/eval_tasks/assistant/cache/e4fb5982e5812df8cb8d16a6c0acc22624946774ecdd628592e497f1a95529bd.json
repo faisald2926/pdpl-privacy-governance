@@ -1,0 +1,1 @@
+{"content": "The most connected hub tables in the data map are:\n\n- **crm.customers** (joined with 9 tables)\n- **hr.employees** (joined with 9 tables)\n- **sales.orders** (joined with 8 tables)\n- **catalog.stores** (joined with 3 tables)\n- **delivery.shipments** (joined with 3 tables)", "tool_calls": [], "seconds": 1.503, "prompt_tokens": 3666, "output_tokens": 76}

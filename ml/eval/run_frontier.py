@@ -38,7 +38,7 @@ from discovery_eval import frontier as fr  # noqa: E402 - needs the paths above
 from discovery_eval.datasets import ALL_SETS  # noqa: E402
 
 
-def main() -> int:  # noqa: PLR0911 - one return per command
+def main() -> int:  # noqa: PLR0911, PLR0912, PLR0915 - one flat dispatcher, one branch per command
     parser = argparse.ArgumentParser(prog="run_frontier", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     ex = sub.add_parser("export")
@@ -47,6 +47,7 @@ def main() -> int:  # noqa: PLR0911 - one return per command
     ex.add_argument("--dev-set", action="append", choices=sorted(ALL_SETS), help="fit only")
     ex.add_argument("--name", default=fr.TASK, help="pack name of a later Discovery round")
     ex.add_argument("--folder", default="risk")
+    ex.add_argument("--real", help="a Phase-8 risk set of risk_p8.py, e.g. real_test")
     ex.add_argument("--per-file", type=int, default=10)
     im = sub.add_parser("import")
     im.add_argument("--task", choices=["discovery", "risk"], required=True)
@@ -58,6 +59,14 @@ def main() -> int:  # noqa: PLR0911 - one return per command
     sc.add_argument("--test", action="append", choices=sorted(ALL_SETS))
     sc.add_argument("--dev", action="append", choices=sorted(ALL_SETS))
     sc.add_argument("--folder", default="risk")
+    sc.add_argument("--phase8", action="store_true", help="Discovery: the Phase-8 referee")
+    sc.add_argument(
+        "--second-online",
+        action="store_true",
+        help="Phase 8: ask the lowering rule's second model on Ollama for missing answers "
+        "(GPU: take the shared lock first)",
+    )
+    sc.add_argument("--real", help="risk: a Phase-8 set of risk_p8.py, e.g. real_test")
     sub.add_parser("report")
     sub.add_parser("charts")
     args = parser.parse_args()
@@ -71,7 +80,11 @@ def main() -> int:  # noqa: PLR0911 - one return per command
     if args.command == "export":
         import frontier_extract_facts as fx
 
-        manifest = fx.export(args.folder, per_file=args.per_file)
+        manifest = (
+            fx.export_real(args.real, per_file=args.per_file)
+            if args.real
+            else fx.export(args.folder, per_file=args.per_file)
+        )
         print(f"{manifest['requests_total']} requests in {len(manifest['files'])} files")
         return 0
     if args.command == "import" and args.task == "discovery":
@@ -83,7 +96,16 @@ def main() -> int:  # noqa: PLR0911 - one return per command
         print(json.dumps(fx.import_answers(args.folder), indent=1))
         return 0
     if args.command == "restore":
+        from discovery_eval.frontier_p8 import restore_second_opinions
+
         print(f"{fr.restore_discovery()} cache entries restored")
+        print(f"{restore_second_opinions()} second-opinion entries restored (missing ones only)")
+        return 0
+    if args.command == "score" and args.task == "discovery" and args.phase8:
+        from discovery_eval.frontier_p8 import score_phase8
+
+        result = score_phase8(second_online=args.second_online)
+        print(json.dumps(result["lowering_coverage"], indent=1))
         return 0
     if args.command == "score" and args.task == "discovery":
         fr.score_discovery(args.test or list(fr.DEFAULT_TEST), args.dev or list(fr.DEFAULT_DEV))
@@ -91,6 +113,12 @@ def main() -> int:  # noqa: PLR0911 - one return per command
     if args.command == "score":
         import frontier_extract_facts as fx
 
+        if args.real:
+            res = fx.score_real([args.real, "scenarios"])
+            for set_name, block in res["sets"].items():
+                for label, entry in block["compared"].items():
+                    print(set_name, label, json.dumps(entry["paired"].get("all|shipped")))
+            return 0
         out = fx.score(args.folder)
         print(json.dumps(out["local_reproduced_from_cache"], indent=1))
         return 0

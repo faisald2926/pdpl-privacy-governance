@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "إرسال مواقع السائقين", "transfers_outside_ksa": true}}], "seconds": 1.777, "prompt_tokens": 3994, "output_tokens": 35}

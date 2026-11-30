@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "job applicants' CVs or other recruitment data"}}], "seconds": 1.737, "prompt_tokens": 3441, "output_tokens": 27}

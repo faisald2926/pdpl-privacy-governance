@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "national_id"}}], "seconds": 0.619, "prompt_tokens": 3587, "output_tokens": 20}

@@ -1,0 +1,1 @@
+{"content": "توجد أربع أعمدة حساسة في الجدول، وهي:\n\n- hr.sick_leaves.days\n- hr.sick_leaves.issuing_facility\n- hr.sick_leaves.medical_report_no\n- hr.sick_leaves.reason\n\nجميعها تُصنف ضمن الفئة \"sensitive\" (حساسة) وتحتوي على معلومات صحية.", "tool_calls": [], "seconds": 1.893, "prompt_tokens": 1446, "output_tokens": 82}

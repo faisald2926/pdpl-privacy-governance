@@ -1,0 +1,1 @@
+{"content": "الجداول المعزولة في خريطة البيانات هي:\n\n- legacy.customers_2015\n- legacy.pos_card_log\n- legacy.tmp_import_2019", "tool_calls": [], "seconds": 1.36, "prompt_tokens": 4048, "output_tokens": 39}

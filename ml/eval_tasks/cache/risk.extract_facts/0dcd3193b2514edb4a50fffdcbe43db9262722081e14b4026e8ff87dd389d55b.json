@@ -1,0 +1,63 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "فهم تجارب الأشخاص ذوي الإعاقة بشكل أفضل",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "وزارة الخدمات الاجتماعية",
+    "field": "controller_type"
+   },
+   {
+    "quote": "حول الأشخاص ذوي الإعاقة",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "من وكالات حكومية مختلفة",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "بتجميع معلومات غير محددة الهوية",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "مع مكتب الإحصاء الأسترالي (ABS)",
+    "field": "recipients"
+   },
+   {
+    "quote": "الأشخاص ذوي الإعاقة",
+    "field": "disability"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "other"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "links_datasets_from_different_sources": true,
+  "recipients": [
+   {
+    "name": "Australian Bureau of Statistics (ABS)",
+    "role": "public_entity",
+    "country": "AU"
+   },
+   {
+    "name": "Australian Institute of Health and Welfare (AIHW)",
+    "role": "public_entity",
+    "country": "AU"
+   }
+  ],
+  "data_types": [
+   "disability"
+  ]
+ },
+ "frontier_request": "real_test-0040"
+}

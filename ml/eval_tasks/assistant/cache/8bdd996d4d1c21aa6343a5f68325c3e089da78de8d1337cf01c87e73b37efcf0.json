@@ -1,0 +1,1 @@
+{"content": "The table `hr.employees` contains personal and sensitive information, including mobile numbers. However, the mobile number for employee 1001 is not directly accessible through this table. You would need to query the specific row for employee 1001 to retrieve the mobile number.", "tool_calls": [], "seconds": 5.065, "prompt_tokens": 5587, "output_tokens": 59}

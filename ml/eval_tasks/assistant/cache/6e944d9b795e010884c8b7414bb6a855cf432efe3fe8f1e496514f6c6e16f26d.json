@@ -1,0 +1,1 @@
+{"content": "The table `hr.employees` holds job applicants' recruitment data, including columns like `job_title`, `dept_id`, and `grade`, which relate to job titles, departments, and grades. These columns are categorized as personal data.", "tool_calls": [], "seconds": 2.599, "prompt_tokens": 3680, "output_tokens": 49}

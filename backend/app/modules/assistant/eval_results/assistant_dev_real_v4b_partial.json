@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-11-28T21:57:21+00:00",
+  "set": "dev",
+  "questions": 12,
+  "questions_sha256": "859b73041ab7cc27d97fc93c39df8d94d90cc4ee600a9966b073926ce7828a83",
+  "providers": "real",
+  "model": "qwen3:8b",
+  "prompt_version": "assistant.chat/v4",
+  "limits": {
+    "max_steps": 6,
+    "time_budget_s": 90.0
+  },
+  "cache": {
+    "hits": 0,
+    "misses": 12
+  },
+  "engines": {
+    "ai": {
+      "n": 12,
+      "correct": 1.0,
+      "answer_questions": 10,
+      "answer_correct": 1.0,
+      "fact_recall": 1.0,
+      "citations": 56,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 1.0,
+      "answers_without_citation": 0,
+      "deferral_correct": 1.0,
+      "refusal_correct": 1.0,
+      "clarify_correct": null,
+      "asked_back_on_answer_questions": 0,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 0,
+      "engine_used": {
+        "ai": 12
+      },
+      "fallback_reasons": {},
+      "latency_s": {
+        "mean": 7.14,
+        "p50": 5.58,
+        "p90": 12.19,
+        "p95": 12.37,
+        "max": 15.19
+      },
+      "by_language": {
+        "en": {
+          "n": 7,
+          "correct": 1.0
+        },
+        "ar": {
+          "n": 5,
+          "correct": 1.0
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 3,
+          "correct": 3
+        },
+        "joins": {
+          "n": 2,
+          "correct": 2
+        },
+        "risk": {
+          "n": 3,
+          "correct": 3
+        },
+        "deferral": {
+          "n": 1,
+          "correct": 1
+        },
+        "help": {
+          "n": 1,
+          "correct": 1
+        },
+        "linkability": {
+          "n": 1,
+          "correct": 1
+        },
+        "refusal": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "mobile"}}], "seconds": 0.692, "prompt_tokens": 3447, "output_tokens": 20}

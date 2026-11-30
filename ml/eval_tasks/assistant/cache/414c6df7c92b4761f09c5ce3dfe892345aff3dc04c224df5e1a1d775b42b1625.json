@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"transfers_outside_ksa": true, "query": "تخصيص تجربة التطبيق"}}], "seconds": 0.897, "prompt_tokens": 3648, "output_tokens": 38}

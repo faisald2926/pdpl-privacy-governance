@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "How does Mizan infer joins that are not declared foreign keys, and how many did it infer for Rawabi Retail?"}}], "seconds": 1.871, "prompt_tokens": 3459, "output_tokens": 43}

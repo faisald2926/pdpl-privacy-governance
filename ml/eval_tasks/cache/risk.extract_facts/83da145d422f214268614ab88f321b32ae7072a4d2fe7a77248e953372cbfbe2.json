@@ -1,0 +1,99 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "need reasonable adjustments for your driving test",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "held on DVSA servers",
+    "field": "controller_type"
+   },
+   {
+    "quote": "The personal data we collect from you",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "entitlement details (provided by DVLA)",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "cloud servers (Amazon Web Services) in Ireland",
+    "field": "recipients"
+   },
+   {
+    "quote": "hosted within cloud servers (Amazon Web Services) in Ireland",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "DVSA servers based in the UK",
+    "field": "transfer_countries"
+   },
+   {
+    "quote": "full name and title",
+    "field": "full_name"
+   },
+   {
+    "quote": "address, telephone number and email address",
+    "field": "street_address"
+   },
+   {
+    "quote": "telephone number",
+    "field": "phone"
+   },
+   {
+    "quote": "email address",
+    "field": "email"
+   },
+   {
+    "quote": "date of birth",
+    "field": "date_of_birth"
+   },
+   {
+    "quote": "disability, health conditions and learning difficulties",
+    "field": "disability"
+   },
+   {
+    "quote": "health conditions and learning difficulties",
+    "field": "health_condition"
+   },
+   {
+    "quote": "including card number",
+    "field": "card_number"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "collection_sources": [
+   "data_subject",
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "Amazon Web Services",
+    "role": "processor",
+    "country": "IE"
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB",
+   "IE"
+  ],
+  "data_types": [
+   "full_name",
+   "street_address",
+   "phone",
+   "email",
+   "date_of_birth",
+   "disability",
+   "health_condition",
+   "card_number"
+  ]
+ },
+ "frontier_request": "real_test-0022"
+}

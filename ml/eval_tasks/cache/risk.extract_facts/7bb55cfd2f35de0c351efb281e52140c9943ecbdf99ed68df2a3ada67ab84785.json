@@ -1,0 +1,56 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "حرصًا على الاستجابة الدقيقة لطلباتك",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تلتزم وزارة النقل والاتصالات وتقنية المعلومات",
+    "field": "controller_type"
+   },
+   {
+    "quote": "بحفظ بيانات المستخدمين",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "تشاركها مع الجهات الحكومية ذات الصلة",
+    "field": "recipients"
+   },
+   {
+    "quote": "يتم الاحتفاظ بها فقط للمدة اللازمة",
+    "field": "retention_period"
+   },
+   {
+    "quote": "الرسائل الإلكترونية وأي معلومات أخرى",
+    "field": "email"
+   },
+   {
+    "quote": "تحتفظ البوابة بالرسائل",
+    "field": "free_text_personal"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "website_visitors"
+  ],
+  "recipients": [
+   {
+    "name": "Relevant government entities",
+    "role": "public_entity",
+    "country": null
+   }
+  ],
+  "retention_period": "until_purpose_ends",
+  "data_types": [
+   "email",
+   "free_text_personal"
+  ]
+ },
+ "frontier_request": "real_test-0050"
+}

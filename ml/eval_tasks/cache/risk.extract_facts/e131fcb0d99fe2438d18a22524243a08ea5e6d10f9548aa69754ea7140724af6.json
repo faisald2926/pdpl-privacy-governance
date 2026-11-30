@@ -1,0 +1,67 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "automating the identity verification portion",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "e-Passport holders who volunteer to help",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "The Transportation Security Administration (TSA)",
+    "field": "controller_type"
+   },
+   {
+    "quote": "aviation passengers who are e-Passport holders",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "The e-Gate device will capture an image",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "TSA will immediately delete the PII",
+    "field": "retention_period"
+   },
+   {
+    "quote": "using facial recognition technology",
+    "field": "new_technology"
+   },
+   {
+    "quote": "capture an image of the passenger’s face",
+    "field": "photo"
+   },
+   {
+    "quote": "the biometric image in the passenger’s e-Passport",
+    "field": "biometric"
+   },
+   {
+    "quote": "authenticate the passenger’s e-Passport and boarding pass",
+    "field": "passport_number"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "retention_period": "until_purpose_ends",
+  "new_technology": true,
+  "data_types": [
+   "photo",
+   "biometric",
+   "passport_number"
+  ]
+ },
+ "frontier_request": "real_test-0011"
+}

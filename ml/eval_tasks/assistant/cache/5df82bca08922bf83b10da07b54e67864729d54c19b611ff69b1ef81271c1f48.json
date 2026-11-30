@@ -1,0 +1,1 @@
+{"content": "هل ترغب في معرفة تصنفي ومستوى حساسيته لعمود mobile في أحد الجداول التالية؟  \n- crm.customers.mobile  \n- delivery.drivers.mobile  \n- hr.employees.mobile  \n- marketing.audience_members.mobile  \n\nيرجى تحديد الجدول الذي تود معرفة تصنفي ومستوى حساسيته فيه.", "tool_calls": [], "seconds": 1.541, "prompt_tokens": 3515, "output_tokens": 82}

@@ -1,0 +1,72 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لتسهيل وصولك إلى الخدمات",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "تقديمها طوعًا أثناء استخدام الخدمات الإلكترونية",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "بعض الخدمات الحكومية عبر البوابة",
+    "field": "controller_type"
+   },
+   {
+    "quote": "تحترم البوابة خصوصية مستخدميها",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "إلا إذا تم تقديمها طوعًا",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "دون تتبع تحركات الأفراد",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "مثل الاسم",
+    "field": "full_name"
+   },
+   {
+    "quote": "أو العنوان",
+    "field": "street_address"
+   },
+   {
+    "quote": "أو رقم الهاتف",
+    "field": "phone"
+   },
+   {
+    "quote": "والصفحات التي زرتها",
+    "field": "online_behavior"
+   },
+   {
+    "quote": "وتاريخ الزيارة",
+    "field": "timestamp"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "website_visitors"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "continuous_monitoring": false,
+  "data_types": [
+   "full_name",
+   "street_address",
+   "phone",
+   "online_behavior",
+   "timestamp"
+  ]
+ },
+ "frontier_request": "real_test-0043"
+}

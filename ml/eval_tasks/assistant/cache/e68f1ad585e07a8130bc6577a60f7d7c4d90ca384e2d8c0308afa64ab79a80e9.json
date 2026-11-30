@@ -1,0 +1,1 @@
+{"content": "The column **hr.employees.religion** holds employees' religion and is classified as **sensitive** under the PDPL, with a type of **religion / belief**. It has a certainty level of 99% and is currently pending review.", "tool_calls": [], "seconds": 1.267, "prompt_tokens": 3583, "output_tokens": 55}

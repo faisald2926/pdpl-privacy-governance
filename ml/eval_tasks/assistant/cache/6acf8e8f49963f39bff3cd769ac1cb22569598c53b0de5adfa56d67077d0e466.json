@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "continuously monitors people"}}], "seconds": 0.652, "prompt_tokens": 3667, "output_tokens": 22}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "map_insights", "arguments": {"source": "Rawabi Retail"}}], "seconds": 0.636, "prompt_tokens": 3586, "output_tokens": 22}

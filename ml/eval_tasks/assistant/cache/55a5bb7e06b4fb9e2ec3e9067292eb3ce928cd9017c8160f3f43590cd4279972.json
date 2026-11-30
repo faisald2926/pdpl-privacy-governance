@@ -1,0 +1,1 @@
+{"content": "العمود المعرّف \"robi.customers.national_id\" غير واضح، حيث يمكن أن يشير إلى أحد العمودين التاليين:\n- crm.customers.national_id\n- hr.employees.national_id\n\nيرجى تحديد العمود الذي ترغب في معرفة قابلية ربطه ببقية البيانات الشخصية.", "tool_calls": [], "seconds": 3.452, "prompt_tokens": 3610, "output_tokens": 76}

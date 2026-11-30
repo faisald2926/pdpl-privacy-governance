@@ -13,6 +13,8 @@ model's calibrator artifact (`lowering`).
 
 from __future__ import annotations
 
+import functools
+import operator
 import time
 from collections.abc import Sequence
 from typing import Any
@@ -32,14 +34,20 @@ CRITERION = (
 )
 
 
-def candidates(second_models: Sequence[str]) -> list[LoweringRule | None]:
+def candidates(
+    second_models: Sequence[str],
+    *,
+    self_options: Sequence[bool] = (True, False),
+    from_sensitive_options: Sequence[bool] = (True, False),
+    self_only: bool = True,
+) -> list[LoweringRule | None]:
     """Most permissive first, so the second opinions are generated once and then cached."""
     out: list[LoweringRule | None] = [None]
-    seconds: list[str | None] = [*second_models, None]
-    for from_sensitive in (True, False):
+    seconds: list[str | None] = [*second_models, *([None] if self_only else [])]
+    for from_sensitive in from_sensitive_options:
         for strength in sorted(STRENGTHS, reverse=True):
             for second in seconds:
-                for self_check in (True, False):
+                for self_check in self_options:
                     if second is None and not self_check:
                         continue
                     out.append(
@@ -80,8 +88,17 @@ def _rates(rows: Sequence[m.Row]) -> dict[str, float]:
 
 
 def fit_lowering(
-    model: str, sets: Sequence[Dataset], labeler: CachingLabeler, second_models: Sequence[str]
+    model: str,
+    sets: Sequence[Dataset],
+    labeler: CachingLabeler,
+    second_models: Sequence[str],
+    *,
+    second_only: bool = False,
+    save: bool = True,
 ) -> dict[str, Any]:
+    """`second_only` (Phase 8, candidate D): only a second model, no self-consistency, and a
+    sensitive label is never lowered (`from_sensitive` off); `save=False` leaves the model's
+    calibrator untouched and only returns the selection."""
     if any(ds.split == "test" for ds in sets):
         raise ValueError("refusing to choose a lowering rule on a test set")
     rules_rows: dict[str, list[m.Row]] = {}
@@ -89,19 +106,28 @@ def fit_lowering(
         decisions, _, _ = decide(Approach("rules"), ds, None)
         rules_rows[ds.name] = rows_for(ds, decisions)
     floor = {
-        name: _rates(rows) for name, rows in {**rules_rows, "pooled": sum(rules_rows.values(), [])}.items()
+        name: _rates(rows)
+        for name, rows in {
+            **rules_rows,
+            "pooled": functools.reduce(operator.iadd, rules_rows.values(), []),
+        }.items()
     }
     approach = Approach(f"rules+llm:{model}")
     grid: list[dict[str, Any]] = []
     best: tuple[tuple[float, ...], LoweringRule | None, dict[str, Any]] | None = None
-    for rule in candidates(second_models):
+    grid_options: dict[str, Any] = (
+        {"self_options": (False,), "from_sensitive_options": (False,), "self_only": False}
+        if second_only
+        else {}
+    )
+    for rule in candidates(second_models, **grid_options):
         per_set: dict[str, list[m.Row]] = {}
         lowered = 0
         for ds in sets:
             decisions, report, _ = decide(approach, ds, labeler, lowering=rule, agreement_band=None)
             per_set[ds.name] = rows_for(ds, decisions)
             lowered += report.columns_lowered
-        pooled = sum(per_set.values(), [])
+        pooled = functools.reduce(operator.iadd, per_set.values(), [])
         rates = {name: _rates(rows) for name, rows in {**per_set, "pooled": pooled}.items()}
         admissible = all(
             rates[n]["sensitive_recall"] >= floor[n]["sensitive_recall"]
@@ -138,13 +164,13 @@ def fit_lowering(
         "grid": grid,
         "chosen_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
     }
+    if not save:
+        return selection
     artifact = load_artifact(model)
     if artifact is None:
         raise ValueError(f"{model} has no calibrator: run `fit` first")
     artifact.lowering = (
-        None
-        if chosen is None
-        else LoweringSpec(**_describe(chosen), selection=selection)
+        None if chosen is None else LoweringSpec(**_describe(chosen), selection=selection)
     )
     if chosen is None:
         artifact.selection["lowering"] = selection

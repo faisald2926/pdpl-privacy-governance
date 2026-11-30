@@ -1,0 +1,69 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "البيانات التي نوفرها للباحثين",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "سيتمكن الباحثون المعتمدون فقط من الوصول",
+    "field": "recipients"
+   },
+   {
+    "quote": "لدمج مجموعات البيانات للأصول",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "الأشخاص المصرح لهم",
+    "field": "access_scope"
+   },
+   {
+    "quote": "المعلومات الشخصية مثل الأسماء والعناوين",
+    "field": "full_name"
+   },
+   {
+    "quote": "الأسماء والعناوين",
+    "field": "street_address"
+   },
+   {
+    "quote": "البيانات التحليلية، مثل حالة التوظيف",
+    "field": "job_info"
+   },
+   {
+    "quote": "بجمع بيانات الصحة والتعليم",
+    "field": "health_condition"
+   },
+   {
+    "quote": "بيانات الصحة والتعليم عن شخص",
+    "field": "education"
+   },
+   {
+    "quote": "أصول بيانات الإعاقة الوطنية",
+    "field": "disability"
+   }
+  ],
+  "purpose_category": "research_statistics",
+  "recipients": [
+   {
+    "name": "Accredited researchers",
+    "role": "other",
+    "country": null
+   }
+  ],
+  "links_datasets_from_different_sources": true,
+  "access_scope": "need_to_know",
+  "data_types": [
+   "full_name",
+   "street_address",
+   "job_info",
+   "health_condition",
+   "education",
+   "disability"
+  ]
+ },
+ "frontier_request": "real_test-0027"
+}

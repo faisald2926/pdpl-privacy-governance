@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "legacy.tmp_import_2019.col_04", "max_hops": 3}}], "seconds": 2.031, "prompt_tokens": 3453, "output_tokens": 39}

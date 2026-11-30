@@ -1,0 +1,1 @@
+{"content": "The `hr.training_records` table could not be found. The closest tables are: `hr.departments`, `hr.dependants`, `hr.employees`, `hr.payroll`, and `hr.performance_reviews`. Please verify the table name or provide additional details.", "tool_calls": [], "seconds": 1.128, "prompt_tokens": 3534, "output_tokens": 54}

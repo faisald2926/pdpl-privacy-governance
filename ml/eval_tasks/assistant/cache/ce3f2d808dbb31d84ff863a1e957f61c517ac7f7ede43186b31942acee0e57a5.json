@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_tables", "arguments": {"min_category": "sensitive", "source": "Rawabi Retail"}}], "seconds": 0.857, "prompt_tokens": 3812, "output_tokens": 30}

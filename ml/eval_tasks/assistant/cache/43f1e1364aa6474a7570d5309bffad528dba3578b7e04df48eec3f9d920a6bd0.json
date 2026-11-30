@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"open_only": true, "overdue_only": false, "activity": "continuously monitors people"}}], "seconds": 1.0, "prompt_tokens": 3443, "output_tokens": 36}

@@ -1,0 +1,48 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "assessment and collection of taxes and duties",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "where the law allows us",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "support the department’s strategic objectives",
+    "field": "controller_type"
+   },
+   {
+    "quote": "customer error and non-compliance",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "learn more about large amounts of data",
+    "field": "large_scale"
+   },
+   {
+    "quote": "use AI to make an automated decision",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "Artificial Intelligence (AI) and machine learning techniques",
+    "field": "new_technology"
+   }
+  ],
+  "purpose_category": "legal_compliance",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "large_scale": true,
+  "automated_decisions": "solely_automated",
+  "new_technology": true
+ },
+ "frontier_request": "real_test-0046"
+}

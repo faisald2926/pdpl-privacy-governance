@@ -1,0 +1,57 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لغرض ضمان وصول رسائل التبرع",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "حسب رغبة المتبرع بإضافتها",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "بيانات اختيارية حسب رغبة المتبرع",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "سيتم جمعها: الاسم",
+    "field": "full_name"
+   },
+   {
+    "quote": "رقم الجوال",
+    "field": "phone"
+   },
+   {
+    "quote": "البريد الالكتروني لغرض إتمام عملية التسجيل",
+    "field": "email"
+   },
+   {
+    "quote": "العمر والجنس بيانات اختيارية",
+    "field": "age"
+   },
+   {
+    "quote": "العمر؛ الجنس",
+    "field": "gender"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_types": [
+   "full_name",
+   "phone",
+   "email",
+   "age",
+   "gender"
+  ]
+ },
+ "frontier_request": "real_test-0008"
+}

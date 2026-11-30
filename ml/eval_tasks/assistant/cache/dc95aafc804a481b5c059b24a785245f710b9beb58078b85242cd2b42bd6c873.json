@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "كيف يتم تحديد الامتثال لنظام حماية البيانات الشخصية في Mizan؟"}}], "seconds": 1.965, "prompt_tokens": 3941, "output_tokens": 37}

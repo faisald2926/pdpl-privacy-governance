@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"category": "personal", "query": "GPS coordinates"}}], "seconds": 14.414, "prompt_tokens": 3446, "output_tokens": 27}

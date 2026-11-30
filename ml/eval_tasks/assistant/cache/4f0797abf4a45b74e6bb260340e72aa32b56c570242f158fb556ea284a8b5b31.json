@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search_columns", "arguments": {"query": "رقم الإقامة"}}], "seconds": 1.695, "prompt_tokens": 3450, "output_tokens": 24}

@@ -1,0 +1,60 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "against the consolidated and integrated terrorist watch list",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "travel records held by TSA",
+    "field": "controller_type"
+   },
+   {
+    "quote": "aviation passengers and certain non-travelers",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "instruct an aircraft operator",
+    "field": "recipients"
+   },
+   {
+    "quote": "retained for seven (7) days",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the automated matching tool",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "the full TSDB or other government databases",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "individuals who are potential or confirmed matches",
+    "field": "criminal_record"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "recipients": [
+   {
+    "name": "Aircraft operators",
+    "role": "independent_controller"
+   }
+  ],
+  "retention_period": "P7D",
+  "automated_decisions": "assistive",
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "criminal_record"
+  ]
+ },
+ "frontier_request": "real_test-0005"
+}

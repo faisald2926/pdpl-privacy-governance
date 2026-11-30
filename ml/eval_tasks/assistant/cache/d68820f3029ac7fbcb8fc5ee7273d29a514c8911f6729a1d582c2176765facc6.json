@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "If the local AI model thinks a column is less sensitive than the rule-based classification, can it downgrade the column?"}}], "seconds": 2.066, "prompt_tokens": 3820, "output_tokens": 42}

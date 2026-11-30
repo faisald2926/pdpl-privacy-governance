@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_domains", "arguments": {"domain": "personal"}}], "seconds": 0.588, "prompt_tokens": 3613, "output_tokens": 19}

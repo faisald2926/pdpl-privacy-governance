@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_sources", "arguments": {"query": ""}}], "seconds": 1.037, "prompt_tokens": 3584, "output_tokens": 18}

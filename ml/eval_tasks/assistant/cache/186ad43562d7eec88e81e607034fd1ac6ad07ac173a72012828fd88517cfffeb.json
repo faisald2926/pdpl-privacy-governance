@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "Rawabi Retail.support.ticket_messages"}}], "seconds": 2.206, "prompt_tokens": 4350, "output_tokens": 24}

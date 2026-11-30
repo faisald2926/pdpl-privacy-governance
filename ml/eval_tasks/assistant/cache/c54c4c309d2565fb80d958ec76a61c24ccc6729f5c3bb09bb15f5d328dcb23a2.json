@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "robi.customers.national_id"}}], "seconds": 1.458, "prompt_tokens": 3460, "output_tokens": 26}

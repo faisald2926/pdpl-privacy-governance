@@ -1,0 +1,42 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "المعلومات التي يقدمها لنا الأفراد",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "الأفراد الذين يتصلون بـ Step Together",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "رقم هاتف المتصل",
+    "field": "phone"
+   },
+   {
+    "quote": "والولاية أو الإقليم",
+    "field": "city_region"
+   },
+   {
+    "quote": "يتم تسجيل جميع المكالمات",
+    "field": "free_text_personal"
+   }
+  ],
+  "data_subject_categories": [
+   "public"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "data_types": [
+   "phone",
+   "city_region",
+   "free_text_personal"
+  ]
+ },
+ "frontier_request": "real_test-0004"
+}

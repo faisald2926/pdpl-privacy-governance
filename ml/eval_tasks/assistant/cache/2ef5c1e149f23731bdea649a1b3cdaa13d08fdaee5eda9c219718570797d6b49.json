@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "Can the local AI model change a column's classification if it thinks it is less sensitive than the rule-based classification?"}}], "seconds": 1.888, "prompt_tokens": 3549, "output_tokens": 42}

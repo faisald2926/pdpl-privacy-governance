@@ -261,7 +261,9 @@ def test_agent_hands_over_when_nothing_supported_is_left() -> None:
             say("There are 12 in hr.payroll."),
         ]
     )
-    answer, _ = run_agent(model, "Where do we keep national IDs?", limits=Limits())
+    answer, _ = run_agent(
+        model, "Where do we keep national IDs?", limits=Limits(planned_lookups=False)
+    )
     assert answer.engine == "fallback"
     assert answer.fallback_reason == "ai_ungrounded"
 
@@ -313,7 +315,12 @@ def test_arguments_are_read_the_way_the_model_meant_them() -> None:
 
 
 def test_empty_activity_lists_name_the_register() -> None:
+    # Words that match no activity do not empty the list (Phase 8): the whole register is
+    # shown, filtered, and the note says that none matched the words.
     data = run_tool(full(), "list_activities", {"query": "zzz", "min_residual_level": "high"}).data
+    assert data["count"] == 2
+    assert "no activity matches the words 'zzz'" in data["note"]
+    data = run_tool(full(), "list_activities", {"owner": "Nobody", "dpia_required": True}).data
     assert data["count"] == 0
     assert "Loyalty analytics" in data["note"]
     data = run_tool(full(), "list_activities", {"query": "loyalty"}).data

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "Can the local AI model change the sensitivity category of a column?"}}], "seconds": 0.847, "prompt_tokens": 3565, "output_tokens": 32}

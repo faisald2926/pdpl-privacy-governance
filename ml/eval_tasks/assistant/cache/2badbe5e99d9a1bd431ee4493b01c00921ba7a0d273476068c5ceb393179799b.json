@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "App personalisation"}}], "seconds": 0.852, "prompt_tokens": 3446, "output_tokens": 23}

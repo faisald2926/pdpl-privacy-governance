@@ -1,0 +1,1 @@
+{"content": "There is no join path between `legacy.customers_2015` and `crm.customers` within the catalog's declared or inferred relationships.", "tool_calls": [], "seconds": 1.686, "prompt_tokens": 3900, "output_tokens": 32}

@@ -1,0 +1,73 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "لغرض إتمام عملية التسجيل",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "البيانات الشخصية للمتبرع",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "من خلال تعبئة متطلبات إنشاء الحساب",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "في خوادم مركز المعلومات الوطني",
+    "field": "recipients"
+   },
+   {
+    "quote": "داخل المملكة العربية السعودية",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "بإتلاف البيانات خلال (خمس سنوات)",
+    "field": "retention_period"
+   },
+   {
+    "quote": "متطلبات إنشاء الحساب الاسم",
+    "field": "full_name"
+   },
+   {
+    "quote": "البريد الالكتروني ورقم الجوال",
+    "field": "email"
+   },
+   {
+    "quote": "بتعبئة خانة رقم الجوال",
+    "field": "phone"
+   },
+   {
+    "quote": "خانة أبقني على إطلاع",
+    "field": "consent_or_preference"
+   }
+  ],
+  "purpose_category": "account_management",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "National Information Center (مركز المعلومات الوطني)",
+    "role": "processor",
+    "country": "SA"
+   }
+  ],
+  "transfers_outside_ksa": false,
+  "retention_period": "P5Y",
+  "data_types": [
+   "full_name",
+   "email",
+   "phone",
+   "consent_or_preference"
+  ]
+ },
+ "frontier_request": "real_test-0016"
+}

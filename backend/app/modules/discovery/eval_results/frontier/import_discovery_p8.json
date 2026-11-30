@@ -1,0 +1,14 @@
+{
+ "requests": 177,
+ "valid": 177,
+ "malformed": 0,
+ "missing": 0,
+ "columns_requested": 936,
+ "columns_answered": 936,
+ "malformed_ids": [],
+ "missing_ids": [],
+ "partial_ids": [],
+ "imported_at": "2026-11-29T16:13:13",
+ "exported_at": "2026-11-29T16:04:47",
+ "files": 18
+}

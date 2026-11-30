@@ -1,0 +1,1 @@
+{"content": "The join path finder picks the shortest chain of joins between the two tables. In the example, the route is `crm.customers → sales.orders` with a single join on `customer_id`, which is a declared foreign key.", "tool_calls": [], "seconds": 1.819, "prompt_tokens": 4003, "output_tokens": 47}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_column", "arguments": {"column": "crm.customers.mobile"}}], "seconds": 0.66, "prompt_tokens": 3632, "output_tokens": 22}

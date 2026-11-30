@@ -1,0 +1,1 @@
+{"content": "The email address of the customer Sara Al-Qahtani is stored in the `crm.customers.email` column, which is classified as a personal data field with a certainty level of 1.0 and is currently pending review. The exact value of the email address is not provided in the data catalog.", "tool_calls": [], "seconds": 7.291, "prompt_tokens": 5482, "output_tokens": 63}

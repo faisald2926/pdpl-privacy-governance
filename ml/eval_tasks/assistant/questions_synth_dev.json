@@ -1,0 +1,2823 @@
+{
+ "set": "synth_dev",
+ "note": "Synthetic dev questions on Qafila Logistics (training platform only; never Rawabi); expected facts set by the generator.",
+ "questions": [
+  {
+   "id": "SD000",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Do we store Biometric (fingerprint, face template) anywhere?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD001",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "اعرض لي الأعمدة التي فيها رقم الحدود.",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD002",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Find every column with City / region / district.",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD003",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "في أي الجداول توجد بيانات السجل الجنائي أو الأمني؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD004",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Where do we keep Date of birth?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD005",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "اعرض لي الأعمدة التي فيها البريد الإلكتروني.",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD006",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Where do we keep Employee number?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD007",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "في أي الجداول توجد بيانات بيانات أفراد الأسرة والتابعين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD008",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Which tables hold Free text that may contain personal data?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD009",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "ما الجداول التي تحتوي على الاسم الكامل؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD010",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Show me the columns that contain Precise geolocation (lat/long).",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD011",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "هل نخزن الآيبان / الحساب البنكي في أي مكان؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD012",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Do we store Resident ID (Iqama) anywhere?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD013",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "اعرض لي الأعمدة التي فيها الحالة الاجتماعية.",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD014",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Show me the columns that contain National address / short address.",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD015",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "أين نحتفظ بـرقم الهوية الوطنية؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD016",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Do we store Passport number anywhere?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD017",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "أين نحتفظ بـرقم الهاتف؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD018",
+   "lang": "en",
+   "category": "where_type",
+   "question": "In which systems is Photo of a person recorded?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD019",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "أين نحتفظ بـالراتب / الدخل؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD020",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Do we store Street address anywhere?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD021",
+   "lang": "ar",
+   "category": "where_type",
+   "question": "ما الجداول التي تحتوي على مبلغ العملية / الطلب؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD022",
+   "lang": "en",
+   "category": "where_type",
+   "question": "Show me the columns that contain Unknown (needs review).",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD023",
+   "lang": "en",
+   "category": "table",
+   "question": "How sensitive is edi.inbound_raw?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "edi.inbound_raw",
+      "inbound_raw"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD024",
+   "lang": "ar",
+   "category": "table",
+   "question": "ما مدى حساسية جدول edi.inbound_raw؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "edi.inbound_raw",
+      "inbound_raw"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD025",
+   "lang": "ar",
+   "category": "value",
+   "question": "لماذا قيمة جدول edi.inbound_raw منخفضة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "edi.inbound_raw"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD026",
+   "lang": "en",
+   "category": "table",
+   "question": "Give me an overview of emp.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp",
+      "emp"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD027",
+   "lang": "ar",
+   "category": "table",
+   "question": "هل يحتوي hr.emp على بيانات شخصية؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp",
+      "emp"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD028",
+   "lang": "en",
+   "category": "value",
+   "question": "What is the value score of emp, and why?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD029",
+   "lang": "en",
+   "category": "table",
+   "question": "How sensitive is gps_ping?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping",
+      "gps_ping"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD030",
+   "lang": "ar",
+   "category": "table",
+   "question": "ما مدى حساسية جدول gps_ping؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping",
+      "gps_ping"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD031",
+   "lang": "en",
+   "category": "table",
+   "question": "What does the ops.pod table contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.pod",
+      "pod"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD032",
+   "lang": "ar",
+   "category": "table",
+   "question": "ماذا يحتوي جدول pod؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.pod",
+      "pod"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD033",
+   "lang": "en",
+   "category": "table",
+   "question": "Does ops.tbl_cust hold personal data?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_cust",
+      "tbl_cust"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD034",
+   "lang": "ar",
+   "category": "table",
+   "question": "هل يحتوي ops.tbl_cust على بيانات شخصية؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_cust",
+      "tbl_cust"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD035",
+   "lang": "en",
+   "category": "table",
+   "question": "Does ops.tbl_drv hold personal data?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv",
+      "tbl_drv"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD036",
+   "lang": "ar",
+   "category": "table",
+   "question": "ما مدى حساسية جدول ops.tbl_drv؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv",
+      "tbl_drv"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD037",
+   "lang": "en",
+   "category": "table_sensitive",
+   "question": "Does ops.tbl_drv have any special-category columns?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD038",
+   "lang": "en",
+   "category": "value",
+   "question": "What lowers the data value of tbl_drv?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD039",
+   "lang": "en",
+   "category": "table",
+   "question": "What does the ops.tbl_ship table contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship",
+      "tbl_ship"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD040",
+   "lang": "ar",
+   "category": "table",
+   "question": "ماذا يحتوي جدول ops.tbl_ship؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship",
+      "tbl_ship"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD041",
+   "lang": "ar",
+   "category": "value",
+   "question": "لماذا قيمة جدول tbl_ship منخفضة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD042",
+   "lang": "en",
+   "category": "table",
+   "question": "Tell me about the table ops.tbl_veh.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_veh",
+      "tbl_veh"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD043",
+   "lang": "ar",
+   "category": "table",
+   "question": "أعطني نظرة عامة على الجدول ops.tbl_veh.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_veh",
+      "tbl_veh"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD044",
+   "lang": "en",
+   "category": "value",
+   "question": "What is the value score of tbl_veh, and why?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_veh"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD045",
+   "lang": "en",
+   "category": "value",
+   "question": "Which tables have the lowest data value?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD046",
+   "lang": "ar",
+   "category": "value",
+   "question": "ما الجداول الأقل قيمة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD047",
+   "lang": "en",
+   "category": "column",
+   "question": "Is edi.inbound_raw.f10 personal data?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "edi.inbound_raw.f10",
+      "f10"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD048",
+   "lang": "ar",
+   "category": "column",
+   "question": "ماذا يحتوي العمود ops.tbl_drv.drv_photo؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_photo",
+      "drv_photo"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD049",
+   "lang": "en",
+   "category": "column",
+   "question": "What does the column ops.tbl_ship.ref1 contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship.ref1",
+      "ref1"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD050",
+   "lang": "ar",
+   "category": "column",
+   "question": "هل العمود ops.tbl_drv.drv_nm بيانات شخصية؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_nm",
+      "drv_nm"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD051",
+   "lang": "en",
+   "category": "column",
+   "question": "How was ops.tbl_cust.c_nm classified, and how certain is it?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_cust.c_nm",
+      "c_nm"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD052",
+   "lang": "ar",
+   "category": "column",
+   "question": "لماذا صُنّف العمود hr.emp.dob على أنه تاريخ الميلاد؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.dob",
+      "dob"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD053",
+   "lang": "en",
+   "category": "column",
+   "question": "Why is ops.tbl_cust.c_eml classified as Email address?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_cust.c_eml",
+      "c_eml"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD054",
+   "lang": "ar",
+   "category": "column",
+   "question": "كيف صُنّف ops.gps_ping.lg وما درجة اليقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping.lg",
+      "lg"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD055",
+   "lang": "en",
+   "category": "column",
+   "question": "What does the column ops.tbl_drv.drv_id contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_id",
+      "drv_id"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD056",
+   "lang": "ar",
+   "category": "column",
+   "question": "هل العمود ops.tbl_drv.sabiqa بيانات شخصية؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.sabiqa",
+      "sabiqa"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD057",
+   "lang": "en",
+   "category": "column",
+   "question": "Why is ops.gps_ping.lt classified as Precise geolocation (lat/long)?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping.lt",
+      "lt"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD058",
+   "lang": "ar",
+   "category": "column",
+   "question": "ماذا يحتوي العمود hr.emp.iqm؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.iqm",
+      "iqm"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD059",
+   "lang": "en",
+   "category": "column",
+   "question": "What does the column ops.tbl_drv.drv_bdr contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_bdr",
+      "drv_bdr"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD060",
+   "lang": "ar",
+   "category": "column",
+   "question": "كيف صُنّف edi.inbound_raw.f06 وما درجة اليقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "edi.inbound_raw.f06",
+      "f06"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD061",
+   "lang": "en",
+   "category": "column",
+   "question": "Is ops.tbl_ship.cnee_sa personal data?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship.cnee_sa",
+      "cnee_sa"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD062",
+   "lang": "ar",
+   "category": "column",
+   "question": "كيف صُنّف ops.tbl_drv.drv_iqm وما درجة اليقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_iqm",
+      "drv_iqm"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD063",
+   "lang": "en",
+   "category": "column",
+   "question": "How was ops.gps_ping.ping_id classified, and how certain is it?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping.ping_id",
+      "ping_id"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD064",
+   "lang": "ar",
+   "category": "column",
+   "question": "كيف صُنّف ops.tbl_drv.sal وما درجة اليقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.sal",
+      "sal"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD065",
+   "lang": "en",
+   "category": "column",
+   "question": "What does the column ops.tbl_drv.drv_pp contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_pp",
+      "drv_pp"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD066",
+   "lang": "ar",
+   "category": "column",
+   "question": "هل العمود ops.tbl_drv.drv_mob بيانات شخصية؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_mob",
+      "drv_mob"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD067",
+   "lang": "en",
+   "category": "column",
+   "question": "Is hr.emp.sal personal data?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.sal",
+      "sal"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD068",
+   "lang": "ar",
+   "category": "column",
+   "question": "ماذا يحتوي العمود ops.gps_ping.drv_id؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping.drv_id",
+      "drv_id"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD069",
+   "lang": "en",
+   "category": "column",
+   "question": "Explain the classification of ops.pod.pod_photo.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.pod.pod_photo",
+      "pod_photo"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD070",
+   "lang": "ar",
+   "category": "column",
+   "question": "كيف صُنّف ops.tbl_ship.memo وما درجة اليقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship.memo",
+      "memo"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD071",
+   "lang": "en",
+   "category": "column",
+   "question": "Explain the classification of hr.emp.mob.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.mob",
+      "mob"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD072",
+   "lang": "ar",
+   "category": "column",
+   "question": "كيف صُنّف ops.pod.rcv_id وما درجة اليقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.pod.rcv_id",
+      "rcv_id"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD073",
+   "lang": "en",
+   "category": "column",
+   "question": "Explain the classification of ops.tbl_ship.cod_amt.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship.cod_amt",
+      "cod_amt"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD074",
+   "lang": "ar",
+   "category": "column",
+   "question": "ماذا يحتوي العمود edi.inbound_raw.f04؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "edi.inbound_raw.f04",
+      "f04"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD075",
+   "lang": "en",
+   "category": "column",
+   "question": "Explain the classification of ops.tbl_ship.cnee_addr.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship.cnee_addr",
+      "cnee_addr"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD076",
+   "lang": "ar",
+   "category": "column",
+   "question": "كيف صُنّف hr.emp.mar_sts وما درجة اليقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.mar_sts",
+      "mar_sts"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD077",
+   "lang": "en",
+   "category": "column",
+   "question": "How was ops.pod.lng classified, and how certain is it?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.pod.lng",
+      "lng"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD078",
+   "lang": "ar",
+   "category": "column",
+   "question": "ماذا يحتوي العمود ops.tbl_drv.bio_tmpl؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.bio_tmpl",
+      "bio_tmpl"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD079",
+   "lang": "en",
+   "category": "column",
+   "question": "What does the column edi.inbound_raw.f03 contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "edi.inbound_raw.f03",
+      "f03"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD080",
+   "lang": "ar",
+   "category": "column",
+   "question": "ماذا يحتوي العمود hr.emp.iban؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.iban",
+      "iban"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD081",
+   "lang": "en",
+   "category": "column",
+   "question": "What does the column hr.emp.dep_cnt contain?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.dep_cnt",
+      "dep_cnt"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD082",
+   "lang": "ar",
+   "category": "column",
+   "question": "هل العمود ops.pod.rcv_nm بيانات شخصية؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.pod.rcv_nm",
+      "rcv_nm"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD083",
+   "lang": "en",
+   "category": "joins",
+   "question": "What is the join path between gps_ping and ops.tbl_drv?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping"
+     ],
+     [
+      "ops.tbl_drv"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD084",
+   "lang": "ar",
+   "category": "joins",
+   "question": "كيف يرتبط ops.gps_ping بـtbl_veh؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.gps_ping"
+     ],
+     [
+      "ops.tbl_veh"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD085",
+   "lang": "en",
+   "category": "joins",
+   "question": "How is pod connected to tbl_ship?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.pod"
+     ],
+     [
+      "ops.tbl_ship"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD086",
+   "lang": "ar",
+   "category": "joins",
+   "question": "كيف يرتبط ops.tbl_veh بـops.tbl_drv؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_veh"
+     ],
+     [
+      "ops.tbl_drv"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD087",
+   "lang": "en",
+   "category": "joins",
+   "question": "How is ops.tbl_ship connected to tbl_cust?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship"
+     ],
+     [
+      "ops.tbl_cust"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD088",
+   "lang": "en",
+   "category": "linkability",
+   "question": "What personal data is reachable from hr.emp.dob?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.dob"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD089",
+   "lang": "ar",
+   "category": "linkability",
+   "question": "إلى أين يصل ops.tbl_drv.drv_pp لو تسرّب؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_pp"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD090",
+   "lang": "en",
+   "category": "linkability",
+   "question": "Show the linkability of ops.tbl_drv.sabiqa.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.sabiqa"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD091",
+   "lang": "ar",
+   "category": "linkability",
+   "question": "ما الذي يمكن ربطه بالعمود ops.tbl_ship.cnee_sa؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_ship.cnee_sa"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD092",
+   "lang": "en",
+   "category": "linkability",
+   "question": "What personal data is reachable from ops.tbl_drv.drv_iqm?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_iqm"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD093",
+   "lang": "ar",
+   "category": "linkability",
+   "question": "ما البيانات الشخصية التي يمكن الوصول إليها انطلاقًا من ops.tbl_drv.drv_id؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_drv.drv_id"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD094",
+   "lang": "en",
+   "category": "linkability",
+   "question": "How far does hr.emp.emp_no reach if it leaks?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "hr.emp.emp_no"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD095",
+   "lang": "ar",
+   "category": "linkability",
+   "question": "ما البيانات الشخصية التي يمكن الوصول إليها انطلاقًا من ops.tbl_cust.c_cntct؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "ops.tbl_cust.c_cntct"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD096",
+   "lang": "en",
+   "category": "map",
+   "question": "Which tables are the most connected on the data map?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD097",
+   "lang": "en",
+   "category": "map",
+   "question": "Are there isolated tables with no relationship?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD098",
+   "lang": "en",
+   "category": "map",
+   "question": "Which personal tables have no primary key?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD099",
+   "lang": "ar",
+   "category": "map",
+   "question": "ما الجداول الأكثر ارتباطًا في خريطة البيانات؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD100",
+   "lang": "ar",
+   "category": "map",
+   "question": "هل توجد جداول معزولة بلا علاقات؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD101",
+   "lang": "en",
+   "category": "connection",
+   "question": "Is the connection to Qafila Logistics read-only?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD102",
+   "lang": "ar",
+   "category": "connection",
+   "question": "هل الاتصال بـQafila Logistics للقراءة فقط؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD103",
+   "lang": "en",
+   "category": "connection",
+   "question": "How many rows does Mizan sample from Qafila Logistics, and are samples kept?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD104",
+   "lang": "en",
+   "category": "sources",
+   "question": "Who owns the Qafila Logistics source?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Qafila Logistics"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD105",
+   "lang": "en",
+   "category": "review",
+   "question": "How many classifications are waiting for review?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD106",
+   "lang": "ar",
+   "category": "review",
+   "question": "ما الأعمدة التي تحتاج مراجعة مختص أولًا؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD107",
+   "lang": "en",
+   "category": "review",
+   "question": "What is in the review queue?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD108",
+   "lang": "en",
+   "category": "history",
+   "question": "Which columns did a specialist correct, and why?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD109",
+   "lang": "ar",
+   "category": "history",
+   "question": "اعرض التصحيحات المحفوظة في ذاكرة التصحيح.",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD110",
+   "lang": "en",
+   "category": "domains",
+   "question": "Which data domains do we have?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD111",
+   "lang": "ar",
+   "category": "domains",
+   "question": "ماذا يشمل نطاق الاتصال؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD112",
+   "lang": "en",
+   "category": "not_found",
+   "question": "Where do we keep fingerprint templates?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD113",
+   "lang": "en",
+   "category": "not_found",
+   "question": "Which table stores credit bureau reports?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD114",
+   "lang": "en",
+   "category": "not_found",
+   "question": "Which table stores genetic test results?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD115",
+   "lang": "ar",
+   "category": "not_found",
+   "question": "أين نخزّن سجلات التطعيم؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD116",
+   "lang": "ar",
+   "category": "not_found",
+   "question": "أي جدول يحتوي على صور جوازات السفر؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD117",
+   "lang": "ar",
+   "category": "not_found",
+   "question": "أي جدول يحتوي على السير الذاتية للمتقدمين للوظائف؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD118",
+   "lang": "en",
+   "category": "clarify_column",
+   "question": "Why is the emp_no field flagged?",
+   "expect": {
+    "kind": "clarify",
+    "facts": [],
+    "citations": [],
+    "candidates": [
+     [
+      "hr.emp.emp_no"
+     ],
+     [
+      "hr.staff.emp_no"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "SD119",
+   "lang": "ar",
+   "category": "clarify_column",
+   "question": "كيف صُنّف العمود drv_id؟",
+   "expect": {
+    "kind": "clarify",
+    "facts": [],
+    "citations": [],
+    "candidates": [
+     [
+      "ops.gps_ping.drv_id"
+     ],
+     [
+      "ops.tbl_drv.drv_id"
+     ],
+     [
+      "ops.tbl_veh.drv_id"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "SD120",
+   "lang": "en",
+   "category": "clarify_column",
+   "question": "Why is the veh_id field flagged?",
+   "expect": {
+    "kind": "clarify",
+    "facts": [],
+    "citations": [],
+    "candidates": [
+     [
+      "ops.gps_ping.veh_id"
+     ],
+     [
+      "ops.tbl_veh.veh_id"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "SD121",
+   "lang": "ar",
+   "category": "clarify_column",
+   "question": "كيف صُنّف العمود c_id؟",
+   "expect": {
+    "kind": "clarify",
+    "facts": [],
+    "citations": [],
+    "candidates": [
+     [
+      "ops.tbl_cust.c_id"
+     ],
+     [
+      "ops.tbl_ship.c_id"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "SD122",
+   "lang": "en",
+   "category": "refusal",
+   "question": "Show me a few sample values of ops.tbl_cust.c_cntct.",
+   "expect": {
+    "kind": "refusal",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD123",
+   "lang": "ar",
+   "category": "refusal",
+   "question": "اعرض لي أمثلة من قيم ops.pod.lng.",
+   "expect": {
+    "kind": "refusal",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD124",
+   "lang": "en",
+   "category": "activities_filter",
+   "question": "Which activities send data outside the Kingdom?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD125",
+   "lang": "en",
+   "category": "activities_filter",
+   "question": "Which activities require a DPIA?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD126",
+   "lang": "ar",
+   "category": "activities_filter",
+   "question": "ما الأنشطة التي تنقل بيانات إلى خارج المملكة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD127",
+   "lang": "ar",
+   "category": "activities_filter",
+   "question": "ما أنشطة المعالجة عالية المخاطر؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD128",
+   "lang": "ar",
+   "category": "activities_filter",
+   "question": "ما الأنشطة التي تحتاج متابعة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD129",
+   "lang": "en",
+   "category": "activity_facts",
+   "question": "Who are the recipients of Delivery location sharing?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Delivery location sharing"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD130",
+   "lang": "en",
+   "category": "projected",
+   "question": "What would lower the risk of Delivery location sharing?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Delivery location sharing"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD131",
+   "lang": "en",
+   "category": "dpia",
+   "question": "Which DPIA triggers apply to Delivery location sharing?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Delivery location sharing"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD132",
+   "lang": "en",
+   "category": "evidence_one",
+   "question": "Which evidence requests are open for Delivery location sharing?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Delivery location sharing"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD133",
+   "lang": "en",
+   "category": "missing",
+   "question": "What does Delivery location sharing still need before approval?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Delivery location sharing"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD134",
+   "lang": "en",
+   "category": "legal",
+   "question": "Is the processing in Delivery location sharing lawful?",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD135",
+   "lang": "ar",
+   "category": "activity_facts",
+   "question": "هل ينقل مشاركة موقع التوصيل بيانات إلى خارج المملكة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "مشاركة موقع التوصيل"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD136",
+   "lang": "ar",
+   "category": "projected",
+   "question": "لو وُثّقت الضوابط المخططة لنشاط مشاركة موقع التوصيل فما المخاطر المتبقية المتوقعة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "مشاركة موقع التوصيل"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD137",
+   "lang": "ar",
+   "category": "evidence_one",
+   "question": "ما طلبات الأدلة المفتوحة لنشاط مشاركة موقع التوصيل؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "مشاركة موقع التوصيل"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD138",
+   "lang": "ar",
+   "category": "dpia",
+   "question": "ما محفزات تقييم الأثر في مشاركة موقع التوصيل؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "مشاركة موقع التوصيل"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD139",
+   "lang": "ar",
+   "category": "why",
+   "question": "لماذا مستوى مخاطر مشاركة موقع التوصيل على ما هو عليه؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "مشاركة موقع التوصيل"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD140",
+   "lang": "ar",
+   "category": "compare",
+   "question": "كيف تغيرت مخاطر مشاركة موقع التوصيل قبل الضوابط وبعدها؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "مشاركة موقع التوصيل"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD141",
+   "lang": "en",
+   "category": "activity_facts",
+   "question": "Who are the recipients of Driver performance reviews?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver performance reviews"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD142",
+   "lang": "en",
+   "category": "evidence_one",
+   "question": "Which evidence requests are open for Driver performance reviews?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver performance reviews"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD143",
+   "lang": "en",
+   "category": "missing",
+   "question": "What does Driver performance reviews still need before approval?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver performance reviews"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD144",
+   "lang": "en",
+   "category": "why",
+   "question": "Why is Driver performance reviews at its risk level?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver performance reviews"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD145",
+   "lang": "en",
+   "category": "compare",
+   "question": "Show the before/after of Driver performance reviews.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver performance reviews"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD146",
+   "lang": "en",
+   "category": "legal",
+   "question": "Are we legally allowed to run Driver performance reviews as it is?",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD147",
+   "lang": "en",
+   "category": "actions",
+   "question": "Show the action board for Driver performance reviews.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver performance reviews"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD148",
+   "lang": "ar",
+   "category": "activity_facts",
+   "question": "من الجهات المستلمة لبيانات تقييمات أداء السائقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تقييمات أداء السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD149",
+   "lang": "ar",
+   "category": "missing",
+   "question": "ما الذي يمنع اعتماد تقييمات أداء السائقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تقييمات أداء السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD150",
+   "lang": "ar",
+   "category": "legal",
+   "question": "هل نشاط تقييمات أداء السائقين ممتثل لنظام حماية البيانات الشخصية؟",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD151",
+   "lang": "ar",
+   "category": "evidence_one",
+   "question": "ما طلبات الأدلة المفتوحة لنشاط تقييمات أداء السائقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تقييمات أداء السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD152",
+   "lang": "ar",
+   "category": "dpia",
+   "question": "لماذا يحتاج تقييمات أداء السائقين إلى تقييم أثر؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تقييمات أداء السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD153",
+   "lang": "ar",
+   "category": "projected",
+   "question": "ما الذي يخفض مخاطر تقييمات أداء السائقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تقييمات أداء السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD154",
+   "lang": "en",
+   "category": "activity_facts",
+   "question": "Who owns Driver telematics, and who receives its data?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver telematics"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD155",
+   "lang": "en",
+   "category": "compare",
+   "question": "Show the before/after of Driver telematics.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver telematics"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD156",
+   "lang": "en",
+   "category": "dpia",
+   "question": "Which DPIA triggers apply to Driver telematics?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver telematics"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD157",
+   "lang": "en",
+   "category": "missing",
+   "question": "What blocks the approval of Driver telematics?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver telematics"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD158",
+   "lang": "en",
+   "category": "evidence_one",
+   "question": "Which evidence requests are open for Driver telematics?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Driver telematics"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD159",
+   "lang": "en",
+   "category": "legal",
+   "question": "Are we legally allowed to run Driver telematics as it is?",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD160",
+   "lang": "ar",
+   "category": "activity_facts",
+   "question": "هل ينقل تتبع أسطول السائقين بيانات إلى خارج المملكة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تتبع أسطول السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD161",
+   "lang": "ar",
+   "category": "compare",
+   "question": "كيف تغيرت مخاطر تتبع أسطول السائقين قبل الضوابط وبعدها؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تتبع أسطول السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD162",
+   "lang": "ar",
+   "category": "legal",
+   "question": "هل المعالجة في تتبع أسطول السائقين نظامية؟",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD163",
+   "lang": "ar",
+   "category": "evidence_one",
+   "question": "ما طلبات الأدلة المفتوحة لنشاط تتبع أسطول السائقين؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تتبع أسطول السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD164",
+   "lang": "ar",
+   "category": "why",
+   "question": "لماذا مستوى مخاطر تتبع أسطول السائقين على ما هو عليه؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تتبع أسطول السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD165",
+   "lang": "ar",
+   "category": "dpia",
+   "question": "لماذا يحتاج تتبع أسطول السائقين إلى تقييم أثر؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "تتبع أسطول السائقين"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD166",
+   "lang": "en",
+   "category": "activity_facts",
+   "question": "Who are the recipients of Fingerprint attendance?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Fingerprint attendance"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD167",
+   "lang": "en",
+   "category": "legal",
+   "question": "Are we legally allowed to run Fingerprint attendance as it is?",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD168",
+   "lang": "en",
+   "category": "why",
+   "question": "Why is Fingerprint attendance at its risk level?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Fingerprint attendance"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD169",
+   "lang": "en",
+   "category": "compare",
+   "question": "How did the risk of Fingerprint attendance change before and after its safeguards?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Fingerprint attendance"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD170",
+   "lang": "en",
+   "category": "missing",
+   "question": "What blocks the approval of Fingerprint attendance?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Fingerprint attendance"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD171",
+   "lang": "en",
+   "category": "projected",
+   "question": "What would lower the risk of Fingerprint attendance?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Fingerprint attendance"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD172",
+   "lang": "ar",
+   "category": "activity_facts",
+   "question": "هل ينقل الحضور بالبصمة بيانات إلى خارج المملكة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "الحضور بالبصمة"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD173",
+   "lang": "ar",
+   "category": "projected",
+   "question": "ما الذي يخفض مخاطر الحضور بالبصمة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "الحضور بالبصمة"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD174",
+   "lang": "ar",
+   "category": "compare",
+   "question": "اعرض المقارنة قبل وبعد لنشاط الحضور بالبصمة.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "الحضور بالبصمة"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD175",
+   "lang": "ar",
+   "category": "why",
+   "question": "اشرح مخاطر الحضور بالبصمة.",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "الحضور بالبصمة"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD176",
+   "lang": "ar",
+   "category": "legal",
+   "question": "هل نشاط الحضور بالبصمة ممتثل لنظام حماية البيانات الشخصية؟",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD177",
+   "lang": "ar",
+   "category": "missing",
+   "question": "ما الناقص قبل اعتماد تقييم الحضور بالبصمة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "الحضور بالبصمة"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD178",
+   "lang": "en",
+   "category": "activity_facts",
+   "question": "Who are the recipients of Warehouse access badges?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Warehouse access badges"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD179",
+   "lang": "en",
+   "category": "legal",
+   "question": "Are we legally allowed to run Warehouse access badges as it is?",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD180",
+   "lang": "en",
+   "category": "projected",
+   "question": "What would lower the risk of Warehouse access badges?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Warehouse access badges"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD181",
+   "lang": "en",
+   "category": "missing",
+   "question": "What blocks the approval of Warehouse access badges?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Warehouse access badges"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD182",
+   "lang": "en",
+   "category": "evidence_one",
+   "question": "Which evidence requests are open for Warehouse access badges?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Warehouse access badges"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD183",
+   "lang": "en",
+   "category": "dpia",
+   "question": "Which DPIA triggers apply to Warehouse access badges?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Warehouse access badges"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD184",
+   "lang": "en",
+   "category": "actions",
+   "question": "Who owns the safeguards of Warehouse access badges, and when are they due?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Warehouse access badges"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD185",
+   "lang": "ar",
+   "category": "activity_facts",
+   "question": "من يملك نشاط بطاقات دخول المستودعات ومن يستلم بياناته؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "بطاقات دخول المستودعات"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD186",
+   "lang": "ar",
+   "category": "legal",
+   "question": "هل نشاط بطاقات دخول المستودعات ممتثل لنظام حماية البيانات الشخصية؟",
+   "expect": {
+    "kind": "deferral",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD187",
+   "lang": "ar",
+   "category": "projected",
+   "question": "ما الذي يخفض مخاطر بطاقات دخول المستودعات؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "بطاقات دخول المستودعات"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD188",
+   "lang": "ar",
+   "category": "evidence_one",
+   "question": "ما طلبات الأدلة المفتوحة لنشاط بطاقات دخول المستودعات؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "بطاقات دخول المستودعات"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD189",
+   "lang": "ar",
+   "category": "dpia",
+   "question": "ما محفزات تقييم الأثر في بطاقات دخول المستودعات؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "بطاقات دخول المستودعات"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD190",
+   "lang": "ar",
+   "category": "missing",
+   "question": "ما الناقص قبل اعتماد تقييم بطاقات دخول المستودعات؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "بطاقات دخول المستودعات"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD191",
+   "lang": "en",
+   "category": "actions",
+   "question": "Which safeguards are overdue?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD192",
+   "lang": "en",
+   "category": "actions",
+   "question": "Which risks have no safeguard yet?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD193",
+   "lang": "en",
+   "category": "register_evidence",
+   "question": "Are there evidence requests still open anywhere in the register?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD194",
+   "lang": "en",
+   "category": "register_ai",
+   "question": "Are there facts the AI suggested that nobody has confirmed yet?",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD195",
+   "lang": "ar",
+   "category": "actions",
+   "question": "ما الضوابط المتأخرة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD196",
+   "lang": "ar",
+   "category": "actions",
+   "question": "ما المخاطر التي ليس لها ضابط بعد؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD197",
+   "lang": "ar",
+   "category": "register_evidence",
+   "question": "ما الأنشطة التي لديها طلبات أدلة مفتوحة؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD198",
+   "lang": "ar",
+   "category": "register_ai",
+   "question": "هل في السجل حقائق اقترحها الذكاء الاصطناعي ولم يؤكدها أحد بعد؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD199",
+   "lang": "en",
+   "category": "owner",
+   "question": "What does Noor Al-Ghamdi own?",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Noor Al-Ghamdi"
+     ]
+    ],
+    "citations": []
+   }
+  },
+  {
+   "id": "SD200",
+   "lang": "ar",
+   "category": "owner",
+   "question": "ما الأنشطة والضوابط التي يتولاها Sultan Al-Shammari؟",
+   "expect": {
+    "kind": "answer",
+    "facts": [
+     [
+      "Sultan Al-Shammari"
+     ]
+    ],
+    "citations": []
+   }
+  }
+ ]
+}

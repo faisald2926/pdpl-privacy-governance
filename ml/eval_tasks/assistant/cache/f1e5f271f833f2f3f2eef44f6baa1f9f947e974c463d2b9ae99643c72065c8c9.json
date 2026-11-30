@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "suppliers.contact_email", "max_hops": 3}}], "seconds": 1.022, "prompt_tokens": 3462, "output_tokens": 31}

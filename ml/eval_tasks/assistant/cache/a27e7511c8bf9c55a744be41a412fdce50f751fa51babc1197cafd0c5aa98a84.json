@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "ما الذي يحفظه أثر من بيانات أنظمتنا، وما الذي لا يحفظه أبداً؟"}}], "seconds": 0.864, "prompt_tokens": 4470, "output_tokens": 42}

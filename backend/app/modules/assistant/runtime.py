@@ -16,7 +16,7 @@ from app.core.config import Settings
 from app.core.i18n import l10n
 from app.core.settings_store import get_value, load_platform_settings, set_value
 from app.modules.assistant.agent import Limits
-from app.modules.assistant.llm import ChatModel, OllamaChatModel
+from app.modules.assistant.llm import ChatModel, chat_model_for
 
 DEFAULT_MODEL = "qwen3:8b"
 SETTINGS_KEY = "assistant.settings"
@@ -83,7 +83,8 @@ ModelFactory = Callable[[str, str], ChatModel]
 
 
 def _ollama(base_url: str, model: str) -> ChatModel:
-    return OllamaChatModel(base_url, model)
+    # The fine-tuned assistant models get the client that renders their training format.
+    return chat_model_for(base_url, model)
 
 
 _factory: ModelFactory = _ollama

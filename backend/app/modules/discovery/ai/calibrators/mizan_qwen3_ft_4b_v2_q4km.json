@@ -1,0 +1,2052 @@
+{
+  "kind": "isotonic",
+  "model": "mizan-qwen3-ft:4b-v2-q4km",
+  "task": "discovery.classify_column",
+  "x": [
+    0.0,
+    0.745026,
+    0.746053,
+    0.771429,
+    0.8,
+    0.95,
+    0.99
+  ],
+  "y": [
+    0.2366412213740458,
+    0.2366412213740458,
+    0.5,
+    0.5,
+    0.592593,
+    0.9956521739130435,
+    1.0
+  ],
+  "n_samples": 535,
+  "ai_strength": 0.9,
+  "category_policy": "type",
+  "prompt_version": "discovery.classify_column/v1",
+  "fitted_on": [
+    "gold_dev",
+    "qafila_logistics",
+    "public_real_dev"
+  ],
+  "fitted_at": "2026-11-30T03:46:39",
+  "selection": {
+    "criterion": "train/dev PDPL accuracy, then type accuracy, then fewer over-flags, then the earlier entry",
+    "chosen": {
+      "policy": "type",
+      "strength": 0.9,
+      "pdpl_accuracy": 0.5626,
+      "type_accuracy": 0.4991,
+      "over_flag_rate": 0.5649,
+      "sensitive_recall": 0.9,
+      "personal_or_sensitive_recall": 0.9296,
+      "review_share": 0.9589,
+      "ece_train_dev": 0.097
+    },
+    "grid": [
+      {
+        "policy": "stated",
+        "strength": 0.4,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4748,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9346,
+        "ece_train_dev": 0.1543
+      },
+      {
+        "policy": "stated",
+        "strength": 0.5,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4748,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9178,
+        "ece_train_dev": 0.0961
+      },
+      {
+        "policy": "stated",
+        "strength": 0.6,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4804,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9196,
+        "ece_train_dev": 0.174
+      },
+      {
+        "policy": "stated",
+        "strength": 0.7,
+        "pdpl_accuracy": 0.5364,
+        "type_accuracy": 0.4748,
+        "over_flag_rate": 0.6005,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9364,
+        "ece_train_dev": 0.0929
+      },
+      {
+        "policy": "stated",
+        "strength": 0.8,
+        "pdpl_accuracy": 0.5607,
+        "type_accuracy": 0.4991,
+        "over_flag_rate": 0.5674,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9402,
+        "ece_train_dev": 0.0875
+      },
+      {
+        "policy": "stated",
+        "strength": 0.9,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4972,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9589,
+        "ece_train_dev": 0.0981
+      },
+      {
+        "policy": "type",
+        "strength": 0.4,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4766,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9346,
+        "ece_train_dev": 0.1969
+      },
+      {
+        "policy": "type",
+        "strength": 0.5,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4766,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9178,
+        "ece_train_dev": 0.157
+      },
+      {
+        "policy": "type",
+        "strength": 0.6,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4822,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9196,
+        "ece_train_dev": 0.1737
+      },
+      {
+        "policy": "type",
+        "strength": 0.7,
+        "pdpl_accuracy": 0.5364,
+        "type_accuracy": 0.4766,
+        "over_flag_rate": 0.6005,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9364,
+        "ece_train_dev": 0.0922
+      },
+      {
+        "policy": "type",
+        "strength": 0.8,
+        "pdpl_accuracy": 0.5607,
+        "type_accuracy": 0.5009,
+        "over_flag_rate": 0.5674,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9402,
+        "ece_train_dev": 0.0906
+      },
+      {
+        "policy": "type",
+        "strength": 0.9,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4991,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9589,
+        "ece_train_dev": 0.097
+      },
+      {
+        "policy": "max",
+        "strength": 0.4,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4766,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9346,
+        "ece_train_dev": 0.1973
+      },
+      {
+        "policy": "max",
+        "strength": 0.5,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4766,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9178,
+        "ece_train_dev": 0.1565
+      },
+      {
+        "policy": "max",
+        "strength": 0.6,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4822,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9196,
+        "ece_train_dev": 0.1727
+      },
+      {
+        "policy": "max",
+        "strength": 0.7,
+        "pdpl_accuracy": 0.5364,
+        "type_accuracy": 0.4766,
+        "over_flag_rate": 0.6005,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9364,
+        "ece_train_dev": 0.0922
+      },
+      {
+        "policy": "max",
+        "strength": 0.8,
+        "pdpl_accuracy": 0.5607,
+        "type_accuracy": 0.5009,
+        "over_flag_rate": 0.5674,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9402,
+        "ece_train_dev": 0.0904
+      },
+      {
+        "policy": "max",
+        "strength": 0.9,
+        "pdpl_accuracy": 0.5626,
+        "type_accuracy": 0.4991,
+        "over_flag_rate": 0.5649,
+        "sensitive_recall": 0.9,
+        "personal_or_sensitive_recall": 0.9296,
+        "review_share": 0.9589,
+        "ece_train_dev": 0.0959
+      }
+    ],
+    "lowering": {
+      "criterion": "dev only: sensitive recall and personal-or-sensitive recall >= rules alone, pooled and on each dev set; then best pooled dev PDPL accuracy; ties: fewer lowered columns, no second model, stricter rule",
+      "sets": [
+        "gold_dev",
+        "qafila_logistics",
+        "public_real_dev"
+      ],
+      "rules_alone": {
+        "gold_dev": {
+          "pdpl_accuracy": 0.7808,
+          "sensitive_recall": 0.8333,
+          "personal_or_sensitive_recall": 0.871,
+          "over_flag_rate": 0.2857,
+          "under_flag_rate": 0.0548,
+          "type_accuracy": 0.6986
+        },
+        "qafila_logistics": {
+          "pdpl_accuracy": 0.9315,
+          "sensitive_recall": 1.0,
+          "personal_or_sensitive_recall": 1.0,
+          "over_flag_rate": 0.1923,
+          "under_flag_rate": 0.0,
+          "type_accuracy": 0.8219
+        },
+        "public_real_dev": {
+          "pdpl_accuracy": 0.4319,
+          "sensitive_recall": 0.0833,
+          "personal_or_sensitive_recall": 0.8438,
+          "over_flag_rate": 0.6154,
+          "under_flag_rate": 0.0514,
+          "type_accuracy": 0.3239
+        },
+        "pooled": {
+          "pdpl_accuracy": 0.5477,
+          "sensitive_recall": 0.4,
+          "personal_or_sensitive_recall": 0.9014,
+          "over_flag_rate": 0.5522,
+          "under_flag_rate": 0.0449,
+          "type_accuracy": 0.443
+        }
+      },
+      "chosen": {
+        "lowering": "off",
+        "admissible": true,
+        "lowered": 0,
+        "dev": {
+          "gold_dev": {
+            "pdpl_accuracy": 0.7945,
+            "sensitive_recall": 0.8333,
+            "personal_or_sensitive_recall": 0.9355,
+            "over_flag_rate": 0.3095,
+            "under_flag_rate": 0.0274,
+            "type_accuracy": 0.7534
+          },
+          "qafila_logistics": {
+            "pdpl_accuracy": 0.8767,
+            "sensitive_recall": 1.0,
+            "personal_or_sensitive_recall": 1.0,
+            "over_flag_rate": 0.3462,
+            "under_flag_rate": 0.0,
+            "type_accuracy": 0.7945
+          },
+          "public_real_dev": {
+            "pdpl_accuracy": 0.4602,
+            "sensitive_recall": 0.9167,
+            "personal_or_sensitive_recall": 0.875,
+            "over_flag_rate": 0.6154,
+            "under_flag_rate": 0.0231,
+            "type_accuracy": 0.3959
+          },
+          "pooled": {
+            "pdpl_accuracy": 0.5626,
+            "sensitive_recall": 0.9,
+            "personal_or_sensitive_recall": 0.9296,
+            "over_flag_rate": 0.5649,
+            "under_flag_rate": 0.0206,
+            "type_accuracy": 0.4991
+          }
+        }
+      },
+      "grid": [
+        {
+          "lowering": "off",
+          "admissible": true,
+          "lowered": 0,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.7945,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.9355,
+              "over_flag_rate": 0.3095,
+              "under_flag_rate": 0.0274,
+              "type_accuracy": 0.7534
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3462,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.7945
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.4602,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.875,
+              "over_flag_rate": 0.6154,
+              "under_flag_rate": 0.0231,
+              "type_accuracy": 0.3959
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.5626,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.9296,
+              "over_flag_rate": 0.5649,
+              "under_flag_rate": 0.0206,
+              "type_accuracy": 0.4991
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 167,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.7945,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7671
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7738,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1969,
+              "under_flag_rate": 0.0591,
+              "type_accuracy": 0.6915
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7925,
+              "sensitive_recall": 0.65,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1985,
+              "under_flag_rate": 0.0598,
+              "type_accuracy": 0.7178
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 170,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7763,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1938,
+              "under_flag_rate": 0.0591,
+              "type_accuracy": 0.6941
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7981,
+              "sensitive_recall": 0.65,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1908,
+              "under_flag_rate": 0.0598,
+              "type_accuracy": 0.7234
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 157,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7892,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2062,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6889
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8075,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.201,
+              "under_flag_rate": 0.043,
+              "type_accuracy": 0.7196
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 163,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8493,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0476,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.8219
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.863,
+              "sensitive_recall": 0.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0274,
+              "type_accuracy": 0.7808
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7943,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6941
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8112,
+              "sensitive_recall": 0.6,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1908,
+              "under_flag_rate": 0.0467,
+              "type_accuracy": 0.7234
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 190,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.8098,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.6094,
+              "over_flag_rate": 0.1446,
+              "under_flag_rate": 0.0668,
+              "type_accuracy": 0.7301
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8224,
+              "sensitive_recall": 0.65,
+              "personal_or_sensitive_recall": 0.7887,
+              "over_flag_rate": 0.1501,
+              "under_flag_rate": 0.0654,
+              "type_accuracy": 0.7495
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 167,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.7945,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7671
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7738,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1969,
+              "under_flag_rate": 0.0591,
+              "type_accuracy": 0.6915
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7925,
+              "sensitive_recall": 0.65,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1985,
+              "under_flag_rate": 0.0598,
+              "type_accuracy": 0.7178
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 170,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7763,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1938,
+              "under_flag_rate": 0.0591,
+              "type_accuracy": 0.6941
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7981,
+              "sensitive_recall": 0.65,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1908,
+              "under_flag_rate": 0.0598,
+              "type_accuracy": 0.7234
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 157,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7892,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2062,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6889
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8075,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.201,
+              "under_flag_rate": 0.043,
+              "type_accuracy": 0.7196
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 163,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8493,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0476,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.8219
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.863,
+              "sensitive_recall": 0.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0274,
+              "type_accuracy": 0.7808
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7943,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6941
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8112,
+              "sensitive_recall": 0.6,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1908,
+              "under_flag_rate": 0.0467,
+              "type_accuracy": 0.7234
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 190,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.8098,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.6094,
+              "over_flag_rate": 0.1446,
+              "under_flag_rate": 0.0668,
+              "type_accuracy": 0.7301
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8224,
+              "sensitive_recall": 0.65,
+              "personal_or_sensitive_recall": 0.7887,
+              "over_flag_rate": 0.1501,
+              "under_flag_rate": 0.0654,
+              "type_accuracy": 0.7495
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 161,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.7945,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7671
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7635,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6812
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.785,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.2112,
+              "under_flag_rate": 0.0579,
+              "type_accuracy": 0.7103
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 164,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7661,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.2092,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6838
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7907,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.2036,
+              "under_flag_rate": 0.0579,
+              "type_accuracy": 0.7159
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 155,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7841,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6812
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8037,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.2061,
+              "under_flag_rate": 0.043,
+              "type_accuracy": 0.714
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 159,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8493,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0476,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.8219
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7892,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2062,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6864
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8112,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1959,
+              "under_flag_rate": 0.043,
+              "type_accuracy": 0.7215
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 177,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1233,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7815,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6094,
+              "over_flag_rate": 0.1815,
+              "under_flag_rate": 0.0643,
+              "type_accuracy": 0.7018
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8019,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.7887,
+              "over_flag_rate": 0.1807,
+              "under_flag_rate": 0.0636,
+              "type_accuracy": 0.729
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 158,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8082,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.1096,
+              "type_accuracy": 0.7808
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7635,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6875,
+              "over_flag_rate": 0.2154,
+              "under_flag_rate": 0.054,
+              "type_accuracy": 0.6838
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7869,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.831,
+              "over_flag_rate": 0.2137,
+              "under_flag_rate": 0.0542,
+              "type_accuracy": 0.714
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 161,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8356,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.1096,
+              "type_accuracy": 0.8082
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7661,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6875,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.054,
+              "type_accuracy": 0.6864
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7925,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.831,
+              "over_flag_rate": 0.2061,
+              "under_flag_rate": 0.0542,
+              "type_accuracy": 0.7196
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 149,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.119,
+              "under_flag_rate": 0.1096,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7841,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.8281,
+              "over_flag_rate": 0.2185,
+              "under_flag_rate": 0.0308,
+              "type_accuracy": 0.6838
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8037,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8944,
+              "over_flag_rate": 0.2137,
+              "under_flag_rate": 0.0374,
+              "type_accuracy": 0.7159
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": true,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 153,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8493,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.0714,
+              "under_flag_rate": 0.1096,
+              "type_accuracy": 0.8219
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7892,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.8281,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.0308,
+              "type_accuracy": 0.6889
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8112,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8944,
+              "over_flag_rate": 0.2036,
+              "under_flag_rate": 0.0374,
+              "type_accuracy": 0.7234
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": true,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 166,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8219,
+              "sensitive_recall": 0.1667,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.119,
+              "under_flag_rate": 0.1096,
+              "type_accuracy": 0.7945
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7686,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6406,
+              "over_flag_rate": 0.2031,
+              "under_flag_rate": 0.0591,
+              "type_accuracy": 0.6915
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7925,
+              "sensitive_recall": 0.7,
+              "personal_or_sensitive_recall": 0.8099,
+              "over_flag_rate": 0.201,
+              "under_flag_rate": 0.0579,
+              "type_accuracy": 0.7215
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 160,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8493,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8219
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7763,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1969,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6941
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8019,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1985,
+              "under_flag_rate": 0.0505,
+              "type_accuracy": 0.7271
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 163,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7789,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1938,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6967
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8075,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1908,
+              "under_flag_rate": 0.0505,
+              "type_accuracy": 0.7327
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 153,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7943,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6915
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8187,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1959,
+              "under_flag_rate": 0.0355,
+              "type_accuracy": 0.729
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 157,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.9041,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0476,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8767
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7995,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.1938,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6967
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8262,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1858,
+              "under_flag_rate": 0.0355,
+              "type_accuracy": 0.7364
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 1.01,
+          "admissible": false,
+          "lowered": 183,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.8123,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6094,
+              "over_flag_rate": 0.1446,
+              "under_flag_rate": 0.0643,
+              "type_accuracy": 0.7326
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8318,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.7887,
+              "over_flag_rate": 0.1501,
+              "under_flag_rate": 0.0561,
+              "type_accuracy": 0.7589
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 160,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8493,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8219
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7763,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1969,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6941
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8019,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1985,
+              "under_flag_rate": 0.0505,
+              "type_accuracy": 0.7271
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 163,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7789,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.1938,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6967
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8075,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.1908,
+              "under_flag_rate": 0.0505,
+              "type_accuracy": 0.7327
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 153,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7943,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6915
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8187,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1959,
+              "under_flag_rate": 0.0355,
+              "type_accuracy": 0.729
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 157,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.9041,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0476,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8767
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7995,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.1938,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6967
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8262,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1858,
+              "under_flag_rate": 0.0355,
+              "type_accuracy": 0.7364
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.95,
+          "admissible": false,
+          "lowered": 183,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.8123,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6094,
+              "over_flag_rate": 0.1446,
+              "under_flag_rate": 0.0643,
+              "type_accuracy": 0.7326
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8318,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.7887,
+              "over_flag_rate": 0.1501,
+              "under_flag_rate": 0.0561,
+              "type_accuracy": 0.7589
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 155,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8493,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8219
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7635,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6812
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7925,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.2112,
+              "under_flag_rate": 0.0505,
+              "type_accuracy": 0.7178
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 158,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7661,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6719,
+              "over_flag_rate": 0.2092,
+              "under_flag_rate": 0.0566,
+              "type_accuracy": 0.6838
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7981,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8169,
+              "over_flag_rate": 0.2036,
+              "under_flag_rate": 0.0505,
+              "type_accuracy": 0.7234
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 149,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7841,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6812
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8112,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.2061,
+              "under_flag_rate": 0.0355,
+              "type_accuracy": 0.7215
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 153,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.9041,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0476,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8767
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7892,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.7969,
+              "over_flag_rate": 0.2062,
+              "under_flag_rate": 0.036,
+              "type_accuracy": 0.6864
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8187,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8732,
+              "over_flag_rate": 0.1959,
+              "under_flag_rate": 0.0355,
+              "type_accuracy": 0.729
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.85,
+          "admissible": false,
+          "lowered": 171,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.8387,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0685,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7815,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6094,
+              "over_flag_rate": 0.1815,
+              "under_flag_rate": 0.0643,
+              "type_accuracy": 0.7018
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8093,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.7887,
+              "over_flag_rate": 0.1807,
+              "under_flag_rate": 0.0561,
+              "type_accuracy": 0.7364
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 152,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.863,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.1429,
+              "under_flag_rate": 0.0548,
+              "type_accuracy": 0.8356
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7635,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6875,
+              "over_flag_rate": 0.2154,
+              "under_flag_rate": 0.054,
+              "type_accuracy": 0.6838
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.7944,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.831,
+              "over_flag_rate": 0.2137,
+              "under_flag_rate": 0.0467,
+              "type_accuracy": 0.7215
+            }
+          }
+        },
+        {
+          "second_model": "mizan-qwen3-ft:4b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 155,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.0952,
+              "under_flag_rate": 0.0548,
+              "type_accuracy": 0.863
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7661,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6875,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.054,
+              "type_accuracy": 0.6864
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.831,
+              "over_flag_rate": 0.2061,
+              "under_flag_rate": 0.0467,
+              "type_accuracy": 0.7271
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 143,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.119,
+              "under_flag_rate": 0.0548,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7841,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.8281,
+              "over_flag_rate": 0.2185,
+              "under_flag_rate": 0.0308,
+              "type_accuracy": 0.6838
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8112,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8944,
+              "over_flag_rate": 0.2137,
+              "under_flag_rate": 0.0299,
+              "type_accuracy": 0.7234
+            }
+          }
+        },
+        {
+          "second_model": "mizan-allam-ft:7b-q4km",
+          "self_consistency": false,
+          "from_sensitive": false,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 147,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.9041,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.0714,
+              "under_flag_rate": 0.0548,
+              "type_accuracy": 0.8767
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7892,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.8281,
+              "over_flag_rate": 0.2123,
+              "under_flag_rate": 0.0308,
+              "type_accuracy": 0.6889
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8187,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8944,
+              "over_flag_rate": 0.2036,
+              "under_flag_rate": 0.0299,
+              "type_accuracy": 0.7308
+            }
+          }
+        },
+        {
+          "second_model": null,
+          "self_consistency": true,
+          "from_sensitive": false,
+          "max_rule_strength": 0.75,
+          "admissible": false,
+          "lowered": 160,
+          "dev": {
+            "gold_dev": {
+              "pdpl_accuracy": 0.8767,
+              "sensitive_recall": 0.8333,
+              "personal_or_sensitive_recall": 0.871,
+              "over_flag_rate": 0.119,
+              "under_flag_rate": 0.0548,
+              "type_accuracy": 0.8493
+            },
+            "qafila_logistics": {
+              "pdpl_accuracy": 0.8904,
+              "sensitive_recall": 1.0,
+              "personal_or_sensitive_recall": 1.0,
+              "over_flag_rate": 0.3077,
+              "under_flag_rate": 0.0,
+              "type_accuracy": 0.8082
+            },
+            "public_real_dev": {
+              "pdpl_accuracy": 0.7686,
+              "sensitive_recall": 0.9167,
+              "personal_or_sensitive_recall": 0.6406,
+              "over_flag_rate": 0.2031,
+              "under_flag_rate": 0.0591,
+              "type_accuracy": 0.6915
+            },
+            "pooled": {
+              "pdpl_accuracy": 0.8,
+              "sensitive_recall": 0.9,
+              "personal_or_sensitive_recall": 0.8099,
+              "over_flag_rate": 0.201,
+              "under_flag_rate": 0.0505,
+              "type_accuracy": 0.729
+            }
+          }
+        }
+      ],
+      "chosen_at": "2026-11-30T03:59:03"
+    }
+  },
+  "agreement_band": null,
+  "lowering": null
+}

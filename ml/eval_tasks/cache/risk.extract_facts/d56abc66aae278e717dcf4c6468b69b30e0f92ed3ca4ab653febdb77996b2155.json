@@ -1,0 +1,63 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "للتأكد من سلامتك",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "كان مطلوبًا منه أن يقدم طلبًا",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "عمرك وقتها كان أقل من 18 سنة",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "أحد الموظفين المهنيين الموثوق بهم",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "طلبات الإحالة إلى NRM تُرسَل إلى وزارة الداخلية",
+    "field": "recipients"
+   },
+   {
+    "quote": "أقل من 18 سنة",
+    "field": "minor_indicator"
+   },
+   {
+    "quote": "ضحية محتملة لجريمة ما",
+    "field": "criminal_record"
+   }
+  ],
+  "purpose_category": "other",
+  "legal_basis": "another_law",
+  "data_subject_categories": [
+   "minors"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "Home Office (وزارة الداخلية)",
+    "role": "public_entity",
+    "country": "GB"
+   },
+   {
+    "name": "Police (الشرطة)",
+    "role": "public_entity",
+    "country": "GB"
+   }
+  ],
+  "data_types": [
+   "minor_indicator",
+   "criminal_record"
+  ]
+ },
+ "frontier_request": "real_test-0014"
+}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "finance.refunds.bank_account_number", "max_hops": 3}}], "seconds": 1.014, "prompt_tokens": 3451, "output_tokens": 33}

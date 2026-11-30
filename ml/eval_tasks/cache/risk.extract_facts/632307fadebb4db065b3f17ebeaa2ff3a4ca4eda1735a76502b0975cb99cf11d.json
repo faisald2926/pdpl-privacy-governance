@@ -1,0 +1,60 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "pursuant to ongoing investigations",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "ICE’s law enforcement mission",
+    "field": "controller_type"
+   },
+   {
+    "quote": "publicly available information on the internet",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "help search, monitor, and process",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "public records data sources, and social media platforms",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "publicly available information found on the internet",
+    "field": "public_info"
+   },
+   {
+    "quote": "media (e.g., photos",
+    "field": "photo"
+   },
+   {
+    "quote": "geolocation information",
+    "field": "geolocation"
+   },
+   {
+    "quote": "public messages, posts",
+    "field": "free_text_personal"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "collection_sources": [
+   "publicly_available"
+  ],
+  "continuous_monitoring": true,
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "public_info",
+   "photo",
+   "geolocation",
+   "free_text_personal"
+  ]
+ },
+ "frontier_request": "real_test-0044"
+}

@@ -1,0 +1,1 @@
+{"content": "The join path finder selects the shortest chain of joins between two tables, prioritizing declared foreign keys over inferred connections. If multiple paths exist, it picks the one with the fewest hops (steps) to connect the tables. This ensures efficiency and clarity in the join logic.", "tool_calls": [], "seconds": 2.404, "prompt_tokens": 3449, "output_tokens": 56}

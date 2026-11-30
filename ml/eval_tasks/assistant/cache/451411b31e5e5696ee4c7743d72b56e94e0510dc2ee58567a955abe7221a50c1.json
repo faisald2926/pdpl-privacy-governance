@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_sources", "arguments": {"query": "Rawabi Retail"}}], "seconds": 0.81, "prompt_tokens": 3446, "output_tokens": 22}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_sources", "arguments": {"source": "روابي للتجزئة"}}], "seconds": 0.715, "prompt_tokens": 3665, "output_tokens": 25}

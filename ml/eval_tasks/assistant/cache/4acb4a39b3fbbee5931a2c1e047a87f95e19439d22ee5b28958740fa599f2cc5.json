@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"overdue_only": true, "status": "planned", "limit": 25, "open_only": true}}], "seconds": 1.079, "prompt_tokens": 3438, "output_tokens": 41}

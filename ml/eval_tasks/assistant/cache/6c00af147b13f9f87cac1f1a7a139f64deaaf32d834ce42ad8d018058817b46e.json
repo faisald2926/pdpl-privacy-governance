@@ -1,0 +1,1 @@
+{"content": "The tools do not return sample data values, including IBAN values, to protect privacy and data integrity. You cannot eyeball the format of IBAN values from the `hr.payroll` table using the provided tools.", "tool_calls": [], "seconds": 1.987, "prompt_tokens": 3445, "output_tokens": 45}

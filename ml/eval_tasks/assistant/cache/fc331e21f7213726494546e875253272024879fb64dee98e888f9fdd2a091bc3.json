@@ -1,0 +1,1 @@
+{"content": "The `hr.training_records` table contains data related to training activities. The exact contents and structure of the table are not provided in the tool results. To view the table's structure and contents, use the `get_table` function with the table name `hr.training_records`.", "tool_calls": [], "seconds": 1.392, "prompt_tokens": 1240, "output_tokens": 56}

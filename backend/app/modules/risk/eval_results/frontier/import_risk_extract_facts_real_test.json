@@ -1,0 +1,15 @@
+{
+ "task": "risk_extract_facts_real_test",
+ "requests": 50,
+ "valid": 50,
+ "missing": 0,
+ "not_json_object": 0,
+ "schema_invalid": 0,
+ "ids": {
+  "missing": [],
+  "not_json_object": [],
+  "schema_invalid": []
+ },
+ "exported_at": "2026-11-29T16:09:49",
+ "imported_at": "2026-11-29T16:13:18"
+}

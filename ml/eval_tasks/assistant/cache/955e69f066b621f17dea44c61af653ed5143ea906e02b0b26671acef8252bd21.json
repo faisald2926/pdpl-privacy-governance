@@ -1,0 +1,1 @@
+{"content": "جدول المرتجعات sales.returns يرتبط بالطلبات sales.orders عبر مفتاح أجنبي معرّف في قاعدة البيانات، حيث يتم تطابق عمود order_id في جدول المرتجعات مع عمود order_id في جدول الطلبات.", "tool_calls": [], "seconds": 2.683, "prompt_tokens": 3950, "output_tokens": 61}

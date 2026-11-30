@@ -22,13 +22,6 @@ from collections import Counter
 from collections.abc import Sequence
 from typing import Any
 
-from app.core.ai.providers import AiError
-from app.core.ai.service import AiService
-from app.modules.risk.ai import EXTRACT_FACTS, HeuristicFactExtractor
-from app.modules.risk.llm import run_messages, split_messages
-from app.modules.risk.prompts import extract_facts as prompt
-from app.modules.risk.rules import active_rules
-from app.modules.risk.taxonomy import taxonomy
 from common import CACHE_DIR, CachingProvider, load_scenarios
 from discovery_eval.frontier import (
     FRONTIER_LABEL,
@@ -51,6 +44,14 @@ from risk_extract_facts import (
     text_of,
     units,
 )
+
+from app.core.ai.providers import AiError
+from app.core.ai.service import AiService
+from app.modules.risk.ai import EXTRACT_FACTS, HeuristicFactExtractor
+from app.modules.risk.llm import run_messages, split_messages
+from app.modules.risk.prompts import extract_facts as prompt
+from app.modules.risk.rules import active_rules
+from app.modules.risk.taxonomy import taxonomy
 
 RESULTS = LOCAL_RESULTS.parent / "frontier"
 LOCAL = ("iKhalid/ALLaM:7b", "qwen3:8b")
@@ -91,6 +92,32 @@ def export(folder: str, *, per_file: int) -> dict[str, Any]:
         per_file=per_file,
         prefix="r",
         extra={"folder": folder, "task_key": EXTRACT_FACTS.key},
+    )
+
+
+def collect_real(set_name: str) -> list[Request]:
+    """The v1 (shipped) requests for a Phase-8 set of `risk_p8` (e.g. `real_test`, the frozen
+    real descriptions; its loader checks the SHA-256 before anything is read)."""
+    from risk_p8 import load_set
+
+    labels = _labels()
+    schema = EXTRACT_FACTS.json_schema
+    out: dict[str, Request] = {}
+    for case in load_set(set_name):
+        system, user = split_messages(prompt.build_messages(case.text, type_labels=labels))
+        key = CachingProvider.key(FRONTIER_MODEL, system, user, schema)
+        meta = {"case": case.id, "lang": case.lang}
+        out.setdefault(key, Request(key, system or "", user, schema, meta))
+    return list(out.values())
+
+
+def export_real(set_name: str, *, per_file: int) -> dict[str, Any]:
+    return write_pack(
+        task_name(set_name),
+        collect_real(set_name),
+        per_file=per_file,
+        prefix=f"{set_name}-",
+        extra={"set": set_name, "task_key": EXTRACT_FACTS.key, "prompt": "v1 (shipped)"},
     )
 
 
@@ -265,3 +292,77 @@ def score(folder: str) -> dict[str, Any]:
     }
     write_json(RESULTS / f"{task_name(folder)}.json", out)
     return out
+
+
+# ---------------------------------------------------------------------- Phase 8 sets
+P8_RESULTS = LOCAL_RESULTS.parent / "phase8"
+P8_COMPARE = {
+    "real_test": {
+        "heuristic": "baseline__real_test__heuristic__qwen3-8b.json",
+        "qwen3:8b v1 (shipped prompt)": "baseline__real_test__v1__qwen3-8b.json",
+        "qwen3:8b v2": "final__real_test__v2__qwen3-8b.json",
+        "qwen3:8b v2 without evidence pass": "final__real_test__v2_noev__qwen3-8b.json",
+    },
+    "scenarios": {
+        "heuristic": "baseline_cached__scenarios__heuristic__qwen3-8b.json",
+        "qwen3:8b v1 (Phase 7 cache)": "baseline_cached__scenarios__v1__qwen3-8b.json",
+        "qwen3:8b v1 (Phase 8 live rerun)": "baseline_live__scenarios__v1__qwen3-8b.json",
+        "qwen3:8b v2": "final__scenarios__v2__qwen3-8b.json",
+        "qwen3:8b v2 without evidence pass": "final__scenarios__v2_noev__qwen3-8b.json",
+    },
+}
+
+
+def score_real(sets: Sequence[str] = ("real_test", "scenarios")) -> dict[str, Any]:
+    """The Phase-8 scorer (`risk_p8.py`, unchanged) on the frontier answers with the v1 (shipped)
+    prompt, offline, then paired bootstrap deltas (`risk_compare.paired`) against the Phase-8
+    committed qwen3:8b runs on the same cases."""
+    import sys
+
+    import risk_p8
+    from risk_compare import f1 as micro_f1
+    from risk_compare import paired
+
+    out_dir = RESULTS / "phase8"
+    risk_p8.OUT = out_dir  # the scorer writes its usual file, beside the other frontier results
+    argv = sys.argv
+    sys.argv = [
+        "risk_p8.py",
+        "--sets",
+        *sets,
+        "--candidates",
+        "v1",
+        "--models",
+        FRONTIER_MODEL,
+        "--label",
+        "frontier",
+        "--offline",
+    ]
+    try:
+        risk_p8.main()
+    finally:
+        sys.argv = argv
+    result: dict[str, Any] = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "sets": {}}
+    for set_name in sets:
+        ours_doc = json.loads(
+            (out_dir / f"frontier__{set_name}__v1__{FRONTIER_MODEL}.json").read_text("utf-8")
+        )
+        block: dict[str, Any] = {"frontier": ours_doc["results"], "compared": {}}
+        for label, file in P8_COMPARE.get(set_name, {}).items():
+            doc = json.loads((P8_RESULTS / file).read_text("utf-8"))
+            entry: dict[str, Any] = {"file": file, "results": doc["results"], "paired": {}}
+            for lang in (None, "en", "ar"):
+                a_rows = [r for r in doc["cases"] if lang is None or r["lang"] == lang]
+                keyed = {(r["id"], r["lang"]): r for r in ours_doc["cases"]}
+                a_rows = [r for r in a_rows if (r["id"], r["lang"]) in keyed]
+                b_rows = [keyed[(r["id"], r["lang"])] for r in a_rows]
+                if not a_rows:
+                    continue
+                for key in ("shipped", "raw"):
+                    entry["paired"][f"{lang or 'all'}|{key}"] = paired(
+                        a_rows, b_rows, micro_f1, key
+                    )
+            block["compared"][label] = entry
+        result["sets"][set_name] = block
+    write_json(out_dir / "comparison.json", result)
+    return result

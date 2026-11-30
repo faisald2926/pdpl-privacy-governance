@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "protect the integrity of the tax system",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "legally authorised under revenue laws",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "to carry out our lawful functions",
+    "field": "controller_type"
+   },
+   {
+    "quote": "individuals who owe tax",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "collect information from 3rd parties",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "to confirm details you’ve given us",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "credit reporters",
+    "field": "credit_info"
+   },
+   {
+    "quote": "publicly available on open-source websites",
+    "field": "public_info"
+   }
+  ],
+  "purpose_category": "legal_compliance",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "collection_sources": [
+   "third_party",
+   "publicly_available"
+  ],
+  "links_datasets_from_different_sources": true,
+  "data_types": [
+   "credit_info",
+   "public_info"
+  ]
+ },
+ "frontier_request": "real_test-0018"
+}

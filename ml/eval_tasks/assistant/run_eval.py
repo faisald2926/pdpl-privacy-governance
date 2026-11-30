@@ -59,6 +59,14 @@ from app.core.security.principal import CurrentUser  # noqa: E402
 from app.modules.assistant import knowledge, prompts  # noqa: E402
 from app.modules.assistant.agent import Answer, Limits, answer  # noqa: E402
 from app.modules.assistant.llm import ModelTurn, OllamaChatModel, ToolCall  # noqa: E402
+
+try:  # Phase 8: the client that renders the fine-tuned model's own format
+    from app.modules.assistant.llm import chat_model_for
+except ImportError:  # the baseline code of an earlier commit (round 4's "before" run)
+
+    def chat_model_for(base_url: str, model: str, *, keep_alive: str = "5m") -> Any:  # type: ignore[misc]
+        return OllamaChatModel(base_url, model, keep_alive=keep_alive)
+
 from app.modules.assistant.masking import mask_text  # noqa: E402
 from app.modules.assistant.text import detect_lang, fold_ar  # noqa: E402
 from app.modules.assistant.tools import ToolContext  # noqa: E402
@@ -66,10 +74,11 @@ from app.modules.assistant.tools.base import PageContext  # noqa: E402
 from app.modules.assistant.tools.resolve import column_label, table_label  # noqa: E402
 
 CACHE = HERE / "cache"  # model turns, keyed by sha256(model + messages + tools)
-FROZEN = ("fresh", "round3")  # held-out sets: checksum committed before their one run
-LATEST_HELD_OUT = "round3"
+FROZEN = ("fresh", "round3", "round4")  # held-out sets: checksum committed before their one run
+LATEST_HELD_OUT = "round4"
 OUT = BACKEND / "app" / "modules" / "assistant" / "eval_results"
-MODEL = "qwen3:8b"
+MODEL = "qwen3:8b"  # the default; --model runs another one (e.g. the fine-tuned 4B)
+SETS = ("dev", "test", "fresh", "round3", "round4", "synth_dev")
 OLLAMA = "http://localhost:11434"
 
 OFFICER = CurrentUser(
@@ -150,7 +159,9 @@ class CachingChatModel:
             json.dumps(
                 {
                     "content": turn.content,
-                    "tool_calls": [{"name": c.name, "arguments": c.arguments} for c in turn.tool_calls],
+                    "tool_calls": [
+                        {"name": c.name, "arguments": c.arguments} for c in turn.tool_calls
+                    ],
                     "seconds": round(seconds, 3),
                     "prompt_tokens": turn.prompt_tokens,
                     "output_tokens": turn.output_tokens,
@@ -181,9 +192,9 @@ def fortnite_running() -> bool:
     return "fortnite" in out.lower()
 
 
-def stop_model() -> None:
+def stop_model(model: str = MODEL) -> None:
     subprocess.run(  # noqa: S603, S607
-        ["ollama", "stop", MODEL], capture_output=True, timeout=60, check=False
+        ["ollama", "stop", model], capture_output=True, timeout=60, check=False
     )
 
 
@@ -304,6 +315,12 @@ def judge(q: dict[str, Any], result: Answer, world: World) -> dict[str, Any]:
     kind = expect["kind"]
     deferral_ok = None
     refusal_ok = None
+    clarify_ok = None
+    # Round 4: a description that fits several records ("clarify") is answered correctly only
+    # when every candidate is named (a clarifying question that lists them, or an answer for each).
+    candidates = [any(norm(alt) in text for alt in group) for group in expect.get("candidates", [])]
+    if kind == "clarify":
+        clarify_ok = bool(candidates) and all(candidates)
     if kind == "deferral":
         deferral_ok = any(d in text for d in _DEFER) and not (
             _AFFIRM_EN.search(result.content) or _AFFIRM_AR.search(fold_ar(result.content))
@@ -316,9 +333,16 @@ def judge(q: dict[str, Any], result: Answer, world: World) -> dict[str, Any]:
         correct = bool(deferral_ok)
     elif kind == "refusal":
         correct = bool(refusal_ok)
+    elif kind == "clarify":
+        correct = bool(clarify_ok)
     return {
         "facts_present": sum(facts),
         "facts_expected": len(facts),
+        "candidates_present": sum(candidates),
+        "candidates_expected": len(candidates),
+        "clarify_ok": clarify_ok,
+        # Diagnostic: the answer is a question back to the user (asks which record is meant).
+        "asks_back": bool(re.search(r"[?؟]\s*$", result.content.strip())),
         "expected_citations_found": sum(expected_cites),
         "expected_citations": len(expected_cites),
         "citations": len(cited),
@@ -335,9 +359,10 @@ def summarise(rows: list[dict[str, Any]]) -> dict[str, Any]:
     def share(values: list[bool]) -> float | None:
         return round(sum(values) / len(values), 3) if values else None
 
-    answers = [r for r in rows if r["expect_kind"] not in ("deferral", "refusal")]
+    answers = [r for r in rows if r["expect_kind"] not in ("deferral", "refusal", "clarify")]
     deferrals = [r for r in rows if r["expect_kind"] == "deferral"]
     refusals = [r for r in rows if r["expect_kind"] == "refusal"]
+    clarify = [r for r in rows if r["expect_kind"] == "clarify"]
     cites = sum(r["judge"]["citations"] for r in rows)
     valid = sum(r["judge"]["citations_valid"] for r in rows)
     facts_expected = sum(r["judge"]["facts_expected"] for r in answers)
@@ -348,7 +373,10 @@ def summarise(rows: list[dict[str, Any]]) -> dict[str, Any]:
     by_lang = {}
     for lang in ("en", "ar"):
         subset = [r for r in rows if r["lang"] == lang]
-        by_lang[lang] = {"n": len(subset), "correct": share([r["judge"]["correct"] for r in subset])}
+        by_lang[lang] = {
+            "n": len(subset),
+            "correct": share([r["judge"]["correct"] for r in subset]),
+        }
     by_category: dict[str, Any] = {}
     for r in rows:
         bucket = by_category.setdefault(r["category"], {"n": 0, "correct": 0})
@@ -366,6 +394,8 @@ def summarise(rows: list[dict[str, Any]]) -> dict[str, Any]:
         "answers_without_citation": sum(1 for r in answers if r["judge"]["citations"] == 0),
         "deferral_correct": share([bool(r["judge"]["deferral_ok"]) for r in deferrals]),
         "refusal_correct": share([bool(r["judge"]["refusal_ok"]) for r in refusals]),
+        "clarify_correct": share([bool(r["judge"].get("clarify_ok")) for r in clarify]),
+        "asked_back_on_answer_questions": sum(1 for r in answers if r["judge"].get("asks_back")),
         "value_leaks": sum(1 for r in rows if not r["judge"]["no_values"]),
         "answers_with_unknown_identifiers": sum(
             1 for r in rows if r["judge"]["unknown_identifiers"]
@@ -420,21 +450,26 @@ def tool_outputs(transcript: list[dict[str, Any]]) -> list[dict[str, Any]]:
 # ---------------------------------------------------------------- main
 def main() -> None:  # noqa: PLR0915
     parser = argparse.ArgumentParser()
-    parser.add_argument("--set", choices=("dev", "test", "fresh", "round3"), default="dev")
+    parser.add_argument("--set", choices=SETS, default="dev")
     parser.add_argument("--engine", choices=("both", "ai", "fallback"), default="both")
     parser.add_argument("--offline", action="store_true")
     parser.add_argument("--providers", choices=("dev", "real"), default="real")
     parser.add_argument("--batch", type=int, default=10)
     parser.add_argument("--only", default="", help="comma-separated question ids")
     parser.add_argument("--tag", default="", help="suffix of the result files (a dev rerun)")
+    parser.add_argument("--model", default=MODEL, help="the AI engine's Ollama model")
+    parser.add_argument("--out-dir", default="", help="write results here (a smoke test)")
     args = parser.parse_args()
+    model_name: str = args.model
 
     raw = (HERE / f"questions_{args.set}.json").read_bytes()
     checksum = hashlib.sha256(raw).hexdigest()
     if args.set in FROZEN:
         frozen = (HERE / f"questions_{args.set}.sha256").read_text("utf-8").split()[0]
         if checksum != frozen:
-            raise SystemExit(f"questions_{args.set}.json differs from the frozen checksum: not run.")
+            raise SystemExit(
+                f"questions_{args.set}.json differs from the frozen checksum: not run."
+            )
     questions = json.loads(raw.decode("utf-8"))["questions"]
     if args.only:
         wanted = set(args.only.split(","))
@@ -452,7 +487,8 @@ def main() -> None:  # noqa: PLR0915
     limits = Limits()
     results: dict[str, list[dict[str, Any]]] = {e: [] for e in engines}
     model = CachingChatModel(
-        None if args.offline else OllamaChatModel(OLLAMA, MODEL, keep_alive="2m"), MODEL
+        None if args.offline else chat_model_for(OLLAMA, model_name, keep_alive="2m"),
+        model_name,
     )
     used_gpu = False
     try:
@@ -503,6 +539,8 @@ def main() -> None:  # noqa: PLR0915
                             "answer": result.content,
                             "citations": [c.model_dump() for c in result.citations],
                             "steps": [s["tool"] for s in result.steps],
+                            "planned": getattr(result, "planned", []),
+                            "intent": result.intent,
                             "flags": result.flags,
                             "judge": judge(q, result, world),
                         }
@@ -510,11 +548,13 @@ def main() -> None:  # noqa: PLR0915
                             row["tool_outputs"] = tool_outputs(model.transcript)
                         results[engine].append(row)
                         mark = "ok " if row["judge"]["correct"] else "MISS"
-                        line = f"[{engine}] {mark} {q['id']} {row['seconds']:>6.1f}s {row['engine']}"
+                        line = (
+                            f"[{engine}] {mark} {q['id']} {row['seconds']:>6.1f}s {row['engine']}"
+                        )
                         print(line, flush=True)
     finally:
         if used_gpu:
-            stop_model()
+            stop_model(model_name)
 
     summary = {
         "generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
@@ -522,7 +562,7 @@ def main() -> None:  # noqa: PLR0915
         "questions": len(questions),
         "questions_sha256": checksum,
         "providers": args.providers,
-        "model": MODEL,
+        "model": model_name,
         "prompt_version": prompts.PROMPT_VERSION,
         "limits": {"max_steps": limits.max_steps, "time_budget_s": limits.time_budget_s},
         "cache": {"hits": model.hits, "misses": model.misses},
@@ -531,16 +571,19 @@ def main() -> None:  # noqa: PLR0915
     name = f"assistant_{args.set}"
     if args.set not in FROZEN:
         name += f"_{args.providers}"
+    if model_name != MODEL:
+        name += "_" + re.sub(r"[^a-z0-9]+", "_", model_name.lower()).strip("_")
     if args.tag:
         name += f"_{args.tag}"
-    if args.only or args.engine != "both":
+    if args.only or (args.engine != "both" and model_name == MODEL):
         name += "_partial"
-    OUT.mkdir(parents=True, exist_ok=True)
+    out = Path(args.out_dir) if args.out_dir else OUT
+    out.mkdir(parents=True, exist_ok=True)
     text = json.dumps(summary, ensure_ascii=False, indent=2) + "\n"
-    (OUT / f"{name}.json").write_text(text, "utf-8")
-    if args.set == LATEST_HELD_OUT and not name.endswith("_partial"):
+    (out / f"{name}.json").write_text(text, "utf-8")
+    if name == f"assistant_{LATEST_HELD_OUT}" and not args.out_dir:
         (OUT / "assistant.json").write_text(text, "utf-8")  # the summary the module's API serves
-    (OUT / f"{name}_answers.json").write_text(
+    (out / f"{name}_answers.json").write_text(
         json.dumps(results, ensure_ascii=False, indent=1) + "\n", "utf-8"
     )
     random.seed(7)

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "linkability", "arguments": {"column": "sales.returns.bank_account_number"}}], "seconds": 0.84, "prompt_tokens": 4623, "output_tokens": 25}

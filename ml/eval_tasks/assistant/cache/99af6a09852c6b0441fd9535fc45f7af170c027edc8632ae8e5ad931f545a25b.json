@@ -1,0 +1,1 @@
+{"content": "The function `list_sources` cannot accept \"Rawabi Retail\" as a parameter because it is not a valid source name. Please provide the correct source name or check if \"Rawabi Retail\" is a table or column instead of a source.", "tool_calls": [], "seconds": 1.078, "prompt_tokens": 3558, "output_tokens": 50}

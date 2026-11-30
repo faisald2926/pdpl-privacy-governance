@@ -1,0 +1,1 @@
+{"content": "تُحتفظ بأرقام الإقامة في الأعمدة التالية:\n\n- `delivery.drivers.iqama_no`\n- `delivery.drivers.license_no`\n- `hr.dependants.raqam_aliqama`\n- `hr.employees.emp_iqm`", "tool_calls": [], "seconds": 2.877, "prompt_tokens": 4143, "output_tokens": 60}

@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "extra contact persons that customers give us"}}], "seconds": 1.044, "prompt_tokens": 3445, "output_tokens": 25}

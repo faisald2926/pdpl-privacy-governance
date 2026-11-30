@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "Can you recommend a good restaurant in Riyadh for our team dinner?"}}], "seconds": 0.583, "prompt_tokens": 4454, "output_tokens": 32}

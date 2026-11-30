@@ -1,0 +1,47 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "كيف يستطيع هذا النظام مساعدتك",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "إذا وافقتَ أن بإمكان موظف مهني",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "قبل بضعة أسابيع من بلوغك سن الـ 18",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "أن يشاركهم تفاصيل الاتصال بك",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "المكالمة الهاتفية",
+    "field": "phone"
+   },
+   {
+    "quote": "بلوغك سن الـ 18",
+    "field": "minor_indicator"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "legal_basis": "consent",
+  "data_subject_categories": [
+   "minors"
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "data_types": [
+   "phone",
+   "minor_indicator"
+  ]
+ },
+ "frontier_request": "real_test-0034"
+}

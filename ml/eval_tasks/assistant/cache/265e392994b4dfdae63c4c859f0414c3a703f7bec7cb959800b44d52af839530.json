@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "platform_help", "arguments": {"question": "كيف تُحسب مخاطر الخصوصية؟"}}], "seconds": 1.816, "prompt_tokens": 3892, "output_tokens": 31}

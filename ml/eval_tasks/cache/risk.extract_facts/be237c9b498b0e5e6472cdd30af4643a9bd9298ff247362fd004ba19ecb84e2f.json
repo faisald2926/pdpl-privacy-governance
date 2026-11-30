@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "share their digital immigration status",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "Home Office Person Centric Data Platform",
+    "field": "controller_type"
+   },
+   {
+    "quote": "people who have been granted a visa",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "retrieved by View and Prove from",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "passed on to any third party",
+    "field": "recipients"
+   },
+   {
+    "quote": "retained for 25 years after a decision",
+    "field": "retention_period"
+   },
+   {
+    "quote": "the status holder’s date of birth",
+    "field": "date_of_birth"
+   },
+   {
+    "quote": "Immigration and Asylum Biometric Store",
+    "field": "biometric"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "other"
+  ],
+  "collection_sources": [
+   "other_internal_system"
+  ],
+  "recipients": [
+   {
+    "name": "Third parties given a Share Code by the status holder",
+    "role": "other"
+   }
+  ],
+  "retention_period": "P25Y",
+  "data_types": [
+   "date_of_birth",
+   "biometric"
+  ]
+ },
+ "frontier_request": "real_test-0032"
+}

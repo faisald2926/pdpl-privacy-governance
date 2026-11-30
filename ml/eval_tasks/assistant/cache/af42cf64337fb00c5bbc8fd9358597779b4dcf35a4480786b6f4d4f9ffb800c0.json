@@ -1,0 +1,1 @@
+{"content": "The data from the Monthly payroll activity is received by \"Salary bank (fictional)\" and \"GOSI\". None of the data from this activity leaves Saudi Arabia, as indicated by the `transfers_outside_ksa` field being set to `false`.", "tool_calls": [], "seconds": 10.501, "prompt_tokens": 4334, "output_tokens": 55}

@@ -1,0 +1,58 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "not use your personal data for automated decision-making",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "including profiling",
+    "field": "profiling"
+   },
+   {
+    "quote": "introduced by your organisation",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "access is given to different processors",
+    "field": "recipients"
+   },
+   {
+    "quote": "delete data maximum 10 years",
+    "field": "retention_period"
+   },
+   {
+    "quote": "Support for special needs (yes/no)",
+    "field": "disability"
+   }
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "recipients": [
+   {
+    "name": "Processors of the IT tool",
+    "role": "processor"
+   },
+   {
+    "name": "National Agency",
+    "role": "public_entity"
+   },
+   {
+    "name": "Receiving institution",
+    "role": "independent_controller"
+   }
+  ],
+  "retention_period": "P10Y",
+  "automated_decisions": "none",
+  "profiling": false,
+  "data_types": [
+   "disability"
+  ]
+ },
+ "frontier_request": "real_test-0007"
+}

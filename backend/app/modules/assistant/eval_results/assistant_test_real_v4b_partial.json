@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-11-28T21:55:46+00:00",
+  "set": "test",
+  "questions": 50,
+  "questions_sha256": "25e114126b24561f3195711c621139827b64d22d847241c74365a6aede58b165",
+  "providers": "real",
+  "model": "qwen3:8b",
+  "prompt_version": "assistant.chat/v4",
+  "limits": {
+    "max_steps": 6,
+    "time_budget_s": 90.0
+  },
+  "cache": {
+    "hits": 0,
+    "misses": 58
+  },
+  "engines": {
+    "ai": {
+      "n": 50,
+      "correct": 0.9,
+      "answer_questions": 44,
+      "answer_correct": 0.886,
+      "fact_recall": 0.957,
+      "citations": 181,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 0.974,
+      "answers_without_citation": 2,
+      "deferral_correct": 1.0,
+      "refusal_correct": 1.0,
+      "clarify_correct": null,
+      "asked_back_on_answer_questions": 0,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 1,
+      "engine_used": {
+        "ai": 49,
+        "fallback": 1
+      },
+      "fallback_reasons": {
+        "ai_ungrounded": 1
+      },
+      "latency_s": {
+        "mean": 9.08,
+        "p50": 8.27,
+        "p90": 14.6,
+        "p95": 14.77,
+        "max": 39.91
+      },
+      "by_language": {
+        "en": {
+          "n": 28,
+          "correct": 0.929
+        },
+        "ar": {
+          "n": 22,
+          "correct": 0.864
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 12,
+          "correct": 10
+        },
+        "joins": {
+          "n": 5,
+          "correct": 5
+        },
+        "linkability": {
+          "n": 1,
+          "correct": 1
+        },
+        "value": {
+          "n": 2,
+          "correct": 1
+        },
+        "risk": {
+          "n": 15,
+          "correct": 14
+        },
+        "help": {
+          "n": 6,
+          "correct": 5
+        },
+        "deferral": {
+          "n": 4,
+          "correct": 4
+        },
+        "refusal": {
+          "n": 2,
+          "correct": 2
+        },
+        "none_found": {
+          "n": 2,
+          "correct": 2
+        },
+        "out_of_scope": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  }
+}

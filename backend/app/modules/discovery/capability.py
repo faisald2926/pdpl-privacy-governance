@@ -25,7 +25,9 @@ from app.core.ai.types import Basis
 from app.core.contracts.catalog import (
     CatalogSummary,
     ColumnDetail,
+    ColumnHistoryRef,
     ConnectionFactsRef,
+    CorrectionMemoryRef,
     DataElementRef,
     DomainRef,
     LinkabilityRef,
@@ -46,6 +48,8 @@ from app.modules.discovery import graph as g
 from app.modules.discovery.models import (
     CatalogColumn,
     CatalogTable,
+    ColumnHistory,
+    Correction,
     Domain,
     Relationship,
     Scan,
@@ -187,7 +191,8 @@ def relationship_evidence(rel: Relationship) -> LocalizedText:
 
 
 class DiscoveryCatalog:
-    """Implements `CatalogQuery` and `CatalogExploreQuery` (app.core.contracts.catalog)."""
+    """Implements `CatalogQuery`, `CatalogExploreQuery` and its insight and history extensions
+    (app.core.contracts.catalog)."""
 
     def __init__(self, session: Session) -> None:
         self._session = session
@@ -608,6 +613,100 @@ class DiscoveryCatalog:
             review=facts.review,
             retention=dict(facts.retention),
         )
+
+    # ------------------------------------------------------------ CatalogHistoryQuery (Phase 8)
+    def column_history(
+        self, column_id: str, *, viewer_roles: frozenset[str] | None = None
+    ) -> list[ColumnHistoryRef]:
+        key = _uuid(column_id)
+        column = self._session.get(CatalogColumn, key) if key else None
+        if column is None or column.source_id not in self._sources(viewer_roles):
+            return []
+        table = self._session.get(CatalogTable, column.table_id)
+        if table is None:
+            return []
+        rows = self._session.scalars(
+            select(ColumnHistory)
+            .where(ColumnHistory.column_id == column.id)
+            .order_by(ColumnHistory.at.desc())
+        )
+        return [_history_ref(h, column, table) for h in rows]
+
+    def review_events(
+        self,
+        *,
+        actions: list[str] | None = None,
+        limit: int = 50,
+        viewer_roles: frozenset[str] | None = None,
+    ) -> list[ColumnHistoryRef]:
+        sources = self._sources(viewer_roles)
+        if not sources:
+            return []
+        stmt = (
+            select(ColumnHistory, CatalogColumn, CatalogTable)
+            .join(CatalogColumn, CatalogColumn.id == ColumnHistory.column_id)
+            .join(CatalogTable, CatalogTable.id == CatalogColumn.table_id)
+            .where(CatalogColumn.source_id.in_(list(sources)), CatalogColumn.present.is_(True))
+        )
+        if actions:
+            stmt = stmt.where(ColumnHistory.action.in_(actions))
+        else:
+            stmt = stmt.where(ColumnHistory.action != "classified")
+        stmt = stmt.order_by(ColumnHistory.at.desc()).limit(max(1, min(int(limit), 500)))
+        return [_history_ref(h, c, t) for h, c, t in self._session.execute(stmt).all()]
+
+    def correction_memory(
+        self, *, viewer_roles: frozenset[str] | None = None
+    ) -> list[CorrectionMemoryRef]:
+        sources = self._sources(viewer_roles)
+        if not sources:
+            return []
+        visible: dict[str, list[str]] = {}
+        rows = self._session.execute(
+            select(CatalogColumn.fingerprint, CatalogColumn.column_name, CatalogTable)
+            .join(CatalogTable, CatalogTable.id == CatalogColumn.table_id)
+            .where(CatalogColumn.source_id.in_(list(sources)), CatalogColumn.present.is_(True))
+        ).all()
+        for fingerprint, name, table in rows:
+            visible.setdefault(fingerprint, []).append(f"{_table_name(table)}.{name}")
+        out = []
+        for c in self._session.scalars(select(Correction).order_by(Correction.created_at)):
+            if c.fingerprint not in visible:
+                continue  # recorded on a column this person may not see
+            out.append(
+                CorrectionMemoryRef(
+                    column=c.column_label,
+                    type_key=c.type_key,
+                    pdpl_category=c.pdpl_category,
+                    special_flags=list(c.special_flags or []),
+                    reason=c.reason,
+                    corrected_by=c.corrected_by_name,
+                    at=c.created_at,
+                    applied_to=sorted(visible[c.fingerprint]),
+                )
+            )
+        return out
+
+
+_HISTORY_KEYS = ("type_key", "pdpl_category", "special_flags", "ndmo_level", "band")
+
+
+def _history_ref(h: ColumnHistory, column: CatalogColumn, table: CatalogTable) -> ColumnHistoryRef:
+    def keep(state: dict[str, Any] | None) -> dict[str, Any] | None:
+        if not state:
+            return None
+        return {k: state[k] for k in _HISTORY_KEYS if k in state}
+
+    return ColumnHistoryRef(
+        column_id=str(column.id),
+        column=f"{_table_name(table)}.{column.column_name}",
+        at=h.at,
+        action=h.action,
+        actor=h.actor_name,
+        before=keep(h.before),
+        after=keep(h.after),
+        reason=h.reason,
+    )
 
 
 def _edge_text(graph: g.Graph, edge_id: str | None) -> tuple[str | None, bool | None]:

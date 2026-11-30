@@ -1,0 +1,73 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "prevention and detection of fraud",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "The Department for Work and Pensions",
+    "field": "controller_type"
+   },
+   {
+    "quote": "share records containing personal data",
+    "field": "recipients"
+   },
+   {
+    "quote": "matched against credit reference agency data",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "additional HMRC information, appended",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "create “priority lists”",
+    "field": "profiling"
+   },
+   {
+    "quote": "persons at the address provided",
+    "field": "street_address"
+   },
+   {
+    "quote": "relevant income-related information",
+    "field": "salary_income"
+   },
+   {
+    "quote": "credit reference agency data",
+    "field": "credit_info"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "recipients": [
+   {
+    "name": "HMRC",
+    "role": "public_entity"
+   },
+   {
+    "name": "Synectics Solutions Limited SIRA",
+    "role": "processor"
+   },
+   {
+    "name": "Credit Reference Agencies (CRA)",
+    "role": "processor"
+   }
+  ],
+  "collection_sources": [
+   "third_party"
+  ],
+  "links_datasets_from_different_sources": true,
+  "profiling": true,
+  "data_types": [
+   "street_address",
+   "salary_income",
+   "credit_info"
+  ]
+ },
+ "frontier_request": "real_test-0031"
+}

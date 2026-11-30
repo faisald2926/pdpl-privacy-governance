@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"query": "cross-border transfer", "transfers_outside_ksa": true}}], "seconds": 0.792, "prompt_tokens": 3539, "output_tokens": 31}

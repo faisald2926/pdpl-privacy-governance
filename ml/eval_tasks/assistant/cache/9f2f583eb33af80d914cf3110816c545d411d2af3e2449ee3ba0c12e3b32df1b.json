@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"min_residual_level": "low", "limit": 1, "owner": "Marketing"}}], "seconds": 0.812, "prompt_tokens": 3530, "output_tokens": 34}

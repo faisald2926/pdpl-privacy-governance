@@ -1,0 +1,35 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "منصة \"حكومي\"",
+    "field": "controller_type"
+   },
+   {
+    "quote": "ضمن خدمات محددة متعلقة بلحظات الحياة",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "معلومات شخصية عن المستخدمين",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "من خلال ما يقدمونه",
+    "field": "collection_sources"
+   }
+  ],
+  "controller_type": "public_entity",
+  "purpose_category": "service_delivery",
+  "data_subject_categories": [
+   "website_visitors"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ]
+ },
+ "frontier_request": "real_test-0035"
+}

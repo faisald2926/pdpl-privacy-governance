@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "للمساعدة في انجاز المعاملات الحدودية",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "بموجب القسمين 245L و 245LA",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "دائرة الشؤون الداخلية الأسترالية",
+    "field": "controller_type"
+   },
+   {
+    "quote": "الإبلاغ عن المسافرين وطاقم الطائرة",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "من خلال عملية تسجيل الوصول",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "إلى كيانات ووكالات حكومية أخرى",
+    "field": "recipients"
+   },
+   {
+    "quote": "وثيقة سفر صالحة",
+    "field": "passport_number"
+   }
+  ],
+  "purpose_category": "legal_compliance",
+  "legal_basis": "another_law",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public",
+   "other"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "recipients": [
+   {
+    "name": "شركات الخطوط الجوية الدولية",
+    "role": "processor"
+   },
+   {
+    "name": "كيانات ووكالات حكومية أخرى",
+    "role": "public_entity"
+   }
+  ],
+  "data_types": [
+   "passport_number"
+  ]
+ },
+ "frontier_request": "real_test-0002"
+}

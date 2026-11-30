@@ -38,7 +38,8 @@
     "v2": {
       "purpose": "Phase 8: Qwen3-4B v2, the Phase-5 data plus real public tables (data/public/real). Split by source group: a Qatar header family, a UCI dataset or a US portal is in one split only.",
       "models": [
-        "mizan-qwen3-ft:4b-v2-q4km"
+        "mizan-qwen3-ft:4b-v2-q4km",
+        "mizan-allam-ft:7b-v2-q4km"
       ],
       "train": {
         "synthetic": [

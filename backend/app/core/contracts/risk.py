@@ -171,6 +171,21 @@ class EvidenceRequestRef(BaseModel):
     closed_at: datetime | None = None
 
 
+class AssessmentStepRef(BaseModel):
+    """One step of the before/after walk (Phase 8): inherent, each evidenced safeguard,
+    residual, each planned safeguard, projected (the assessment page's "steps" tab)."""
+
+    model_config = ConfigDict(frozen=True)
+
+    kind: str  # inherent | evidenced | residual | planned | projected
+    level: RiskLevel
+    title: LocalizedText | None = None  # the safeguard, for evidenced and planned steps
+    owner: str | None = None
+    status: str | None = None
+    level_change: str = "unchanged"  # raised | lowered | unchanged, against the previous step
+    explanation: LocalizedText | None = None
+
+
 class AssessmentDetail(AssessmentRef):
     explanation: LocalizedText | None = None
     risks: list[RiskItemRef] = Field(default_factory=list)
@@ -183,6 +198,10 @@ class AssessmentDetail(AssessmentRef):
     dpia_screening: list[DpiaTriggerRef] = Field(default_factory=list)
     evidence_requests: list[EvidenceRequestRef] = Field(default_factory=list)
     returned_comment: str | None = None
+    # Added in Phase 8 (optional): the before/after walk and the residual level projected once
+    # every planned safeguard is implemented with evidence (None when nothing is planned).
+    steps: list[AssessmentStepRef] = Field(default_factory=list)
+    projected_residual_level: RiskLevel | None = None
 
 
 @runtime_checkable

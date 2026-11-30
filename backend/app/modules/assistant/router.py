@@ -27,10 +27,13 @@ from app.modules.assistant.router_views import (
     render_connection,
     render_dpia,
     render_evidence,
+    render_history,
     render_insights,
     render_not_found,
     render_owner,
+    render_projection,
     render_re_review,
+    render_register,
     render_tiers,
 )
 from app.modules.assistant.taxonomy import concept_flags, concept_types, type_name
@@ -156,6 +159,12 @@ LINKABILITY = (
 )
 ATTENTION = (
     "incomplete",
+    "blocked",
+    "cannot be finalis",
+    "cannot be finaliz",
+    "from being finalis",
+    "from being finaliz",
+    "متعثر",
     "missing facts",
     "need attention",
     "needs attention",
@@ -361,6 +370,9 @@ CONNECTION_FACTS = (
     "how does mizan read",
     "how mizan reads",
     "which model",
+    "last scan",
+    "latest scan",
+    "classifier",
     "للقراءة فقط",
     "قراءة فقط",
     "عينة",
@@ -369,7 +381,87 @@ CONNECTION_FACTS = (
     "الاتصال",
     "كيف يقرأ",
     "أي نموذج",
+    "آخر فحص",
+    "اخر فحص",
+    "النموذج المحلي",
+    "المصنف",
 )
+# Phase 8 intents: review history and corrections, register-wide evidence requests and AI
+# suggestions, the projected residual level, a column name shared by several tables.
+HISTORY = (
+    "review history",
+    "change history",
+    "classification history",
+    "history of",
+    "corrected",
+    "correction",
+    "specialist correct",
+    "reviewer correct",
+    "who confirmed",
+    "confirmed by",
+    "reclassified",
+    "reclassification",
+    "سجل المراجعة",
+    "سجل التغييرات",
+    "تاريخ التصنيف",
+    "صحح",
+    "صحّح",
+    "تصحيح",
+    "أعيد تصنيف",
+    "اعيد تصنيف",
+    "أعاد تصنيف",
+    "من أكد",
+)
+UNCONFIRMED = (
+    "ai suggest",
+    "suggested by ai",
+    "suggested by the ai",
+    "ai-suggested",
+    "not confirmed",
+    "unconfirmed",
+    "not yet confirmed",
+    "اقترحها الذكاء",
+    "اقتراحات الذكاء",
+    "اقترح الذكاء",
+    "لم يؤكد",
+    "لم تؤكد",
+    "غير مؤكدة",
+)
+OPEN_EVIDENCE = (
+    "evidence request",
+    "evidence requests",
+    "requested evidence",
+    "open requests",
+    "طلبات الأدلة",
+    "طلب دليل",
+    "طلبات دليل",
+    "طلبات أدلة",
+)
+PROJECTED = (
+    "would lower",
+    "would reduce",
+    "would bring",
+    "would drop",
+    "would it drop",
+    "projected",
+    "once the planned",
+    "if the planned",
+    "what if",
+    "if we",
+    "if they",
+    "lower the risk",
+    "reduce the risk",
+    "يخفض",
+    "يخفّض",
+    "تخفيض",
+    "تنخفض",
+    "المتوقعة",
+    "المتوقع",
+    "لو ",
+    "إذا تم",
+    "اذا تم",
+)
+COLUMN_WORDS = ("column", "field", "عمود", "العمود", "حقل", "الحقل")
 COLUMN_DETAIL = (
     "classified",
     "classification",
@@ -409,6 +501,17 @@ OWNER = (
 )
 FACT_WORDS = (
     "recipient",
+    "receive",
+    "who gets",
+    "shared with",
+    "share the data",
+    "legal ground",
+    "يستلم",
+    "تستلم",
+    "يتلقى",
+    "تتلقى",
+    "تُشارك",
+    "تشارك",
     "retention",
     "legal basis",
     "purpose",
@@ -461,11 +564,21 @@ CATALOG_WORDS = (
 )
 
 
+@dataclass(frozen=True)
+class Lookup:
+    """One tool call the router made, with its result (reused by the AI engine as a plan)."""
+
+    tool: str
+    args: dict[str, Any]
+    result: ToolResult
+
+
 @dataclass
 class Routed:
     intent: str
     content: str
     citations: list[Citation] = field(default_factory=list)
+    lookups: list[Lookup] = field(default_factory=list)
 
 
 @dataclass
@@ -473,6 +586,7 @@ class _Run:
     ctx: ToolContext
     on_step: StepFn
     citations: list[Citation] = field(default_factory=list)
+    lookups: list[Lookup] = field(default_factory=list)
 
     def tool(self, name: str, **args: Any) -> ToolResult:
         self.on_step(name, "running")
@@ -480,6 +594,7 @@ class _Run:
         self.on_step(name, "done" if result.ok else "error")
         if result.ok:
             self.citations.extend(result.citations)
+        self.lookups.append(Lookup(name, dict(args), result))
         return result
 
 
@@ -566,6 +681,33 @@ def _status(value: object, lang: Lang) -> str:
 
 def _render_columns(data: dict[str, Any], lang: Lang, concept: str) -> str:
     count = int(data.get("count", 0))
+    closest = data.get("closest_columns_not_a_match")
+    if data.get("read_as") and count:
+        # The words were read as a kind of data by similarity: say so before listing it.
+        listed = _render_columns({**data, "read_as": None}, lang, str(data["read_as"]))
+        asked = (
+            concept if concept != data["read_as"] else _t(lang, "what you asked for", "ما سألت عنه")
+        )
+        return (
+            _t(
+                lang,
+                f"I found no column that holds exactly {asked}; the closest kind of data in "
+                f"the catalog is {data['read_as']}.",
+                f"لم أجد عمودًا يحتوي على {asked} تحديدًا؛ وأقرب نوع بيانات في الفهرس هو "
+                f"{data['read_as']}.",
+            )
+            + "\n"
+            + listed
+        )
+    if closest:
+        names = ", ".join(f"`{row['column']}`" for row in closest[:6])
+        return _t(
+            lang,
+            f"I found no column that holds {concept or 'this'} exactly in the sources you can "
+            f"see. The closest names are: {names}.",
+            f"لم أجد عمودًا يحتوي على {concept or 'ذلك'} تحديدًا ضمن المصادر التي يحق لك رؤيتها. "
+            f"أقرب الأسماء: {names}.",
+        )
     if not count:
         return _t(
             lang,
@@ -598,9 +740,10 @@ def _render_path(data: dict[str, Any], lang: Lang) -> str:
     if not data.get("connected"):
         return _t(
             lang,
-            f"I found no chain of joins between `{data.get('from')}` and `{data.get('to')}` "
-            "in the catalog.",
-            f"لم أجد في الفهرس سلسلة ربط بين `{data.get('from')}` و`{data.get('to')}`.",
+            f"There is no join path between `{data.get('from')}` and `{data.get('to')}` in the "
+            "catalog: no chain of declared or inferred joins connects them.",
+            f"لا يوجد مسار ربط بين `{data.get('from')}` و`{data.get('to')}` في الفهرس: لا تصل "
+            "بينهما أي سلسلة من العلاقات المعرّفة أو المستنتجة.",
         )
     hops = int(data["hops"])
     lines = [
@@ -875,10 +1018,21 @@ def _render_table(data: dict[str, Any], lang: Lang) -> str:
         )
     ]
     personal = [c for c in data.get("columns", []) if c["category"] != "non_personal"]
+    # Sensitive (special-category) columns first, with their flags.
+    personal.sort(key=lambda c: c["category"] != "sensitive")
     for column in personal[:10]:
+        flags = f"{_sep(lang)}{'/'.join(column['flags'])}" if column.get("flags") else ""
         lines.append(
             f"- `{column['column']}`: {column['type_name']} "
-            f"({CATEGORIES[lang].get(column['category'], column['category'])})"
+            f"({CATEGORIES[lang].get(column['category'], column['category'])}{flags})"
+        )
+    if len(personal) > 10:
+        lines.append(
+            _t(
+                lang,
+                f"- …and {len(personal) - 10} more personal columns.",
+                f"- …وأعمدة شخصية أخرى عددها {len(personal) - 10}.",
+            )
         )
     relations = data.get("relationships", [])
     if relations:
@@ -1114,6 +1268,48 @@ def _named_column(ctx: ToolContext, question: str) -> str | None:
     return None
 
 
+def _label_of(ctx: ToolContext, column_id: str) -> str:
+    """The column's schema.table.column (lookups name it the way a person reads it), or the id
+    when the label is not unique."""
+    columns = ctx.all_columns()
+    match = next((c for c in columns if c.id == column_id), None)
+    if match is None:
+        return column_id
+    label = column_label(match)
+    same = [c for c in columns if column_label(c).lower() == label.lower()]
+    return label if len(same) == 1 else column_id
+
+
+def _shared_column_name(
+    ctx: ToolContext, question: str, tables: list[TableRef]
+) -> tuple[str, list[str]] | None:
+    """(name, labels) when the question asks about a column by a name several tables share and
+    names none of those tables ("the national_id column"; a table matched only through the
+    column's own words, like `customers` in "customer_id", does not count)."""
+    del tables  # re-read below without the column name's own words
+    if ctx.catalog is None or not contains_any(question, COLUMN_WORDS):
+        return None
+    if contains_any(question, WHERE) or _QUALIFIED.search(question):
+        return None
+    if contains_any(question, ("which column", "what column", "أي عمود", "اي عمود", "ما العمود")):
+        return None  # asks where something is kept, not about a named column
+    text = fold_ar(question).lower()
+    by_name: dict[str, list[str]] = {}
+    for c in ctx.all_columns():
+        by_name.setdefault(c.column.lower(), []).append(column_label(c))
+    for name, labels in sorted(by_name.items(), key=lambda kv: -len(kv[0])):
+        if len(labels) < 2 or len(name) < 4:
+            continue
+        found = re.search(rf"(?<![\w.]){re.escape(name)}(?![\w])", text)
+        if found is None:
+            continue
+        rest = text[: found.start()] + " " + text[found.end() :]
+        if tables_in_text(ctx, rest):
+            return None  # a table is named too: not ambiguous
+        return name, sorted(labels)[:8]
+    return None
+
+
 def _prefers_catalog(question: str) -> bool:
     return contains_any(question, CATALOG_WORDS) and not contains_any(question, RISK_WORDS)
 
@@ -1124,7 +1320,12 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
     run = _Run(ctx, on_step)
 
     def done(intent: str, content: str) -> Routed:
-        return Routed(intent=intent, content=content, citations=dedupe(run.citations))
+        return Routed(
+            intent=intent,
+            content=content,
+            citations=dedupe(run.citations),
+            lookups=list(run.lookups),
+        )
 
     def needs(module: str) -> Routed | None:
         if ctx.unavailable("discovery" if module == "discovery" else "risk") is not None:
@@ -1175,7 +1376,7 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
                     "من أي عمود معرّف أبدأ (مثل crm.customers.national_id)؟",
                 ),
             )
-        result = run.tool("linkability", column=start)
+        result = run.tool("linkability", column=_label_of(ctx, start))
         return answer_or_error(
             "linkability",
             result,
@@ -1190,6 +1391,14 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
     if contains_any(question, INSIGHTS) and has_insight:
         result = run.tool("map_insights")
         return answer_or_error("map_insights", result, lambda: render_insights(result.data, lang))
+
+    # 4b. Review history: specialist corrections, confirmations, reclassifications.
+    if ctx.has_extension("history") and ctx.catalog is not None and contains_any(question, HISTORY):
+        column_id = _named_column(ctx, question)
+        named = next((c for c in ctx.all_columns() if c.id == column_id), None)
+        history_args: dict[str, Any] = {"column": column_label(named)} if named else {}
+        result = run.tool("review_history", **history_args)
+        return answer_or_error("review_history", result, lambda: render_history(result.data, lang))
 
     # 5-6. The action board: risks without a safeguard, overdue or planned safeguards, owners
     # and due dates.
@@ -1263,6 +1472,21 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
             "table_columns", result, lambda: _render_columns(result.data, lang, name)
         )
 
+    # 8d. A column name that several tables share, with no table named: ask which one.
+    shared = _shared_column_name(ctx, question, tables)
+    if shared:
+        name, labels = shared
+        result = run.tool("search_columns", query=name)
+        listed = _sep(lang).join(f"`{label}`" for label in labels)
+        return done(
+            "clarify_column",
+            _t(
+                lang,
+                f"Several tables have a column named `{name}`: {listed}. Which one do you mean?",
+                f"يوجد عمود باسم `{name}` في أكثر من جدول: {listed}. أيها تقصد؟",
+            ),
+        )
+
     # 9. Questions about one activity (unless the question is about a table it also names).
     if activity is not None and not (tables and _prefers_catalog(question)):
         blocked = needs("risk")
@@ -1283,6 +1507,9 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
         result = run.tool("get_assessment", activity=activity.key)
         if not result.ok:
             return done("activity", _error_text(result, lang))
+        if contains_any(question, PROJECTED):
+            why = _render_why(result.data, lang)
+            return done("projected", f"{why}\n\n{render_projection(result.data, lang)}")
         if contains_any(question, DPIA):
             return done("dpia", render_dpia(result.data, lang))
         if contains_any(question, EVIDENCE):
@@ -1303,6 +1530,17 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
             "clarify_activity",
             _t(lang, f"Which activity do you mean: {names}?", f"أي نشاط تقصد: {names}؟"),
         )
+
+    # 9c. Across the register: open evidence requests, unconfirmed AI suggestions.
+    across = contains_any(question, UNCONFIRMED) or contains_any(question, OPEN_EVIDENCE)
+    if ctx.risk is not None and across:
+        wanted = (
+            "unconfirmed_ai_suggestions"
+            if contains_any(question, UNCONFIRMED)
+            else "open_evidence_requests"
+        )
+        result = run.tool("list_activities")
+        return answer_or_error(wanted, result, lambda: render_register(result.data, lang, wanted))
 
     # 10. Lists of activities: high risk, needing attention, DPIA required.
     if contains_any(question, HIGH_RISK) or (
@@ -1327,7 +1565,7 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
     # 11. One column, named in the question.
     column_id = _named_column(ctx, question)
     if column_id is not None and (contains_any(question, COLUMN_DETAIL) or not types):
-        result = run.tool("get_column", column=column_id)
+        result = run.tool("get_column", column=_label_of(ctx, column_id))
         return answer_or_error("column", result, lambda: render_column(result.data, lang))
 
     # 12. Where a kind of data is kept.
@@ -1394,6 +1632,20 @@ def route(ctx: ToolContext, question: str, on_step: StepFn) -> Routed:  # noqa: 
     # 16. One named (or the viewed) table.
     table = tables[0] if tables else _page_table(ctx)
     if table is not None:
+        # Columns of that table named by their own names ("ext_id in loyalty.members"): the
+        # question is about them, not the whole table.
+        text = fold_ar(question).lower()
+        named_cols = [
+            c
+            for c in ctx.table_columns(table.id)
+            if len(c.column) >= 3
+            and re.search(rf"(?<![\w.]){re.escape(c.column.lower())}(?![\w])", text)
+        ]
+        if 1 <= len(named_cols) <= 3:
+            results = [run.tool("get_column", column=column_label(c)) for c in named_cols]
+            texts = [render_column(r.data, lang) for r in results if r.ok]
+            if texts:
+                return done("column", "\n\n".join(texts))
         result = run.tool("get_table", table=table_label(table))
         if result.ok and contains_any(question, USED_BY):
             return done("table_usage", _render_usage(result.data, lang))

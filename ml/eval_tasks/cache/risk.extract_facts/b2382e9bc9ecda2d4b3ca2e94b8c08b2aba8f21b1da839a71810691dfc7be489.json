@@ -1,0 +1,80 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "only use this to identify you",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "refresh your consent when you call us",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "where we are the data controllers",
+    "field": "controller_type"
+   },
+   {
+    "quote": "HMRC database of customers",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "HMRC stores your voice recordings",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "converts them into biometric data",
+    "field": "biometric"
+   },
+   {
+    "quote": "known as a voice print",
+    "field": "new_technology"
+   },
+   {
+    "quote": "store your biometric data for up to 7 years",
+    "field": "retention_period"
+   },
+   {
+    "quote": "telephony service provider as our data processor",
+    "field": "recipients"
+   },
+   {
+    "quote": "store your data in a UK data centre",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "a UK data centre",
+    "field": "transfer_countries"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "consent",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "customers"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "new_technology": true,
+  "retention_period": "P7Y",
+  "recipients": [
+   {
+    "name": "Telephony service provider",
+    "role": "processor",
+    "country": null
+   }
+  ],
+  "transfers_outside_ksa": true,
+  "transfer_countries": [
+   "GB"
+  ],
+  "data_types": [
+   "biometric"
+  ]
+ },
+ "frontier_request": "real_test-0026"
+}

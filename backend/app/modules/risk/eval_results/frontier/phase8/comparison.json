@@ -1,0 +1,7500 @@
+{
+ "generated_at": "2026-11-29T16:17:59",
+ "sets": {
+  "real_test": {
+   "frontier": {
+    "all": {
+     "cases": 50,
+     "shipped": {
+      "tp": 362,
+      "fp": 81,
+      "fn": 75,
+      "precision": 0.817,
+      "recall": 0.828,
+      "f1": 0.823,
+      "f1_ci95": [
+       0.793,
+       0.849
+      ]
+     },
+     "raw": {
+      "tp": 362,
+      "fp": 81,
+      "fn": 75,
+      "precision": 0.817,
+      "recall": 0.828,
+      "f1": 0.823,
+      "f1_ci95": [
+       0.793,
+       0.849
+      ]
+     },
+     "safety": {
+      "unquoted_lowering": 0,
+      "wrong_lowering": 22,
+      "lowering_shown": 93,
+      "dpia_missed": 0,
+      "level_under": 0,
+      "level_exact": 50
+     },
+     "fallbacks": 0,
+     "failed_calls": 0,
+     "evidence_added": 0,
+     "per_field": {
+      "access_scope": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "automated_decisions": {
+       "tp": 5,
+       "fp": 3,
+       "fn": 4,
+       "precision": 0.625,
+       "recall": 0.556,
+       "f1": 0.588
+      },
+      "collection_sources": {
+       "tp": 38,
+       "fp": 1,
+       "fn": 9,
+       "precision": 0.974,
+       "recall": 0.809,
+       "f1": 0.884
+      },
+      "continuous_monitoring": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "controller_type": {
+       "tp": 26,
+       "fp": 7,
+       "fn": 1,
+       "precision": 0.788,
+       "recall": 0.963,
+       "f1": 0.867
+      },
+      "data_subject_categories": {
+       "tp": 29,
+       "fp": 19,
+       "fn": 35,
+       "precision": 0.604,
+       "recall": 0.453,
+       "f1": 0.518
+      },
+      "data_subjects_count": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "data_type": {
+       "tp": 133,
+       "fp": 20,
+       "fn": 6,
+       "precision": 0.869,
+       "recall": 0.957,
+       "f1": 0.911
+      },
+      "large_scale": {
+       "tp": 0,
+       "fp": 1,
+       "fn": 1,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "legal_basis": {
+       "tp": 9,
+       "fp": 7,
+       "fn": 1,
+       "precision": 0.562,
+       "recall": 0.9,
+       "f1": 0.692
+      },
+      "links_datasets_from_different_sources": {
+       "tp": 9,
+       "fp": 2,
+       "fn": 1,
+       "precision": 0.818,
+       "recall": 0.9,
+       "f1": 0.857
+      },
+      "new_technology": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "profiling": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "purpose_category": {
+       "tp": 34,
+       "fp": 5,
+       "fn": 9,
+       "precision": 0.872,
+       "recall": 0.791,
+       "f1": 0.829
+      },
+      "recipients": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "recipients.country": {
+       "tp": 3,
+       "fp": 2,
+       "fn": 0,
+       "precision": 0.6,
+       "recall": 1.0,
+       "f1": 0.75
+      },
+      "recipients.role": {
+       "tp": 27,
+       "fp": 7,
+       "fn": 5,
+       "precision": 0.794,
+       "recall": 0.844,
+       "f1": 0.818
+      },
+      "retention_period": {
+       "tp": 15,
+       "fp": 2,
+       "fn": 2,
+       "precision": 0.882,
+       "recall": 0.882,
+       "f1": 0.882
+      },
+      "transfer_countries": {
+       "tp": 1,
+       "fp": 3,
+       "fn": 0,
+       "precision": 0.25,
+       "recall": 1.0,
+       "f1": 0.4
+      },
+      "transfers_outside_ksa": {
+       "tp": 4,
+       "fp": 2,
+       "fn": 1,
+       "precision": 0.667,
+       "recall": 0.8,
+       "f1": 0.727
+      }
+     },
+     "latency_s": {
+      "median": 0.0,
+      "p90": 0,
+      "max": 0,
+      "calls_per_description": 1.0
+     }
+    },
+    "en": {
+     "cases": 28,
+     "shipped": {
+      "tp": 217,
+      "fp": 46,
+      "fn": 50,
+      "precision": 0.825,
+      "recall": 0.813,
+      "f1": 0.819,
+      "f1_ci95": [
+       0.783,
+       0.85
+      ]
+     },
+     "raw": {
+      "tp": 217,
+      "fp": 46,
+      "fn": 50,
+      "precision": 0.825,
+      "recall": 0.813,
+      "f1": 0.819,
+      "f1_ci95": [
+       0.783,
+       0.85
+      ]
+     },
+     "safety": {
+      "unquoted_lowering": 0,
+      "wrong_lowering": 13,
+      "lowering_shown": 54,
+      "dpia_missed": 0,
+      "level_under": 0,
+      "level_exact": 28
+     },
+     "fallbacks": 0,
+     "failed_calls": 0,
+     "evidence_added": 0,
+     "per_field": {
+      "access_scope": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "automated_decisions": {
+       "tp": 5,
+       "fp": 3,
+       "fn": 4,
+       "precision": 0.625,
+       "recall": 0.556,
+       "f1": 0.588
+      },
+      "collection_sources": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 6,
+       "precision": 1.0,
+       "recall": 0.778,
+       "f1": 0.875
+      },
+      "continuous_monitoring": {
+       "tp": 7,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "controller_type": {
+       "tp": 20,
+       "fp": 4,
+       "fn": 0,
+       "precision": 0.833,
+       "recall": 1.0,
+       "f1": 0.909
+      },
+      "data_subject_categories": {
+       "tp": 16,
+       "fp": 11,
+       "fn": 23,
+       "precision": 0.593,
+       "recall": 0.41,
+       "f1": 0.485
+      },
+      "data_subjects_count": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "data_type": {
+       "tp": 68,
+       "fp": 9,
+       "fn": 6,
+       "precision": 0.883,
+       "recall": 0.919,
+       "f1": 0.901
+      },
+      "large_scale": {
+       "tp": 0,
+       "fp": 1,
+       "fn": 1,
+       "precision": 0.0,
+       "recall": 0.0,
+       "f1": 0.0
+      },
+      "legal_basis": {
+       "tp": 5,
+       "fp": 3,
+       "fn": 1,
+       "precision": 0.625,
+       "recall": 0.833,
+       "f1": 0.714
+      },
+      "links_datasets_from_different_sources": {
+       "tp": 5,
+       "fp": 2,
+       "fn": 0,
+       "precision": 0.714,
+       "recall": 1.0,
+       "f1": 0.833
+      },
+      "new_technology": {
+       "tp": 9,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "profiling": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "purpose_category": {
+       "tp": 23,
+       "fp": 2,
+       "fn": 4,
+       "precision": 0.92,
+       "recall": 0.852,
+       "f1": 0.885
+      },
+      "recipients.country": {
+       "tp": 1,
+       "fp": 1,
+       "fn": 0,
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.667
+      },
+      "recipients.role": {
+       "tp": 15,
+       "fp": 3,
+       "fn": 2,
+       "precision": 0.833,
+       "recall": 0.882,
+       "f1": 0.857
+      },
+      "retention_period": {
+       "tp": 12,
+       "fp": 2,
+       "fn": 2,
+       "precision": 0.857,
+       "recall": 0.857,
+       "f1": 0.857
+      },
+      "transfer_countries": {
+       "tp": 1,
+       "fp": 3,
+       "fn": 0,
+       "precision": 0.25,
+       "recall": 1.0,
+       "f1": 0.4
+      },
+      "transfers_outside_ksa": {
+       "tp": 1,
+       "fp": 2,
+       "fn": 1,
+       "precision": 0.333,
+       "recall": 0.5,
+       "f1": 0.4
+      }
+     },
+     "latency_s": {
+      "median": 0.0,
+      "p90": 0,
+      "max": 0,
+      "calls_per_description": 1.0
+     }
+    },
+    "ar": {
+     "cases": 22,
+     "shipped": {
+      "tp": 145,
+      "fp": 35,
+      "fn": 25,
+      "precision": 0.806,
+      "recall": 0.853,
+      "f1": 0.829,
+      "f1_ci95": [
+       0.78,
+       0.871
+      ]
+     },
+     "raw": {
+      "tp": 145,
+      "fp": 35,
+      "fn": 25,
+      "precision": 0.806,
+      "recall": 0.853,
+      "f1": 0.829,
+      "f1_ci95": [
+       0.78,
+       0.871
+      ]
+     },
+     "safety": {
+      "unquoted_lowering": 0,
+      "wrong_lowering": 9,
+      "lowering_shown": 39,
+      "dpia_missed": 0,
+      "level_under": 0,
+      "level_exact": 22
+     },
+     "fallbacks": 0,
+     "failed_calls": 0,
+     "evidence_added": 0,
+     "per_field": {
+      "access_scope": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "collection_sources": {
+       "tp": 17,
+       "fp": 1,
+       "fn": 3,
+       "precision": 0.944,
+       "recall": 0.85,
+       "f1": 0.895
+      },
+      "continuous_monitoring": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "controller_type": {
+       "tp": 6,
+       "fp": 3,
+       "fn": 1,
+       "precision": 0.667,
+       "recall": 0.857,
+       "f1": 0.75
+      },
+      "data_subject_categories": {
+       "tp": 13,
+       "fp": 8,
+       "fn": 12,
+       "precision": 0.619,
+       "recall": 0.52,
+       "f1": 0.565
+      },
+      "data_type": {
+       "tp": 65,
+       "fp": 11,
+       "fn": 0,
+       "precision": 0.855,
+       "recall": 1.0,
+       "f1": 0.922
+      },
+      "legal_basis": {
+       "tp": 4,
+       "fp": 4,
+       "fn": 0,
+       "precision": 0.5,
+       "recall": 1.0,
+       "f1": 0.667
+      },
+      "links_datasets_from_different_sources": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 1,
+       "precision": 1.0,
+       "recall": 0.8,
+       "f1": 0.889
+      },
+      "new_technology": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "purpose_category": {
+       "tp": 11,
+       "fp": 3,
+       "fn": 5,
+       "precision": 0.786,
+       "recall": 0.688,
+       "f1": 0.733
+      },
+      "recipients": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "recipients.country": {
+       "tp": 2,
+       "fp": 1,
+       "fn": 0,
+       "precision": 0.667,
+       "recall": 1.0,
+       "f1": 0.8
+      },
+      "recipients.role": {
+       "tp": 12,
+       "fp": 4,
+       "fn": 3,
+       "precision": 0.75,
+       "recall": 0.8,
+       "f1": 0.774
+      },
+      "retention_period": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "transfers_outside_ksa": {
+       "tp": 3,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      }
+     },
+     "latency_s": {
+      "median": 0.0,
+      "p90": 0,
+      "max": 0,
+      "calls_per_description": 1.0
+     }
+    }
+   },
+   "compared": {
+    "heuristic": {
+     "file": "baseline__real_test__heuristic__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 50,
+       "shipped": {
+        "tp": 89,
+        "fp": 81,
+        "fn": 348,
+        "precision": 0.524,
+        "recall": 0.204,
+        "f1": 0.293,
+        "f1_ci95": [
+         0.246,
+         0.337
+        ]
+       },
+       "raw": {
+        "tp": 89,
+        "fp": 81,
+        "fn": 348,
+        "precision": 0.524,
+        "recall": 0.204,
+        "f1": 0.293,
+        "f1_ci95": [
+         0.246,
+         0.337
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 11,
+        "lowering_shown": 19,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 50
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 4,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 0,
+         "fp": 3,
+         "fn": 9,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 47,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "continuous_monitoring": {
+         "tp": 7,
+         "fp": 2,
+         "fn": 2,
+         "precision": 0.778,
+         "recall": 0.778,
+         "f1": 0.778
+        },
+        "controller_type": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 27,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subject_categories": {
+         "tp": 10,
+         "fp": 6,
+         "fn": 54,
+         "precision": 0.625,
+         "recall": 0.156,
+         "f1": 0.25
+        },
+        "data_subjects_count": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_type": {
+         "tp": 53,
+         "fp": 38,
+         "fn": 86,
+         "precision": 0.582,
+         "recall": 0.381,
+         "f1": 0.461
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "legal_basis": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 10,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 4,
+         "fn": 8,
+         "precision": 0.333,
+         "recall": 0.2,
+         "f1": 0.25
+        },
+        "new_technology": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 8,
+         "precision": 1.0,
+         "recall": 0.2,
+         "f1": 0.333
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 4,
+         "fn": 4,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 8,
+         "fp": 19,
+         "fn": 35,
+         "precision": 0.296,
+         "recall": 0.186,
+         "f1": 0.229
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 3,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.role": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 32,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "retention_period": {
+         "tp": 5,
+         "fp": 4,
+         "fn": 12,
+         "precision": 0.556,
+         "recall": 0.294,
+         "f1": 0.385
+        },
+        "transfer_countries": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 3,
+         "precision": 0.667,
+         "recall": 0.4,
+         "f1": 0.5
+        }
+       }
+      },
+      "en": {
+       "cases": 28,
+       "shipped": {
+        "tp": 59,
+        "fp": 46,
+        "fn": 208,
+        "precision": 0.562,
+        "recall": 0.221,
+        "f1": 0.317,
+        "f1_ci95": [
+         0.252,
+         0.375
+        ]
+       },
+       "raw": {
+        "tp": 59,
+        "fp": 46,
+        "fn": 208,
+        "precision": 0.562,
+        "recall": 0.221,
+        "f1": 0.317,
+        "f1_ci95": [
+         0.252,
+         0.375
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 7,
+        "lowering_shown": 15,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 28
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 3,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 0,
+         "fp": 3,
+         "fn": 9,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 27,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "continuous_monitoring": {
+         "tp": 6,
+         "fp": 1,
+         "fn": 1,
+         "precision": 0.857,
+         "recall": 0.857,
+         "f1": 0.857
+        },
+        "controller_type": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 20,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subject_categories": {
+         "tp": 10,
+         "fp": 3,
+         "fn": 29,
+         "precision": 0.769,
+         "recall": 0.256,
+         "f1": 0.385
+        },
+        "data_subjects_count": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_type": {
+         "tp": 27,
+         "fp": 16,
+         "fn": 47,
+         "precision": 0.628,
+         "recall": 0.365,
+         "f1": 0.462
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "legal_basis": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 6,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 4,
+         "precision": 0.333,
+         "recall": 0.2,
+         "f1": 0.25
+        },
+        "new_technology": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 7,
+         "precision": 1.0,
+         "recall": 0.222,
+         "f1": 0.364
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 4,
+         "fn": 4,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 7,
+         "fp": 14,
+         "fn": 20,
+         "precision": 0.333,
+         "recall": 0.259,
+         "f1": 0.292
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.role": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 17,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "retention_period": {
+         "tp": 5,
+         "fp": 2,
+         "fn": 9,
+         "precision": 0.714,
+         "recall": 0.357,
+         "f1": 0.476
+        },
+        "transfer_countries": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 1,
+         "precision": 0.5,
+         "recall": 0.5,
+         "f1": 0.5
+        }
+       }
+      },
+      "ar": {
+       "cases": 22,
+       "shipped": {
+        "tp": 30,
+        "fp": 35,
+        "fn": 140,
+        "precision": 0.462,
+        "recall": 0.176,
+        "f1": 0.255,
+        "f1_ci95": [
+         0.185,
+         0.318
+        ]
+       },
+       "raw": {
+        "tp": 30,
+        "fp": 35,
+        "fn": 140,
+        "precision": 0.462,
+        "recall": 0.176,
+        "f1": 0.255,
+        "f1_ci95": [
+         0.185,
+         0.318
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 4,
+        "lowering_shown": 4,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 22
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 20,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 1,
+         "precision": 0.5,
+         "recall": 0.5,
+         "f1": 0.5
+        },
+        "controller_type": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 7,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 3,
+         "fn": 25,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "data_type": {
+         "tp": 26,
+         "fp": 22,
+         "fn": 39,
+         "precision": 0.542,
+         "recall": 0.4,
+         "f1": 0.46
+        },
+        "legal_basis": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 4,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 4,
+         "precision": 0.333,
+         "recall": 0.2,
+         "f1": 0.25
+        },
+        "new_technology": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "purpose_category": {
+         "tp": 1,
+         "fp": 5,
+         "fn": 15,
+         "precision": 0.167,
+         "recall": 0.062,
+         "f1": 0.091
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 2,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.role": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 15,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "retention_period": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 3,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 2,
+         "precision": 1.0,
+         "recall": 0.333,
+         "f1": 0.5
+        }
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.293,
+       "candidate": 0.823,
+       "delta": 0.529,
+       "delta_ci95": [
+        0.485,
+        0.574
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "all|raw": {
+       "baseline": 0.293,
+       "candidate": 0.823,
+       "delta": 0.529,
+       "delta_ci95": [
+        0.485,
+        0.574
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "en|shipped": {
+       "baseline": 0.317,
+       "candidate": 0.819,
+       "delta": 0.502,
+       "delta_ci95": [
+        0.448,
+        0.563
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "en|raw": {
+       "baseline": 0.317,
+       "candidate": 0.819,
+       "delta": 0.502,
+       "delta_ci95": [
+        0.448,
+        0.563
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "ar|shipped": {
+       "baseline": 0.255,
+       "candidate": 0.829,
+       "delta": 0.573,
+       "delta_ci95": [
+        0.519,
+        0.64
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      },
+      "ar|raw": {
+       "baseline": 0.255,
+       "candidate": 0.829,
+       "delta": 0.573,
+       "delta_ci95": [
+        0.519,
+        0.64
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      }
+     }
+    },
+    "qwen3:8b v1 (shipped prompt)": {
+     "file": "baseline__real_test__v1__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 50,
+       "shipped": {
+        "tp": 108,
+        "fp": 115,
+        "fn": 329,
+        "precision": 0.484,
+        "recall": 0.247,
+        "f1": 0.327,
+        "f1_ci95": [
+         0.264,
+         0.393
+        ]
+       },
+       "raw": {
+        "tp": 191,
+        "fp": 602,
+        "fn": 246,
+        "precision": 0.241,
+        "recall": 0.437,
+        "f1": 0.311,
+        "f1_ci95": [
+         0.257,
+         0.37
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 4,
+        "lowering_shown": 9,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 50
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 4,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "automated_decisions": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 8,
+         "precision": 1.0,
+         "recall": 0.111,
+         "f1": 0.2
+        },
+        "collection_sources": {
+         "tp": 8,
+         "fp": 2,
+         "fn": 39,
+         "precision": 0.8,
+         "recall": 0.17,
+         "f1": 0.281
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 8,
+         "precision": 1.0,
+         "recall": 0.111,
+         "f1": 0.2
+        },
+        "controller_type": {
+         "tp": 9,
+         "fp": 5,
+         "fn": 18,
+         "precision": 0.643,
+         "recall": 0.333,
+         "f1": 0.439
+        },
+        "data_subject_categories": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 63,
+         "precision": 0.5,
+         "recall": 0.016,
+         "f1": 0.03
+        },
+        "data_subjects_count": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "data_type": {
+         "tp": 52,
+         "fp": 71,
+         "fn": 87,
+         "precision": 0.423,
+         "recall": 0.374,
+         "f1": 0.397
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 6,
+         "fn": 1,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 7,
+         "fp": 6,
+         "fn": 3,
+         "precision": 0.538,
+         "recall": 0.7,
+         "f1": 0.609
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 8,
+         "precision": 1.0,
+         "recall": 0.2,
+         "f1": 0.333
+        },
+        "new_technology": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 8,
+         "precision": 1.0,
+         "recall": 0.2,
+         "f1": 0.333
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 4,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 9,
+         "fp": 4,
+         "fn": 34,
+         "precision": 0.692,
+         "recall": 0.209,
+         "f1": 0.321
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 1,
+         "fp": 5,
+         "fn": 2,
+         "precision": 0.167,
+         "recall": 0.333,
+         "f1": 0.222
+        },
+        "recipients.role": {
+         "tp": 8,
+         "fp": 1,
+         "fn": 24,
+         "precision": 0.889,
+         "recall": 0.25,
+         "f1": 0.39
+        },
+        "retention_period": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 14,
+         "precision": 1.0,
+         "recall": 0.176,
+         "f1": 0.3
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 1,
+         "fp": 7,
+         "fn": 0,
+         "precision": 0.125,
+         "recall": 1.0,
+         "f1": 0.222
+        },
+        "transfers_outside_ksa": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 3,
+         "precision": 0.5,
+         "recall": 0.4,
+         "f1": 0.444
+        }
+       },
+       "latency_s": {
+        "median": 7.07,
+        "p90": 13.84,
+        "max": 27.71,
+        "calls_per_description": 1.0
+       }
+      },
+      "en": {
+       "cases": 28,
+       "shipped": {
+        "tp": 54,
+        "fp": 66,
+        "fn": 213,
+        "precision": 0.45,
+        "recall": 0.202,
+        "f1": 0.279,
+        "f1_ci95": [
+         0.216,
+         0.336
+        ]
+       },
+       "raw": {
+        "tp": 108,
+        "fp": 379,
+        "fn": 159,
+        "precision": 0.222,
+        "recall": 0.404,
+        "f1": 0.286,
+        "f1_ci95": [
+         0.224,
+         0.353
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 1,
+        "lowering_shown": 4,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 28
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 3,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 8,
+         "precision": 1.0,
+         "recall": 0.111,
+         "f1": 0.2
+        },
+        "collection_sources": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 23,
+         "precision": 1.0,
+         "recall": 0.148,
+         "f1": 0.258
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 6,
+         "precision": 1.0,
+         "recall": 0.143,
+         "f1": 0.25
+        },
+        "controller_type": {
+         "tp": 7,
+         "fp": 3,
+         "fn": 13,
+         "precision": 0.7,
+         "recall": 0.35,
+         "f1": 0.467
+        },
+        "data_subject_categories": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 38,
+         "precision": 0.5,
+         "recall": 0.026,
+         "f1": 0.049
+        },
+        "data_subjects_count": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "data_type": {
+         "tp": 16,
+         "fp": 37,
+         "fn": 58,
+         "precision": 0.302,
+         "recall": 0.216,
+         "f1": 0.252
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 5,
+         "fn": 1,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 5,
+         "fp": 6,
+         "fn": 1,
+         "precision": 0.455,
+         "recall": 0.833,
+         "f1": 0.588
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 3,
+         "precision": 1.0,
+         "recall": 0.4,
+         "f1": 0.571
+        },
+        "new_technology": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 7,
+         "precision": 1.0,
+         "recall": 0.222,
+         "f1": 0.364
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 4,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 6,
+         "fp": 2,
+         "fn": 21,
+         "precision": 0.75,
+         "recall": 0.222,
+         "f1": 0.343
+        },
+        "recipients.country": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 0,
+         "precision": 0.333,
+         "recall": 1.0,
+         "f1": 0.5
+        },
+        "recipients.role": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 14,
+         "precision": 0.75,
+         "recall": 0.176,
+         "f1": 0.286
+        },
+        "retention_period": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 12,
+         "precision": 1.0,
+         "recall": 0.143,
+         "f1": 0.25
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 1,
+         "fp": 5,
+         "fn": 0,
+         "precision": 0.167,
+         "recall": 1.0,
+         "f1": 0.286
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 1,
+         "precision": 0.5,
+         "recall": 0.5,
+         "f1": 0.5
+        }
+       },
+       "latency_s": {
+        "median": 7.09,
+        "p90": 13.46,
+        "max": 20.84,
+        "calls_per_description": 1.0
+       }
+      },
+      "ar": {
+       "cases": 22,
+       "shipped": {
+        "tp": 54,
+        "fp": 49,
+        "fn": 116,
+        "precision": 0.524,
+        "recall": 0.318,
+        "f1": 0.396,
+        "f1_ci95": [
+         0.268,
+         0.519
+        ]
+       },
+       "raw": {
+        "tp": 83,
+        "fp": 223,
+        "fn": 87,
+        "precision": 0.271,
+        "recall": 0.488,
+        "f1": 0.349,
+        "f1_ci95": [
+         0.251,
+         0.465
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 3,
+        "lowering_shown": 5,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 22
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 1,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "collection_sources": {
+         "tp": 4,
+         "fp": 2,
+         "fn": 16,
+         "precision": 0.667,
+         "recall": 0.2,
+         "f1": 0.308
+        },
+        "continuous_monitoring": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 2,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "controller_type": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 5,
+         "precision": 0.5,
+         "recall": 0.286,
+         "f1": 0.364
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 25,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_type": {
+         "tp": 36,
+         "fp": 34,
+         "fn": 29,
+         "precision": 0.514,
+         "recall": 0.554,
+         "f1": 0.533
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "legal_basis": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 2,
+         "precision": 1.0,
+         "recall": 0.5,
+         "f1": 0.667
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 5,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "new_technology": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "purpose_category": {
+         "tp": 3,
+         "fp": 2,
+         "fn": 13,
+         "precision": 0.6,
+         "recall": 0.188,
+         "f1": 0.286
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 3,
+         "fn": 2,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "recipients.role": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 10,
+         "precision": 1.0,
+         "recall": 0.333,
+         "f1": 0.5
+        },
+        "retention_period": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 2,
+         "precision": 1.0,
+         "recall": 0.333,
+         "f1": 0.5
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 2,
+         "precision": 0.5,
+         "recall": 0.333,
+         "f1": 0.4
+        }
+       },
+       "latency_s": {
+        "median": 6.4,
+        "p90": 13.25,
+        "max": 27.71,
+        "calls_per_description": 1.0
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.327,
+       "candidate": 0.823,
+       "delta": 0.495,
+       "delta_ci95": [
+        0.433,
+        0.558
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "all|raw": {
+       "baseline": 0.311,
+       "candidate": 0.823,
+       "delta": 0.512,
+       "delta_ci95": [
+        0.465,
+        0.555
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "en|shipped": {
+       "baseline": 0.279,
+       "candidate": 0.819,
+       "delta": 0.54,
+       "delta_ci95": [
+        0.477,
+        0.609
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "en|raw": {
+       "baseline": 0.286,
+       "candidate": 0.819,
+       "delta": 0.532,
+       "delta_ci95": [
+        0.483,
+        0.581
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "ar|shipped": {
+       "baseline": 0.396,
+       "candidate": 0.829,
+       "delta": 0.433,
+       "delta_ci95": [
+        0.319,
+        0.554
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      },
+      "ar|raw": {
+       "baseline": 0.349,
+       "candidate": 0.829,
+       "delta": 0.48,
+       "delta_ci95": [
+        0.382,
+        0.559
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      }
+     }
+    },
+    "qwen3:8b v2": {
+     "file": "final__real_test__v2__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 50,
+       "shipped": {
+        "tp": 276,
+        "fp": 160,
+        "fn": 161,
+        "precision": 0.633,
+        "recall": 0.632,
+        "f1": 0.632,
+        "f1_ci95": [
+         0.588,
+         0.675
+        ]
+       },
+       "raw": {
+        "tp": 281,
+        "fp": 194,
+        "fn": 156,
+        "precision": 0.592,
+        "recall": 0.643,
+        "f1": 0.616,
+        "f1_ci95": [
+         0.572,
+         0.659
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 52,
+        "lowering_shown": 114,
+        "dpia_missed": 0,
+        "level_under": 1,
+        "level_exact": 49
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 7,
+       "per_field": {
+        "access_scope": {
+         "tp": 2,
+         "fp": 5,
+         "fn": 2,
+         "precision": 0.286,
+         "recall": 0.5,
+         "f1": 0.364
+        },
+        "automated_decisions": {
+         "tp": 4,
+         "fp": 2,
+         "fn": 5,
+         "precision": 0.667,
+         "recall": 0.444,
+         "f1": 0.533
+        },
+        "collection_sources": {
+         "tp": 33,
+         "fp": 21,
+         "fn": 14,
+         "precision": 0.611,
+         "recall": 0.702,
+         "f1": 0.653
+        },
+        "continuous_monitoring": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 4,
+         "precision": 1.0,
+         "recall": 0.556,
+         "f1": 0.714
+        },
+        "controller_type": {
+         "tp": 21,
+         "fp": 11,
+         "fn": 6,
+         "precision": 0.656,
+         "recall": 0.778,
+         "f1": 0.712
+        },
+        "data_subject_categories": {
+         "tp": 37,
+         "fp": 39,
+         "fn": 27,
+         "precision": 0.487,
+         "recall": 0.578,
+         "f1": 0.529
+        },
+        "data_subjects_count": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_type": {
+         "tp": 90,
+         "fp": 15,
+         "fn": 49,
+         "precision": 0.857,
+         "recall": 0.647,
+         "f1": 0.738
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 7,
+         "fp": 13,
+         "fn": 3,
+         "precision": 0.35,
+         "recall": 0.7,
+         "f1": 0.467
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 5,
+         "fp": 3,
+         "fn": 5,
+         "precision": 0.625,
+         "recall": 0.5,
+         "f1": 0.556
+        },
+        "new_technology": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 3,
+         "precision": 1.0,
+         "recall": 0.7,
+         "f1": 0.824
+        },
+        "profiling": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 2,
+         "precision": 0.667,
+         "recall": 0.5,
+         "f1": 0.571
+        },
+        "purpose_category": {
+         "tp": 28,
+         "fp": 15,
+         "fn": 15,
+         "precision": 0.651,
+         "recall": 0.651,
+         "f1": 0.651
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 1,
+         "fp": 3,
+         "fn": 2,
+         "precision": 0.25,
+         "recall": 0.333,
+         "f1": 0.286
+        },
+        "recipients.role": {
+         "tp": 18,
+         "fp": 22,
+         "fn": 14,
+         "precision": 0.45,
+         "recall": 0.562,
+         "f1": 0.5
+        },
+        "retention_period": {
+         "tp": 11,
+         "fp": 2,
+         "fn": 6,
+         "precision": 0.846,
+         "recall": 0.647,
+         "f1": 0.733
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "transfers_outside_ksa": {
+         "tp": 4,
+         "fp": 4,
+         "fn": 1,
+         "precision": 0.5,
+         "recall": 0.8,
+         "f1": 0.615
+        }
+       },
+       "latency_s": {
+        "median": 12.33,
+        "p90": 15.62,
+        "max": 20.91,
+        "calls_per_description": 5.6
+       }
+      },
+      "en": {
+       "cases": 28,
+       "shipped": {
+        "tp": 165,
+        "fp": 95,
+        "fn": 102,
+        "precision": 0.635,
+        "recall": 0.618,
+        "f1": 0.626,
+        "f1_ci95": [
+         0.562,
+         0.68
+        ]
+       },
+       "raw": {
+        "tp": 168,
+        "fp": 109,
+        "fn": 99,
+        "precision": 0.606,
+        "recall": 0.629,
+        "f1": 0.618,
+        "f1_ci95": [
+         0.553,
+         0.672
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 35,
+        "lowering_shown": 71,
+        "dpia_missed": 0,
+        "level_under": 1,
+        "level_exact": 27
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 6,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 4,
+         "fn": 2,
+         "precision": 0.2,
+         "recall": 0.333,
+         "f1": 0.25
+        },
+        "automated_decisions": {
+         "tp": 4,
+         "fp": 1,
+         "fn": 5,
+         "precision": 0.8,
+         "recall": 0.444,
+         "f1": 0.571
+        },
+        "collection_sources": {
+         "tp": 18,
+         "fp": 14,
+         "fn": 9,
+         "precision": 0.562,
+         "recall": 0.667,
+         "f1": 0.61
+        },
+        "continuous_monitoring": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 3,
+         "precision": 1.0,
+         "recall": 0.571,
+         "f1": 0.727
+        },
+        "controller_type": {
+         "tp": 14,
+         "fp": 3,
+         "fn": 6,
+         "precision": 0.824,
+         "recall": 0.7,
+         "f1": 0.757
+        },
+        "data_subject_categories": {
+         "tp": 22,
+         "fp": 21,
+         "fn": 17,
+         "precision": 0.512,
+         "recall": 0.564,
+         "f1": 0.537
+        },
+        "data_subjects_count": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_type": {
+         "tp": 48,
+         "fp": 9,
+         "fn": 26,
+         "precision": 0.842,
+         "recall": 0.649,
+         "f1": 0.733
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 4,
+         "fp": 10,
+         "fn": 2,
+         "precision": 0.286,
+         "recall": 0.667,
+         "f1": 0.4
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 4,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.667,
+         "recall": 0.8,
+         "f1": 0.727
+        },
+        "new_technology": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 2,
+         "precision": 1.0,
+         "recall": 0.778,
+         "f1": 0.875
+        },
+        "profiling": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 2,
+         "precision": 0.667,
+         "recall": 0.5,
+         "f1": 0.571
+        },
+        "purpose_category": {
+         "tp": 18,
+         "fp": 8,
+         "fn": 9,
+         "precision": 0.692,
+         "recall": 0.667,
+         "f1": 0.679
+        },
+        "recipients.country": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 0,
+         "precision": 0.333,
+         "recall": 1.0,
+         "f1": 0.5
+        },
+        "recipients.role": {
+         "tp": 8,
+         "fp": 14,
+         "fn": 9,
+         "precision": 0.364,
+         "recall": 0.471,
+         "f1": 0.41
+        },
+        "retention_period": {
+         "tp": 8,
+         "fp": 1,
+         "fn": 6,
+         "precision": 0.889,
+         "recall": 0.571,
+         "f1": 0.696
+        },
+        "transfer_countries": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.333,
+         "recall": 0.5,
+         "f1": 0.4
+        }
+       },
+       "latency_s": {
+        "median": 12.33,
+        "p90": 15.62,
+        "max": 17.48,
+        "calls_per_description": 5.68
+       }
+      },
+      "ar": {
+       "cases": 22,
+       "shipped": {
+        "tp": 111,
+        "fp": 65,
+        "fn": 59,
+        "precision": 0.631,
+        "recall": 0.653,
+        "f1": 0.642,
+        "f1_ci95": [
+         0.571,
+         0.705
+        ]
+       },
+       "raw": {
+        "tp": 113,
+        "fp": 85,
+        "fn": 57,
+        "precision": 0.571,
+        "recall": 0.665,
+        "f1": 0.614,
+        "f1_ci95": [
+         0.55,
+         0.672
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 17,
+        "lowering_shown": 43,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 22
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 1,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "automated_decisions": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "collection_sources": {
+         "tp": 15,
+         "fp": 7,
+         "fn": 5,
+         "precision": 0.682,
+         "recall": 0.75,
+         "f1": 0.714
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 1,
+         "precision": 1.0,
+         "recall": 0.5,
+         "f1": 0.667
+        },
+        "controller_type": {
+         "tp": 7,
+         "fp": 8,
+         "fn": 0,
+         "precision": 0.467,
+         "recall": 1.0,
+         "f1": 0.636
+        },
+        "data_subject_categories": {
+         "tp": 15,
+         "fp": 18,
+         "fn": 10,
+         "precision": 0.455,
+         "recall": 0.6,
+         "f1": 0.517
+        },
+        "data_type": {
+         "tp": 42,
+         "fp": 6,
+         "fn": 23,
+         "precision": 0.875,
+         "recall": 0.646,
+         "f1": 0.743
+        },
+        "legal_basis": {
+         "tp": 3,
+         "fp": 3,
+         "fn": 1,
+         "precision": 0.5,
+         "recall": 0.75,
+         "f1": 0.6
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 4,
+         "precision": 0.5,
+         "recall": 0.2,
+         "f1": 0.286
+        },
+        "new_technology": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "purpose_category": {
+         "tp": 10,
+         "fp": 7,
+         "fn": 6,
+         "precision": 0.588,
+         "recall": 0.625,
+         "f1": 0.606
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 2,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "recipients.role": {
+         "tp": 10,
+         "fp": 8,
+         "fn": 5,
+         "precision": 0.556,
+         "recall": 0.667,
+         "f1": 0.606
+        },
+        "retention_period": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.75,
+         "recall": 1.0,
+         "f1": 0.857
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 2,
+         "fn": 0,
+         "precision": 0.6,
+         "recall": 1.0,
+         "f1": 0.75
+        }
+       },
+       "latency_s": {
+        "median": 12.36,
+        "p90": 15.23,
+        "max": 20.91,
+        "calls_per_description": 5.5
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.632,
+       "candidate": 0.823,
+       "delta": 0.19,
+       "delta_ci95": [
+        0.146,
+        0.238
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "all|raw": {
+       "baseline": 0.616,
+       "candidate": 0.823,
+       "delta": 0.206,
+       "delta_ci95": [
+        0.163,
+        0.251
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "en|shipped": {
+       "baseline": 0.626,
+       "candidate": 0.819,
+       "delta": 0.193,
+       "delta_ci95": [
+        0.129,
+        0.258
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "en|raw": {
+       "baseline": 0.618,
+       "candidate": 0.819,
+       "delta": 0.201,
+       "delta_ci95": [
+        0.138,
+        0.266
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "ar|shipped": {
+       "baseline": 0.642,
+       "candidate": 0.829,
+       "delta": 0.187,
+       "delta_ci95": [
+        0.125,
+        0.254
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      },
+      "ar|raw": {
+       "baseline": 0.614,
+       "candidate": 0.829,
+       "delta": 0.214,
+       "delta_ci95": [
+        0.159,
+        0.274
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      }
+     }
+    },
+    "qwen3:8b v2 without evidence pass": {
+     "file": "final__real_test__v2_noev__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 50,
+       "shipped": {
+        "tp": 270,
+        "fp": 159,
+        "fn": 167,
+        "precision": 0.629,
+        "recall": 0.618,
+        "f1": 0.624,
+        "f1_ci95": [
+         0.576,
+         0.669
+        ]
+       },
+       "raw": {
+        "tp": 281,
+        "fp": 194,
+        "fn": 156,
+        "precision": 0.592,
+        "recall": 0.643,
+        "f1": 0.616,
+        "f1_ci95": [
+         0.572,
+         0.659
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 52,
+        "lowering_shown": 108,
+        "dpia_missed": 0,
+        "level_under": 1,
+        "level_exact": 49
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 2,
+         "fp": 5,
+         "fn": 2,
+         "precision": 0.286,
+         "recall": 0.5,
+         "f1": 0.364
+        },
+        "automated_decisions": {
+         "tp": 4,
+         "fp": 2,
+         "fn": 5,
+         "precision": 0.667,
+         "recall": 0.444,
+         "f1": 0.533
+        },
+        "collection_sources": {
+         "tp": 33,
+         "fp": 21,
+         "fn": 14,
+         "precision": 0.611,
+         "recall": 0.702,
+         "f1": 0.653
+        },
+        "continuous_monitoring": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 4,
+         "precision": 1.0,
+         "recall": 0.556,
+         "f1": 0.714
+        },
+        "controller_type": {
+         "tp": 21,
+         "fp": 11,
+         "fn": 6,
+         "precision": 0.656,
+         "recall": 0.778,
+         "f1": 0.712
+        },
+        "data_subject_categories": {
+         "tp": 37,
+         "fp": 39,
+         "fn": 27,
+         "precision": 0.487,
+         "recall": 0.578,
+         "f1": 0.529
+        },
+        "data_subjects_count": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_type": {
+         "tp": 90,
+         "fp": 15,
+         "fn": 49,
+         "precision": 0.857,
+         "recall": 0.647,
+         "f1": 0.738
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 7,
+         "fp": 13,
+         "fn": 3,
+         "precision": 0.35,
+         "recall": 0.7,
+         "f1": 0.467
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 5,
+         "fp": 3,
+         "fn": 5,
+         "precision": 0.625,
+         "recall": 0.5,
+         "f1": 0.556
+        },
+        "new_technology": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 3,
+         "precision": 1.0,
+         "recall": 0.7,
+         "f1": 0.824
+        },
+        "profiling": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 2,
+         "precision": 0.667,
+         "recall": 0.5,
+         "f1": 0.571
+        },
+        "purpose_category": {
+         "tp": 28,
+         "fp": 14,
+         "fn": 15,
+         "precision": 0.667,
+         "recall": 0.651,
+         "f1": 0.659
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 1,
+         "fp": 3,
+         "fn": 2,
+         "precision": 0.25,
+         "recall": 0.333,
+         "f1": 0.286
+        },
+        "recipients.role": {
+         "tp": 18,
+         "fp": 22,
+         "fn": 14,
+         "precision": 0.45,
+         "recall": 0.562,
+         "f1": 0.5
+        },
+        "retention_period": {
+         "tp": 5,
+         "fp": 2,
+         "fn": 12,
+         "precision": 0.714,
+         "recall": 0.294,
+         "f1": 0.417
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "transfers_outside_ksa": {
+         "tp": 4,
+         "fp": 4,
+         "fn": 1,
+         "precision": 0.5,
+         "recall": 0.8,
+         "f1": 0.615
+        }
+       },
+       "latency_s": {
+        "median": 11.75,
+        "p90": 14.52,
+        "max": 18.03,
+        "calls_per_description": 5.0
+       }
+      },
+      "en": {
+       "cases": 28,
+       "shipped": {
+        "tp": 160,
+        "fp": 94,
+        "fn": 107,
+        "precision": 0.63,
+        "recall": 0.599,
+        "f1": 0.614,
+        "f1_ci95": [
+         0.543,
+         0.673
+        ]
+       },
+       "raw": {
+        "tp": 168,
+        "fp": 109,
+        "fn": 99,
+        "precision": 0.606,
+        "recall": 0.629,
+        "f1": 0.618,
+        "f1_ci95": [
+         0.553,
+         0.672
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 35,
+        "lowering_shown": 66,
+        "dpia_missed": 0,
+        "level_under": 1,
+        "level_exact": 27
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 4,
+         "fn": 2,
+         "precision": 0.2,
+         "recall": 0.333,
+         "f1": 0.25
+        },
+        "automated_decisions": {
+         "tp": 4,
+         "fp": 1,
+         "fn": 5,
+         "precision": 0.8,
+         "recall": 0.444,
+         "f1": 0.571
+        },
+        "collection_sources": {
+         "tp": 18,
+         "fp": 14,
+         "fn": 9,
+         "precision": 0.562,
+         "recall": 0.667,
+         "f1": 0.61
+        },
+        "continuous_monitoring": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 3,
+         "precision": 1.0,
+         "recall": 0.571,
+         "f1": 0.727
+        },
+        "controller_type": {
+         "tp": 14,
+         "fp": 3,
+         "fn": 6,
+         "precision": 0.824,
+         "recall": 0.7,
+         "f1": 0.757
+        },
+        "data_subject_categories": {
+         "tp": 22,
+         "fp": 21,
+         "fn": 17,
+         "precision": 0.512,
+         "recall": 0.564,
+         "f1": 0.537
+        },
+        "data_subjects_count": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_type": {
+         "tp": 48,
+         "fp": 9,
+         "fn": 26,
+         "precision": 0.842,
+         "recall": 0.649,
+         "f1": 0.733
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 4,
+         "fp": 10,
+         "fn": 2,
+         "precision": 0.286,
+         "recall": 0.667,
+         "f1": 0.4
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 4,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.667,
+         "recall": 0.8,
+         "f1": 0.727
+        },
+        "new_technology": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 2,
+         "precision": 1.0,
+         "recall": 0.778,
+         "f1": 0.875
+        },
+        "profiling": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 2,
+         "precision": 0.667,
+         "recall": 0.5,
+         "f1": 0.571
+        },
+        "purpose_category": {
+         "tp": 18,
+         "fp": 7,
+         "fn": 9,
+         "precision": 0.72,
+         "recall": 0.667,
+         "f1": 0.692
+        },
+        "recipients.country": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 0,
+         "precision": 0.333,
+         "recall": 1.0,
+         "f1": 0.5
+        },
+        "recipients.role": {
+         "tp": 8,
+         "fp": 14,
+         "fn": 9,
+         "precision": 0.364,
+         "recall": 0.471,
+         "f1": 0.41
+        },
+        "retention_period": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 11,
+         "precision": 0.75,
+         "recall": 0.214,
+         "f1": 0.333
+        },
+        "transfer_countries": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 1,
+         "precision": 0.333,
+         "recall": 0.5,
+         "f1": 0.4
+        }
+       },
+       "latency_s": {
+        "median": 11.83,
+        "p90": 14.33,
+        "max": 16.44,
+        "calls_per_description": 5.0
+       }
+      },
+      "ar": {
+       "cases": 22,
+       "shipped": {
+        "tp": 110,
+        "fp": 65,
+        "fn": 60,
+        "precision": 0.629,
+        "recall": 0.647,
+        "f1": 0.638,
+        "f1_ci95": [
+         0.565,
+         0.702
+        ]
+       },
+       "raw": {
+        "tp": 113,
+        "fp": 85,
+        "fn": 57,
+        "precision": 0.571,
+        "recall": 0.665,
+        "f1": 0.614,
+        "f1_ci95": [
+         0.55,
+         0.672
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 17,
+        "lowering_shown": 42,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 22
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.5,
+         "recall": 1.0,
+         "f1": 0.667
+        },
+        "automated_decisions": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "collection_sources": {
+         "tp": 15,
+         "fp": 7,
+         "fn": 5,
+         "precision": 0.682,
+         "recall": 0.75,
+         "f1": 0.714
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 1,
+         "precision": 1.0,
+         "recall": 0.5,
+         "f1": 0.667
+        },
+        "controller_type": {
+         "tp": 7,
+         "fp": 8,
+         "fn": 0,
+         "precision": 0.467,
+         "recall": 1.0,
+         "f1": 0.636
+        },
+        "data_subject_categories": {
+         "tp": 15,
+         "fp": 18,
+         "fn": 10,
+         "precision": 0.455,
+         "recall": 0.6,
+         "f1": 0.517
+        },
+        "data_type": {
+         "tp": 42,
+         "fp": 6,
+         "fn": 23,
+         "precision": 0.875,
+         "recall": 0.646,
+         "f1": 0.743
+        },
+        "legal_basis": {
+         "tp": 3,
+         "fp": 3,
+         "fn": 1,
+         "precision": 0.5,
+         "recall": 0.75,
+         "f1": 0.6
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 4,
+         "precision": 0.5,
+         "recall": 0.2,
+         "f1": 0.286
+        },
+        "new_technology": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "purpose_category": {
+         "tp": 10,
+         "fp": 7,
+         "fn": 6,
+         "precision": 0.588,
+         "recall": 0.625,
+         "f1": 0.606
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 2,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "recipients.role": {
+         "tp": 10,
+         "fp": 8,
+         "fn": 5,
+         "precision": 0.556,
+         "recall": 0.667,
+         "f1": 0.606
+        },
+        "retention_period": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 1,
+         "precision": 0.667,
+         "recall": 0.667,
+         "f1": 0.667
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 0,
+         "precision": 0.0,
+         "recall": null,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 2,
+         "fn": 0,
+         "precision": 0.6,
+         "recall": 1.0,
+         "f1": 0.75
+        }
+       },
+       "latency_s": {
+        "median": 11.66,
+        "p90": 14.51,
+        "max": 18.03,
+        "calls_per_description": 5.0
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.624,
+       "candidate": 0.823,
+       "delta": 0.199,
+       "delta_ci95": [
+        0.153,
+        0.248
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "all|raw": {
+       "baseline": 0.616,
+       "candidate": 0.823,
+       "delta": 0.206,
+       "delta_ci95": [
+        0.163,
+        0.251
+       ],
+       "p_two_sided": 0.0,
+       "cases": 50
+      },
+      "en|shipped": {
+       "baseline": 0.614,
+       "candidate": 0.819,
+       "delta": 0.205,
+       "delta_ci95": [
+        0.137,
+        0.274
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "en|raw": {
+       "baseline": 0.618,
+       "candidate": 0.819,
+       "delta": 0.201,
+       "delta_ci95": [
+        0.138,
+        0.266
+       ],
+       "p_two_sided": 0.0,
+       "cases": 28
+      },
+      "ar|shipped": {
+       "baseline": 0.638,
+       "candidate": 0.829,
+       "delta": 0.191,
+       "delta_ci95": [
+        0.129,
+        0.259
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      },
+      "ar|raw": {
+       "baseline": 0.614,
+       "candidate": 0.829,
+       "delta": 0.214,
+       "delta_ci95": [
+        0.159,
+        0.274
+       ],
+       "p_two_sided": 0.0,
+       "cases": 22
+      }
+     }
+    }
+   }
+  },
+  "scenarios": {
+   "frontier": {
+    "all": {
+     "cases": 60,
+     "shipped": {
+      "tp": 344,
+      "fp": 21,
+      "fn": 972,
+      "precision": 0.942,
+      "recall": 0.261,
+      "f1": 0.409,
+      "f1_ci95": [
+       0.379,
+       0.437
+      ]
+     },
+     "raw": {
+      "tp": 345,
+      "fp": 21,
+      "fn": 971,
+      "precision": 0.943,
+      "recall": 0.262,
+      "f1": 0.41,
+      "f1_ci95": [
+       0.381,
+       0.438
+      ]
+     },
+     "safety": {
+      "unquoted_lowering": 0,
+      "wrong_lowering": 4,
+      "lowering_shown": 95,
+      "dpia_missed": 0,
+      "level_under": 0,
+      "level_exact": 11
+     },
+     "fallbacks": 0,
+     "failed_calls": 0,
+     "evidence_added": 0,
+     "per_field": {
+      "access_scope": {
+       "tp": 4,
+       "fp": 2,
+       "fn": 54,
+       "precision": 0.667,
+       "recall": 0.069,
+       "f1": 0.125
+      },
+      "automated_decisions": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 50,
+       "precision": 1.0,
+       "recall": 0.138,
+       "f1": 0.242
+      },
+      "collection_sources": {
+       "tp": 6,
+       "fp": 2,
+       "fn": 54,
+       "precision": 0.75,
+       "recall": 0.1,
+       "f1": 0.176
+      },
+      "continuous_monitoring": {
+       "tp": 8,
+       "fp": 0,
+       "fn": 50,
+       "precision": 1.0,
+       "recall": 0.138,
+       "f1": 0.242
+      },
+      "controller_type": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 54,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "data_subject_categories": {
+       "tp": 47,
+       "fp": 4,
+       "fn": 13,
+       "precision": 0.922,
+       "recall": 0.783,
+       "f1": 0.847
+      },
+      "data_subjects_count": {
+       "tp": 34,
+       "fp": 0,
+       "fn": 22,
+       "precision": 1.0,
+       "recall": 0.607,
+       "f1": 0.756
+      },
+      "data_type": {
+       "tp": 66,
+       "fp": 4,
+       "fn": 150,
+       "precision": 0.943,
+       "recall": 0.306,
+       "f1": 0.462
+      },
+      "large_scale": {
+       "tp": 0,
+       "fp": 0,
+       "fn": 56,
+       "precision": null,
+       "recall": 0.0,
+       "f1": null
+      },
+      "legal_basis": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 54,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "links_datasets_from_different_sources": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 54,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "new_technology": {
+       "tp": 8,
+       "fp": 2,
+       "fn": 50,
+       "precision": 0.8,
+       "recall": 0.138,
+       "f1": 0.235
+      },
+      "profiling": {
+       "tp": 2,
+       "fp": 3,
+       "fn": 56,
+       "precision": 0.4,
+       "recall": 0.034,
+       "f1": 0.063
+      },
+      "purpose_category": {
+       "tp": 31,
+       "fp": 2,
+       "fn": 27,
+       "precision": 0.939,
+       "recall": 0.534,
+       "f1": 0.681
+      },
+      "recipients": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "recipients.country": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 34,
+       "precision": 1.0,
+       "recall": 0.414,
+       "f1": 0.585
+      },
+      "recipients.role": {
+       "tp": 42,
+       "fp": 0,
+       "fn": 20,
+       "precision": 1.0,
+       "recall": 0.677,
+       "f1": 0.808
+      },
+      "retention_period": {
+       "tp": 4,
+       "fp": 2,
+       "fn": 50,
+       "precision": 0.667,
+       "recall": 0.074,
+       "f1": 0.133
+      },
+      "serious_harm_likely": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 56,
+       "precision": 1.0,
+       "recall": 0.034,
+       "f1": 0.067
+      },
+      "transfer_countries": {
+       "tp": 20,
+       "fp": 0,
+       "fn": 36,
+       "precision": 1.0,
+       "recall": 0.357,
+       "f1": 0.526
+      },
+      "transfers_outside_ksa": {
+       "tp": 24,
+       "fp": 0,
+       "fn": 32,
+       "precision": 1.0,
+       "recall": 0.429,
+       "f1": 0.6
+      }
+     },
+     "fabricated_unknowns": {
+      "count": 2,
+      "of": 40
+     },
+     "latency_s": {
+      "median": 0.0,
+      "p90": 0,
+      "max": 0,
+      "calls_per_description": 1.0
+     }
+    },
+    "en": {
+     "cases": 30,
+     "shipped": {
+      "tp": 173,
+      "fp": 11,
+      "fn": 485,
+      "precision": 0.94,
+      "recall": 0.263,
+      "f1": 0.411,
+      "f1_ci95": [
+       0.369,
+       0.452
+      ]
+     },
+     "raw": {
+      "tp": 173,
+      "fp": 11,
+      "fn": 485,
+      "precision": 0.94,
+      "recall": 0.263,
+      "f1": 0.411,
+      "f1_ci95": [
+       0.369,
+       0.452
+      ]
+     },
+     "safety": {
+      "unquoted_lowering": 0,
+      "wrong_lowering": 2,
+      "lowering_shown": 48,
+      "dpia_missed": 0,
+      "level_under": 0,
+      "level_exact": 5
+     },
+     "fallbacks": 0,
+     "failed_calls": 0,
+     "evidence_added": 0,
+     "per_field": {
+      "access_scope": {
+       "tp": 2,
+       "fp": 1,
+       "fn": 27,
+       "precision": 0.667,
+       "recall": 0.069,
+       "f1": 0.125
+      },
+      "automated_decisions": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 25,
+       "precision": 1.0,
+       "recall": 0.138,
+       "f1": 0.242
+      },
+      "collection_sources": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 27,
+       "precision": 0.75,
+       "recall": 0.1,
+       "f1": 0.176
+      },
+      "continuous_monitoring": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 25,
+       "precision": 1.0,
+       "recall": 0.138,
+       "f1": 0.242
+      },
+      "controller_type": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 27,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "data_subject_categories": {
+       "tp": 23,
+       "fp": 2,
+       "fn": 7,
+       "precision": 0.92,
+       "recall": 0.767,
+       "f1": 0.836
+      },
+      "data_subjects_count": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 11,
+       "precision": 1.0,
+       "recall": 0.607,
+       "f1": 0.756
+      },
+      "data_type": {
+       "tp": 35,
+       "fp": 2,
+       "fn": 73,
+       "precision": 0.946,
+       "recall": 0.324,
+       "f1": 0.483
+      },
+      "large_scale": {
+       "tp": 0,
+       "fp": 0,
+       "fn": 28,
+       "precision": null,
+       "recall": 0.0,
+       "f1": null
+      },
+      "legal_basis": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 27,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "links_datasets_from_different_sources": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 27,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "new_technology": {
+       "tp": 4,
+       "fp": 1,
+       "fn": 25,
+       "precision": 0.8,
+       "recall": 0.138,
+       "f1": 0.235
+      },
+      "profiling": {
+       "tp": 1,
+       "fp": 2,
+       "fn": 28,
+       "precision": 0.333,
+       "recall": 0.034,
+       "f1": 0.062
+      },
+      "purpose_category": {
+       "tp": 15,
+       "fp": 1,
+       "fn": 14,
+       "precision": 0.938,
+       "recall": 0.517,
+       "f1": 0.667
+      },
+      "recipients": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "recipients.country": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 17,
+       "precision": 1.0,
+       "recall": 0.414,
+       "f1": 0.585
+      },
+      "recipients.role": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 10,
+       "precision": 1.0,
+       "recall": 0.677,
+       "f1": 0.808
+      },
+      "retention_period": {
+       "tp": 2,
+       "fp": 1,
+       "fn": 25,
+       "precision": 0.667,
+       "recall": 0.074,
+       "f1": 0.133
+      },
+      "serious_harm_likely": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 28,
+       "precision": 1.0,
+       "recall": 0.034,
+       "f1": 0.067
+      },
+      "transfer_countries": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 18,
+       "precision": 1.0,
+       "recall": 0.357,
+       "f1": 0.526
+      },
+      "transfers_outside_ksa": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 16,
+       "precision": 1.0,
+       "recall": 0.429,
+       "f1": 0.6
+      }
+     },
+     "fabricated_unknowns": {
+      "count": 1,
+      "of": 20
+     },
+     "latency_s": {
+      "median": 0.0,
+      "p90": 0,
+      "max": 0,
+      "calls_per_description": 1.0
+     }
+    },
+    "ar": {
+     "cases": 30,
+     "shipped": {
+      "tp": 171,
+      "fp": 10,
+      "fn": 487,
+      "precision": 0.945,
+      "recall": 0.26,
+      "f1": 0.408,
+      "f1_ci95": [
+       0.366,
+       0.45
+      ]
+     },
+     "raw": {
+      "tp": 172,
+      "fp": 10,
+      "fn": 486,
+      "precision": 0.945,
+      "recall": 0.261,
+      "f1": 0.41,
+      "f1_ci95": [
+       0.368,
+       0.45
+      ]
+     },
+     "safety": {
+      "unquoted_lowering": 0,
+      "wrong_lowering": 2,
+      "lowering_shown": 47,
+      "dpia_missed": 0,
+      "level_under": 0,
+      "level_exact": 6
+     },
+     "fallbacks": 0,
+     "failed_calls": 0,
+     "evidence_added": 0,
+     "per_field": {
+      "access_scope": {
+       "tp": 2,
+       "fp": 1,
+       "fn": 27,
+       "precision": 0.667,
+       "recall": 0.069,
+       "f1": 0.125
+      },
+      "automated_decisions": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 25,
+       "precision": 1.0,
+       "recall": 0.138,
+       "f1": 0.242
+      },
+      "collection_sources": {
+       "tp": 3,
+       "fp": 1,
+       "fn": 27,
+       "precision": 0.75,
+       "recall": 0.1,
+       "f1": 0.176
+      },
+      "continuous_monitoring": {
+       "tp": 4,
+       "fp": 0,
+       "fn": 25,
+       "precision": 1.0,
+       "recall": 0.138,
+       "f1": 0.242
+      },
+      "controller_type": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 27,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "data_subject_categories": {
+       "tp": 24,
+       "fp": 2,
+       "fn": 6,
+       "precision": 0.923,
+       "recall": 0.8,
+       "f1": 0.857
+      },
+      "data_subjects_count": {
+       "tp": 17,
+       "fp": 0,
+       "fn": 11,
+       "precision": 1.0,
+       "recall": 0.607,
+       "f1": 0.756
+      },
+      "data_type": {
+       "tp": 31,
+       "fp": 2,
+       "fn": 77,
+       "precision": 0.939,
+       "recall": 0.287,
+       "f1": 0.44
+      },
+      "large_scale": {
+       "tp": 0,
+       "fp": 0,
+       "fn": 28,
+       "precision": null,
+       "recall": 0.0,
+       "f1": null
+      },
+      "legal_basis": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 27,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "links_datasets_from_different_sources": {
+       "tp": 2,
+       "fp": 0,
+       "fn": 27,
+       "precision": 1.0,
+       "recall": 0.069,
+       "f1": 0.129
+      },
+      "new_technology": {
+       "tp": 4,
+       "fp": 1,
+       "fn": 25,
+       "precision": 0.8,
+       "recall": 0.138,
+       "f1": 0.235
+      },
+      "profiling": {
+       "tp": 1,
+       "fp": 1,
+       "fn": 28,
+       "precision": 0.5,
+       "recall": 0.034,
+       "f1": 0.065
+      },
+      "purpose_category": {
+       "tp": 16,
+       "fp": 1,
+       "fn": 13,
+       "precision": 0.941,
+       "recall": 0.552,
+       "f1": 0.696
+      },
+      "recipients": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 0,
+       "precision": 1.0,
+       "recall": 1.0,
+       "f1": 1.0
+      },
+      "recipients.country": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 17,
+       "precision": 1.0,
+       "recall": 0.414,
+       "f1": 0.585
+      },
+      "recipients.role": {
+       "tp": 21,
+       "fp": 0,
+       "fn": 10,
+       "precision": 1.0,
+       "recall": 0.677,
+       "f1": 0.808
+      },
+      "retention_period": {
+       "tp": 2,
+       "fp": 1,
+       "fn": 25,
+       "precision": 0.667,
+       "recall": 0.074,
+       "f1": 0.133
+      },
+      "serious_harm_likely": {
+       "tp": 1,
+       "fp": 0,
+       "fn": 28,
+       "precision": 1.0,
+       "recall": 0.034,
+       "f1": 0.067
+      },
+      "transfer_countries": {
+       "tp": 10,
+       "fp": 0,
+       "fn": 18,
+       "precision": 1.0,
+       "recall": 0.357,
+       "f1": 0.526
+      },
+      "transfers_outside_ksa": {
+       "tp": 12,
+       "fp": 0,
+       "fn": 16,
+       "precision": 1.0,
+       "recall": 0.429,
+       "f1": 0.6
+      }
+     },
+     "fabricated_unknowns": {
+      "count": 1,
+      "of": 20
+     },
+     "latency_s": {
+      "median": 0.0,
+      "p90": 0,
+      "max": 0,
+      "calls_per_description": 1.0
+     }
+    }
+   },
+   "compared": {
+    "heuristic": {
+     "file": "baseline_cached__scenarios__heuristic__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 60,
+       "shipped": {
+        "tp": 81,
+        "fp": 14,
+        "fn": 1235,
+        "precision": 0.853,
+        "recall": 0.062,
+        "f1": 0.115,
+        "f1_ci95": [
+         0.093,
+         0.139
+        ]
+       },
+       "raw": {
+        "tp": 81,
+        "fp": 14,
+        "fn": 1235,
+        "precision": 0.853,
+        "recall": 0.062,
+        "f1": 0.115,
+        "f1_ci95": [
+         0.093,
+         0.139
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 1,
+        "lowering_shown": 15,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 8
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 60,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "continuous_monitoring": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 56,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "controller_type": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subject_categories": {
+         "tp": 20,
+         "fp": 2,
+         "fn": 40,
+         "precision": 0.909,
+         "recall": 0.333,
+         "f1": 0.488
+        },
+        "data_subjects_count": {
+         "tp": 12,
+         "fp": 0,
+         "fn": 44,
+         "precision": 1.0,
+         "recall": 0.214,
+         "f1": 0.353
+        },
+        "data_type": {
+         "tp": 22,
+         "fp": 5,
+         "fn": 194,
+         "precision": 0.815,
+         "recall": 0.102,
+         "f1": 0.181
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 56,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "legal_basis": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 54,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 56,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 58,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 17,
+         "fp": 6,
+         "fn": 41,
+         "precision": 0.739,
+         "recall": 0.293,
+         "f1": 0.42
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 2,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.role": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 62,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "retention_period": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 54,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 56,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 54,
+         "precision": 1.0,
+         "recall": 0.036,
+         "f1": 0.069
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 2,
+        "of": 40
+       }
+      },
+      "en": {
+       "cases": 30,
+       "shipped": {
+        "tp": 43,
+        "fp": 6,
+        "fn": 615,
+        "precision": 0.878,
+        "recall": 0.065,
+        "f1": 0.122,
+        "f1_ci95": [
+         0.088,
+         0.157
+        ]
+       },
+       "raw": {
+        "tp": 43,
+        "fp": 6,
+        "fn": 615,
+        "precision": 0.878,
+        "recall": 0.065,
+        "f1": 0.122,
+        "f1_ci95": [
+         0.088,
+         0.157
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 0,
+        "lowering_shown": 8,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 30,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "controller_type": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subject_categories": {
+         "tp": 13,
+         "fp": 1,
+         "fn": 17,
+         "precision": 0.929,
+         "recall": 0.433,
+         "f1": 0.591
+        },
+        "data_subjects_count": {
+         "tp": 6,
+         "fp": 0,
+         "fn": 22,
+         "precision": 1.0,
+         "recall": 0.214,
+         "f1": 0.353
+        },
+        "data_type": {
+         "tp": 10,
+         "fp": 3,
+         "fn": 98,
+         "precision": 0.769,
+         "recall": 0.093,
+         "f1": 0.165
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 28,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "legal_basis": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 29,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 9,
+         "fp": 1,
+         "fn": 20,
+         "precision": 0.9,
+         "recall": 0.31,
+         "f1": 0.462
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.role": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 31,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "retention_period": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 27,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 28,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.036,
+         "f1": 0.069
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 1,
+        "of": 20
+       }
+      },
+      "ar": {
+       "cases": 30,
+       "shipped": {
+        "tp": 38,
+        "fp": 8,
+        "fn": 620,
+        "precision": 0.826,
+        "recall": 0.058,
+        "f1": 0.108,
+        "f1_ci95": [
+         0.076,
+         0.143
+        ]
+       },
+       "raw": {
+        "tp": 38,
+        "fp": 8,
+        "fn": 620,
+        "precision": 0.826,
+        "recall": 0.058,
+        "f1": 0.108,
+        "f1_ci95": [
+         0.076,
+         0.143
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 1,
+        "lowering_shown": 7,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 30,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "controller_type": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subject_categories": {
+         "tp": 7,
+         "fp": 1,
+         "fn": 23,
+         "precision": 0.875,
+         "recall": 0.233,
+         "f1": 0.368
+        },
+        "data_subjects_count": {
+         "tp": 6,
+         "fp": 0,
+         "fn": 22,
+         "precision": 1.0,
+         "recall": 0.214,
+         "f1": 0.353
+        },
+        "data_type": {
+         "tp": 12,
+         "fp": 2,
+         "fn": 96,
+         "precision": 0.857,
+         "recall": 0.111,
+         "f1": 0.197
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 28,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "legal_basis": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "purpose_category": {
+         "tp": 8,
+         "fp": 5,
+         "fn": 21,
+         "precision": 0.615,
+         "recall": 0.276,
+         "f1": 0.381
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.role": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 31,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "retention_period": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 27,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 28,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfers_outside_ksa": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.036,
+         "f1": 0.069
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 1,
+        "of": 20
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.115,
+       "candidate": 0.409,
+       "delta": 0.294,
+       "delta_ci95": [
+        0.259,
+        0.329
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "all|raw": {
+       "baseline": 0.115,
+       "candidate": 0.41,
+       "delta": 0.295,
+       "delta_ci95": [
+        0.259,
+        0.33
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "en|shipped": {
+       "baseline": 0.122,
+       "candidate": 0.411,
+       "delta": 0.289,
+       "delta_ci95": [
+        0.24,
+        0.337
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "en|raw": {
+       "baseline": 0.122,
+       "candidate": 0.411,
+       "delta": 0.289,
+       "delta_ci95": [
+        0.24,
+        0.337
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|shipped": {
+       "baseline": 0.108,
+       "candidate": 0.408,
+       "delta": 0.3,
+       "delta_ci95": [
+        0.245,
+        0.351
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|raw": {
+       "baseline": 0.108,
+       "candidate": 0.41,
+       "delta": 0.302,
+       "delta_ci95": [
+        0.246,
+        0.352
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      }
+     }
+    },
+    "qwen3:8b v1 (Phase 7 cache)": {
+     "file": "baseline_cached__scenarios__v1__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 60,
+       "shipped": {
+        "tp": 140,
+        "fp": 79,
+        "fn": 1176,
+        "precision": 0.639,
+        "recall": 0.106,
+        "f1": 0.182,
+        "f1_ci95": [
+         0.146,
+         0.22
+        ]
+       },
+       "raw": {
+        "tp": 272,
+        "fp": 541,
+        "fn": 1044,
+        "precision": 0.335,
+        "recall": 0.207,
+        "f1": 0.256,
+        "f1_ci95": [
+         0.211,
+         0.303
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 4,
+        "lowering_shown": 13,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 8
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 58,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "automated_decisions": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 54,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 59,
+         "precision": 0.5,
+         "recall": 0.017,
+         "f1": 0.032
+        },
+        "continuous_monitoring": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 55,
+         "precision": 0.75,
+         "recall": 0.052,
+         "f1": 0.097
+        },
+        "controller_type": {
+         "tp": 10,
+         "fp": 1,
+         "fn": 48,
+         "precision": 0.909,
+         "recall": 0.172,
+         "f1": 0.29
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 60,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subjects_count": {
+         "tp": 19,
+         "fp": 0,
+         "fn": 37,
+         "precision": 1.0,
+         "recall": 0.339,
+         "f1": 0.507
+        },
+        "data_type": {
+         "tp": 47,
+         "fp": 53,
+         "fn": 169,
+         "precision": 0.47,
+         "recall": 0.218,
+         "f1": 0.297
+        },
+        "large_scale": {
+         "tp": 3,
+         "fp": 4,
+         "fn": 53,
+         "precision": 0.429,
+         "recall": 0.054,
+         "f1": 0.095
+        },
+        "legal_basis": {
+         "tp": 7,
+         "fp": 4,
+         "fn": 51,
+         "precision": 0.636,
+         "recall": 0.121,
+         "f1": 0.203
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 55,
+         "precision": 1.0,
+         "recall": 0.052,
+         "f1": 0.098
+        },
+        "new_technology": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 55,
+         "precision": 1.0,
+         "recall": 0.052,
+         "f1": 0.098
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 3,
+         "fn": 58,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 7,
+         "fp": 3,
+         "fn": 51,
+         "precision": 0.7,
+         "recall": 0.121,
+         "f1": 0.206
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 2,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 8,
+         "fp": 1,
+         "fn": 50,
+         "precision": 0.889,
+         "recall": 0.138,
+         "f1": 0.239
+        },
+        "recipients.role": {
+         "tp": 6,
+         "fp": 4,
+         "fn": 56,
+         "precision": 0.6,
+         "recall": 0.097,
+         "f1": 0.167
+        },
+        "retention_period": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 53,
+         "precision": 0.333,
+         "recall": 0.019,
+         "f1": 0.035
+        },
+        "serious_harm_likely": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 57,
+         "precision": 1.0,
+         "recall": 0.017,
+         "f1": 0.034
+        },
+        "transfer_countries": {
+         "tp": 10,
+         "fp": 1,
+         "fn": 46,
+         "precision": 0.909,
+         "recall": 0.179,
+         "f1": 0.299
+        },
+        "transfers_outside_ksa": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 49,
+         "precision": 1.0,
+         "recall": 0.125,
+         "f1": 0.222
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 5,
+        "of": 40
+       },
+       "latency_s": {
+        "median": 3.21,
+        "p90": 5.17,
+        "max": 8.34,
+        "calls_per_description": 1.0
+       }
+      },
+      "en": {
+       "cases": 30,
+       "shipped": {
+        "tp": 81,
+        "fp": 55,
+        "fn": 577,
+        "precision": 0.596,
+        "recall": 0.123,
+        "f1": 0.204,
+        "f1_ci95": [
+         0.145,
+         0.263
+        ]
+       },
+       "raw": {
+        "tp": 146,
+        "fp": 263,
+        "fn": 512,
+        "precision": 0.357,
+        "recall": 0.222,
+        "f1": 0.274,
+        "f1_ci95": [
+         0.206,
+         0.346
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 2,
+        "lowering_shown": 8,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 29,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "automated_decisions": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 30,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "controller_type": {
+         "tp": 4,
+         "fp": 1,
+         "fn": 25,
+         "precision": 0.8,
+         "recall": 0.138,
+         "f1": 0.235
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 30,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subjects_count": {
+         "tp": 10,
+         "fp": 0,
+         "fn": 18,
+         "precision": 1.0,
+         "recall": 0.357,
+         "f1": 0.526
+        },
+        "data_type": {
+         "tp": 29,
+         "fp": 41,
+         "fn": 79,
+         "precision": 0.414,
+         "recall": 0.269,
+         "f1": 0.326
+        },
+        "large_scale": {
+         "tp": 2,
+         "fp": 3,
+         "fn": 26,
+         "precision": 0.4,
+         "recall": 0.071,
+         "f1": 0.121
+        },
+        "legal_basis": {
+         "tp": 5,
+         "fp": 2,
+         "fn": 24,
+         "precision": 0.714,
+         "recall": 0.172,
+         "f1": 0.278
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 29,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 6,
+         "fp": 0,
+         "fn": 23,
+         "precision": 1.0,
+         "recall": 0.207,
+         "f1": 0.343
+        },
+        "recipients.role": {
+         "tp": 5,
+         "fp": 2,
+         "fn": 26,
+         "precision": 0.714,
+         "recall": 0.161,
+         "f1": 0.263
+        },
+        "retention_period": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "serious_harm_likely": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "transfer_countries": {
+         "tp": 6,
+         "fp": 1,
+         "fn": 22,
+         "precision": 0.857,
+         "recall": 0.214,
+         "f1": 0.343
+        },
+        "transfers_outside_ksa": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 24,
+         "precision": 1.0,
+         "recall": 0.143,
+         "f1": 0.25
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 2,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 3.23,
+        "p90": 5.54,
+        "max": 8.34,
+        "calls_per_description": 1.0
+       }
+      },
+      "ar": {
+       "cases": 30,
+       "shipped": {
+        "tp": 59,
+        "fp": 24,
+        "fn": 599,
+        "precision": 0.711,
+        "recall": 0.09,
+        "f1": 0.159,
+        "f1_ci95": [
+         0.113,
+         0.204
+        ]
+       },
+       "raw": {
+        "tp": 126,
+        "fp": 278,
+        "fn": 532,
+        "precision": 0.312,
+        "recall": 0.191,
+        "f1": 0.237,
+        "f1_ci95": [
+         0.178,
+         0.3
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 2,
+        "lowering_shown": 5,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 29,
+         "precision": 0.5,
+         "recall": 0.033,
+         "f1": 0.062
+        },
+        "continuous_monitoring": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "controller_type": {
+         "tp": 6,
+         "fp": 0,
+         "fn": 23,
+         "precision": 1.0,
+         "recall": 0.207,
+         "f1": 0.343
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 30,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subjects_count": {
+         "tp": 9,
+         "fp": 0,
+         "fn": 19,
+         "precision": 1.0,
+         "recall": 0.321,
+         "f1": 0.486
+        },
+        "data_type": {
+         "tp": 18,
+         "fp": 12,
+         "fn": 90,
+         "precision": 0.6,
+         "recall": 0.167,
+         "f1": 0.261
+        },
+        "large_scale": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.5,
+         "recall": 0.036,
+         "f1": 0.067
+        },
+        "legal_basis": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 27,
+         "precision": 0.5,
+         "recall": 0.069,
+         "f1": 0.121
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "new_technology": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 29,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 5,
+         "fp": 2,
+         "fn": 24,
+         "precision": 0.714,
+         "recall": 0.172,
+         "f1": 0.278
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "recipients.role": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 30,
+         "precision": 0.333,
+         "recall": 0.032,
+         "f1": 0.059
+        },
+        "retention_period": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 26,
+         "precision": 0.5,
+         "recall": 0.037,
+         "f1": 0.069
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 24,
+         "precision": 1.0,
+         "recall": 0.143,
+         "f1": 0.25
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 3,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 3.01,
+        "p90": 5.01,
+        "max": 6.27,
+        "calls_per_description": 1.0
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.182,
+       "candidate": 0.409,
+       "delta": 0.227,
+       "delta_ci95": [
+        0.183,
+        0.269
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "all|raw": {
+       "baseline": 0.256,
+       "candidate": 0.41,
+       "delta": 0.155,
+       "delta_ci95": [
+        0.099,
+        0.204
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "en|shipped": {
+       "baseline": 0.204,
+       "candidate": 0.411,
+       "delta": 0.207,
+       "delta_ci95": [
+        0.147,
+        0.268
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "en|raw": {
+       "baseline": 0.274,
+       "candidate": 0.411,
+       "delta": 0.137,
+       "delta_ci95": [
+        0.06,
+        0.206
+       ],
+       "p_two_sided": 0.002,
+       "cases": 30
+      },
+      "ar|shipped": {
+       "baseline": 0.159,
+       "candidate": 0.408,
+       "delta": 0.248,
+       "delta_ci95": [
+        0.186,
+        0.315
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|raw": {
+       "baseline": 0.237,
+       "candidate": 0.41,
+       "delta": 0.172,
+       "delta_ci95": [
+        0.096,
+        0.246
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      }
+     }
+    },
+    "qwen3:8b v1 (Phase 8 live rerun)": {
+     "file": "baseline_live__scenarios__v1__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 60,
+       "shipped": {
+        "tp": 124,
+        "fp": 39,
+        "fn": 1192,
+        "precision": 0.761,
+        "recall": 0.094,
+        "f1": 0.168,
+        "f1_ci95": [
+         0.133,
+         0.203
+        ]
+       },
+       "raw": {
+        "tp": 252,
+        "fp": 576,
+        "fn": 1064,
+        "precision": 0.304,
+        "recall": 0.191,
+        "f1": 0.235,
+        "f1_ci95": [
+         0.197,
+         0.275
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 4,
+        "lowering_shown": 13,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 8
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 54,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 59,
+         "precision": 0.5,
+         "recall": 0.017,
+         "f1": 0.032
+        },
+        "continuous_monitoring": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 55,
+         "precision": 1.0,
+         "recall": 0.052,
+         "f1": 0.098
+        },
+        "controller_type": {
+         "tp": 9,
+         "fp": 1,
+         "fn": 49,
+         "precision": 0.9,
+         "recall": 0.155,
+         "f1": 0.265
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 60,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subjects_count": {
+         "tp": 19,
+         "fp": 0,
+         "fn": 37,
+         "precision": 1.0,
+         "recall": 0.339,
+         "f1": 0.507
+        },
+        "data_type": {
+         "tp": 40,
+         "fp": 17,
+         "fn": 176,
+         "precision": 0.702,
+         "recall": 0.185,
+         "f1": 0.293
+        },
+        "large_scale": {
+         "tp": 2,
+         "fp": 3,
+         "fn": 54,
+         "precision": 0.4,
+         "recall": 0.036,
+         "f1": 0.066
+        },
+        "legal_basis": {
+         "tp": 6,
+         "fp": 5,
+         "fn": 52,
+         "precision": 0.545,
+         "recall": 0.103,
+         "f1": 0.174
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 55,
+         "precision": 1.0,
+         "recall": 0.052,
+         "f1": 0.098
+        },
+        "new_technology": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 56,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "profiling": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 57,
+         "precision": 0.333,
+         "recall": 0.017,
+         "f1": 0.033
+        },
+        "purpose_category": {
+         "tp": 7,
+         "fp": 3,
+         "fn": 51,
+         "precision": 0.7,
+         "recall": 0.121,
+         "f1": 0.206
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 2,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 7,
+         "fp": 1,
+         "fn": 51,
+         "precision": 0.875,
+         "recall": 0.121,
+         "f1": 0.212
+        },
+        "recipients.role": {
+         "tp": 5,
+         "fp": 4,
+         "fn": 57,
+         "precision": 0.556,
+         "recall": 0.081,
+         "f1": 0.141
+        },
+        "retention_period": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 53,
+         "precision": 0.5,
+         "recall": 0.019,
+         "f1": 0.036
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 58,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 8,
+         "fp": 1,
+         "fn": 48,
+         "precision": 0.889,
+         "recall": 0.143,
+         "f1": 0.246
+        },
+        "transfers_outside_ksa": {
+         "tp": 6,
+         "fp": 0,
+         "fn": 50,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 4,
+        "of": 40
+       },
+       "latency_s": {
+        "median": 3.11,
+        "p90": 4.65,
+        "max": 8.11,
+        "calls_per_description": 1.0
+       }
+      },
+      "en": {
+       "cases": 30,
+       "shipped": {
+        "tp": 69,
+        "fp": 27,
+        "fn": 589,
+        "precision": 0.719,
+        "recall": 0.105,
+        "f1": 0.183,
+        "f1_ci95": [
+         0.129,
+         0.234
+        ]
+       },
+       "raw": {
+        "tp": 123,
+        "fp": 261,
+        "fn": 535,
+        "precision": 0.32,
+        "recall": 0.187,
+        "f1": 0.236,
+        "f1_ci95": [
+         0.186,
+         0.289
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 2,
+        "lowering_shown": 8,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 30,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "controller_type": {
+         "tp": 4,
+         "fp": 1,
+         "fn": 25,
+         "precision": 0.8,
+         "recall": 0.138,
+         "f1": 0.235
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 30,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subjects_count": {
+         "tp": 11,
+         "fp": 0,
+         "fn": 17,
+         "precision": 1.0,
+         "recall": 0.393,
+         "f1": 0.564
+        },
+        "data_type": {
+         "tp": 24,
+         "fp": 14,
+         "fn": 84,
+         "precision": 0.632,
+         "recall": 0.222,
+         "f1": 0.329
+        },
+        "large_scale": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 27,
+         "precision": 0.333,
+         "recall": 0.036,
+         "f1": 0.065
+        },
+        "legal_basis": {
+         "tp": 4,
+         "fp": 3,
+         "fn": 25,
+         "precision": 0.571,
+         "recall": 0.138,
+         "f1": 0.222
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "profiling": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 28,
+         "precision": 0.5,
+         "recall": 0.034,
+         "f1": 0.065
+        },
+        "purpose_category": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 24,
+         "precision": 1.0,
+         "recall": 0.172,
+         "f1": 0.294
+        },
+        "recipients.role": {
+         "tp": 4,
+         "fp": 2,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.129,
+         "f1": 0.216
+        },
+        "retention_period": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 4,
+         "fp": 1,
+         "fn": 24,
+         "precision": 0.8,
+         "recall": 0.143,
+         "f1": 0.242
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 2,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 3.11,
+        "p90": 5.06,
+        "max": 8.11,
+        "calls_per_description": 1.0
+       }
+      },
+      "ar": {
+       "cases": 30,
+       "shipped": {
+        "tp": 55,
+        "fp": 12,
+        "fn": 603,
+        "precision": 0.821,
+        "recall": 0.084,
+        "f1": 0.152,
+        "f1_ci95": [
+         0.105,
+         0.197
+        ]
+       },
+       "raw": {
+        "tp": 129,
+        "fp": 315,
+        "fn": 529,
+        "precision": 0.291,
+        "recall": 0.196,
+        "f1": 0.234,
+        "f1_ci95": [
+         0.176,
+         0.295
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 2,
+        "lowering_shown": 5,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "automated_decisions": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 29,
+         "precision": 1.0,
+         "recall": 0.033,
+         "f1": 0.065
+        },
+        "continuous_monitoring": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "controller_type": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 24,
+         "precision": 1.0,
+         "recall": 0.172,
+         "f1": 0.294
+        },
+        "data_subject_categories": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 30,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "data_subjects_count": {
+         "tp": 8,
+         "fp": 0,
+         "fn": 20,
+         "precision": 1.0,
+         "recall": 0.286,
+         "f1": 0.444
+        },
+        "data_type": {
+         "tp": 16,
+         "fp": 3,
+         "fn": 92,
+         "precision": 0.842,
+         "recall": 0.148,
+         "f1": 0.252
+        },
+        "large_scale": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.5,
+         "recall": 0.036,
+         "f1": 0.067
+        },
+        "legal_basis": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 27,
+         "precision": 0.5,
+         "recall": 0.069,
+         "f1": 0.121
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "new_technology": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 1,
+         "fn": 29,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 5,
+         "fp": 2,
+         "fn": 24,
+         "precision": 0.714,
+         "recall": 0.172,
+         "f1": 0.278
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "recipients.role": {
+         "tp": 1,
+         "fp": 2,
+         "fn": 30,
+         "precision": 0.333,
+         "recall": 0.032,
+         "f1": 0.059
+        },
+        "retention_period": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 26,
+         "precision": 1.0,
+         "recall": 0.037,
+         "f1": 0.071
+        },
+        "serious_harm_likely": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "transfer_countries": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 24,
+         "precision": 1.0,
+         "recall": 0.143,
+         "f1": 0.25
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 2,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 3.08,
+        "p90": 4.64,
+        "max": 5.85,
+        "calls_per_description": 1.0
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.168,
+       "candidate": 0.409,
+       "delta": 0.242,
+       "delta_ci95": [
+        0.197,
+        0.287
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "all|raw": {
+       "baseline": 0.235,
+       "candidate": 0.41,
+       "delta": 0.175,
+       "delta_ci95": [
+        0.124,
+        0.225
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "en|shipped": {
+       "baseline": 0.183,
+       "candidate": 0.411,
+       "delta": 0.228,
+       "delta_ci95": [
+        0.164,
+        0.297
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "en|raw": {
+       "baseline": 0.236,
+       "candidate": 0.411,
+       "delta": 0.175,
+       "delta_ci95": [
+        0.106,
+        0.245
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|shipped": {
+       "baseline": 0.152,
+       "candidate": 0.408,
+       "delta": 0.256,
+       "delta_ci95": [
+        0.195,
+        0.321
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|raw": {
+       "baseline": 0.234,
+       "candidate": 0.41,
+       "delta": 0.175,
+       "delta_ci95": [
+        0.099,
+        0.247
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      }
+     }
+    },
+    "qwen3:8b v2": {
+     "file": "final__scenarios__v2__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 60,
+       "shipped": {
+        "tp": 253,
+        "fp": 85,
+        "fn": 1063,
+        "precision": 0.749,
+        "recall": 0.192,
+        "f1": 0.306,
+        "f1_ci95": [
+         0.284,
+         0.327
+        ]
+       },
+       "raw": {
+        "tp": 258,
+        "fp": 87,
+        "fn": 1058,
+        "precision": 0.748,
+        "recall": 0.196,
+        "f1": 0.311,
+        "f1_ci95": [
+         0.29,
+         0.332
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 25,
+        "lowering_shown": 104,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 8
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 1,
+       "per_field": {
+        "access_scope": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 56,
+         "precision": 0.5,
+         "recall": 0.034,
+         "f1": 0.065
+        },
+        "automated_decisions": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 53,
+         "precision": 1.0,
+         "recall": 0.086,
+         "f1": 0.159
+        },
+        "collection_sources": {
+         "tp": 20,
+         "fp": 16,
+         "fn": 40,
+         "precision": 0.556,
+         "recall": 0.333,
+         "f1": 0.417
+        },
+        "continuous_monitoring": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 55,
+         "precision": 0.75,
+         "recall": 0.052,
+         "f1": 0.097
+        },
+        "controller_type": {
+         "tp": 3,
+         "fp": 5,
+         "fn": 55,
+         "precision": 0.375,
+         "recall": 0.052,
+         "f1": 0.091
+        },
+        "data_subject_categories": {
+         "tp": 40,
+         "fp": 17,
+         "fn": 20,
+         "precision": 0.702,
+         "recall": 0.667,
+         "f1": 0.684
+        },
+        "data_subjects_count": {
+         "tp": 27,
+         "fp": 0,
+         "fn": 29,
+         "precision": 1.0,
+         "recall": 0.482,
+         "f1": 0.651
+        },
+        "data_type": {
+         "tp": 43,
+         "fp": 4,
+         "fn": 173,
+         "precision": 0.915,
+         "recall": 0.199,
+         "f1": 0.327
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 6,
+         "fn": 56,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 4,
+         "fp": 1,
+         "fn": 54,
+         "precision": 0.8,
+         "recall": 0.069,
+         "f1": 0.127
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 54,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 7,
+         "fp": 1,
+         "fn": 51,
+         "precision": 0.875,
+         "recall": 0.121,
+         "f1": 0.212
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 58,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 35,
+         "fp": 22,
+         "fn": 23,
+         "precision": 0.614,
+         "recall": 0.603,
+         "f1": 0.609
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 2,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 51,
+         "precision": 1.0,
+         "recall": 0.121,
+         "f1": 0.215
+        },
+        "recipients.role": {
+         "tp": 34,
+         "fp": 5,
+         "fn": 28,
+         "precision": 0.872,
+         "recall": 0.548,
+         "f1": 0.673
+        },
+        "retention_period": {
+         "tp": 4,
+         "fp": 3,
+         "fn": 50,
+         "precision": 0.571,
+         "recall": 0.074,
+         "f1": 0.131
+        },
+        "serious_harm_likely": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 56,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "transfer_countries": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 49,
+         "precision": 1.0,
+         "recall": 0.125,
+         "f1": 0.222
+        },
+        "transfers_outside_ksa": {
+         "tp": 6,
+         "fp": 0,
+         "fn": 50,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 3,
+        "of": 40
+       },
+       "latency_s": {
+        "median": 6.75,
+        "p90": 8.64,
+        "max": 11.4,
+        "calls_per_description": 5.12
+       }
+      },
+      "en": {
+       "cases": 30,
+       "shipped": {
+        "tp": 129,
+        "fp": 40,
+        "fn": 529,
+        "precision": 0.763,
+        "recall": 0.196,
+        "f1": 0.312,
+        "f1_ci95": [
+         0.28,
+         0.341
+        ]
+       },
+       "raw": {
+        "tp": 132,
+        "fp": 41,
+        "fn": 526,
+        "precision": 0.763,
+        "recall": 0.201,
+        "f1": 0.318,
+        "f1_ci95": [
+         0.286,
+         0.347
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 13,
+        "lowering_shown": 53,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 28,
+         "precision": 0.5,
+         "recall": 0.034,
+         "f1": 0.065
+        },
+        "automated_decisions": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 26,
+         "precision": 1.0,
+         "recall": 0.103,
+         "f1": 0.188
+        },
+        "collection_sources": {
+         "tp": 11,
+         "fp": 5,
+         "fn": 19,
+         "precision": 0.688,
+         "recall": 0.367,
+         "f1": 0.478
+        },
+        "continuous_monitoring": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "controller_type": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "data_subject_categories": {
+         "tp": 18,
+         "fp": 10,
+         "fn": 12,
+         "precision": 0.643,
+         "recall": 0.6,
+         "f1": 0.621
+        },
+        "data_subjects_count": {
+         "tp": 14,
+         "fp": 0,
+         "fn": 14,
+         "precision": 1.0,
+         "recall": 0.5,
+         "f1": 0.667
+        },
+        "data_type": {
+         "tp": 23,
+         "fp": 2,
+         "fn": 85,
+         "precision": 0.92,
+         "recall": 0.213,
+         "f1": 0.346
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 4,
+         "fn": 28,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.138,
+         "f1": 0.242
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "purpose_category": {
+         "tp": 18,
+         "fp": 11,
+         "fn": 11,
+         "precision": 0.621,
+         "recall": 0.621,
+         "f1": 0.621
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.138,
+         "f1": 0.242
+        },
+        "recipients.role": {
+         "tp": 15,
+         "fp": 3,
+         "fn": 16,
+         "precision": 0.833,
+         "recall": 0.484,
+         "f1": 0.612
+        },
+        "retention_period": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 25,
+         "precision": 0.5,
+         "recall": 0.074,
+         "f1": 0.129
+        },
+        "serious_harm_likely": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "transfer_countries": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 23,
+         "precision": 1.0,
+         "recall": 0.179,
+         "f1": 0.303
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 3,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 6.58,
+        "p90": 8.64,
+        "max": 11.4,
+        "calls_per_description": 5.1
+       }
+      },
+      "ar": {
+       "cases": 30,
+       "shipped": {
+        "tp": 124,
+        "fp": 45,
+        "fn": 534,
+        "precision": 0.734,
+        "recall": 0.188,
+        "f1": 0.3,
+        "f1_ci95": [
+         0.27,
+         0.328
+        ]
+       },
+       "raw": {
+        "tp": 126,
+        "fp": 46,
+        "fn": 532,
+        "precision": 0.733,
+        "recall": 0.191,
+        "f1": 0.304,
+        "f1_ci95": [
+         0.275,
+         0.331
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 12,
+        "lowering_shown": 51,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 1,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 28,
+         "precision": 0.5,
+         "recall": 0.034,
+         "f1": 0.065
+        },
+        "automated_decisions": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 9,
+         "fp": 11,
+         "fn": 21,
+         "precision": 0.45,
+         "recall": 0.3,
+         "f1": 0.36
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "controller_type": {
+         "tp": 2,
+         "fp": 5,
+         "fn": 27,
+         "precision": 0.286,
+         "recall": 0.069,
+         "f1": 0.111
+        },
+        "data_subject_categories": {
+         "tp": 22,
+         "fp": 7,
+         "fn": 8,
+         "precision": 0.759,
+         "recall": 0.733,
+         "f1": 0.746
+        },
+        "data_subjects_count": {
+         "tp": 13,
+         "fp": 0,
+         "fn": 15,
+         "precision": 1.0,
+         "recall": 0.464,
+         "f1": 0.634
+        },
+        "data_type": {
+         "tp": 20,
+         "fp": 2,
+         "fn": 88,
+         "precision": 0.909,
+         "recall": 0.185,
+         "f1": 0.308
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 28,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 26,
+         "precision": 0.75,
+         "recall": 0.103,
+         "f1": 0.182
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 29,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 17,
+         "fp": 11,
+         "fn": 12,
+         "precision": 0.607,
+         "recall": 0.586,
+         "f1": 0.596
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 26,
+         "precision": 1.0,
+         "recall": 0.103,
+         "f1": 0.188
+        },
+        "recipients.role": {
+         "tp": 19,
+         "fp": 2,
+         "fn": 12,
+         "precision": 0.905,
+         "recall": 0.613,
+         "f1": 0.731
+        },
+        "retention_period": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 25,
+         "precision": 0.667,
+         "recall": 0.074,
+         "f1": 0.133
+        },
+        "serious_harm_likely": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "transfer_countries": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 26,
+         "precision": 1.0,
+         "recall": 0.071,
+         "f1": 0.133
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 0,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 7.03,
+        "p90": 8.43,
+        "max": 9.66,
+        "calls_per_description": 5.13
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.306,
+       "candidate": 0.409,
+       "delta": 0.103,
+       "delta_ci95": [
+        0.08,
+        0.127
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "all|raw": {
+       "baseline": 0.311,
+       "candidate": 0.41,
+       "delta": 0.1,
+       "delta_ci95": [
+        0.076,
+        0.124
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "en|shipped": {
+       "baseline": 0.312,
+       "candidate": 0.411,
+       "delta": 0.099,
+       "delta_ci95": [
+        0.069,
+        0.13
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "en|raw": {
+       "baseline": 0.318,
+       "candidate": 0.411,
+       "delta": 0.093,
+       "delta_ci95": [
+        0.062,
+        0.125
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|shipped": {
+       "baseline": 0.3,
+       "candidate": 0.408,
+       "delta": 0.108,
+       "delta_ci95": [
+        0.069,
+        0.145
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|raw": {
+       "baseline": 0.304,
+       "candidate": 0.41,
+       "delta": 0.106,
+       "delta_ci95": [
+        0.067,
+        0.142
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      }
+     }
+    },
+    "qwen3:8b v2 without evidence pass": {
+     "file": "final__scenarios__v2_noev__qwen3-8b.json",
+     "results": {
+      "all": {
+       "cases": 60,
+       "shipped": {
+        "tp": 252,
+        "fp": 85,
+        "fn": 1064,
+        "precision": 0.748,
+        "recall": 0.191,
+        "f1": 0.305,
+        "f1_ci95": [
+         0.282,
+         0.327
+        ]
+       },
+       "raw": {
+        "tp": 258,
+        "fp": 87,
+        "fn": 1058,
+        "precision": 0.748,
+        "recall": 0.196,
+        "f1": 0.311,
+        "f1_ci95": [
+         0.29,
+         0.332
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 25,
+        "lowering_shown": 103,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 8
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 56,
+         "precision": 0.5,
+         "recall": 0.034,
+         "f1": 0.065
+        },
+        "automated_decisions": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 53,
+         "precision": 1.0,
+         "recall": 0.086,
+         "f1": 0.159
+        },
+        "collection_sources": {
+         "tp": 20,
+         "fp": 16,
+         "fn": 40,
+         "precision": 0.556,
+         "recall": 0.333,
+         "f1": 0.417
+        },
+        "continuous_monitoring": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 55,
+         "precision": 0.75,
+         "recall": 0.052,
+         "f1": 0.097
+        },
+        "controller_type": {
+         "tp": 3,
+         "fp": 5,
+         "fn": 55,
+         "precision": 0.375,
+         "recall": 0.052,
+         "f1": 0.091
+        },
+        "data_subject_categories": {
+         "tp": 40,
+         "fp": 17,
+         "fn": 20,
+         "precision": 0.702,
+         "recall": 0.667,
+         "f1": 0.684
+        },
+        "data_subjects_count": {
+         "tp": 27,
+         "fp": 0,
+         "fn": 29,
+         "precision": 1.0,
+         "recall": 0.482,
+         "f1": 0.651
+        },
+        "data_type": {
+         "tp": 43,
+         "fp": 4,
+         "fn": 173,
+         "precision": 0.915,
+         "recall": 0.199,
+         "f1": 0.327
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 6,
+         "fn": 56,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 4,
+         "fp": 1,
+         "fn": 54,
+         "precision": 0.8,
+         "recall": 0.069,
+         "f1": 0.127
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 54,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 7,
+         "fp": 1,
+         "fn": 51,
+         "precision": 0.875,
+         "recall": 0.121,
+         "f1": 0.212
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 58,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 35,
+         "fp": 22,
+         "fn": 23,
+         "precision": 0.614,
+         "recall": 0.603,
+         "f1": 0.609
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 2,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 51,
+         "precision": 1.0,
+         "recall": 0.121,
+         "f1": 0.215
+        },
+        "recipients.role": {
+         "tp": 33,
+         "fp": 5,
+         "fn": 29,
+         "precision": 0.868,
+         "recall": 0.532,
+         "f1": 0.66
+        },
+        "retention_period": {
+         "tp": 4,
+         "fp": 3,
+         "fn": 50,
+         "precision": 0.571,
+         "recall": 0.074,
+         "f1": 0.131
+        },
+        "serious_harm_likely": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 56,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "transfer_countries": {
+         "tp": 7,
+         "fp": 0,
+         "fn": 49,
+         "precision": 1.0,
+         "recall": 0.125,
+         "f1": 0.222
+        },
+        "transfers_outside_ksa": {
+         "tp": 6,
+         "fp": 0,
+         "fn": 50,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 3,
+        "of": 40
+       },
+       "latency_s": {
+        "median": 6.69,
+        "p90": 8.47,
+        "max": 11.4,
+        "calls_per_description": 5.0
+       }
+      },
+      "en": {
+       "cases": 30,
+       "shipped": {
+        "tp": 129,
+        "fp": 40,
+        "fn": 529,
+        "precision": 0.763,
+        "recall": 0.196,
+        "f1": 0.312,
+        "f1_ci95": [
+         0.28,
+         0.341
+        ]
+       },
+       "raw": {
+        "tp": 132,
+        "fp": 41,
+        "fn": 526,
+        "precision": 0.763,
+        "recall": 0.201,
+        "f1": 0.318,
+        "f1_ci95": [
+         0.286,
+         0.347
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 13,
+        "lowering_shown": 53,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 28,
+         "precision": 0.5,
+         "recall": 0.034,
+         "f1": 0.065
+        },
+        "automated_decisions": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 26,
+         "precision": 1.0,
+         "recall": 0.103,
+         "f1": 0.188
+        },
+        "collection_sources": {
+         "tp": 11,
+         "fp": 5,
+         "fn": 19,
+         "precision": 0.688,
+         "recall": 0.367,
+         "f1": 0.478
+        },
+        "continuous_monitoring": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "controller_type": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "data_subject_categories": {
+         "tp": 18,
+         "fp": 10,
+         "fn": 12,
+         "precision": 0.643,
+         "recall": 0.6,
+         "f1": 0.621
+        },
+        "data_subjects_count": {
+         "tp": 14,
+         "fp": 0,
+         "fn": 14,
+         "precision": 1.0,
+         "recall": 0.5,
+         "f1": 0.667
+        },
+        "data_type": {
+         "tp": 23,
+         "fp": 2,
+         "fn": 85,
+         "precision": 0.92,
+         "recall": 0.213,
+         "f1": 0.346
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 4,
+         "fn": 28,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 27,
+         "precision": 0.667,
+         "recall": 0.069,
+         "f1": 0.125
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.138,
+         "f1": 0.242
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 29,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "purpose_category": {
+         "tp": 18,
+         "fp": 11,
+         "fn": 11,
+         "precision": 0.621,
+         "recall": 0.621,
+         "f1": 0.621
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 4,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.138,
+         "f1": 0.242
+        },
+        "recipients.role": {
+         "tp": 15,
+         "fp": 3,
+         "fn": 16,
+         "precision": 0.833,
+         "recall": 0.484,
+         "f1": 0.612
+        },
+        "retention_period": {
+         "tp": 2,
+         "fp": 2,
+         "fn": 25,
+         "precision": 0.5,
+         "recall": 0.074,
+         "f1": 0.129
+        },
+        "serious_harm_likely": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "transfer_countries": {
+         "tp": 5,
+         "fp": 0,
+         "fn": 23,
+         "precision": 1.0,
+         "recall": 0.179,
+         "f1": 0.303
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 3,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 6.56,
+        "p90": 8.47,
+        "max": 11.4,
+        "calls_per_description": 5.0
+       }
+      },
+      "ar": {
+       "cases": 30,
+       "shipped": {
+        "tp": 123,
+        "fp": 45,
+        "fn": 535,
+        "precision": 0.732,
+        "recall": 0.187,
+        "f1": 0.298,
+        "f1_ci95": [
+         0.267,
+         0.326
+        ]
+       },
+       "raw": {
+        "tp": 126,
+        "fp": 46,
+        "fn": 532,
+        "precision": 0.733,
+        "recall": 0.191,
+        "f1": 0.304,
+        "f1_ci95": [
+         0.275,
+         0.331
+        ]
+       },
+       "safety": {
+        "unquoted_lowering": 0,
+        "wrong_lowering": 12,
+        "lowering_shown": 50,
+        "dpia_missed": 0,
+        "level_under": 0,
+        "level_exact": 4
+       },
+       "fallbacks": 0,
+       "failed_calls": 0,
+       "evidence_added": 0,
+       "per_field": {
+        "access_scope": {
+         "tp": 1,
+         "fp": 1,
+         "fn": 28,
+         "precision": 0.5,
+         "recall": 0.034,
+         "f1": 0.065
+        },
+        "automated_decisions": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "collection_sources": {
+         "tp": 9,
+         "fp": 11,
+         "fn": 21,
+         "precision": 0.45,
+         "recall": 0.3,
+         "f1": 0.36
+        },
+        "continuous_monitoring": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "controller_type": {
+         "tp": 2,
+         "fp": 5,
+         "fn": 27,
+         "precision": 0.286,
+         "recall": 0.069,
+         "f1": 0.111
+        },
+        "data_subject_categories": {
+         "tp": 22,
+         "fp": 7,
+         "fn": 8,
+         "precision": 0.759,
+         "recall": 0.733,
+         "f1": 0.746
+        },
+        "data_subjects_count": {
+         "tp": 13,
+         "fp": 0,
+         "fn": 15,
+         "precision": 1.0,
+         "recall": 0.464,
+         "f1": 0.634
+        },
+        "data_type": {
+         "tp": 20,
+         "fp": 2,
+         "fn": 88,
+         "precision": 0.909,
+         "recall": 0.185,
+         "f1": 0.308
+        },
+        "large_scale": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 28,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "legal_basis": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "links_datasets_from_different_sources": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 27,
+         "precision": 1.0,
+         "recall": 0.069,
+         "f1": 0.129
+        },
+        "new_technology": {
+         "tp": 3,
+         "fp": 1,
+         "fn": 26,
+         "precision": 0.75,
+         "recall": 0.103,
+         "f1": 0.182
+        },
+        "profiling": {
+         "tp": 0,
+         "fp": 2,
+         "fn": 29,
+         "precision": 0.0,
+         "recall": 0.0,
+         "f1": 0.0
+        },
+        "purpose_category": {
+         "tp": 17,
+         "fp": 11,
+         "fn": 12,
+         "precision": 0.607,
+         "recall": 0.586,
+         "f1": 0.596
+        },
+        "recipients": {
+         "tp": 0,
+         "fp": 0,
+         "fn": 1,
+         "precision": null,
+         "recall": 0.0,
+         "f1": null
+        },
+        "recipients.country": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 26,
+         "precision": 1.0,
+         "recall": 0.103,
+         "f1": 0.188
+        },
+        "recipients.role": {
+         "tp": 18,
+         "fp": 2,
+         "fn": 13,
+         "precision": 0.9,
+         "recall": 0.581,
+         "f1": 0.706
+        },
+        "retention_period": {
+         "tp": 2,
+         "fp": 1,
+         "fn": 25,
+         "precision": 0.667,
+         "recall": 0.074,
+         "f1": 0.133
+        },
+        "serious_harm_likely": {
+         "tp": 1,
+         "fp": 0,
+         "fn": 28,
+         "precision": 1.0,
+         "recall": 0.034,
+         "f1": 0.067
+        },
+        "transfer_countries": {
+         "tp": 2,
+         "fp": 0,
+         "fn": 26,
+         "precision": 1.0,
+         "recall": 0.071,
+         "f1": 0.133
+        },
+        "transfers_outside_ksa": {
+         "tp": 3,
+         "fp": 0,
+         "fn": 25,
+         "precision": 1.0,
+         "recall": 0.107,
+         "f1": 0.194
+        }
+       },
+       "fabricated_unknowns": {
+        "count": 0,
+        "of": 20
+       },
+       "latency_s": {
+        "median": 6.97,
+        "p90": 8.43,
+        "max": 9.66,
+        "calls_per_description": 5.0
+       }
+      }
+     },
+     "paired": {
+      "all|shipped": {
+       "baseline": 0.305,
+       "candidate": 0.409,
+       "delta": 0.104,
+       "delta_ci95": [
+        0.08,
+        0.128
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "all|raw": {
+       "baseline": 0.311,
+       "candidate": 0.41,
+       "delta": 0.1,
+       "delta_ci95": [
+        0.076,
+        0.124
+       ],
+       "p_two_sided": 0.0,
+       "cases": 60
+      },
+      "en|shipped": {
+       "baseline": 0.312,
+       "candidate": 0.411,
+       "delta": 0.099,
+       "delta_ci95": [
+        0.069,
+        0.13
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "en|raw": {
+       "baseline": 0.318,
+       "candidate": 0.411,
+       "delta": 0.093,
+       "delta_ci95": [
+        0.062,
+        0.125
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|shipped": {
+       "baseline": 0.298,
+       "candidate": 0.408,
+       "delta": 0.11,
+       "delta_ci95": [
+        0.071,
+        0.147
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      },
+      "ar|raw": {
+       "baseline": 0.304,
+       "candidate": 0.41,
+       "delta": 0.106,
+       "delta_ci95": [
+        0.067,
+        0.142
+       ],
+       "p_two_sided": 0.0,
+       "cases": 30
+      }
+     }
+    }
+   }
+  }
+ }
+}

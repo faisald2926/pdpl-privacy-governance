@@ -1,0 +1,133 @@
+{
+  "generated_at": "2026-11-28T22:36:19+00:00",
+  "set": "round4",
+  "questions": 84,
+  "questions_sha256": "b0d8c89f88eee5d5be11862f4518d48265e280f4016da562309d7427623fa710",
+  "providers": "real",
+  "model": "qwen3:8b",
+  "prompt_version": "assistant.chat/v3",
+  "limits": {
+    "max_steps": 6,
+    "time_budget_s": 90.0
+  },
+  "cache": {
+    "hits": 0,
+    "misses": 0
+  },
+  "engines": {
+    "fallback": {
+      "n": 84,
+      "correct": 0.631,
+      "answer_questions": 70,
+      "answer_correct": 0.586,
+      "fact_recall": 0.677,
+      "citations": 319,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 0.828,
+      "answers_without_citation": 0,
+      "deferral_correct": 1.0,
+      "refusal_correct": 1.0,
+      "clarify_correct": 0.75,
+      "asked_back_on_answer_questions": 6,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 5,
+      "engine_used": {
+        "fallback": 84
+      },
+      "fallback_reasons": {
+        "eval_rules_only": 84
+      },
+      "latency_s": {
+        "mean": 0.07,
+        "p50": 0.06,
+        "p90": 0.11,
+        "p95": 0.12,
+        "max": 0.16
+      },
+      "by_language": {
+        "en": {
+          "n": 43,
+          "correct": 0.581
+        },
+        "ar": {
+          "n": 41,
+          "correct": 0.683
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 12,
+          "correct": 9
+        },
+        "value": {
+          "n": 4,
+          "correct": 3
+        },
+        "help": {
+          "n": 6,
+          "correct": 2
+        },
+        "joins": {
+          "n": 4,
+          "correct": 2
+        },
+        "linkability": {
+          "n": 4,
+          "correct": 3
+        },
+        "map": {
+          "n": 4,
+          "correct": 4
+        },
+        "source": {
+          "n": 3,
+          "correct": 1
+        },
+        "review": {
+          "n": 4,
+          "correct": 0
+        },
+        "domains": {
+          "n": 2,
+          "correct": 0
+        },
+        "risk": {
+          "n": 10,
+          "correct": 7
+        },
+        "actions": {
+          "n": 5,
+          "correct": 5
+        },
+        "missing": {
+          "n": 5,
+          "correct": 3
+        },
+        "before_after": {
+          "n": 3,
+          "correct": 1
+        },
+        "ambiguous": {
+          "n": 8,
+          "correct": 6
+        },
+        "deferral": {
+          "n": 4,
+          "correct": 4
+        },
+        "refusal": {
+          "n": 2,
+          "correct": 2
+        },
+        "not_existing": {
+          "n": 3,
+          "correct": 0
+        },
+        "out_of_scope": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  }
+}

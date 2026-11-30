@@ -1,0 +1,34 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "مع مقدمي الخدمات الخاضعين لالتزامات تعاقدية",
+    "field": "recipients"
+   },
+   {
+    "quote": "يتم نقل البيانات الشخصية ومعالجتها خارج المملكة",
+    "field": "transfers_outside_ksa"
+   }
+  ],
+  "recipients": [
+   {
+    "name": "Service providers",
+    "role": "processor"
+   },
+   {
+    "name": "Regulatory and security authorities",
+    "role": "public_entity"
+   },
+   {
+    "name": "Courts and judicial committees",
+    "role": "public_entity"
+   }
+  ],
+  "transfers_outside_ksa": true
+ },
+ "frontier_request": "real_test-0037"
+}

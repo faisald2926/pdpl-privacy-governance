@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "list_activities", "arguments": {"min_residual_level": "medium", "query": "بياناته مدة سنتين"}}], "seconds": 0.963, "prompt_tokens": 3455, "output_tokens": 34}

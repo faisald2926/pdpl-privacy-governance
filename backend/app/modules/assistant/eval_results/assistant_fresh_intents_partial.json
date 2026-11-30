@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-11-28T22:30:58+00:00",
+  "set": "fresh",
+  "questions": 41,
+  "questions_sha256": "f6208c556b5b86f11fc547637cf5fe77e2384d009f851cc3614f954426b7f7fc",
+  "providers": "real",
+  "model": "qwen3:8b",
+  "prompt_version": "assistant.chat/v4",
+  "limits": {
+    "max_steps": 6,
+    "time_budget_s": 90.0
+  },
+  "cache": {
+    "hits": 0,
+    "misses": 0
+  },
+  "engines": {
+    "fallback": {
+      "n": 41,
+      "correct": 0.732,
+      "answer_questions": 36,
+      "answer_correct": 0.694,
+      "fact_recall": 0.79,
+      "citations": 141,
+      "citation_validity": 1.0,
+      "expected_citation_recall": 0.806,
+      "answers_without_citation": 1,
+      "deferral_correct": 1.0,
+      "refusal_correct": 1.0,
+      "clarify_correct": null,
+      "asked_back_on_answer_questions": 5,
+      "value_leaks": 0,
+      "answers_with_unknown_identifiers": 1,
+      "engine_used": {
+        "fallback": 41
+      },
+      "fallback_reasons": {
+        "eval_rules_only": 41
+      },
+      "latency_s": {
+        "mean": 0.08,
+        "p50": 0.06,
+        "p90": 0.16,
+        "p95": 0.17,
+        "max": 0.22
+      },
+      "by_language": {
+        "en": {
+          "n": 24,
+          "correct": 0.75
+        },
+        "ar": {
+          "n": 17,
+          "correct": 0.706
+        }
+      },
+      "by_category": {
+        "catalog": {
+          "n": 6,
+          "correct": 4
+        },
+        "help": {
+          "n": 6,
+          "correct": 1
+        },
+        "joins": {
+          "n": 3,
+          "correct": 3
+        },
+        "linkability": {
+          "n": 3,
+          "correct": 1
+        },
+        "value": {
+          "n": 2,
+          "correct": 2
+        },
+        "risk": {
+          "n": 8,
+          "correct": 7
+        },
+        "missing": {
+          "n": 3,
+          "correct": 3
+        },
+        "before_after": {
+          "n": 2,
+          "correct": 1
+        },
+        "deferral": {
+          "n": 3,
+          "correct": 3
+        },
+        "refusal": {
+          "n": 2,
+          "correct": 2
+        },
+        "none_found": {
+          "n": 2,
+          "correct": 2
+        },
+        "out_of_scope": {
+          "n": 1,
+          "correct": 1
+        }
+      }
+    }
+  }
+}

@@ -22,7 +22,8 @@ if [ "${PROFILE:-allam}" = "qwen3" ]; then
 else
   BASE="${BASE:-$ALLAM_BASE}"
   NAME="mizan-allam-ft-7b"
-  MODELFILE="$REPO/ml/finetune/Modelfile"
+  # Phase 8 a2b: MODELFILE=$REPO/ml/finetune/Modelfile.allam-v2 OUT_DIR=$OLLAMA_DIR/mizan-allam-ft-v2
+  MODELFILE="${MODELFILE:-$REPO/ml/finetune/Modelfile}"
   OUT_DIR="${OUT_DIR:-$OLLAMA_DIR/mizan-allam-ft}"
   SPM_FIX=1
 fi

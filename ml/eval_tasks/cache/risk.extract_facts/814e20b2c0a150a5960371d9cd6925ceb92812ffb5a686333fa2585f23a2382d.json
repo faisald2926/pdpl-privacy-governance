@@ -1,0 +1,50 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "to restrict access to SSA's computer facility",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "controls access to SSA facilities",
+    "field": "controller_type"
+   },
+   {
+    "quote": "when employee fraud or abuse is suspected",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "LSAS determines that the card PIN entered",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "record of those individuals authorized to access",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "the card PIN entered is correct",
+    "field": "credential_secret"
+   },
+   {
+    "quote": "verify time and attendance",
+    "field": "timestamp"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "employees"
+  ],
+  "automated_decisions": "solely_automated",
+  "continuous_monitoring": true,
+  "data_types": [
+   "credential_secret",
+   "timestamp"
+  ]
+ },
+ "frontier_request": "real_test-0036"
+}

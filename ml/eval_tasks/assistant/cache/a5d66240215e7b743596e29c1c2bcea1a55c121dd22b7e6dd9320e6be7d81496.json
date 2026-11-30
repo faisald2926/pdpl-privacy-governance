@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "value_issues", "arguments": {"table": "sales.returns"}}], "seconds": 0.973, "prompt_tokens": 3455, "output_tokens": 22}

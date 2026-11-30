@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "action_board", "arguments": {"activity": "حملات التسويق بالرسائل النصية", "open_only": true, "overdue_only": false}}], "seconds": 1.117, "prompt_tokens": 3474, "output_tokens": 44}

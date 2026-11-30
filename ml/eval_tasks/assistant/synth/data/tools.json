@@ -1,0 +1,547 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "search",
+   "description": "Find anything by name or meaning across the catalog and the risk register: tables, columns, domains, sources, processing activities, owners (people and teams), safeguards and kinds of data. Use it first when a name may not be exact, or to learn what someone owns; then call the detail tool for what it found.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "query": {
+      "description": "A name or what something is about, in the user's words: e.g. 'Nora Al-Harbi', 'loyalty', 'national IDs', 'جدول العملاء'.",
+      "maxLength": 160,
+      "type": "string"
+     }
+    },
+    "required": [
+     "query"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_sources",
+   "description": "List the registered data sources (information assets): owner, environment, access limits, connection status, whether read-only access was verified, and counts.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {},
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_tables",
+   "description": "List catalogued tables with their domain, highest PDPL category, counts of personal and sensitive columns, row estimate and value score. Filter by source, words in the name, domain, category or tables without a primary key. For which tables hold a kind of data (location, national IDs…), prefer search_columns.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "source": {
+      "description": "Source name, to limit the list.",
+      "type": "string"
+     },
+     "query": {
+      "description": "Words in the table name or its domain.",
+      "maxLength": 80,
+      "type": "string"
+     },
+     "domain": {
+      "description": "Domain key or name, e.g. customer.",
+      "type": "string"
+     },
+     "min_category": {
+      "description": "Only tables holding at least this category.",
+      "enum": [
+       "personal",
+       "sensitive",
+       "non_personal",
+       "personal_or_sensitive"
+      ],
+      "type": "string"
+     },
+     "without_primary_key": {
+      "description": "True: only tables without a primary key.",
+      "type": "boolean"
+     },
+     "limit": {
+      "default": 25,
+      "maximum": 60,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_table",
+   "description": "One table in detail: its columns with classification (type, PDPL category, flags, NDMO level, certainty, review status), primary key, its joins to other tables, value score and level, usage restrictions (with text) and the processing activities that use it.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "table": {
+      "description": "Table name such as crm.customers (or just customers).",
+      "type": "string"
+     }
+    },
+    "required": [
+     "table"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_column",
+   "description": "One column in detail: its meaning, data type, classification with certainty, band and the reasons behind it, review status, identifier strength, keys, joins, quality numbers and the processing activities that use it. Use it for 'why is X classified as Y'.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "column": {
+      "description": "Column as schema.table.column (or table.column, or a column id).",
+      "type": "string"
+     }
+    },
+    "required": [
+     "column"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "search_columns",
+   "description": "Find columns by what they hold, in words or by meaning ('national IDs', 'religion', 'phone', 'رقم الهوية'), by taxonomy type key, PDPL category, special flag, table or review state. When nothing matches exactly it broadens the search and returns the closest matches with what was searched.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "query": {
+      "description": "What to look for, in words: e.g. 'national ID', 'religion', 'رقم الهوية'.",
+      "maxLength": 120,
+      "type": "string"
+     },
+     "type_key": {
+      "description": "Taxonomy type key, e.g. national_id.",
+      "type": "string"
+     },
+     "category": {
+      "description": "PDPL category filter.",
+      "enum": [
+       "personal",
+       "sensitive",
+       "non_personal",
+       "personal_or_sensitive"
+      ],
+      "type": "string"
+     },
+     "flag": {
+      "description": "Special flag, e.g. health, financial.",
+      "type": "string"
+     },
+     "table": {
+      "description": "Limit to one table.",
+      "type": "string"
+     },
+     "needs_review": {
+      "description": "Only items awaiting review.",
+      "type": "boolean"
+     },
+     "limit": {
+      "default": 30,
+      "maximum": 80,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "find_join_path",
+   "description": "How two tables are connected: the shortest chain of joins between them, with each join's columns and whether it is a declared foreign key or inferred.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "from_table": {
+      "description": "Start table, e.g. crm.customers.",
+      "type": "string"
+     },
+     "to_table": {
+      "description": "End table, e.g. sales.orders.",
+      "type": "string"
+     },
+     "max_hops": {
+      "default": 4,
+      "maximum": 6,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "required": [
+     "from_table",
+     "to_table"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "linkability",
+   "description": "What one identifier column can be linked to (re-identification exposure), in the data map's three tiers: direct (rows of the same record through ownership keys), value match (other tables storing the same identifier type) and indirect (other joins), each with its tables and personal and sensitive column counts.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "column": {
+      "description": "An identifier column, e.g. crm.customers.national_id (or a column id).",
+      "type": "string"
+     },
+     "max_hops": {
+      "default": 3,
+      "maximum": 5,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "required": [
+     "column"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "map_insights",
+   "description": "The data map's insights: number of tables and declared or inferred relationships, the most connected (hub) tables, isolated tables, personal tables without a primary key and the most linkable identifier with its tier totals.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "source": {
+      "description": "Source name; omit for all sources.",
+      "type": "string"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "connection_facts",
+   "description": "How Mizan reads one source database (the source's 'How Mizan reads it' view): driver, database role, read-only session and its verification, write privileges and warnings, rows sampled, masked samples kept, the last scan, the classifiers and AI model used, review counts and retention.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "source": {
+      "description": "Source name; omit when there is only one source.",
+      "type": "string"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_domains",
+   "description": "The logical data domains (e.g. customer, finance, HR) with their description, tables, related domains and personal or sensitive column counts; or one domain in full.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "source": {
+      "description": "Source name, to limit the list.",
+      "type": "string"
+     },
+     "domain": {
+      "description": "One domain by key or name.",
+      "type": "string"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "review_queue",
+   "description": "The review queue: classifications still pending, lowest certainty first, with counts by certainty band (and what each band means), how many need a specialist and how many high-band items wait for a bulk confirmation, and the tables with the most pending.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "table": {
+      "description": "Limit to one table.",
+      "type": "string"
+     },
+     "band": {
+      "description": "Only items in this certainty band.",
+      "enum": [
+       "high",
+       "review",
+       "safe_default"
+      ],
+      "type": "string"
+     },
+     "limit": {
+      "default": 15,
+      "maximum": 50,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "value_issues",
+   "description": "Data value and quality: tables with their value score and level, the statement of why value is reduced, usage restrictions; for one table also each reason with its points and the quality dimension scores.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "table": {
+      "description": "One table; omit for the lowest-value.",
+      "type": "string"
+     },
+     "limit": {
+      "default": 8,
+      "maximum": 30,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "review_history",
+   "description": "Review history: for one column, every recorded change of its classification (scan, reclassification, reviewer confirmation, specialist correction) with who, when, before and after, and the reason. Without a column: the specialist corrections kept in memory (which column, corrected to what, why, by whom, where re-applied) and the recent confirmations, corrections and reclassifications across the catalog.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "column": {
+      "description": "One column (schema.table.column): its full history. Omit for the corrections, confirmations and reclassifications across the catalog.",
+      "type": "string"
+     },
+     "limit": {
+      "default": 20,
+      "maximum": 60,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "list_activities",
+   "description": "List processing activities (the record of processing) with owner, department, recipients, inherent and residual risk, workflow status, DPIA need, transfers outside the Kingdom, missing facts, unconfirmed AI suggestions and open evidence requests: use it for questions across the register. Filters: words (name, purpose, systems, recipients), owner, transfers_outside_ksa, minimum residual level, DPIA, needs attention, workflow status.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "query": {
+      "description": "Words in the activity's name, purpose, systems, department or recipients.",
+      "type": "string"
+     },
+     "owner": {
+      "description": "The activity owner's name.",
+      "type": "string"
+     },
+     "transfers_outside_ksa": {
+      "description": "True: only activities that send data outside Saudi Arabia.",
+      "type": "boolean"
+     },
+     "min_residual_level": {
+      "description": "Only activities whose residual risk is at least this level.",
+      "enum": [
+       "low",
+       "medium",
+       "high",
+       "very_high"
+      ],
+      "type": "string"
+     },
+     "dpia_required": {
+      "description": "Filter on DPIA required.",
+      "type": "boolean"
+     },
+     "needs_attention": {
+      "description": "True: only activities with missing facts, a stale approval or re-review.",
+      "type": "boolean"
+     },
+     "workflow_status": {
+      "description": "Only activities whose assessment is in this workflow state.",
+      "enum": [
+       "draft",
+       "submitted",
+       "approved",
+       "returned"
+      ],
+      "type": "string"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_activity",
+   "description": "One processing activity: purpose, owner, department, systems, recipients, transfers, retention and other facts with their basis (declared, ai_suggested = not yet confirmed, specialist_confirmed), and its data elements.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "activity": {
+      "description": "The activity's name (English or Arabic) or key.",
+      "type": "string"
+     }
+    },
+    "required": [
+     "activity"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_assessment",
+   "description": "The risk assessment of an activity: inherent and residual levels, named risks with their factors, missing facts, unconfirmed AI suggestions, assumptions, safeguards (owner, due date, status, evidenced, overdue), DPIA triggers with their reason and citation, evidence requests, staleness and re-review reasons, and the residual level projected once the planned safeguards are evidenced. Use it for 'why is X high risk', 'what would lower it', 'why is a DPIA required' and 'what is missing before approval' (its before_approval list).",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "activity": {
+      "description": "The activity's name (English or Arabic) or key.",
+      "type": "string"
+     }
+    },
+    "required": [
+     "activity"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "compare_before_after",
+   "description": "Before/after of an activity's risk: the stored comparisons (newest first: what changed, levels before and after, explanation) and the step walk from the inherent level through each evidenced safeguard to the residual level, then each planned safeguard to the projected level.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "activity": {
+      "description": "The activity's name (English or Arabic) or key.",
+      "type": "string"
+     },
+     "limit": {
+      "default": 5,
+      "maximum": 20,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "required": [
+     "activity"
+    ],
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "action_board",
+   "description": "The action board: every safeguard with its activity, owner, due date, status, evidence and whether it is overdue or due soon, plus the medium-or-higher risks that have no safeguard yet. Filters: activity, owner, status, overdue only. Use it for owners, due dates, overdue actions and uncovered risks.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "activity": {
+      "description": "Only this activity's safeguards.",
+      "type": "string"
+     },
+     "owner": {
+      "description": "Only safeguards owned by this person/team.",
+      "type": "string"
+     },
+     "status": {
+      "description": "Only safeguards in this state.",
+      "enum": [
+       "planned",
+       "in_progress",
+       "implemented"
+      ],
+      "type": "string"
+     },
+     "overdue_only": {
+      "default": false,
+      "description": "True: only overdue safeguards.",
+      "type": "boolean"
+     },
+     "open_only": {
+      "default": false,
+      "description": "True: only safeguards not implemented yet (planned or in progress).",
+      "type": "boolean"
+     },
+     "limit": {
+      "default": 25,
+      "maximum": 60,
+      "minimum": 1,
+      "type": "integer"
+     }
+    },
+    "type": "object"
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "platform_help",
+   "description": "How Mizan itself works (not the user's data): connecting to a database, read-only access, what is stored and never stored, certainty and the referee, the local AI, how risk is scored, the assessment workflow, roles, review, value and quality, the audit log.",
+   "parameters": {
+    "additionalProperties": false,
+    "properties": {
+     "question": {
+      "description": "The question about how Mizan works, in the user's words.",
+      "maxLength": 300,
+      "type": "string"
+     }
+    },
+    "required": [
+     "question"
+    ],
+    "type": "object"
+   }
+  }
+ }
+]

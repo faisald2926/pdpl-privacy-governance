@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_table", "arguments": {"table": "sales.order_items"}}], "seconds": 0.936, "prompt_tokens": 4617, "output_tokens": 21}

@@ -1,0 +1,31 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "assist authorised DVSA colleagues",
+    "field": "controller_type"
+   },
+   {
+    "quote": "use artificial intelligence (AI) models and tools",
+    "field": "new_technology"
+   },
+   {
+    "quote": "is not used to make automated decisions",
+    "field": "automated_decisions"
+   },
+   {
+    "quote": "Your data is not subject to profiling",
+    "field": "profiling"
+   }
+  ],
+  "controller_type": "public_entity",
+  "new_technology": true,
+  "automated_decisions": "none",
+  "profiling": false
+ },
+ "frontier_request": "real_test-0030"
+}

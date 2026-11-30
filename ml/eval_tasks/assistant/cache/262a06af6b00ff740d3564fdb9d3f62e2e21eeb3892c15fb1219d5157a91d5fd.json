@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "search", "arguments": {"query": "product return to driver"}}], "seconds": 0.714, "prompt_tokens": 3766, "output_tokens": 22}

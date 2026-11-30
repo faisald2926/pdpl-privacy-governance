@@ -1,0 +1,21 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "طالما كان ذلك ضروريًا لتحقيق الغرض",
+    "field": "retention_period"
+   },
+   {
+    "quote": "يجوز للوزارة الاحتفاظ بتلك البيانات",
+    "field": "controller_type"
+   }
+  ],
+  "retention_period": "until_purpose_ends",
+  "controller_type": "public_entity"
+ },
+ "frontier_request": "real_test-0038"
+}

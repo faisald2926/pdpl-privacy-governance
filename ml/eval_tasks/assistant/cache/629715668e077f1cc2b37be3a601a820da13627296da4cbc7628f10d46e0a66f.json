@@ -1,0 +1,1 @@
+{"content": "الجداول التي تحتوي على أرقام الجوال هي:\n\n- crm.customer_contacts\n- crm.customers\n- delivery.drivers\n- delivery.shipments\n- finance.suppliers\n- hr.employees\n- legacy.customers_2015\n- legacy.tmp_import_2019\n- marketing.audience_members", "tool_calls": [], "seconds": 3.653, "prompt_tokens": 4415, "output_tokens": 73}

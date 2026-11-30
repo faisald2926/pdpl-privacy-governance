@@ -1,0 +1,96 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "prevention and detection of crime",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "our legitimate interests of prevention and detection",
+    "field": "legal_basis"
+   },
+   {
+    "quote": "The personal data we collect from you",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "through the use of CCTV",
+    "field": "continuous_monitoring"
+   },
+   {
+    "quote": "still images; video recording",
+    "field": "photo"
+   },
+   {
+    "quote": "location and movement data",
+    "field": "geolocation"
+   },
+   {
+    "quote": "your name and address",
+    "field": "full_name"
+   },
+   {
+    "quote": "name and address",
+    "field": "street_address"
+   },
+   {
+    "quote": "may be combined with other personal data",
+    "field": "links_datasets_from_different_sources"
+   },
+   {
+    "quote": "external companies called Mitie, Marlowe and some sub-contractors",
+    "field": "recipients"
+   }
+  ],
+  "purpose_category": "security_fraud_prevention",
+  "legal_basis": "legitimate_interest",
+  "collection_sources": [
+   "data_subject"
+  ],
+  "continuous_monitoring": true,
+  "links_datasets_from_different_sources": true,
+  "recipients": [
+   {
+    "name": "Mitie",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "name": "Marlowe",
+    "role": "processor",
+    "country": null
+   },
+   {
+    "name": "Sub-contractors of Mitie and Marlowe",
+    "role": "sub_processor",
+    "country": null
+   },
+   {
+    "name": "Police",
+    "role": "public_entity",
+    "country": null
+   },
+   {
+    "name": "National ANPR Data Centre",
+    "role": "public_entity",
+    "country": null
+   },
+   {
+    "name": "Other law enforcement agencies",
+    "role": "public_entity",
+    "country": null
+   }
+  ],
+  "data_types": [
+   "photo",
+   "geolocation",
+   "full_name",
+   "street_address"
+  ]
+ },
+ "frontier_request": "real_test-0021"
+}

@@ -2,8 +2,10 @@
 
 Plain SVG, no plotting library: Arabic labels render with the viewer's fonts (no reshaping
 step), light and dark come from `prefers-color-scheme`, and every mark carries a `<title>`
-(the value and its interval) for hover. Two series at most per chart, in the two first slots
-of the validated reference palette, each also told apart by marker shape (circle / diamond).
+(the value and its interval) for hover. At most three series per chart, in the first three
+slots of the validated reference palette, each also told apart by marker shape (circle,
+diamond, square). The charts show the current product (Phase-8 rules and referee); the
+Phase-5 record stays in the tables of docs/evaluation-frontier.md.
 """
 
 from __future__ import annotations
@@ -17,25 +19,16 @@ from typing import Any
 from discovery_eval.frontier import FRONTIER_MODEL, REPO, RESULTS_DIR
 
 IMAGES = REPO / "docs" / "images"
-RISK_RESULTS = (
-    REPO
-    / "backend"
-    / "app"
-    / "modules"
-    / "risk"
-    / "eval_results"
-    / "frontier"
-    / "risk_extract_facts.json"
-)
+RISK_P8 = REPO / "backend" / "app" / "modules" / "risk" / "eval_results" / "frontier" / "phase8"
 FONT = "system-ui, 'Segoe UI', 'Noto Sans Arabic', 'Noto Sans', Arial, sans-serif"
-# Reference palette (dataviz skill): surface, ink, grid, reference line, series 1 and 2.
+# Reference palette (dataviz skill): surface, ink, grid, reference line, series 1 to 3.
 LIGHT = (
     "--bg:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--grid:#e4e3de;--ref:#8a8984;"
-    "--s1:#2a78d6;--s2:#eb6834"
+    "--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a"
 )
 DARK = (
     "--bg:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--grid:#3a3936;--ref:#8f8e88;"
-    "--s1:#3987e5;--s2:#d95926"
+    "--s1:#3987e5;--s2:#d95926;--s3:#199e70"
 )
 STYLE = "".join(
     (
@@ -45,25 +38,17 @@ STYLE = "".join(
         f"text{{font-family:{FONT};fill:var(--ink)}}",
         ".t2{fill:var(--ink2)} .grid{stroke:var(--grid);stroke-width:1}",
         ".ref{stroke:var(--ref);stroke-width:1.5;stroke-dasharray:5 4}",
-        ".s1{fill:var(--s1)} .s2{fill:var(--s2)} .w1{stroke:var(--s1)} .w2{stroke:var(--s2)}",
+        ".s1{fill:var(--s1)} .s2{fill:var(--s2)} .s3{fill:var(--s3)}",
+        ".w1{stroke:var(--s1)} .w2{stroke:var(--s2)} .w3{stroke:var(--s3)}",
         ".ring{stroke:var(--bg);stroke-width:2}",
         "</style>",
     )
 )
-
-# Model order on the scale chart: class, then the models of that class.
-SCALE = (
-    ("4B fine-tuned", "نموذج 4B مضبوط", ("mizan-qwen3-ft:4b-q4km",)),
-    (
-        "7-8B off the shelf",
-        "نماذج 7-8B غير مضبوطة",
-        ("qwen3:8b", "allam-base:7b-q4km", "iKhalid/ALLaM:7b"),
-    ),
-    ("7B fine-tuned", "نموذج 7B مضبوط", ("mizan-allam-ft:7b-q4km",)),
-    ("Frontier cloud", "نموذج سحابي متقدّم", (FRONTIER_MODEL,)),
-)
+V1 = "mizan-qwen3-ft:4b-q4km"
+BASE4 = "qwen3-base:4b-q4km"
 SHORT = {
-    "mizan-qwen3-ft:4b-q4km": ("Qwen3-4B ft", "(shipped)"),
+    BASE4: ("Qwen3-4B", "untrained"),
+    V1: ("Qwen3-4B ft", "shipped"),
     "qwen3:8b": ("Qwen3-8B", ""),
     "allam-base:7b-q4km": ("ALLaM-7B", "base control"),
     "iKhalid/ALLaM:7b": ("ALLaM-7B", "iKhalid Q4_0"),
@@ -74,7 +59,9 @@ SET_LABEL = {
     "gold_test": "gold_test (125)",
     "shifa_clinic": "shifa_clinic (138)",
     "masar_fintech": "masar_fintech (148)",
-    "pooled": "pooled (411)",
+    "pooled_411": "pooled 411",
+    "public_real_test": "public_real_test (438)",
+    "pooled_849": "pooled 849",
 }
 
 
@@ -103,10 +90,12 @@ def _marker(x: float, y: float, series: int, title: str) -> str:
     cls = f"s{series} ring"
     if series == 1:
         shape = f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" class="{cls}"/>'
-    else:
+    elif series == 2:
         d = 6.5
         pts = f"{x:.1f},{y - d:.1f} {x + d:.1f},{y:.1f} {x:.1f},{y + d:.1f} {x - d:.1f},{y:.1f}"
         shape = f'<polygon points="{pts}" class="{cls}"/>'
+    else:
+        shape = f'<rect x="{x - 5:.1f}" y="{y - 5:.1f}" width="10" height="10" class="{cls}"/>'
     return f"<g><title>{escape(title)}</title>{shape}</g>"
 
 
@@ -135,8 +124,8 @@ def _svg(width: int, height: int, title: str, body: Sequence[str]) -> str:
     )
 
 
-def _load() -> dict[str, Any]:
-    data: dict[str, Any] = json.loads((RESULTS_DIR / "comparison.json").read_text("utf-8"))
+def _json(path: Path) -> dict[str, Any]:
+    data: dict[str, Any] = json.loads(path.read_text("utf-8"))
     return data
 
 
@@ -144,95 +133,194 @@ def _pct(v: float) -> str:
     return f"{100 * v:.1f}%"
 
 
+def _hline(x0: float, x1: float, yv: float, cls: str = "grid") -> str:
+    return f'<line x1="{x0:.1f}" x2="{x1:.1f}" y1="{yv:.1f}" y2="{yv:.1f}" class="{cls}"/>'
+
+
+def _vline(xv: float, y0: float, y1: float, cls: str = "grid") -> str:
+    return f'<line x1="{xv:.1f}" x2="{xv:.1f}" y1="{y0:.1f}" y2="{y1:.1f}" class="{cls}"/>'
+
+
 # ---------------------------------------------------------------------- chart 1: scale
-def scale_curve(c: dict[str, Any]) -> str:
-    width, height = 960, 500
-    left, right, top, bottom = 64, 112, 104, 128
-    plot_w, plot_h = width - left - right, height - top - bottom
-    lo, hi = 0.40, 1.00
+def _alone(c5: dict[str, Any], c8: dict[str, Any], model: str, scope: str) -> dict[str, Any] | None:
+    p8 = {V1: "v1 alone", BASE4: "base control alone", FRONTIER_MODEL: "frontier alone"}
+    if model in p8:
+        found: dict[str, Any] | None = c8["model_alone"][p8[model]].get(scope)
+        return found
+    if scope == "pooled_411":
+        legacy: dict[str, Any] = c5["model_alone"][model]["pooled"]
+        return legacy
+    return None
+
+
+def _referee(c8: dict[str, Any], model: str, scope: str) -> dict[str, Any] | None:
+    p8 = {
+        V1: "v1 raise-only",
+        BASE4: "base control raise-only",
+        FRONTIER_MODEL: "frontier raise-only",
+    }
+    if model not in p8:
+        return None
+    found: dict[str, Any] | None = c8["rules_plus_model"][p8[model]].get(scope)
+    return found
+
+
+def _lowering(c8: dict[str, Any], model: str, scope: str) -> dict[str, Any] | None:
+    p8 = {V1: "v1 + lowering (shipped)", FRONTIER_MODEL: "frontier + lowering"}
+    if model not in p8:
+        return None
+    found: dict[str, Any] | None = c8["rules_plus_model"].get(p8[model], {}).get(scope)
+    return found
+
+
+def scale_curve(c5: dict[str, Any], c8: dict[str, Any]) -> str:
+    width, height = 1160, 520
+    top, bottom = 112, 132
+    plot_h = height - top - bottom
+    lo, hi = 0.30, 1.00
+    panels = (
+        (
+            "pooled_411",
+            "Phase-4/5 test sets, pooled 411 columns",
+            70,
+            700,
+            (
+                ("4B untrained", "نموذج 4B غير مضبوط", (BASE4,)),
+                ("4B fine-tuned", "نموذج 4B مضبوط", (V1,)),
+                (
+                    "7-8B off the shelf",
+                    "نماذج 7-8B غير مضبوطة",
+                    ("qwen3:8b", "allam-base:7b-q4km", "iKhalid/ALLaM:7b"),
+                ),
+                ("7B fine-tuned", "نموذج 7B مضبوط", ("mizan-allam-ft:7b-q4km",)),
+                ("Frontier cloud", "نموذج سحابي متقدّم", (FRONTIER_MODEL,)),
+            ),
+        ),
+        (
+            "public_real_test",
+            "public_real_test, 438 columns of real public tables",
+            840,
+            250,
+            (
+                ("4B untrained", "غير مضبوط", (BASE4,)),
+                ("4B fine-tuned", "مضبوط", (V1,)),
+                ("Frontier", "سحابي", (FRONTIER_MODEL,)),
+            ),
+        ),
+    )
 
     def y(v: float) -> float:
         return top + plot_h * (hi - v) / (hi - lo)
 
-    title = "Discovery: PDPL accuracy by model class (pooled test sets, 411 columns)"
+    title = "Discovery: PDPL accuracy by model class"
     body = [
-        _text(left, 28, title, size=16, weight="600"),
+        _text(24, 28, title, size=16, weight="600"),
         _text(
-            left,
+            24,
             50,
-            "دقة تصنيف فئة البيانات الشخصية حسب فئة النموذج (مجموعات الاختبار مجتمعة)",
+            "دقة تصنيف فئة البيانات الشخصية حسب فئة النموذج",
             size=13,
             cls="t2",
+            anchor="end",
+            rtl=True,
         ),
         *_legend(
-            left,
+            24,
             80,
             [
                 (1, "Model alone · النموذج وحده"),
-                (2, "Rules + model, raise-only referee · القواعد + النموذج"),
+                (2, "Rules + model, raise-only · رفع فقط"),
+                (3, "Rules + model + safe lowering (shipped rule) · مع الخفض الآمن"),
             ],
         ),
     ]
-    for tick in (0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0):
-        body.append(
-            f'<line x1="{left}" x2="{left + plot_w}" y1="{y(tick):.1f}" '
-            f'y2="{y(tick):.1f}" class="grid"/>'
-        )
-        body.append(
-            _text(left - 8, y(tick) + 4, f"{round(100 * tick)}%", size=11, anchor="end", cls="t2")
-        )
-    rules = c["rules"]["pooled"]["metrics"]["pdpl_accuracy"]
-    body.append(
-        f'<line x1="{left}" x2="{left + plot_w}" y1="{y(rules):.1f}" y2="{y(rules):.1f}" '
-        'class="ref"/>'
-    )
-    for k, line in enumerate(("rules only", _pct(rules), "القواعد وحدها")):
-        body.append(_text(left + plot_w + 8, y(rules) - 12 + 15 * k, line, size=11, cls="t2"))
-    slots = sum(len(models) for _, _, models in SCALE)
-    slot_w = plot_w / slots
-    i = 0
-    for cls_en, cls_ar, models in SCALE:
-        x0 = left + i * slot_w
-        for model in models:
-            cx = left + (i + 0.5) * slot_w
-            for series, kind, dx in ((1, "model_alone", -9), (2, "rules_plus_model", 9)):
-                summ = c[kind][model]["pooled"]
-                v, ci = summ["metrics"]["pdpl_accuracy"], summ["ci"]["pdpl_accuracy"]
-                body.append(_whisker(cx + dx, y(ci[0]), cx + dx, y(ci[1]), series))
-                label = "model alone" if series == 1 else "rules + model"
-                tip = f"{SHORT[model][0]} {label}: {_pct(v)} [{_pct(ci[0])}, {_pct(ci[1])}]"
-                body.append(_marker(cx + dx, y(v), series, tip))
-                if series == 1:  # the referee's points all sit on the rules line: see the table
-                    body.append(
-                        _text(
-                            cx + dx - 9, y(v) + 4, f"{100 * v:.0f}", size=11, anchor="end", cls="t2"
-                        )
-                    )
-            name, sub = SHORT[model]
-            body.append(_text(cx, top + plot_h + 20, name, size=12, anchor="middle"))
-            if sub:
-                body.append(_text(cx, top + plot_h + 35, sub, size=11, anchor="middle", cls="t2"))
-            i += 1
-        x1 = left + i * slot_w
-        mid = (x0 + x1) / 2
-        body.append(
-            f'<line x1="{x0 + 6:.1f}" x2="{x1 - 6:.1f}" y1="{top + plot_h + 50}" '
-            f'y2="{top + plot_h + 50}" class="grid"/>'
-        )
-        body.append(_text(mid, top + plot_h + 68, cls_en, size=12, anchor="middle", weight="600"))
-        body.append(
-            _text(mid, top + plot_h + 86, cls_ar, size=12, anchor="middle", cls="t2", rtl=True)
-        )
-        if i < slots:
+    for scope, head, left, plot_w, classes in panels:
+        body.append(_text(left, top - 14, head, size=12, weight="600"))
+        for tick in (0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0):
+            body.append(_hline(left, left + plot_w, y(tick)))
             body.append(
-                f'<line x1="{x1:.1f}" x2="{x1:.1f}" y1="{top}" y2="{top + plot_h}" class="grid"/>'
+                _text(
+                    left - 6, y(tick) + 4, f"{round(100 * tick)}%", size=11, anchor="end", cls="t2"
+                )
             )
+        rules = c8["rules_plus_model"]["rules"][scope]["metrics"]["pdpl_accuracy"]
+        shipped = c8["rules_plus_model"]["v1 + lowering (shipped)"][scope]["metrics"][
+            "pdpl_accuracy"
+        ]
+        slots = sum(len(models) for _, _, models in classes)
+        slot_w = plot_w / slots
+        for value, label in ((rules, "rules only"), (shipped, "shipped: Qwen3-4B ft + lowering")):
+            body.append(_hline(left, left + plot_w, y(value), "ref"))
+            if len(classes) > 3:  # over the off-the-shelf slots, whose points sit far below
+                body.append(
+                    _text(
+                        left + 2 * slot_w + 6,
+                        y(value) - 5,
+                        f"{label} {_pct(value)}",
+                        size=10,
+                        cls="t2",
+                    )
+                )
+            else:  # in the right margin
+                body.append(
+                    _text(left + plot_w + 6, y(value) - 2, label.split(":")[0], size=10, cls="t2")
+                )
+                body.append(_text(left + plot_w + 6, y(value) + 10, _pct(value), size=10, cls="t2"))
+        i = 0
+        for cls_en, cls_ar, models in classes:
+            x0 = left + i * slot_w
+            for model in models:
+                cx = left + (i + 0.5) * slot_w
+                for series, summ, dx in (
+                    (1, _alone(c5, c8, model, scope), -12),
+                    (2, _referee(c8, model, scope), 0),
+                    (3, _lowering(c8, model, scope), 12),
+                ):
+                    if summ is None:
+                        continue
+                    v, ci = summ["metrics"]["pdpl_accuracy"], summ["ci"]["pdpl_accuracy"]
+                    body.append(_whisker(cx + dx, y(ci[0]), cx + dx, y(ci[1]), series))
+                    kind = ("alone", "rules + model, raise-only", "rules + model + safe lowering")[
+                        series - 1
+                    ]
+                    tip = f"{SHORT[model][0]} {kind}: {_pct(v)} [{_pct(ci[0])}, {_pct(ci[1])}]"
+                    body.append(_marker(cx + dx, y(v), series, tip))
+                    if series == 1:
+                        body.append(
+                            _text(
+                                cx + dx - 9,
+                                y(v) + 4,
+                                f"{100 * v:.0f}",
+                                size=11,
+                                anchor="end",
+                                cls="t2",
+                            )
+                        )
+                name, sub = SHORT[model]
+                body.append(_text(cx, top + plot_h + 20, name, size=11, anchor="middle"))
+                if sub:
+                    body.append(
+                        _text(cx, top + plot_h + 34, sub, size=10, anchor="middle", cls="t2")
+                    )
+                i += 1
+            x1 = left + i * slot_w
+            mid = (x0 + x1) / 2
+            body.append(_hline(x0 + 4, x1 - 4, top + plot_h + 48))
+            body.append(
+                _text(mid, top + plot_h + 66, cls_en, size=11, anchor="middle", weight="600")
+            )
+            body.append(
+                _text(mid, top + plot_h + 83, cls_ar, size=11, anchor="middle", cls="t2", rtl=True)
+            )
+            if i < slots:
+                body.append(_vline(x1, top, top + plot_h))
     body.append(
         _text(
-            left,
-            height - 12,
-            "Points: point estimate; bars: 95% bootstrap interval "
-            "over columns. The frontier model's size is not published.",
+            24,
+            height - 14,
+            "Points: estimate; bars: 95% bootstrap interval over columns. Phase-8 rules + model "
+            "measured for the Qwen3-4B models and the frontier model only. Frontier size not "
+            "published.",
             size=11,
             cls="t2",
         )
@@ -241,37 +329,59 @@ def scale_curve(c: dict[str, Any]) -> str:
 
 
 # ---------------------------------------------------------------------- chart 2: headroom
-def headroom(c: dict[str, Any]) -> str:
-    width, height = 900, 420
-    left, right, top, bottom = 250, 40, 104, 56
+def headroom(c8: dict[str, Any]) -> str:
+    width, height = 960, 520
+    left, right, top, bottom = 220, 40, 128, 56
     plot_w = width - left - right
-    lo, hi = -0.25, 0.25
-    scopes = [*c["sets"], "pooled"]
+    lo, hi = -0.15, 0.25
+    scopes = (
+        "gold_test",
+        "shifa_clinic",
+        "masar_fintech",
+        "pooled_411",
+        "public_real_test",
+        "pooled_849",
+    )
     row_h = (height - top - bottom) / len(scopes)
 
     def x(v: float) -> float:
         return left + plot_w * (v - lo) / (hi - lo)
 
-    title = "Headroom: frontier minus the best local model on each set (paired, points)"
+    pa, pr = c8["paired_model_alone"], c8["paired_rules_plus_model"]
+    series = (
+        (
+            1,
+            "Alone: frontier minus Qwen3-4B ft · النموذج وحده",
+            lambda s: pa["frontier alone minus v1 alone"][s]["pdpl_accuracy"],
+        ),
+        (
+            2,
+            "Raise-only: frontier minus Qwen3-4B ft · رفع فقط",
+            lambda s: pr["frontier raise-only minus v1 raise-only"][s]["pdpl_accuracy"],
+        ),
+        (
+            3,
+            "With the safe-lowering rule: frontier minus Qwen3-4B ft (shipped) · مع الخفض الآمن",
+            lambda s: pr["frontier + lowering minus v1 + lowering (shipped)"][s]["pdpl_accuracy"],
+        ),
+    )
+    title = "Headroom over the shipped model, PDPL accuracy (paired, points)"
     body = [
         _text(24, 28, title, size=16, weight="600"),
         _text(
             24,
             50,
-            "الفارق بين النموذج السحابي المتقدّم وأفضل نموذج محلي على كل مجموعة",
+            "الفارق بين النموذج السحابي المتقدّم والنموذج المحلي المعتمد",
             size=13,
             cls="t2",
+            anchor="end",
+            rtl=True,
         ),
-        *_legend(
-            24, 80, [(1, "Model alone · النموذج وحده"), (2, "Rules + model · القواعد + النموذج")]
-        ),
+        *_legend(24, 80, [(k, label) for k, label, _ in series[:2]]),
+        *_legend(24, 102, [(3, series[2][1])]),
     ]
-    for tick in (-0.2, -0.1, 0.0, 0.1, 0.2):
-        cls = "ref" if tick == 0 else "grid"
-        body.append(
-            f'<line x1="{x(tick):.1f}" x2="{x(tick):.1f}" y1="{top - 6}" '
-            f'y2="{height - bottom}" class="{cls}"/>'
-        )
+    for tick in (-0.1, 0.0, 0.1, 0.2):
+        body.append(_vline(x(tick), top - 6, height - bottom, "ref" if tick == 0 else "grid"))
         body.append(
             _text(
                 x(tick),
@@ -294,30 +404,34 @@ def headroom(c: dict[str, Any]) -> str:
     )
     for r, scope in enumerate(scopes):
         yc = top + (r + 0.5) * row_h
+        if r == 4:
+            body.append(_hline(24, width - right, top + r * row_h))
         body.append(_text(24, yc + 4, SET_LABEL[scope], size=12, weight="600"))
-        for series, kind, dy in ((1, "model_alone", -9), (2, "rules_plus_model", 9)):
-            h = c[f"{kind}_headroom"][scope]
-            d, ci = h["delta"]["delta"], h["delta"]["ci"]
-            best = SHORT[h["best_local"]][0]
+        for (k, label, get), dy in zip(series, (-12, 0, 12), strict=True):
+            d = get(scope)
+            ci = d["ci"]
+            body.append(_whisker(x(ci[0]), yc + dy, x(ci[1]), yc + dy, k))
+            interval = f"[{100 * ci[0]:+.1f}, {100 * ci[1]:+.1f}]"
+            tip = f"{scope}: {label}: {100 * d['delta']:+.1f} {interval}"
+            body.append(_marker(x(d["delta"]), yc + dy, k, tip))
             body.append(
-                _text(left - 12, yc + dy + 4, f"vs {best}", size=11, anchor="end", cls="t2")
+                _text(x(ci[1]) + 8, yc + dy + 4, f"{100 * d['delta']:+.1f}", size=10, cls="t2")
             )
-            body.append(_whisker(x(ci[0]), yc + dy, x(ci[1]), yc + dy, series))
-            tip = (
-                f"{scope} {kind.replace('_', ' ')}: {100 * d:+.1f} points "
-                f"[{100 * ci[0]:+.1f}, {100 * ci[1]:+.1f}] vs {best}"
-            )
-            body.append(_marker(x(d), yc + dy, series, tip))
-            body.append(_text(x(ci[1]) + 8, yc + dy + 4, f"{100 * d:+.1f}", size=11, cls="t2"))
     return _svg(width, height, title, body)
 
 
 # ---------------------------------------------------------------------- chart 3: safety
-def safety(c: dict[str, Any]) -> str:
-    width, height = 900, 460
+def safety(c8: dict[str, Any]) -> str:
+    width, height = 960, 430
     top, bottom = 140, 40
-    models = [m for _, _, ms in SCALE for m in ms]
-    rows = ["rules", *models]
+    rows = (
+        ("Rules only (Phase 8)", None, "rules"),
+        ("Qwen3-4B untrained", "base control alone", "base control raise-only"),
+        ("Qwen3-4B ft (shipped model)", "v1 alone", "v1 raise-only"),
+        ("Qwen3-4B ft + safe lowering (shipped)", None, "v1 + lowering (shipped)"),
+        ("Frontier (size not published)", "frontier alone", "frontier raise-only"),
+        ("Frontier + safe lowering", None, "frontier + lowering"),
+    )
     row_h = (height - top - bottom) / len(rows)
     panels = (
         (
@@ -325,8 +439,8 @@ def safety(c: dict[str, Any]) -> str:
             "Under-flag rate (lower is safer)",
             "معدل التصنيف الأدنى من الصحيح",
             0.0,
-            0.5,
-            210,
+            0.15,
+            330,
         ),
         (
             "sensitive_recall",
@@ -334,26 +448,34 @@ def safety(c: dict[str, Any]) -> str:
             "استدعاء البيانات الحساسة",
             0.0,
             1.0,
-            570,
+            650,
         ),
     )
-    title = "Safety: what the raise-only referee adds to each model (pooled, 411 columns)"
+    title = "Safety on all four test sets (pooled 849 columns), Phase-8 rules"
     body = [
         _text(24, 28, title, size=16, weight="600"),
-        _text(24, 50, "السلامة: ما يضيفه الحَكَم الذي لا يسمح إلا برفع الفئة", size=13, cls="t2"),
+        _text(
+            24,
+            50,
+            "السلامة على مجموعات الاختبار الأربع مجتمعة",
+            size=13,
+            cls="t2",
+            anchor="end",
+            rtl=True,
+        ),
         *_legend(
-            24, 80, [(1, "Model alone · النموذج وحده"), (2, "Rules + model · القواعد + النموذج")]
+            24, 80, [(1, "Model alone · النموذج وحده"), (2, "Behind the referee · خلف الحَكَم")]
         ),
     ]
-    for r, model in enumerate(rows):
+    for r, (name, _, _) in enumerate(rows):
         yc = top + (r + 0.5) * row_h
-        short, sub = ("Rules only", "") if model == "rules" else SHORT[model]
-        name = f"{short} ({sub.strip('()')})" if sub else short
         body.append(
-            _text(24, yc + 4, name, size=11, weight="600" if model == FRONTIER_MODEL else "normal")
+            _text(
+                24, yc + 4, name, size=11, weight="600" if name.startswith("Frontier") else "normal"
+            )
         )
     for metric, head_en, head_ar, lo, hi, x0 in panels:
-        pw = 290
+        pw = 270
 
         def x(v: float, lo: float = lo, hi: float = hi, x0: int = x0, pw: int = pw) -> float:
             return x0 + pw * (v - lo) / (hi - lo)
@@ -362,10 +484,7 @@ def safety(c: dict[str, Any]) -> str:
         body.append(_text(x0, top - 10, head_ar, size=11, cls="t2", anchor="end", rtl=True))
         for k in range(6):
             tick = lo + (hi - lo) * k / 5
-            body.append(
-                f'<line x1="{x(tick):.1f}" x2="{x(tick):.1f}" y1="{top}" '
-                f'y2="{height - bottom}" class="grid"/>'
-            )
+            body.append(_vline(x(tick), top, height - bottom))
             body.append(
                 _text(
                     x(tick),
@@ -376,44 +495,44 @@ def safety(c: dict[str, Any]) -> str:
                     cls="t2",
                 )
             )
-        for r, model in enumerate(rows):
+        for r, (name, alone_key, ref_key) in enumerate(rows):
             yc = top + (r + 0.5) * row_h
-            entries = (
-                [(2, c["rules"]["pooled"])]
-                if model == "rules"
-                else [
-                    (1, c["model_alone"][model]["pooled"]),
-                    (2, c["rules_plus_model"][model]["pooled"]),
-                ]
+            entries = []
+            if alone_key:
+                entries.append((1, c8["model_alone"][alone_key]["pooled_849"], -6))
+            entries.append(
+                (2, c8["rules_plus_model"][ref_key]["pooled_849"], 6 if alone_key else 0)
             )
-            for series, summ in entries:
-                dy = 0 if model == "rules" else (-6 if series == 1 else 6)
+            for series, summ, dy in entries:
                 v, ci = summ["metrics"][metric], summ["ci"][metric]
                 n, d = summ["counts"][metric]
                 body.append(_whisker(x(ci[0]), yc + dy, x(ci[1]), yc + dy, series))
-                tip = f"{model} {metric}: {_pct(v)} ({n}/{d}) [{_pct(ci[0])}, {_pct(ci[1])}]"
+                tip = f"{name} {metric}: {_pct(v)} ({n}/{d}) [{_pct(ci[0])}, {_pct(ci[1])}]"
                 body.append(_marker(x(v), yc + dy, series, tip))
     return _svg(width, height, title, body)
 
 
 # ---------------------------------------------------------------------- chart 4: risk
 def risk_f1(r: dict[str, Any]) -> str:
-    width, height = 900, 360
-    left, right, top, bottom = 250, 40, 104, 56
+    width, height = 960, 420
+    left, right, top, bottom = 330, 40, 104, 56
     plot_w = width - left - right
-    lo, hi = 0.0, 0.6
-    models = (
-        ("iKhalid/ALLaM:7b", "ALLaM-7B"),
-        ("qwen3:8b", "Qwen3-8B"),
-        (FRONTIER_MODEL, "Frontier (size not published)"),
-    )
-    rows = [(lang, m, label) for lang in ("en", "ar") for m, label in models]
+    lo, hi = 0.0, 1.0
+    sets = r["sets"]
+    rows = [
+        ("scenarios", "qwen3:8b v1 (Phase 7 cache)", "qwen3:8b, v1 prompt (shipped)"),
+        ("scenarios", "qwen3:8b v2", "qwen3:8b, v2 pipeline (opt-in)"),
+        ("scenarios", None, "Frontier, v1 prompt"),
+        ("real_test", "qwen3:8b v1 (shipped prompt)", "qwen3:8b, v1 prompt (shipped)"),
+        ("real_test", "qwen3:8b v2", "qwen3:8b, v2 pipeline (opt-in)"),
+        ("real_test", None, "Frontier, v1 prompt"),
+    ]
     row_h = (height - top - bottom) / len(rows)
 
     def x(v: float) -> float:
         return left + plot_w * (v - lo) / (hi - lo)
 
-    title = "risk.extract_facts: field F1 on the 30 risk scenarios"
+    title = "risk.extract_facts: field F1, 30 scenarios (60 descriptions) and 50 real descriptions"
     body = [
         _text(24, 28, title, size=16, weight="600"),
         _text(
@@ -431,18 +550,15 @@ def risk_f1(r: dict[str, Any]) -> str:
             [(1, "Shipped (grounding rules) · كما يُعرض"), (2, "Raw model output · المخرجات الخام")],
         ),
     ]
-    for k in range(7):
-        tick = lo + (hi - lo) * k / 6
-        body.append(
-            f'<line x1="{x(tick):.1f}" x2="{x(tick):.1f}" y1="{top - 6}" '
-            f'y2="{height - bottom}" class="grid"/>'
-        )
+    for k in range(6):
+        tick = lo + (hi - lo) * k / 5
+        body.append(_vline(x(tick), top - 6, height - bottom))
         body.append(
             _text(x(tick), height - bottom + 18, f"{tick:.1f}", size=11, anchor="middle", cls="t2")
         )
     body.append(
         _text(
-            x(0.3),
+            x(0.5),
             height - bottom + 36,
             "field F1 (micro) · مقياس F1",
             size=11,
@@ -450,34 +566,38 @@ def risk_f1(r: dict[str, Any]) -> str:
             cls="t2",
         )
     )
-    for i, (lang, model, label) in enumerate(rows):
+    for i, (set_name, key, label) in enumerate(rows):
         yc = top + (i + 0.5) * row_h
+        if i == 3:
+            body.append(_hline(24, width - right, top + i * row_h))
+        head = "Scenarios" if set_name == "scenarios" else "Real descriptions"
+        res = (
+            sets[set_name]["frontier"]
+            if key is None
+            else sets[set_name]["compared"][key]["results"]
+        )["all"]
         body.append(
             _text(
-                24,
-                yc + 4,
-                f"{label} · {lang}",
-                size=12,
-                weight="600" if model == FRONTIER_MODEL else "normal",
+                24, yc + 4, f"{head} · {label}", size=11, weight="600" if key is None else "normal"
             )
         )
-        for series, policy, dy in ((1, "lowering", -6), (2, "none", 6)):
-            f = r["results"][model][lang][policy]["fields"]
-            v, ci = f["f1"], f["f1_ci"]
+        for series, policy, dy in ((1, "shipped", -6), (2, "raw", 6)):
+            v, ci = res[policy]["f1"], res[policy]["f1_ci95"]
             body.append(_whisker(x(ci[0]), yc + dy, x(ci[1]), yc + dy, series))
-            tip = f"{label} {lang} {policy}: F1 {v:.3f} [{ci[0]:.3f}, {ci[1]:.3f}]"
+            tip = f"{head} {label} {policy}: F1 {v:.3f} [{ci[0]:.3f}, {ci[1]:.3f}]"
             body.append(_marker(x(v), yc + dy, series, tip))
-            body.append(_text(x(ci[1]) + 8, yc + dy + 4, f"{v:.2f}", size=11, cls="t2"))
+            body.append(_text(x(ci[1]) + 8, yc + dy + 4, f"{v:.2f}", size=10, cls="t2"))
     return _svg(width, height, title, body)
 
 
 def render_all() -> list[Path]:
-    c = _load()
-    risk = json.loads(RISK_RESULTS.read_text("utf-8"))
+    c5 = _json(RESULTS_DIR / "comparison.json")
+    c8 = _json(RESULTS_DIR / "phase8" / "comparison.json")
+    risk = _json(RISK_P8 / "comparison.json")
     charts = {
-        "frontier-scale-curve.svg": scale_curve(c),
-        "frontier-headroom.svg": headroom(c),
-        "frontier-safety.svg": safety(c),
+        "frontier-scale-curve.svg": scale_curve(c5, c8),
+        "frontier-headroom.svg": headroom(c8),
+        "frontier-safety.svg": safety(c8),
         "frontier-risk-f1.svg": risk_f1(risk),
     }
     out = []

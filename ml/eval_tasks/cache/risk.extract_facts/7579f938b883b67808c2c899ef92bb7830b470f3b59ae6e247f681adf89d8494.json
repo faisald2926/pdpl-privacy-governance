@@ -1,0 +1,49 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "سُلطات الحدود والتأشيرات والهجرة",
+    "field": "recipients"
+   },
+   {
+    "quote": "قد يتم نقل بياناتك",
+    "field": "transfers_outside_ksa"
+   },
+   {
+    "quote": "حاملو تأشيرات الإقامة القصيرة",
+    "field": "data_subject_categories"
+   }
+  ],
+  "data_subject_categories": [
+   "public"
+  ],
+  "recipients": [
+   {
+    "name": "سلطات الحدود والتأشيرات والهجرة في الدول التي تستخدم نظام EES",
+    "role": "public_entity"
+   },
+   {
+    "name": "سلطات تطبيق القانون في البلدان التي تستخدم نظام EES",
+    "role": "public_entity"
+   },
+   {
+    "name": "يوروبول",
+    "role": "public_entity"
+   },
+   {
+    "name": "بلد آخر أو منظمة دولية (الأمم المتحدة، المنظمة الدولية للهجرة، اللجنة الدولية للصليب الأحمر)",
+    "role": "other"
+   },
+   {
+    "name": "شركات النقل",
+    "role": "independent_controller"
+   }
+  ],
+  "transfers_outside_ksa": true
+ },
+ "frontier_request": "real_test-0010"
+}

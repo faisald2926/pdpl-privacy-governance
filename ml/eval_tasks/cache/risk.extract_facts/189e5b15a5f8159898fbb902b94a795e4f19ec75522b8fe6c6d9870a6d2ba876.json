@@ -1,0 +1,62 @@
+{
+ "task": "risk.extract_facts",
+ "model": "frontier-reference",
+ "seconds": null,
+ "ok": true,
+ "output": {
+  "evidence": [
+   {
+    "quote": "provide you with direct, personalised answers",
+    "field": "purpose_category"
+   },
+   {
+    "quote": "EUROPE DIRECT Contact Centre (EDCC)",
+    "field": "controller_type"
+   },
+   {
+    "quote": "submit an enquiry via the webform",
+    "field": "data_subject_categories"
+   },
+   {
+    "quote": "Personal data provided to the EDCC",
+    "field": "collection_sources"
+   },
+   {
+    "quote": "at the latest 3 (three) years",
+    "field": "retention_period"
+   },
+   {
+    "quote": "telephone number",
+    "field": "phone"
+   },
+   {
+    "quote": "instant messaging account name and technical account ID",
+    "field": "username_or_account"
+   },
+   {
+    "quote": "IP address of the device",
+    "field": "ip_address"
+   },
+   {
+    "quote": "facts related to your question",
+    "field": "free_text_personal"
+   }
+  ],
+  "purpose_category": "service_delivery",
+  "controller_type": "public_entity",
+  "data_subject_categories": [
+   "public"
+  ],
+  "collection_sources": [
+   "data_subject"
+  ],
+  "retention_period": "P3Y",
+  "data_types": [
+   "phone",
+   "username_or_account",
+   "ip_address",
+   "free_text_personal"
+  ]
+ },
+ "frontier_request": "real_test-0047"
+}

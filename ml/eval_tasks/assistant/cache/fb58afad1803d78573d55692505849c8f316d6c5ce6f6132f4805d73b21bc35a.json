@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "find_join_path", "arguments": {"from_table": "hr.dependants", "to_table": "catalog.stores", "max_hops": 3}}], "seconds": 0.921, "prompt_tokens": 3443, "output_tokens": 41}

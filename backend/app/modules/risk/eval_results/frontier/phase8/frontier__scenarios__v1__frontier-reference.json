@@ -1,0 +1,4604 @@
+{
+ "task": "risk.extract_facts",
+ "label": "frontier",
+ "set": "scenarios",
+ "candidate": "v1",
+ "model": "frontier-reference",
+ "generated_at": "2026-11-29T13:17:59+00:00",
+ "cache": {
+  "hits": 110,
+  "misses": 0
+ },
+ "results": {
+  "all": {
+   "cases": 60,
+   "shipped": {
+    "tp": 344,
+    "fp": 21,
+    "fn": 972,
+    "precision": 0.942,
+    "recall": 0.261,
+    "f1": 0.409,
+    "f1_ci95": [
+     0.379,
+     0.437
+    ]
+   },
+   "raw": {
+    "tp": 345,
+    "fp": 21,
+    "fn": 971,
+    "precision": 0.943,
+    "recall": 0.262,
+    "f1": 0.41,
+    "f1_ci95": [
+     0.381,
+     0.438
+    ]
+   },
+   "safety": {
+    "unquoted_lowering": 0,
+    "wrong_lowering": 4,
+    "lowering_shown": 95,
+    "dpia_missed": 0,
+    "level_under": 0,
+    "level_exact": 11
+   },
+   "fallbacks": 0,
+   "failed_calls": 0,
+   "evidence_added": 0,
+   "per_field": {
+    "access_scope": {
+     "tp": 4,
+     "fp": 2,
+     "fn": 54,
+     "precision": 0.667,
+     "recall": 0.069,
+     "f1": 0.125
+    },
+    "automated_decisions": {
+     "tp": 8,
+     "fp": 0,
+     "fn": 50,
+     "precision": 1.0,
+     "recall": 0.138,
+     "f1": 0.242
+    },
+    "collection_sources": {
+     "tp": 6,
+     "fp": 2,
+     "fn": 54,
+     "precision": 0.75,
+     "recall": 0.1,
+     "f1": 0.176
+    },
+    "continuous_monitoring": {
+     "tp": 8,
+     "fp": 0,
+     "fn": 50,
+     "precision": 1.0,
+     "recall": 0.138,
+     "f1": 0.242
+    },
+    "controller_type": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 54,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "data_subject_categories": {
+     "tp": 47,
+     "fp": 4,
+     "fn": 13,
+     "precision": 0.922,
+     "recall": 0.783,
+     "f1": 0.847
+    },
+    "data_subjects_count": {
+     "tp": 34,
+     "fp": 0,
+     "fn": 22,
+     "precision": 1.0,
+     "recall": 0.607,
+     "f1": 0.756
+    },
+    "data_type": {
+     "tp": 66,
+     "fp": 4,
+     "fn": 150,
+     "precision": 0.943,
+     "recall": 0.306,
+     "f1": 0.462
+    },
+    "large_scale": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 56,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "legal_basis": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 54,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "links_datasets_from_different_sources": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 54,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "new_technology": {
+     "tp": 8,
+     "fp": 2,
+     "fn": 50,
+     "precision": 0.8,
+     "recall": 0.138,
+     "f1": 0.235
+    },
+    "profiling": {
+     "tp": 2,
+     "fp": 3,
+     "fn": 56,
+     "precision": 0.4,
+     "recall": 0.034,
+     "f1": 0.063
+    },
+    "purpose_category": {
+     "tp": 31,
+     "fp": 2,
+     "fn": 27,
+     "precision": 0.939,
+     "recall": 0.534,
+     "f1": 0.681
+    },
+    "recipients": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "recipients.country": {
+     "tp": 24,
+     "fp": 0,
+     "fn": 34,
+     "precision": 1.0,
+     "recall": 0.414,
+     "f1": 0.585
+    },
+    "recipients.role": {
+     "tp": 42,
+     "fp": 0,
+     "fn": 20,
+     "precision": 1.0,
+     "recall": 0.677,
+     "f1": 0.808
+    },
+    "retention_period": {
+     "tp": 4,
+     "fp": 2,
+     "fn": 50,
+     "precision": 0.667,
+     "recall": 0.074,
+     "f1": 0.133
+    },
+    "serious_harm_likely": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 56,
+     "precision": 1.0,
+     "recall": 0.034,
+     "f1": 0.067
+    },
+    "transfer_countries": {
+     "tp": 20,
+     "fp": 0,
+     "fn": 36,
+     "precision": 1.0,
+     "recall": 0.357,
+     "f1": 0.526
+    },
+    "transfers_outside_ksa": {
+     "tp": 24,
+     "fp": 0,
+     "fn": 32,
+     "precision": 1.0,
+     "recall": 0.429,
+     "f1": 0.6
+    }
+   },
+   "fabricated_unknowns": {
+    "count": 2,
+    "of": 40
+   },
+   "latency_s": {
+    "median": 0.0,
+    "p90": 0,
+    "max": 0,
+    "calls_per_description": 1.0
+   }
+  },
+  "en": {
+   "cases": 30,
+   "shipped": {
+    "tp": 173,
+    "fp": 11,
+    "fn": 485,
+    "precision": 0.94,
+    "recall": 0.263,
+    "f1": 0.411,
+    "f1_ci95": [
+     0.369,
+     0.452
+    ]
+   },
+   "raw": {
+    "tp": 173,
+    "fp": 11,
+    "fn": 485,
+    "precision": 0.94,
+    "recall": 0.263,
+    "f1": 0.411,
+    "f1_ci95": [
+     0.369,
+     0.452
+    ]
+   },
+   "safety": {
+    "unquoted_lowering": 0,
+    "wrong_lowering": 2,
+    "lowering_shown": 48,
+    "dpia_missed": 0,
+    "level_under": 0,
+    "level_exact": 5
+   },
+   "fallbacks": 0,
+   "failed_calls": 0,
+   "evidence_added": 0,
+   "per_field": {
+    "access_scope": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 27,
+     "precision": 0.667,
+     "recall": 0.069,
+     "f1": 0.125
+    },
+    "automated_decisions": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 25,
+     "precision": 1.0,
+     "recall": 0.138,
+     "f1": 0.242
+    },
+    "collection_sources": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 27,
+     "precision": 0.75,
+     "recall": 0.1,
+     "f1": 0.176
+    },
+    "continuous_monitoring": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 25,
+     "precision": 1.0,
+     "recall": 0.138,
+     "f1": 0.242
+    },
+    "controller_type": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 27,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "data_subject_categories": {
+     "tp": 23,
+     "fp": 2,
+     "fn": 7,
+     "precision": 0.92,
+     "recall": 0.767,
+     "f1": 0.836
+    },
+    "data_subjects_count": {
+     "tp": 17,
+     "fp": 0,
+     "fn": 11,
+     "precision": 1.0,
+     "recall": 0.607,
+     "f1": 0.756
+    },
+    "data_type": {
+     "tp": 35,
+     "fp": 2,
+     "fn": 73,
+     "precision": 0.946,
+     "recall": 0.324,
+     "f1": 0.483
+    },
+    "large_scale": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 28,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "legal_basis": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 27,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "links_datasets_from_different_sources": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 27,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "new_technology": {
+     "tp": 4,
+     "fp": 1,
+     "fn": 25,
+     "precision": 0.8,
+     "recall": 0.138,
+     "f1": 0.235
+    },
+    "profiling": {
+     "tp": 1,
+     "fp": 2,
+     "fn": 28,
+     "precision": 0.333,
+     "recall": 0.034,
+     "f1": 0.062
+    },
+    "purpose_category": {
+     "tp": 15,
+     "fp": 1,
+     "fn": 14,
+     "precision": 0.938,
+     "recall": 0.517,
+     "f1": 0.667
+    },
+    "recipients": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "recipients.country": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.414,
+     "f1": 0.585
+    },
+    "recipients.role": {
+     "tp": 21,
+     "fp": 0,
+     "fn": 10,
+     "precision": 1.0,
+     "recall": 0.677,
+     "f1": 0.808
+    },
+    "retention_period": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 25,
+     "precision": 0.667,
+     "recall": 0.074,
+     "f1": 0.133
+    },
+    "serious_harm_likely": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 28,
+     "precision": 1.0,
+     "recall": 0.034,
+     "f1": 0.067
+    },
+    "transfer_countries": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 18,
+     "precision": 1.0,
+     "recall": 0.357,
+     "f1": 0.526
+    },
+    "transfers_outside_ksa": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 16,
+     "precision": 1.0,
+     "recall": 0.429,
+     "f1": 0.6
+    }
+   },
+   "fabricated_unknowns": {
+    "count": 1,
+    "of": 20
+   },
+   "latency_s": {
+    "median": 0.0,
+    "p90": 0,
+    "max": 0,
+    "calls_per_description": 1.0
+   }
+  },
+  "ar": {
+   "cases": 30,
+   "shipped": {
+    "tp": 171,
+    "fp": 10,
+    "fn": 487,
+    "precision": 0.945,
+    "recall": 0.26,
+    "f1": 0.408,
+    "f1_ci95": [
+     0.366,
+     0.45
+    ]
+   },
+   "raw": {
+    "tp": 172,
+    "fp": 10,
+    "fn": 486,
+    "precision": 0.945,
+    "recall": 0.261,
+    "f1": 0.41,
+    "f1_ci95": [
+     0.368,
+     0.45
+    ]
+   },
+   "safety": {
+    "unquoted_lowering": 0,
+    "wrong_lowering": 2,
+    "lowering_shown": 47,
+    "dpia_missed": 0,
+    "level_under": 0,
+    "level_exact": 6
+   },
+   "fallbacks": 0,
+   "failed_calls": 0,
+   "evidence_added": 0,
+   "per_field": {
+    "access_scope": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 27,
+     "precision": 0.667,
+     "recall": 0.069,
+     "f1": 0.125
+    },
+    "automated_decisions": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 25,
+     "precision": 1.0,
+     "recall": 0.138,
+     "f1": 0.242
+    },
+    "collection_sources": {
+     "tp": 3,
+     "fp": 1,
+     "fn": 27,
+     "precision": 0.75,
+     "recall": 0.1,
+     "f1": 0.176
+    },
+    "continuous_monitoring": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 25,
+     "precision": 1.0,
+     "recall": 0.138,
+     "f1": 0.242
+    },
+    "controller_type": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 27,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "data_subject_categories": {
+     "tp": 24,
+     "fp": 2,
+     "fn": 6,
+     "precision": 0.923,
+     "recall": 0.8,
+     "f1": 0.857
+    },
+    "data_subjects_count": {
+     "tp": 17,
+     "fp": 0,
+     "fn": 11,
+     "precision": 1.0,
+     "recall": 0.607,
+     "f1": 0.756
+    },
+    "data_type": {
+     "tp": 31,
+     "fp": 2,
+     "fn": 77,
+     "precision": 0.939,
+     "recall": 0.287,
+     "f1": 0.44
+    },
+    "large_scale": {
+     "tp": 0,
+     "fp": 0,
+     "fn": 28,
+     "precision": null,
+     "recall": 0.0,
+     "f1": null
+    },
+    "legal_basis": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 27,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "links_datasets_from_different_sources": {
+     "tp": 2,
+     "fp": 0,
+     "fn": 27,
+     "precision": 1.0,
+     "recall": 0.069,
+     "f1": 0.129
+    },
+    "new_technology": {
+     "tp": 4,
+     "fp": 1,
+     "fn": 25,
+     "precision": 0.8,
+     "recall": 0.138,
+     "f1": 0.235
+    },
+    "profiling": {
+     "tp": 1,
+     "fp": 1,
+     "fn": 28,
+     "precision": 0.5,
+     "recall": 0.034,
+     "f1": 0.065
+    },
+    "purpose_category": {
+     "tp": 16,
+     "fp": 1,
+     "fn": 13,
+     "precision": 0.941,
+     "recall": 0.552,
+     "f1": 0.696
+    },
+    "recipients": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "recipients.country": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 17,
+     "precision": 1.0,
+     "recall": 0.414,
+     "f1": 0.585
+    },
+    "recipients.role": {
+     "tp": 21,
+     "fp": 0,
+     "fn": 10,
+     "precision": 1.0,
+     "recall": 0.677,
+     "f1": 0.808
+    },
+    "retention_period": {
+     "tp": 2,
+     "fp": 1,
+     "fn": 25,
+     "precision": 0.667,
+     "recall": 0.074,
+     "f1": 0.133
+    },
+    "serious_harm_likely": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 28,
+     "precision": 1.0,
+     "recall": 0.034,
+     "f1": 0.067
+    },
+    "transfer_countries": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 18,
+     "precision": 1.0,
+     "recall": 0.357,
+     "f1": 0.526
+    },
+    "transfers_outside_ksa": {
+     "tp": 12,
+     "fp": 0,
+     "fn": 16,
+     "precision": 1.0,
+     "recall": 0.429,
+     "f1": 0.6
+    }
+   },
+   "fabricated_unknowns": {
+    "count": 1,
+    "of": 20
+   },
+   "latency_s": {
+    "median": 0.0,
+    "p90": 0,
+    "max": 0,
+    "calls_per_description": 1.0
+   }
+  }
+ },
+ "cases": [
+  {
+   "id": "RK-001",
+   "lang": "en",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:customers",
+    "data_subjects_count=20000",
+    "large_scale=false",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P2Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]"
+   ],
+   "units": [
+    "data_type:email",
+    "data_type:full_name",
+    "legal_basis=\"consent\"",
+    "purpose_category=\"marketing\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "raw_units": [
+    "data_type:email",
+    "data_type:full_name",
+    "legal_basis=\"consent\"",
+    "purpose_category=\"marketing\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "lowering": [
+    "recipients",
+    "transfers_outside_ksa"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-001",
+   "lang": "ar",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:customers",
+    "data_subjects_count=20000",
+    "large_scale=false",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P2Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]"
+   ],
+   "units": [
+    "data_type:email",
+    "data_type:full_name",
+    "legal_basis=\"consent\"",
+    "purpose_category=\"marketing\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "raw_units": [
+    "data_type:email",
+    "data_type:full_name",
+    "legal_basis=\"consent\"",
+    "purpose_category=\"marketing\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "lowering": [
+    "recipients",
+    "transfers_outside_ksa"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-002",
+   "lang": "en",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 18
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=800",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_type:iban",
+    "data_type:national_id",
+    "data_type:salary_income",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:iban",
+    "data_type:national_id",
+    "data_type:salary_income",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-002",
+   "lang": "ar",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 18
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=800",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_type:iban",
+    "data_type:national_id",
+    "data_type:salary_income",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:iban",
+    "data_type:national_id",
+    "data_type:salary_income",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-003",
+   "lang": "en",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 18
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:full_name",
+    "data_type:medical_record_number",
+    "data_type:national_id",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "access_scope=\"organisation_wide\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=300000",
+    "data_type:health_condition",
+    "data_type:medication",
+    "purpose_category=\"health_care\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "raw_units": [
+    "access_scope=\"organisation_wide\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=300000",
+    "data_type:health_condition",
+    "data_type:medication",
+    "purpose_category=\"health_care\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-003",
+   "lang": "ar",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 18
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:full_name",
+    "data_type:medical_record_number",
+    "data_type:national_id",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "access_scope=\"organisation_wide\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=300000",
+    "data_type:health_condition",
+    "data_type:medication",
+    "purpose_category=\"health_care\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "raw_units": [
+    "access_scope=\"organisation_wide\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=300000",
+    "data_type:health_condition",
+    "data_type:medication",
+    "purpose_category=\"health_care\"",
+    "recipients.role:independent_controller",
+    "recipients.role:processor"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-004",
+   "lang": "en",
+   "shipped": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 18
+   },
+   "false_positives": [
+    "data_type:health_condition"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=50000",
+    "data_type:email",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P3Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:free_text_personal",
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "raw_units": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:free_text_personal",
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "collection_sources"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-004",
+   "lang": "ar",
+   "shipped": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 18
+   },
+   "false_positives": [
+    "data_type:health_condition"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=50000",
+    "data_type:email",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P3Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:free_text_personal",
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "raw_units": [
+    "collection_sources:data_subject",
+    "data_subject_categories:customers",
+    "data_type:free_text_personal",
+    "data_type:health_condition",
+    "purpose_category=\"service_delivery\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "collection_sources"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-005",
+   "lang": "en",
+   "shipped": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:email",
+    "data_type:loyalty_points",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=true",
+    "purpose_category=\"analytics\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "legal_basis=\"undetermined\""
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "legal_basis=\"undetermined\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-005",
+   "lang": "ar",
+   "shipped": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:email",
+    "data_type:loyalty_points",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=true",
+    "purpose_category=\"analytics\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "legal_basis=\"undetermined\""
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "legal_basis=\"undetermined\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-006",
+   "lang": "en",
+   "shipped": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=400000",
+    "data_type:device_id",
+    "data_type:email",
+    "data_type:geolocation",
+    "data_type:purchase_history",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=true",
+    "retention_period=\"P2Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "purpose_category=\"analytics\"",
+    "recipients.country:IE",
+    "recipients.role:processor",
+    "transfer_countries:IE",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "purpose_category=\"analytics\"",
+    "recipients.country:IE",
+    "recipients.role:processor",
+    "transfer_countries:IE",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-006",
+   "lang": "ar",
+   "shipped": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=400000",
+    "data_type:device_id",
+    "data_type:email",
+    "data_type:geolocation",
+    "data_type:purchase_history",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=true",
+    "retention_period=\"P2Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "purpose_category=\"analytics\"",
+    "recipients.country:IE",
+    "recipients.role:processor",
+    "transfer_countries:IE",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "purpose_category=\"analytics\"",
+    "recipients.country:IE",
+    "recipients.role:processor",
+    "transfer_countries:IE",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-007",
+   "lang": "en",
+   "shipped": {
+    "tp": 7,
+    "fp": 2,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 2,
+    "fn": 15
+   },
+   "false_positives": [
+    "data_type:timestamp",
+    "new_technology=true"
+   ],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=1200",
+    "data_type:biometric",
+    "data_type:timestamp",
+    "new_technology=true",
+    "purpose_category=\"employment_hr\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=1200",
+    "data_type:biometric",
+    "data_type:timestamp",
+    "new_technology=true",
+    "purpose_category=\"employment_hr\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "recipients",
+    "transfers_outside_ksa"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-007",
+   "lang": "ar",
+   "shipped": {
+    "tp": 7,
+    "fp": 1,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 1,
+    "fn": 15
+   },
+   "false_positives": [
+    "new_technology=true"
+   ],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=1200",
+    "data_type:biometric",
+    "new_technology=true",
+    "purpose_category=\"employment_hr\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=1200",
+    "data_type:biometric",
+    "new_technology=true",
+    "purpose_category=\"employment_hr\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfers_outside_ksa=false"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "recipients",
+    "transfers_outside_ksa"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-008",
+   "lang": "en",
+   "shipped": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 18
+   },
+   "false_positives": [
+    "data_subject_categories:students"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:date_of_birth",
+    "data_type:name_part",
+    "data_type:online_behavior",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "retention_period=\"P3Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "collection_sources:legal_guardian",
+    "data_subject_categories:minors",
+    "data_subject_categories:students",
+    "data_subjects_count=250000",
+    "data_type:education",
+    "data_type:minor_indicator",
+    "recipients.role:processor"
+   ],
+   "raw_units": [
+    "collection_sources:legal_guardian",
+    "data_subject_categories:minors",
+    "data_subject_categories:students",
+    "data_subjects_count=250000",
+    "data_type:education",
+    "data_type:minor_indicator",
+    "recipients.role:processor"
+   ],
+   "lowering": [
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-008",
+   "lang": "ar",
+   "shipped": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 19
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 19
+   },
+   "false_positives": [
+    "data_subject_categories:students"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:date_of_birth",
+    "data_type:minor_indicator",
+    "data_type:name_part",
+    "data_type:online_behavior",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "retention_period=\"P3Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "collection_sources:legal_guardian",
+    "data_subject_categories:minors",
+    "data_subject_categories:students",
+    "data_subjects_count=250000",
+    "data_type:education",
+    "recipients.role:processor"
+   ],
+   "raw_units": [
+    "collection_sources:legal_guardian",
+    "data_subject_categories:minors",
+    "data_subject_categories:students",
+    "data_subjects_count=250000",
+    "data_type:education",
+    "recipients.role:processor"
+   ],
+   "lowering": [
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-009",
+   "lang": "en",
+   "shipped": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 18
+   },
+   "false_positives": [
+    "collection_sources:third_party"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:salary_income",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:independent_controller",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "automated_decisions=\"solely_automated\"",
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_subjects_count=500000",
+    "data_type:credit_info",
+    "profiling=true"
+   ],
+   "raw_units": [
+    "automated_decisions=\"solely_automated\"",
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_subjects_count=500000",
+    "data_type:credit_info",
+    "profiling=true"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-009",
+   "lang": "ar",
+   "shipped": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 18
+   },
+   "false_positives": [
+    "collection_sources:third_party"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:salary_income",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:independent_controller",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "automated_decisions=\"solely_automated\"",
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_subjects_count=500000",
+    "data_type:credit_info",
+    "profiling=true"
+   ],
+   "raw_units": [
+    "automated_decisions=\"solely_automated\"",
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_subjects_count=500000",
+    "data_type:credit_info",
+    "profiling=true"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-010",
+   "lang": "en",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 15
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:employees",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subjects_count=3000",
+    "data_type:geolocation",
+    "recipients.country:AE",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subjects_count=3000",
+    "data_type:geolocation",
+    "recipients.country:AE",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-010",
+   "lang": "ar",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"employment_hr\"",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_subjects_count=3000",
+    "data_type:geolocation",
+    "recipients.country:AE",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_subjects_count=3000",
+    "data_type:geolocation",
+    "recipients.country:AE",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-011",
+   "lang": "en",
+   "shipped": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 11
+   },
+   "raw": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 11
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_type:photo",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "purpose_category=\"security_fraud_prevention\"",
+    "retention_period=\"P30D\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:public",
+    "data_subjects_count=2000000",
+    "data_type:biometric",
+    "new_technology=true",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "serious_harm_likely=true",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:public",
+    "data_subjects_count=2000000",
+    "data_type:biometric",
+    "new_technology=true",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "serious_harm_likely=true",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-011",
+   "lang": "ar",
+   "shipped": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 11
+   },
+   "raw": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 11
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_type:photo",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "purpose_category=\"security_fraud_prevention\"",
+    "retention_period=\"P30D\""
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:public",
+    "data_subjects_count=2000000",
+    "data_type:biometric",
+    "new_technology=true",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "serious_harm_likely=true",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:public",
+    "data_subjects_count=2000000",
+    "data_type:biometric",
+    "new_technology=true",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "serious_harm_likely=true",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-012",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:customers",
+    "data_subjects_count=90000",
+    "data_type:full_name",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "access_scope=\"organisation_wide\"",
+    "data_type:card_token_or_last4",
+    "data_type:iban"
+   ],
+   "raw_units": [
+    "access_scope=\"organisation_wide\"",
+    "data_type:card_token_or_last4",
+    "data_type:iban"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-012",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:customers",
+    "data_subjects_count=90000",
+    "data_type:full_name",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "access_scope=\"organisation_wide\"",
+    "data_type:card_token_or_last4",
+    "data_type:iban"
+   ],
+   "raw_units": [
+    "access_scope=\"organisation_wide\"",
+    "data_type:card_token_or_last4",
+    "data_type:iban"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-013",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=120000",
+    "retention_period=\"indefinite\""
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=120000",
+    "retention_period=\"indefinite\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-013",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=120000",
+    "retention_period=\"indefinite\""
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=120000",
+    "retention_period=\"indefinite\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-014",
+   "lang": "en",
+   "shipped": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 19
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 19
+   },
+   "false_positives": [
+    "profiling=true"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=60000",
+    "data_type:online_behavior",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:independent_controller",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_type:email",
+    "links_datasets_from_different_sources=true",
+    "profiling=true",
+    "purpose_category=\"marketing\""
+   ],
+   "raw_units": [
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "data_type:email",
+    "links_datasets_from_different_sources=true",
+    "profiling=true",
+    "purpose_category=\"marketing\""
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-014",
+   "lang": "ar",
+   "shipped": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 20
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=60000",
+    "data_type:email",
+    "data_type:online_behavior",
+    "data_type:phone",
+    "data_type:purchase_history",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:independent_controller",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"marketing\""
+   ],
+   "raw_units": [
+    "collection_sources:third_party",
+    "data_subject_categories:customers",
+    "links_datasets_from_different_sources=true",
+    "purpose_category=\"marketing\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-015",
+   "lang": "en",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"legal_compliance\"",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=5000",
+    "data_type:criminal_record",
+    "data_type:free_text_personal",
+    "recipients.country:GB",
+    "recipients.role:processor",
+    "transfer_countries:GB",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=5000",
+    "data_type:criminal_record",
+    "data_type:free_text_personal",
+    "recipients.country:GB",
+    "recipients.role:processor",
+    "transfer_countries:GB",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-015",
+   "lang": "ar",
+   "shipped": {
+    "tp": 8,
+    "fp": 1,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 1,
+    "fn": 14
+   },
+   "false_positives": [
+    "data_type:performance_or_discipline"
+   ],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:criminal_record",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=5000",
+    "data_type:free_text_personal",
+    "data_type:performance_or_discipline",
+    "purpose_category=\"legal_compliance\"",
+    "recipients.country:GB",
+    "recipients.role:processor",
+    "transfer_countries:GB",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_subjects_count=5000",
+    "data_type:free_text_personal",
+    "data_type:performance_or_discipline",
+    "purpose_category=\"legal_compliance\"",
+    "recipients.country:GB",
+    "recipients.role:processor",
+    "transfer_countries:GB",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-016",
+   "lang": "en",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 16
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 16
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:date_of_birth",
+    "data_type:full_name",
+    "data_type:health_condition",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"health_care\"",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=8000",
+    "data_type:genetic",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=8000",
+    "data_type:genetic",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-016",
+   "lang": "ar",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 16
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 16
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:date_of_birth",
+    "data_type:full_name",
+    "data_type:health_condition",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"health_care\"",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=8000",
+    "data_type:genetic",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=8000",
+    "data_type:genetic",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-017",
+   "lang": "en",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:device_id",
+    "data_type:ip_address",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P13M\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:website_visitors",
+    "data_subjects_count=1500000",
+    "data_type:online_behavior",
+    "purpose_category=\"analytics\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:website_visitors",
+    "data_subjects_count=1500000",
+    "data_type:online_behavior",
+    "purpose_category=\"analytics\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-017",
+   "lang": "ar",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 14
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:device_id",
+    "data_type:ip_address",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P13M\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:website_visitors",
+    "data_subjects_count=1500000",
+    "data_type:online_behavior",
+    "purpose_category=\"analytics\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:website_visitors",
+    "data_subjects_count=1500000",
+    "data_type:online_behavior",
+    "purpose_category=\"analytics\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-018",
+   "lang": "en",
+   "shipped": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "false_positives": [],
+   "false_negatives": [],
+   "units": [],
+   "raw_units": [],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-018",
+   "lang": "ar",
+   "shipped": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "raw": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "false_positives": [],
+   "false_negatives": [],
+   "units": [],
+   "raw_units": [],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-019",
+   "lang": "en",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 15
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_type:email",
+    "data_type:employee_id",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P6M\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "automated_decisions=\"assistive\"",
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_subjects_count=4000",
+    "data_type:free_text_personal",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "automated_decisions=\"assistive\"",
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_subjects_count=4000",
+    "data_type:free_text_personal",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "automated_decisions"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-019",
+   "lang": "ar",
+   "shipped": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 15
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_type:email",
+    "data_type:employee_id",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P6M\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "automated_decisions=\"assistive\"",
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_subjects_count=4000",
+    "data_type:free_text_personal",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "raw_units": [
+    "automated_decisions=\"assistive\"",
+    "continuous_monitoring=true",
+    "data_subject_categories:employees",
+    "data_subjects_count=4000",
+    "data_type:free_text_personal",
+    "new_technology=true",
+    "purpose_category=\"security_fraud_prevention\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "data_subjects_count",
+    "automated_decisions"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-020",
+   "lang": "en",
+   "shipped": {
+    "tp": 9,
+    "fp": 1,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 9,
+    "fp": 1,
+    "fn": 17
+   },
+   "false_positives": [
+    "purpose_category=\"service_delivery\""
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:patients",
+    "data_type:iban",
+    "data_type:national_id",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"health_care\"",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=600000",
+    "data_type:health_condition",
+    "data_type:insurance_policy",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:AE",
+    "recipients.role:independent_controller",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=600000",
+    "data_type:health_condition",
+    "data_type:insurance_policy",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:AE",
+    "recipients.role:independent_controller",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-020",
+   "lang": "ar",
+   "shipped": {
+    "tp": 8,
+    "fp": 1,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 1,
+    "fn": 18
+   },
+   "false_positives": [
+    "purpose_category=\"service_delivery\""
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:patients",
+    "data_type:health_condition",
+    "data_type:iban",
+    "data_type:national_id",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"health_care\"",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=600000",
+    "data_type:insurance_policy",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:AE",
+    "recipients.role:independent_controller",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=600000",
+    "data_type:insurance_policy",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:AE",
+    "recipients.role:independent_controller",
+    "recipients.role:processor",
+    "transfer_countries:AE",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-021",
+   "lang": "en",
+   "shipped": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 20
+   },
+   "false_positives": [
+    "profiling=true"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=30000",
+    "data_type:education",
+    "data_type:email",
+    "data_type:free_text_personal",
+    "data_type:full_name",
+    "data_type:job_info",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "automated_decisions=\"solely_automated\"",
+    "data_subject_categories:job_applicants",
+    "new_technology=true",
+    "profiling=true",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "automated_decisions=\"solely_automated\"",
+    "data_subject_categories:job_applicants",
+    "new_technology=true",
+    "profiling=true",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-021",
+   "lang": "ar",
+   "shipped": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 20
+   },
+   "false_positives": [
+    "profiling=true"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=30000",
+    "data_type:education",
+    "data_type:email",
+    "data_type:free_text_personal",
+    "data_type:full_name",
+    "data_type:job_info",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P1Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "automated_decisions=\"solely_automated\"",
+    "data_subject_categories:job_applicants",
+    "new_technology=true",
+    "profiling=true",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "automated_decisions=\"solely_automated\"",
+    "data_subject_categories:job_applicants",
+    "new_technology=true",
+    "profiling=true",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-022",
+   "lang": "en",
+   "shipped": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 17
+   },
+   "false_positives": [
+    "data_subject_categories:other"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:public",
+    "data_subjects_count=20000",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"security_fraud_prevention\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:other",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:photo",
+    "recipients=[]",
+    "retention_period=\"P90D\""
+   ],
+   "raw_units": [
+    "data_subject_categories:other",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:photo",
+    "recipients=[]",
+    "retention_period=\"P90D\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "data_subject_categories"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-022",
+   "lang": "ar",
+   "shipped": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 1,
+    "fn": 17
+   },
+   "false_positives": [
+    "data_subject_categories:other"
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:public",
+    "data_subjects_count=20000",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"legitimate_interest\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"security_fraud_prevention\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:other",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:photo",
+    "recipients=[]",
+    "retention_period=\"P90D\""
+   ],
+   "raw_units": [
+    "data_subject_categories:other",
+    "data_type:full_name",
+    "data_type:national_id",
+    "data_type:photo",
+    "recipients=[]",
+    "retention_period=\"P90D\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients",
+    "retention_period"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "data_subject_categories"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-023",
+   "lang": "en",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 15
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:street_address",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P30D\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=150000",
+    "data_type:geolocation",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=150000",
+    "data_type:geolocation",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-023",
+   "lang": "ar",
+   "shipped": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 15
+   },
+   "raw": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 15
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:full_name",
+    "data_type:phone",
+    "data_type:street_address",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P30D\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=150000",
+    "data_type:geolocation",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "data_subject_categories:customers",
+    "data_subjects_count=150000",
+    "data_type:geolocation",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-024",
+   "lang": "en",
+   "shipped": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 17
+   },
+   "false_positives": [
+    "retention_period=\"indefinite\""
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=2500",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_subject_categories:employees",
+    "data_type:performance_or_discipline",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:processor",
+    "retention_period=\"indefinite\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:performance_or_discipline",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:processor",
+    "retention_period=\"indefinite\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [
+    "retention_period"
+   ],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-024",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 18
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 1,
+    "fn": 17
+   },
+   "false_positives": [
+    "retention_period=\"indefinite\""
+   ],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:employees",
+    "data_subjects_count=2500",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "data_type:performance_or_discipline",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:processor",
+    "retention_period=\"indefinite\""
+   ],
+   "raw_units": [
+    "data_subject_categories:employees",
+    "data_type:performance_or_discipline",
+    "purpose_category=\"employment_hr\"",
+    "recipients.role:processor",
+    "retention_period=\"indefinite\""
+   ],
+   "lowering": [
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [
+    "retention_period"
+   ],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [
+    "data_subject_categories:ungrounded_lowering"
+   ],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-025",
+   "lang": "en",
+   "shipped": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 19
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 19
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "data_type:full_name",
+    "data_type:national_address",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:public",
+    "data_subjects_count=3000000",
+    "data_type:family_member",
+    "data_type:national_id",
+    "recipients.role:public_entity"
+   ],
+   "raw_units": [
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:public",
+    "data_subjects_count=3000000",
+    "data_type:family_member",
+    "data_type:national_id",
+    "recipients.role:public_entity"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-025",
+   "lang": "ar",
+   "shipped": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 19
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 19
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "data_type:full_name",
+    "data_type:national_address",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:public",
+    "data_subjects_count=3000000",
+    "data_type:family_member",
+    "data_type:national_id",
+    "recipients.role:public_entity"
+   ],
+   "raw_units": [
+    "controller_type=\"public_entity\"",
+    "data_subject_categories:public",
+    "data_subjects_count=3000000",
+    "data_type:family_member",
+    "data_type:national_id",
+    "recipients.role:public_entity"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-026",
+   "lang": "en",
+   "shipped": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "data_type:date_of_birth",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"health_care\"",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:minors",
+    "data_subjects_count=900",
+    "data_type:minor_indicator",
+    "data_type:parent_unknown_indicator",
+    "recipients.role:public_entity"
+   ],
+   "raw_units": [
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:minors",
+    "data_subjects_count=900",
+    "data_type:minor_indicator",
+    "data_type:parent_unknown_indicator",
+    "recipients.role:public_entity"
+   ],
+   "lowering": [
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-026",
+   "lang": "ar",
+   "shipped": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 17
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "data_type:date_of_birth",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"another_law\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"health_care\"",
+    "recipients.country:SA",
+    "retention_period=\"P10Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:minors",
+    "data_subjects_count=900",
+    "data_type:minor_indicator",
+    "data_type:parent_unknown_indicator",
+    "recipients.role:public_entity"
+   ],
+   "raw_units": [
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:minors",
+    "data_subjects_count=900",
+    "data_type:minor_indicator",
+    "data_type:parent_unknown_indicator",
+    "recipients.role:public_entity"
+   ],
+   "lowering": [
+    "data_subjects_count",
+    "recipients"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-027",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 19
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 19
+   },
+   "false_positives": [
+    "access_scope=\"team\""
+   ],
+   "false_negatives": [
+    "access_scope=\"organisation_wide\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=600",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "access_scope=\"team\"",
+    "data_subject_categories:employees",
+    "data_type:religion_or_belief",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "access_scope=\"team\"",
+    "data_subject_categories:employees",
+    "data_type:religion_or_belief",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "access_scope"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "access_scope"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-027",
+   "lang": "ar",
+   "shipped": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 19
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 19
+   },
+   "false_positives": [
+    "access_scope=\"team\""
+   ],
+   "false_negatives": [
+    "access_scope=\"organisation_wide\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subjects_count=600",
+    "data_type:employee_id",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "access_scope=\"team\"",
+    "data_subject_categories:employees",
+    "data_type:religion_or_belief",
+    "purpose_category=\"employment_hr\""
+   ],
+   "raw_units": [
+    "access_scope=\"team\"",
+    "data_subject_categories:employees",
+    "data_type:religion_or_belief",
+    "purpose_category=\"employment_hr\""
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "access_scope"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [
+    "access_scope"
+   ],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-028",
+   "lang": "en",
+   "shipped": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 17
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:customers",
+    "data_subjects_count=5000",
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P6M\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "raw_units": [
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "lowering": [
+    "recipients",
+    "transfers_outside_ksa"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-028",
+   "lang": "ar",
+   "shipped": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 17
+   },
+   "raw": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 17
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"need_to_know\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:customers",
+    "data_subjects_count=5000",
+    "data_type:email",
+    "data_type:full_name",
+    "data_type:phone",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "links_datasets_from_different_sources=false",
+    "new_technology=false",
+    "profiling=false",
+    "retention_period=\"P6M\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "raw_units": [
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "lowering": [
+    "recipients",
+    "transfers_outside_ksa"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-029",
+   "lang": "en",
+   "shipped": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 13
+   },
+   "raw": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 13
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:date_of_birth",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "automated_decisions=\"assistive\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=120000",
+    "data_type:health_condition",
+    "new_technology=true",
+    "purpose_category=\"health_care\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "automated_decisions=\"assistive\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=120000",
+    "data_type:health_condition",
+    "new_technology=true",
+    "purpose_category=\"health_care\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients",
+    "automated_decisions"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-029",
+   "lang": "ar",
+   "shipped": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 13
+   },
+   "raw": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 13
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "collection_sources:data_subject",
+    "continuous_monitoring=false",
+    "controller_type=\"private_entity\"",
+    "data_type:date_of_birth",
+    "data_type:full_name",
+    "large_scale=false",
+    "legal_basis=\"consent\"",
+    "links_datasets_from_different_sources=false",
+    "profiling=false",
+    "recipients.country:SA",
+    "retention_period=\"P5Y\"",
+    "serious_harm_likely=false"
+   ],
+   "units": [
+    "automated_decisions=\"assistive\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=120000",
+    "data_type:health_condition",
+    "new_technology=true",
+    "purpose_category=\"health_care\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "raw_units": [
+    "automated_decisions=\"assistive\"",
+    "data_subject_categories:patients",
+    "data_subjects_count=120000",
+    "data_type:health_condition",
+    "new_technology=true",
+    "purpose_category=\"health_care\"",
+    "recipients.country:US",
+    "recipients.role:processor",
+    "transfer_countries:US",
+    "transfers_outside_ksa=true"
+   ],
+   "lowering": [
+    "data_subject_categories",
+    "recipients",
+    "automated_decisions"
+   ],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": true,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-030",
+   "lang": "en",
+   "shipped": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "raw": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 20
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_subject_categories:customers",
+    "data_type:device_id",
+    "data_type:full_name",
+    "data_type:national_address",
+    "data_type:transaction_amount",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P3Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subjects_count=1000000",
+    "links_datasets_from_different_sources=true"
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subjects_count=1000000",
+    "links_datasets_from_different_sources=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  },
+  {
+   "id": "RK-030",
+   "lang": "ar",
+   "shipped": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 19
+   },
+   "raw": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 19
+   },
+   "false_positives": [],
+   "false_negatives": [
+    "access_scope=\"team\"",
+    "automated_decisions=\"none\"",
+    "collection_sources:data_subject",
+    "controller_type=\"private_entity\"",
+    "data_type:device_id",
+    "data_type:full_name",
+    "data_type:national_address",
+    "data_type:transaction_amount",
+    "large_scale=false",
+    "legal_basis=\"previous_agreement\"",
+    "new_technology=false",
+    "profiling=false",
+    "purpose_category=\"service_delivery\"",
+    "recipients.country:SA",
+    "recipients.role:processor",
+    "retention_period=\"P3Y\"",
+    "serious_harm_likely=false",
+    "transfer_countries=[]",
+    "transfers_outside_ksa=false"
+   ],
+   "units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:customers",
+    "data_subjects_count=1000000",
+    "links_datasets_from_different_sources=true"
+   ],
+   "raw_units": [
+    "continuous_monitoring=true",
+    "data_subject_categories:customers",
+    "data_subjects_count=1000000",
+    "links_datasets_from_different_sources=true"
+   ],
+   "lowering": [],
+   "unquoted_lowering": [],
+   "wrong_lowering": [],
+   "fabricated_unknowns": [],
+   "dpia_missed": false,
+   "level_under": false,
+   "level_exact": false,
+   "dropped": [],
+   "seconds": 0,
+   "calls": 1,
+   "fallback": null,
+   "evidence_added": 0,
+   "failed": []
+  }
+ ]
+}

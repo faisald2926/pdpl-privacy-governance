@@ -1,0 +1,1 @@
+{"content": "", "tool_calls": [{"name": "get_assessment", "arguments": {"activity": "rawabi-delivery-tracking"}}], "seconds": 0.893, "prompt_tokens": 4936, "output_tokens": 25}
