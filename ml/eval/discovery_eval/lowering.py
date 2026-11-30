@@ -95,10 +95,13 @@ def fit_lowering(
     *,
     second_only: bool = False,
     save: bool = True,
+    plan_options: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """`second_only` (Phase 8, candidate D): only a second model, no self-consistency, and a
     sensitive label is never lowered (`from_sensitive` off); `save=False` leaves the model's
-    calibrator untouched and only returns the selection."""
+    calibrator untouched and only returns the selection. `plan_options` (strength, calibrator,
+    policy) replace the model's stored calibration, for a model without a calibrator artifact
+    (a reference model fitted beside its results); by default the stored one is used."""
     if any(ds.split == "test" for ds in sets):
         raise ValueError("refusing to choose a lowering rule on a test set")
     rules_rows: dict[str, list[m.Row]] = {}
@@ -124,7 +127,9 @@ def fit_lowering(
         per_set: dict[str, list[m.Row]] = {}
         lowered = 0
         for ds in sets:
-            decisions, report, _ = decide(approach, ds, labeler, lowering=rule, agreement_band=None)
+            decisions, report, _ = decide(
+                approach, ds, labeler, lowering=rule, agreement_band=None, **(plan_options or {})
+            )
             per_set[ds.name] = rows_for(ds, decisions)
             lowered += report.columns_lowered
         pooled = functools.reduce(operator.iadd, per_set.values(), [])

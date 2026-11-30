@@ -1,0 +1,187 @@
+{
+ "glm-5.3:cloud": {
+  "passes": [],
+  "preflight": {
+   "checked_at": "2026-11-30T22:51:08",
+   "show_status": 200,
+   "show_details": {
+    "parent_model": "glm-5.3",
+    "format": "",
+    "family": "glm_dsa_moe",
+    "families": null,
+    "parameter_size": "753329940480",
+    "quantization_level": "FP8"
+   },
+   "show_parameter_count": {
+    "general.parameter_count": 753329940480
+   },
+   "show_error": null,
+   "chat_status": 401,
+   "chat_reply": null,
+   "chat_error": "Unauthorized"
+  },
+  "show": {
+   "checked_at": "2026-11-30T22:51:55",
+   "status": 200,
+   "details": {
+    "parent_model": "glm-5.3",
+    "format": "",
+    "family": "glm_dsa_moe",
+    "families": null,
+    "parameter_size": "753329940480",
+    "quantization_level": "FP8"
+   },
+   "parameter_count": {
+    "general.parameter_count": 753329940480
+   },
+   "capabilities": [
+    "completion",
+    "thinking",
+    "tools"
+   ]
+  }
+ },
+ "nemotron-3-super:cloud": {
+  "passes": [],
+  "show": {
+   "checked_at": "2026-11-30T22:51:55",
+   "status": 200,
+   "details": {
+    "parent_model": "nemotron-3-super",
+    "format": "",
+    "family": "nemotron_h_moe",
+    "families": null,
+    "parameter_size": "120000000000",
+    "quantization_level": "NVFP4"
+   },
+   "parameter_count": {
+    "general.parameter_count": 120000000000
+   },
+   "capabilities": [
+    "completion",
+    "thinking",
+    "tools"
+   ]
+  }
+ },
+ "mimo-v2.6-flash:cloud": {
+  "passes": [],
+  "show": {
+   "checked_at": "2026-11-30T22:51:55",
+   "status": 200,
+   "details": {
+    "parent_model": "mimo-v2.6-flash",
+    "format": "",
+    "family": "mimo_v2",
+    "families": null,
+    "parameter_size": "309000000000",
+    "quantization_level": "FP8"
+   },
+   "parameter_count": {
+    "general.parameter_count": 309000000000
+   },
+   "capabilities": [
+    "completion",
+    "thinking",
+    "tools",
+    "vision"
+   ]
+  }
+ },
+ "deepseek-v4.1-flash:cloud": {
+  "passes": [],
+  "show": {
+   "checked_at": "2026-11-30T22:51:55",
+   "status": 200,
+   "details": {
+    "parent_model": "deepseek-v4.1-flash",
+    "format": "",
+    "family": "deepseek_v41",
+    "families": null,
+    "parameter_size": "763205315794",
+    "quantization_level": "FP8"
+   },
+   "parameter_count": {
+    "general.parameter_count": 763205315794
+   },
+   "capabilities": [
+    "completion",
+    "thinking",
+    "tools",
+    "vision"
+   ]
+  }
+ },
+ "mistral-large-4:cloud": {
+  "passes": [],
+  "show": {
+   "checked_at": "2026-11-30T22:51:56",
+   "status": 200,
+   "details": {
+    "parent_model": "mistral-large-4",
+    "format": "",
+    "family": "mistral4",
+    "families": null,
+    "parameter_size": "1050000000000",
+    "quantization_level": ""
+   },
+   "parameter_count": {
+    "general.parameter_count": 1050000000000
+   },
+   "capabilities": [
+    "completion",
+    "thinking",
+    "tools",
+    "vision"
+   ]
+  }
+ },
+ "kimi-k3:cloud": {
+  "passes": [],
+  "show": {
+   "checked_at": "2026-11-30T22:51:56",
+   "status": 200,
+   "details": {
+    "parent_model": "kimi-k3",
+    "format": "",
+    "family": "kimi-k3",
+    "families": null,
+    "parameter_size": "2812000000000",
+    "quantization_level": "MXFP4"
+   },
+   "parameter_count": {
+    "general.parameter_count": 2812000000000
+   },
+   "capabilities": [
+    "vision",
+    "thinking",
+    "completion",
+    "tools"
+   ]
+  }
+ },
+ "kimi-k3.1-pro:cloud": {
+  "passes": [],
+  "show": {
+   "checked_at": "2026-11-30T22:51:56",
+   "status": 200,
+   "details": {
+    "parent_model": "kimi-k3.1-pro",
+    "format": "",
+    "family": "kimi-k3",
+    "families": null,
+    "parameter_size": "2812000000000",
+    "quantization_level": "MXFP4"
+   },
+   "parameter_count": {
+    "general.parameter_count": 2812000000000
+   },
+   "capabilities": [
+    "vision",
+    "thinking",
+    "completion",
+    "tools"
+   ]
+  }
+ }
+}

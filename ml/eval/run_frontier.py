@@ -2,7 +2,8 @@
 ../ml/eval/run_frontier.py <command>`.
 
     export   --task discovery [--set gold_test ...] | --task risk [--folder risk]
-    import   --task discovery | --task risk [--folder risk]
+             (another reference model: --name <pack> --model-name <cache name> --alone-only)
+    import   --task discovery [--name <pack> --model-name <cache name>] | --task risk
     restore                    # Discovery cache from the committed ml/eval/frontier_answers/
     score    --task discovery [--test ...] [--dev ...] | --task risk [--folder risk]
     report                     # markdown tables from the committed comparison
@@ -49,9 +50,20 @@ def main() -> int:  # noqa: PLR0911, PLR0912, PLR0915 - one flat dispatcher, one
     ex.add_argument("--folder", default="risk")
     ex.add_argument("--real", help="a Phase-8 risk set of risk_p8.py, e.g. real_test")
     ex.add_argument("--per-file", type=int, default=10)
+    ex.add_argument(
+        "--model-name",
+        default=fr.FRONTIER_MODEL,
+        help="Discovery: cache name the answers will be imported under (skip what it has)",
+    )
+    ex.add_argument("--alone-only", action="store_true", help="Discovery: `diagnose` requests")
     im = sub.add_parser("import")
     im.add_argument("--task", choices=["discovery", "risk"], required=True)
     im.add_argument("--name", default=fr.TASK)
+    im.add_argument(
+        "--model-name",
+        default=fr.FRONTIER_MODEL,
+        help="Discovery: store the answers under this model name, e.g. claude-fable-reference",
+    )
     im.add_argument("--folder", default="risk")
     sub.add_parser("restore")
     sc = sub.add_parser("score")
@@ -74,7 +86,14 @@ def main() -> int:  # noqa: PLR0911, PLR0912, PLR0915 - one flat dispatcher, one
     if args.command == "export" and args.task == "discovery":
         sets = args.set or list(fr.DEFAULT_TEST)
         dev = args.dev_set if args.dev_set is not None or args.set else list(fr.DEFAULT_DEV)
-        manifest = fr.export_discovery(sets, dev or [], per_file=args.per_file, task=args.name)
+        manifest = fr.export_discovery(
+            sets,
+            dev or [],
+            per_file=args.per_file,
+            task=args.name,
+            model=args.model_name,
+            alone_only=args.alone_only,
+        )
         print(f"{manifest['requests_total']} requests in {len(manifest['files'])} files")
         return 0
     if args.command == "export":
@@ -88,7 +107,7 @@ def main() -> int:  # noqa: PLR0911, PLR0912, PLR0915 - one flat dispatcher, one
         print(f"{manifest['requests_total']} requests in {len(manifest['files'])} files")
         return 0
     if args.command == "import" and args.task == "discovery":
-        print(json.dumps(fr.import_discovery(args.name), indent=1))
+        print(json.dumps(fr.import_discovery(args.name, args.model_name), indent=1))
         return 0
     if args.command == "import":
         import frontier_extract_facts as fx

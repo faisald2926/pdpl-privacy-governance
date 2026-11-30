@@ -1,0 +1,15 @@
+{
+ "model": "claude-fable-reference",
+ "requests": 166,
+ "valid": 166,
+ "malformed": 0,
+ "missing": 0,
+ "columns_requested": 764,
+ "columns_answered": 764,
+ "malformed_ids": [],
+ "missing_ids": [],
+ "partial_ids": [],
+ "imported_at": "2026-11-30T23:29:36",
+ "exported_at": "2026-11-30T23:20:44",
+ "files": 5
+}

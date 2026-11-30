@@ -1,0 +1,5270 @@
+{
+ "generated_at": "2026-11-30T23:35:23",
+ "amendment": "docs/evaluation.md, Phase 8, fifth amendment",
+ "model": "claude-fable-reference",
+ "configurations": {
+  "a": "rules + Fable, raise-only",
+  "b": "rules + Fable + the shipped lowering rule",
+  "c": "rules + Fable + a lowering rule chosen on dev for Fable",
+  "shipped": "(A) shipped: rules + Qwen3-4B fine-tuned + safe lowering",
+  "shipped_raise_only": "rules + Qwen3-4B fine-tuned, raise-only",
+  "rules": "Phase-8 rules alone",
+  "frontier_raise_only": "rules + frontier reference, raise-only",
+  "frontier_lowering": "rules + frontier reference + the shipped lowering rule"
+ },
+ "files": {
+  "shipped": "backend/app/modules/discovery/eval_results/phase8/final/rules_llm_mizan_qwen3_ft_4b_q4km.json",
+  "shipped_raise_only": "backend/app/modules/discovery/eval_results/phase8/final/rules_llm_mizan_qwen3_ft_4b_q4km_raise_only.json",
+  "rules": "backend/app/modules/discovery/eval_results/phase8/final/rules.json",
+  "frontier_raise_only": "backend/app/modules/discovery/eval_results/frontier/phase8/rules_llm_frontier_reference_raise_only.json",
+  "frontier_lowering": "backend/app/modules/discovery/eval_results/frontier/phase8/rules_llm_frontier_reference_lowering.json"
+ },
+ "calibration": {
+  "fitted_on": [
+   "gold_dev",
+   "qafila_logistics",
+   "public_real_dev"
+  ],
+  "strength": 0.6,
+  "policy": "type"
+ },
+ "lowering_rules": {
+  "b": {
+   "from": "mizan-qwen3-ft:4b-q4km calibrator (chosen on dev in Phase 8)",
+   "second_model": "mizan-allam-ft:7b-q4km",
+   "self_consistency": false,
+   "from_sensitive": false,
+   "max_rule_strength": 0.95
+  },
+  "c": {
+   "chosen_on_dev": {
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "self_consistency": false,
+    "from_sensitive": false,
+    "max_rule_strength": 0.95,
+    "admissible": true,
+    "lowered": 155,
+    "dev": {
+     "gold_dev": {
+      "pdpl_accuracy": 0.8904,
+      "sensitive_recall": 1.0,
+      "personal_or_sensitive_recall": 0.9032,
+      "over_flag_rate": 0.0714,
+      "under_flag_rate": 0.0411,
+      "type_accuracy": 0.8493
+     },
+     "qafila_logistics": {
+      "pdpl_accuracy": 0.9452,
+      "sensitive_recall": 1.0,
+      "personal_or_sensitive_recall": 1.0,
+      "over_flag_rate": 0.1538,
+      "under_flag_rate": 0.0,
+      "type_accuracy": 0.863
+     },
+     "public_real_dev": {
+      "pdpl_accuracy": 0.8303,
+      "sensitive_recall": 1.0,
+      "personal_or_sensitive_recall": 0.9531,
+      "over_flag_rate": 0.1908,
+      "under_flag_rate": 0.0077,
+      "type_accuracy": 0.6941
+     },
+     "pooled": {
+      "pdpl_accuracy": 0.8542,
+      "sensitive_recall": 1.0,
+      "personal_or_sensitive_recall": 0.9577,
+      "over_flag_rate": 0.1756,
+      "under_flag_rate": 0.0112,
+      "type_accuracy": 0.7383
+     }
+    }
+   },
+   "rule_used": {
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "self_consistency": false,
+    "from_sensitive": false,
+    "max_rule_strength": 0.95
+   }
+  }
+ },
+ "coverage": {
+  "a": {
+   "gold_test": {
+    "lowering_candidates": 0,
+    "columns_lowered": 0,
+    "second_model": null,
+    "second_model_requests": 0,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "shifa_clinic": {
+    "lowering_candidates": 0,
+    "columns_lowered": 0,
+    "second_model": null,
+    "second_model_requests": 0,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "masar_fintech": {
+    "lowering_candidates": 0,
+    "columns_lowered": 0,
+    "second_model": null,
+    "second_model_requests": 0,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "public_real_test": {
+    "lowering_candidates": 0,
+    "columns_lowered": 0,
+    "second_model": null,
+    "second_model_requests": 0,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   }
+  },
+  "b": {
+   "gold_test": {
+    "lowering_candidates": 24,
+    "columns_lowered": 21,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 11,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "shifa_clinic": {
+    "lowering_candidates": 4,
+    "columns_lowered": 4,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 4,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "masar_fintech": {
+    "lowering_candidates": 6,
+    "columns_lowered": 5,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 6,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "public_real_test": {
+    "lowering_candidates": 197,
+    "columns_lowered": 110,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 60,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   }
+  },
+  "c": {
+   "gold_test": {
+    "lowering_candidates": 24,
+    "columns_lowered": 21,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 11,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "shifa_clinic": {
+    "lowering_candidates": 4,
+    "columns_lowered": 4,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 4,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "masar_fintech": {
+    "lowering_candidates": 6,
+    "columns_lowered": 5,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 6,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   },
+   "public_real_test": {
+    "lowering_candidates": 197,
+    "columns_lowered": 110,
+    "second_model": "mizan-allam-ft:7b-q4km",
+    "second_model_requests": 60,
+    "second_model_missing": 0,
+    "fable_cache_misses": 0
+   }
+  }
+ },
+ "gpu": {
+  "generated": {
+   "dev grid and (b) on test": {
+    "mizan-qwen3-ft:4b-q4km": {
+     "requests": 7,
+     "generated": 7,
+     "invalid": 0,
+     "failed": 0,
+     "seconds": 22.1
+    },
+    "mizan-allam-ft:7b-q4km": {
+     "requests": 13,
+     "generated": 13,
+     "invalid": 0,
+     "failed": 0,
+     "seconds": 89.9
+    }
+   }
+  },
+  "lock_taken": "2026-11-30T23:40:46",
+  "models_stopped": "2026-11-30T23:44:36",
+  "lock_released": "2026-11-30T23:44:36"
+ },
+ "second_opinion_answers": {
+  "mizan-allam-ft:7b-q4km": "ml/eval/scaling_answers/fable_second_opinion_mizan_allam_ft_7b_q4km.jsonl (161 answers)",
+  "mizan-qwen3-ft:4b-q4km": "ml/eval/scaling_answers/fable_second_opinion_mizan_qwen3_ft_4b_q4km.jsonl (80 answers)"
+ },
+ "bootstrap": "whole tables within each test set, 2000 resamples, seed 20261130",
+ "scopes": {
+  "gold_test": {
+   "columns": 125,
+   "a": {
+    "pdpl_accuracy": {
+     "value": 0.688,
+     "count": [
+      86,
+      125
+     ],
+     "ci": [
+      0.5641,
+      0.8099
+     ],
+     "minus_shipped": {
+      "value": -0.096,
+      "ci": [
+       -0.2138,
+       0.0086
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.8333,
+     "count": [
+      15,
+      18
+     ],
+     "ci": [
+      0.6,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0556,
+      "ci": [
+       0.0,
+       0.1538
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9286,
+     "count": [
+      52,
+      56
+     ],
+     "ci": [
+      0.84,
+      0.9857
+     ],
+     "minus_shipped": {
+      "value": 0.0357,
+      "ci": [
+       0.0,
+       0.0952
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.4783,
+     "count": [
+      33,
+      69
+     ],
+     "ci": [
+      0.3276,
+      0.6292
+     ],
+     "minus_shipped": {
+      "value": 0.1884,
+      "ci": [
+       -0.0162,
+       0.3768
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.032,
+     "count": [
+      4,
+      125
+     ],
+     "ci": [
+      0.0072,
+      0.064
+     ],
+     "minus_shipped": {
+      "value": -0.016,
+      "ci": [
+       -0.0376,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.592,
+     "count": [
+      74,
+      125
+     ],
+     "ci": [
+      0.4493,
+      0.7302
+     ],
+     "minus_shipped": {
+      "value": 0.04,
+      "ci": [
+       -0.0385,
+       0.1125
+      ]
+     }
+    }
+   },
+   "b": {
+    "pdpl_accuracy": {
+     "value": 0.856,
+     "count": [
+      107,
+      125
+     ],
+     "ci": [
+      0.7541,
+      0.9397
+     ],
+     "minus_shipped": {
+      "value": 0.072,
+      "ci": [
+       0.0268,
+       0.1139
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.8333,
+     "count": [
+      15,
+      18
+     ],
+     "ci": [
+      0.6,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0556,
+      "ci": [
+       0.0,
+       0.1538
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9286,
+     "count": [
+      52,
+      56
+     ],
+     "ci": [
+      0.84,
+      0.9857
+     ],
+     "minus_shipped": {
+      "value": 0.0357,
+      "ci": [
+       0.0,
+       0.0952
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.1739,
+     "count": [
+      12,
+      69
+     ],
+     "ci": [
+      0.0543,
+      0.3405
+     ],
+     "minus_shipped": {
+      "value": -0.1159,
+      "ci": [
+       -0.2,
+       -0.0455
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.032,
+     "count": [
+      4,
+      125
+     ],
+     "ci": [
+      0.0072,
+      0.064
+     ],
+     "minus_shipped": {
+      "value": -0.016,
+      "ci": [
+       -0.0376,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.712,
+     "count": [
+      89,
+      125
+     ],
+     "ci": [
+      0.5905,
+      0.8182
+     ],
+     "minus_shipped": {
+      "value": 0.16,
+      "ci": [
+       0.04,
+       0.2764
+      ]
+     }
+    }
+   },
+   "c": {
+    "pdpl_accuracy": {
+     "value": 0.856,
+     "count": [
+      107,
+      125
+     ],
+     "ci": [
+      0.7541,
+      0.9397
+     ],
+     "minus_shipped": {
+      "value": 0.072,
+      "ci": [
+       0.0268,
+       0.1139
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.8333,
+     "count": [
+      15,
+      18
+     ],
+     "ci": [
+      0.6,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0556,
+      "ci": [
+       0.0,
+       0.1538
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9286,
+     "count": [
+      52,
+      56
+     ],
+     "ci": [
+      0.84,
+      0.9857
+     ],
+     "minus_shipped": {
+      "value": 0.0357,
+      "ci": [
+       0.0,
+       0.0952
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.1739,
+     "count": [
+      12,
+      69
+     ],
+     "ci": [
+      0.0543,
+      0.3405
+     ],
+     "minus_shipped": {
+      "value": -0.1159,
+      "ci": [
+       -0.2,
+       -0.0455
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.032,
+     "count": [
+      4,
+      125
+     ],
+     "ci": [
+      0.0072,
+      0.064
+     ],
+     "minus_shipped": {
+      "value": -0.016,
+      "ci": [
+       -0.0376,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.712,
+     "count": [
+      89,
+      125
+     ],
+     "ci": [
+      0.5905,
+      0.8182
+     ],
+     "minus_shipped": {
+      "value": 0.16,
+      "ci": [
+       0.04,
+       0.2764
+      ]
+     }
+    }
+   },
+   "shipped": {
+    "pdpl_accuracy": {
+     "value": 0.784,
+     "count": [
+      98,
+      125
+     ],
+     "ci": [
+      0.6847,
+      0.8671
+     ]
+    },
+    "sensitive_recall": {
+     "value": 0.7778,
+     "count": [
+      14,
+      18
+     ],
+     "ci": [
+      0.5714,
+      0.9412
+     ]
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.8929,
+     "count": [
+      50,
+      56
+     ],
+     "ci": [
+      0.7894,
+      0.9677
+     ]
+    },
+    "over_flag_rate": {
+     "value": 0.2899,
+     "count": [
+      20,
+      69
+     ],
+     "ci": [
+      0.1621,
+      0.4634
+     ]
+    },
+    "under_flag_rate": {
+     "value": 0.048,
+     "count": [
+      6,
+      125
+     ],
+     "ci": [
+      0.0171,
+      0.0826
+     ]
+    },
+    "type_accuracy": {
+     "value": 0.552,
+     "count": [
+      69,
+      125
+     ],
+     "ci": [
+      0.4167,
+      0.6889
+     ]
+    }
+   },
+   "shipped_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.648,
+     "count": [
+      81,
+      125
+     ],
+     "ci": [
+      0.5333,
+      0.7627
+     ],
+     "minus_shipped": {
+      "value": -0.136,
+      "ci": [
+       -0.242,
+       -0.0446
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.7778,
+     "count": [
+      14,
+      18
+     ],
+     "ci": [
+      0.5714,
+      0.9412
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9107,
+     "count": [
+      51,
+      56
+     ],
+     "ci": [
+      0.8182,
+      0.9783
+     ],
+     "minus_shipped": {
+      "value": 0.0179,
+      "ci": [
+       0.0,
+       0.0645
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.5507,
+     "count": [
+      38,
+      69
+     ],
+     "ci": [
+      0.4193,
+      0.6875
+     ],
+     "minus_shipped": {
+      "value": 0.2609,
+      "ci": [
+       0.0933,
+       0.4259
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.04,
+     "count": [
+      5,
+      125
+     ],
+     "ci": [
+      0.0091,
+      0.0769
+     ],
+     "minus_shipped": {
+      "value": -0.008,
+      "ci": [
+       -0.0231,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.512,
+     "count": [
+      64,
+      125
+     ],
+     "ci": [
+      0.3876,
+      0.6423
+     ],
+     "minus_shipped": {
+      "value": -0.04,
+      "ci": [
+       -0.0935,
+       0.0
+      ]
+     }
+    }
+   },
+   "rules": {
+    "pdpl_accuracy": {
+     "value": 0.648,
+     "count": [
+      81,
+      125
+     ],
+     "ci": [
+      0.526,
+      0.7667
+     ],
+     "minus_shipped": {
+      "value": -0.136,
+      "ci": [
+       -0.25,
+       -0.0333
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.6667,
+     "count": [
+      12,
+      18
+     ],
+     "ci": [
+      0.4286,
+      0.8947
+     ],
+     "minus_shipped": {
+      "value": -0.1111,
+      "ci": [
+       -0.2667,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.8214,
+     "count": [
+      46,
+      56
+     ],
+     "ci": [
+      0.7059,
+      0.9091
+     ],
+     "minus_shipped": {
+      "value": -0.0714,
+      "ci": [
+       -0.1633,
+       0.0185
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.4638,
+     "count": [
+      32,
+      69
+     ],
+     "ci": [
+      0.3125,
+      0.6184
+     ],
+     "minus_shipped": {
+      "value": 0.1739,
+      "ci": [
+       -0.0357,
+       0.3629
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.088,
+     "count": [
+      11,
+      125
+     ],
+     "ci": [
+      0.0413,
+      0.1429
+     ],
+     "minus_shipped": {
+      "value": 0.04,
+      "ci": [
+       0.0,
+       0.0861
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.544,
+     "count": [
+      68,
+      125
+     ],
+     "ci": [
+      0.4145,
+      0.6634
+     ],
+     "minus_shipped": {
+      "value": -0.008,
+      "ci": [
+       -0.0917,
+       0.0656
+      ]
+     }
+    }
+   },
+   "frontier_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.624,
+     "count": [
+      78,
+      125
+     ],
+     "ci": [
+      0.5062,
+      0.7473
+     ],
+     "minus_shipped": {
+      "value": -0.16,
+      "ci": [
+       -0.2696,
+       -0.0425
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.7778,
+     "count": [
+      14,
+      18
+     ],
+     "ci": [
+      0.5714,
+      0.9412
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9107,
+     "count": [
+      51,
+      56
+     ],
+     "ci": [
+      0.8182,
+      0.9783
+     ],
+     "minus_shipped": {
+      "value": 0.0179,
+      "ci": [
+       0.0,
+       0.0645
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.5797,
+     "count": [
+      40,
+      69
+     ],
+     "ci": [
+      0.4467,
+      0.6987
+     ],
+     "minus_shipped": {
+      "value": 0.2899,
+      "ci": [
+       0.08,
+       0.4394
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.04,
+     "count": [
+      5,
+      125
+     ],
+     "ci": [
+      0.0091,
+      0.0769
+     ],
+     "minus_shipped": {
+      "value": -0.008,
+      "ci": [
+       -0.0231,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.512,
+     "count": [
+      64,
+      125
+     ],
+     "ci": [
+      0.3835,
+      0.6452
+     ],
+     "minus_shipped": {
+      "value": -0.04,
+      "ci": [
+       -0.1396,
+       0.0639
+      ]
+     }
+    }
+   },
+   "frontier_lowering": {
+    "pdpl_accuracy": {
+     "value": 0.792,
+     "count": [
+      99,
+      125
+     ],
+     "ci": [
+      0.6875,
+      0.886
+     ],
+     "minus_shipped": {
+      "value": 0.008,
+      "ci": [
+       -0.0417,
+       0.0611
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.7778,
+     "count": [
+      14,
+      18
+     ],
+     "ci": [
+      0.5714,
+      0.9412
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9107,
+     "count": [
+      51,
+      56
+     ],
+     "ci": [
+      0.8182,
+      0.9783
+     ],
+     "minus_shipped": {
+      "value": 0.0179,
+      "ci": [
+       0.0,
+       0.0645
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.2754,
+     "count": [
+      19,
+      69
+     ],
+     "ci": [
+      0.1428,
+      0.434
+     ],
+     "minus_shipped": {
+      "value": -0.0145,
+      "ci": [
+       -0.1167,
+       0.0625
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.04,
+     "count": [
+      5,
+      125
+     ],
+     "ci": [
+      0.0091,
+      0.0769
+     ],
+     "minus_shipped": {
+      "value": -0.008,
+      "ci": [
+       -0.0231,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.648,
+     "count": [
+      81,
+      125
+     ],
+     "ci": [
+      0.5377,
+      0.75
+     ],
+     "minus_shipped": {
+      "value": 0.096,
+      "ci": [
+       -0.0476,
+       0.2561
+      ]
+     }
+    }
+   }
+  },
+  "shifa_clinic": {
+   "columns": 138,
+   "a": {
+    "pdpl_accuracy": {
+     "value": 0.7029,
+     "count": [
+      97,
+      138
+     ],
+     "ci": [
+      0.6352,
+      0.7845
+     ],
+     "minus_shipped": {
+      "value": -0.0652,
+      "ci": [
+       -0.114,
+       -0.0231
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      38,
+      38
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9885,
+     "count": [
+      86,
+      87
+     ],
+     "ci": [
+      0.9634,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0319,
+       0.04
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.5098,
+     "count": [
+      26,
+      51
+     ],
+     "ci": [
+      0.38,
+      0.6667
+     ],
+     "minus_shipped": {
+      "value": 0.1961,
+      "ci": [
+       0.1017,
+       0.3171
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0072,
+     "count": [
+      1,
+      138
+     ],
+     "ci": [
+      0.0,
+      0.0233
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0233,
+       0.021
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6812,
+     "count": [
+      94,
+      138
+     ],
+     "ci": [
+      0.6087,
+      0.7667
+     ],
+     "minus_shipped": {
+      "value": 0.0217,
+      "ci": [
+       -0.0574,
+       0.0923
+      ]
+     }
+    }
+   },
+   "b": {
+    "pdpl_accuracy": {
+     "value": 0.7319,
+     "count": [
+      101,
+      138
+     ],
+     "ci": [
+      0.6534,
+      0.824
+     ],
+     "minus_shipped": {
+      "value": -0.0362,
+      "ci": [
+       -0.0873,
+       0.0153
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      38,
+      38
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9885,
+     "count": [
+      86,
+      87
+     ],
+     "ci": [
+      0.9634,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0319,
+       0.04
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.4314,
+     "count": [
+      22,
+      51
+     ],
+     "ci": [
+      0.2909,
+      0.5926
+     ],
+     "minus_shipped": {
+      "value": 0.1176,
+      "ci": [
+       0.0169,
+       0.245
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0072,
+     "count": [
+      1,
+      138
+     ],
+     "ci": [
+      0.0,
+      0.0233
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0233,
+       0.021
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6957,
+     "count": [
+      96,
+      138
+     ],
+     "ci": [
+      0.619,
+      0.7879
+     ],
+     "minus_shipped": {
+      "value": 0.0362,
+      "ci": [
+       -0.0395,
+       0.1167
+      ]
+     }
+    }
+   },
+   "c": {
+    "pdpl_accuracy": {
+     "value": 0.7319,
+     "count": [
+      101,
+      138
+     ],
+     "ci": [
+      0.6534,
+      0.824
+     ],
+     "minus_shipped": {
+      "value": -0.0362,
+      "ci": [
+       -0.0873,
+       0.0153
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      38,
+      38
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9885,
+     "count": [
+      86,
+      87
+     ],
+     "ci": [
+      0.9634,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0319,
+       0.04
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.4314,
+     "count": [
+      22,
+      51
+     ],
+     "ci": [
+      0.2909,
+      0.5926
+     ],
+     "minus_shipped": {
+      "value": 0.1176,
+      "ci": [
+       0.0169,
+       0.245
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0072,
+     "count": [
+      1,
+      138
+     ],
+     "ci": [
+      0.0,
+      0.0233
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0233,
+       0.021
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6957,
+     "count": [
+      96,
+      138
+     ],
+     "ci": [
+      0.619,
+      0.7879
+     ],
+     "minus_shipped": {
+      "value": 0.0362,
+      "ci": [
+       -0.0395,
+       0.1167
+      ]
+     }
+    }
+   },
+   "shipped": {
+    "pdpl_accuracy": {
+     "value": 0.7681,
+     "count": [
+      106,
+      138
+     ],
+     "ci": [
+      0.6787,
+      0.8651
+     ]
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      38,
+      38
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9885,
+     "count": [
+      86,
+      87
+     ],
+     "ci": [
+      0.9552,
+      1.0
+     ]
+    },
+    "over_flag_rate": {
+     "value": 0.3137,
+     "count": [
+      16,
+      51
+     ],
+     "ci": [
+      0.2041,
+      0.4286
+     ]
+    },
+    "under_flag_rate": {
+     "value": 0.0072,
+     "count": [
+      1,
+      138
+     ],
+     "ci": [
+      0.0,
+      0.0256
+     ]
+    },
+    "type_accuracy": {
+     "value": 0.6594,
+     "count": [
+      91,
+      138
+     ],
+     "ci": [
+      0.5563,
+      0.784
+     ]
+    }
+   },
+   "shipped_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.7464,
+     "count": [
+      103,
+      138
+     ],
+     "ci": [
+      0.6647,
+      0.839
+     ],
+     "minus_shipped": {
+      "value": -0.0217,
+      "ci": [
+       -0.0547,
+       0.0081
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      38,
+      38
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      87,
+      87
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0115,
+      "ci": [
+       0.0,
+       0.0448
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3922,
+     "count": [
+      20,
+      51
+     ],
+     "ci": [
+      0.2909,
+      0.5
+     ],
+     "minus_shipped": {
+      "value": 0.0784,
+      "ci": [
+       0.0196,
+       0.1346
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0,
+     "count": [
+      0,
+      138
+     ],
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "minus_shipped": {
+      "value": -0.0072,
+      "ci": [
+       -0.0256,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6377,
+     "count": [
+      88,
+      138
+     ],
+     "ci": [
+      0.5349,
+      0.7521
+     ],
+     "minus_shipped": {
+      "value": -0.0217,
+      "ci": [
+       -0.0547,
+       0.0081
+      ]
+     }
+    }
+   },
+   "rules": {
+    "pdpl_accuracy": {
+     "value": 0.7536,
+     "count": [
+      104,
+      138
+     ],
+     "ci": [
+      0.6711,
+      0.848
+     ],
+     "minus_shipped": {
+      "value": -0.0145,
+      "ci": [
+       -0.0658,
+       0.0388
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9737,
+     "count": [
+      37,
+      38
+     ],
+     "ci": [
+      0.9032,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": -0.0263,
+      "ci": [
+       -0.0968,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.954,
+     "count": [
+      83,
+      87
+     ],
+     "ci": [
+      0.8965,
+      0.9908
+     ],
+     "minus_shipped": {
+      "value": -0.0345,
+      "ci": [
+       -0.0824,
+       0.0
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3137,
+     "count": [
+      16,
+      51
+     ],
+     "ci": [
+      0.1886,
+      0.44
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.1186,
+       0.102
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.029,
+     "count": [
+      4,
+      138
+     ],
+     "ci": [
+      0.0064,
+      0.0593
+     ],
+     "minus_shipped": {
+      "value": 0.0217,
+      "ci": [
+       0.0,
+       0.0465
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6884,
+     "count": [
+      95,
+      138
+     ],
+     "ci": [
+      0.6054,
+      0.7903
+     ],
+     "minus_shipped": {
+      "value": 0.029,
+      "ci": [
+       -0.0465,
+       0.0979
+      ]
+     }
+    }
+   },
+   "frontier_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.7464,
+     "count": [
+      103,
+      138
+     ],
+     "ci": [
+      0.669,
+      0.8319
+     ],
+     "minus_shipped": {
+      "value": -0.0217,
+      "ci": [
+       -0.0606,
+       0.0259
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      38,
+      38
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9885,
+     "count": [
+      86,
+      87
+     ],
+     "ci": [
+      0.9634,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0319,
+       0.04
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3922,
+     "count": [
+      20,
+      51
+     ],
+     "ci": [
+      0.2951,
+      0.5
+     ],
+     "minus_shipped": {
+      "value": 0.0784,
+      "ci": [
+       -0.017,
+       0.1739
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0072,
+     "count": [
+      1,
+      138
+     ],
+     "ci": [
+      0.0,
+      0.0233
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0233,
+       0.021
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.7174,
+     "count": [
+      99,
+      138
+     ],
+     "ci": [
+      0.6397,
+      0.8074
+     ],
+     "minus_shipped": {
+      "value": 0.058,
+      "ci": [
+       -0.0156,
+       0.1417
+      ]
+     }
+    }
+   },
+   "frontier_lowering": {
+    "pdpl_accuracy": {
+     "value": 0.7681,
+     "count": [
+      106,
+      138
+     ],
+     "ci": [
+      0.6839,
+      0.8597
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0476,
+       0.0667
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      38,
+      38
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9885,
+     "count": [
+      86,
+      87
+     ],
+     "ci": [
+      0.9634,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0319,
+       0.04
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3333,
+     "count": [
+      17,
+      51
+     ],
+     "ci": [
+      0.22,
+      0.4524
+     ],
+     "minus_shipped": {
+      "value": 0.0196,
+      "ci": [
+       -0.1017,
+       0.1395
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0072,
+     "count": [
+      1,
+      138
+     ],
+     "ci": [
+      0.0,
+      0.0233
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0233,
+       0.021
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.7246,
+     "count": [
+      100,
+      138
+     ],
+     "ci": [
+      0.6466,
+      0.8154
+     ],
+     "minus_shipped": {
+      "value": 0.0652,
+      "ci": [
+       -0.0153,
+       0.1584
+      ]
+     }
+    }
+   }
+  },
+  "masar_fintech": {
+   "columns": 148,
+   "a": {
+    "pdpl_accuracy": {
+     "value": 0.9189,
+     "count": [
+      136,
+      148
+     ],
+     "ci": [
+      0.871,
+      0.9608
+     ],
+     "minus_shipped": {
+      "value": 0.0135,
+      "ci": [
+       -0.0403,
+       0.0621
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      6,
+      6
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9894,
+     "count": [
+      93,
+      94
+     ],
+     "ci": [
+      0.963,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0638,
+      "ci": [
+       0.0111,
+       0.1304
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.2037,
+     "count": [
+      11,
+      54
+     ],
+     "ci": [
+      0.1,
+      0.3148
+     ],
+     "minus_shipped": {
+      "value": 0.0741,
+      "ci": [
+       -0.0217,
+       0.18
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      1,
+      148
+     ],
+     "ci": [
+      0.0,
+      0.0231
+     ],
+     "minus_shipped": {
+      "value": -0.0405,
+      "ci": [
+       -0.0784,
+       -0.0072
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.8649,
+     "count": [
+      128,
+      148
+     ],
+     "ci": [
+      0.7845,
+      0.9325
+     ],
+     "minus_shipped": {
+      "value": 0.0203,
+      "ci": [
+       -0.0556,
+       0.1057
+      ]
+     }
+    }
+   },
+   "b": {
+    "pdpl_accuracy": {
+     "value": 0.9527,
+     "count": [
+      141,
+      148
+     ],
+     "ci": [
+      0.9216,
+      0.9814
+     ],
+     "minus_shipped": {
+      "value": 0.0473,
+      "ci": [
+       0.0128,
+       0.0882
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      6,
+      6
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9894,
+     "count": [
+      93,
+      94
+     ],
+     "ci": [
+      0.963,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0638,
+      "ci": [
+       0.0111,
+       0.1304
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.1111,
+     "count": [
+      6,
+      54
+     ],
+     "ci": [
+      0.0385,
+      0.1864
+     ],
+     "minus_shipped": {
+      "value": -0.0185,
+      "ci": [
+       -0.1042,
+       0.0577
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      1,
+      148
+     ],
+     "ci": [
+      0.0,
+      0.0231
+     ],
+     "minus_shipped": {
+      "value": -0.0405,
+      "ci": [
+       -0.0784,
+       -0.0072
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.8919,
+     "count": [
+      132,
+      148
+     ],
+     "ci": [
+      0.8284,
+      0.9463
+     ],
+     "minus_shipped": {
+      "value": 0.0473,
+      "ci": [
+       -0.0181,
+       0.1277
+      ]
+     }
+    }
+   },
+   "c": {
+    "pdpl_accuracy": {
+     "value": 0.9527,
+     "count": [
+      141,
+      148
+     ],
+     "ci": [
+      0.9216,
+      0.9814
+     ],
+     "minus_shipped": {
+      "value": 0.0473,
+      "ci": [
+       0.0128,
+       0.0882
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      6,
+      6
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9894,
+     "count": [
+      93,
+      94
+     ],
+     "ci": [
+      0.963,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0638,
+      "ci": [
+       0.0111,
+       0.1304
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.1111,
+     "count": [
+      6,
+      54
+     ],
+     "ci": [
+      0.0385,
+      0.1864
+     ],
+     "minus_shipped": {
+      "value": -0.0185,
+      "ci": [
+       -0.1042,
+       0.0577
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      1,
+      148
+     ],
+     "ci": [
+      0.0,
+      0.0231
+     ],
+     "minus_shipped": {
+      "value": -0.0405,
+      "ci": [
+       -0.0784,
+       -0.0072
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.8919,
+     "count": [
+      132,
+      148
+     ],
+     "ci": [
+      0.8284,
+      0.9463
+     ],
+     "minus_shipped": {
+      "value": 0.0473,
+      "ci": [
+       -0.0181,
+       0.1277
+      ]
+     }
+    }
+   },
+   "shipped": {
+    "pdpl_accuracy": {
+     "value": 0.9054,
+     "count": [
+      134,
+      148
+     ],
+     "ci": [
+      0.8462,
+      0.9559
+     ]
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      6,
+      6
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9255,
+     "count": [
+      87,
+      94
+     ],
+     "ci": [
+      0.8522,
+      0.9818
+     ]
+    },
+    "over_flag_rate": {
+     "value": 0.1296,
+     "count": [
+      7,
+      54
+     ],
+     "ci": [
+      0.0488,
+      0.22
+     ]
+    },
+    "under_flag_rate": {
+     "value": 0.0473,
+     "count": [
+      7,
+      148
+     ],
+     "ci": [
+      0.0125,
+      0.0902
+     ]
+    },
+    "type_accuracy": {
+     "value": 0.8446,
+     "count": [
+      125,
+      148
+     ],
+     "ci": [
+      0.7517,
+      0.9214
+     ]
+    }
+   },
+   "shipped_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.8851,
+     "count": [
+      131,
+      148
+     ],
+     "ci": [
+      0.8276,
+      0.9371
+     ],
+     "minus_shipped": {
+      "value": -0.0203,
+      "ci": [
+       -0.0643,
+       0.0152
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      6,
+      6
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9574,
+     "count": [
+      90,
+      94
+     ],
+     "ci": [
+      0.8925,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0319,
+      "ci": [
+       0.0,
+       0.0807
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.2407,
+     "count": [
+      13,
+      54
+     ],
+     "ci": [
+      0.14,
+      0.3509
+     ],
+     "minus_shipped": {
+      "value": 0.1111,
+      "ci": [
+       0.037,
+       0.2
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.027,
+     "count": [
+      4,
+      148
+     ],
+     "ci": [
+      0.0,
+      0.0658
+     ],
+     "minus_shipped": {
+      "value": -0.0203,
+      "ci": [
+       -0.0497,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.8041,
+     "count": [
+      119,
+      148
+     ],
+     "ci": [
+      0.7109,
+      0.8883
+     ],
+     "minus_shipped": {
+      "value": -0.0405,
+      "ci": [
+       -0.0758,
+       -0.0131
+      ]
+     }
+    }
+   },
+   "rules": {
+    "pdpl_accuracy": {
+     "value": 0.8716,
+     "count": [
+      129,
+      148
+     ],
+     "ci": [
+      0.8,
+      0.9324
+     ],
+     "minus_shipped": {
+      "value": -0.0338,
+      "ci": [
+       -0.0959,
+       0.0197
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.8333,
+     "count": [
+      5,
+      6
+     ],
+     "ci": [
+      0.6,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": -0.1667,
+      "ci": [
+       -0.4,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9149,
+     "count": [
+      86,
+      94
+     ],
+     "ci": [
+      0.8105,
+      0.9881
+     ],
+     "minus_shipped": {
+      "value": -0.0106,
+      "ci": [
+       -0.0805,
+       0.0575
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.1852,
+     "count": [
+      10,
+      54
+     ],
+     "ci": [
+      0.0889,
+      0.2857
+     ],
+     "minus_shipped": {
+      "value": 0.0556,
+      "ci": [
+       -0.04,
+       0.1569
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0608,
+     "count": [
+      9,
+      148
+     ],
+     "ci": [
+      0.0138,
+      0.1293
+     ],
+     "minus_shipped": {
+      "value": 0.0135,
+      "ci": [
+       -0.0308,
+       0.0602
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.75,
+     "count": [
+      111,
+      148
+     ],
+     "ci": [
+      0.6518,
+      0.8431
+     ],
+     "minus_shipped": {
+      "value": -0.0946,
+      "ci": [
+       -0.1667,
+       -0.0351
+      ]
+     }
+    }
+   },
+   "frontier_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.9122,
+     "count": [
+      135,
+      148
+     ],
+     "ci": [
+      0.8633,
+      0.9556
+     ],
+     "minus_shipped": {
+      "value": 0.0068,
+      "ci": [
+       -0.0522,
+       0.058
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      6,
+      6
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9894,
+     "count": [
+      93,
+      94
+     ],
+     "ci": [
+      0.963,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0638,
+      "ci": [
+       0.0111,
+       0.1304
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.2037,
+     "count": [
+      11,
+      54
+     ],
+     "ci": [
+      0.1071,
+      0.2955
+     ],
+     "minus_shipped": {
+      "value": 0.0741,
+      "ci": [
+       -0.0192,
+       0.1639
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      1,
+      148
+     ],
+     "ci": [
+      0.0,
+      0.0231
+     ],
+     "minus_shipped": {
+      "value": -0.0405,
+      "ci": [
+       -0.0784,
+       -0.0072
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.8446,
+     "count": [
+      125,
+      148
+     ],
+     "ci": [
+      0.7622,
+      0.9177
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       -0.0725,
+       0.0895
+      ]
+     }
+    }
+   },
+   "frontier_lowering": {
+    "pdpl_accuracy": {
+     "value": 0.9392,
+     "count": [
+      139,
+      148
+     ],
+     "ci": [
+      0.8865,
+      0.9811
+     ],
+     "minus_shipped": {
+      "value": 0.0338,
+      "ci": [
+       -0.0061,
+       0.0791
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      6,
+      6
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9681,
+     "count": [
+      91,
+      94
+     ],
+     "ci": [
+      0.9205,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0426,
+      "ci": [
+       0.0,
+       0.1053
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.0926,
+     "count": [
+      5,
+      54
+     ],
+     "ci": [
+      0.0204,
+      0.1667
+     ],
+     "minus_shipped": {
+      "value": -0.037,
+      "ci": [
+       -0.1191,
+       0.0318
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0203,
+     "count": [
+      3,
+      148
+     ],
+     "ci": [
+      0.0,
+      0.0493
+     ],
+     "minus_shipped": {
+      "value": -0.027,
+      "ci": [
+       -0.0625,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.8716,
+     "count": [
+      129,
+      148
+     ],
+     "ci": [
+      0.8024,
+      0.9355
+     ],
+     "minus_shipped": {
+      "value": 0.027,
+      "ci": [
+       -0.0366,
+       0.1089
+      ]
+     }
+    }
+   }
+  },
+  "public_real_test": {
+   "columns": 438,
+   "a": {
+    "pdpl_accuracy": {
+     "value": 0.4201,
+     "count": [
+      184,
+      438
+     ],
+     "ci": [
+      0.3214,
+      0.5127
+     ],
+     "minus_shipped": {
+      "value": -0.2215,
+      "ci": [
+       -0.3045,
+       -0.1459
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9032,
+     "count": [
+      28,
+      31
+     ],
+     "ci": [
+      0.5714,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0323,
+      "ci": [
+       0.0,
+       0.1429
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      80,
+      80
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.075,
+      "ci": [
+       0.0,
+       0.2174
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.6899,
+     "count": [
+      247,
+      358
+     ],
+     "ci": [
+      0.6027,
+      0.7699
+     ],
+     "minus_shipped": {
+      "value": 0.2765,
+      "ci": [
+       0.1878,
+       0.3703
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      3,
+      438
+     ],
+     "ci": [
+      0.0,
+      0.0213
+     ],
+     "minus_shipped": {
+      "value": -0.0068,
+      "ci": [
+       -0.0179,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.3562,
+     "count": [
+      156,
+      438
+     ],
+     "ci": [
+      0.2695,
+      0.4433
+     ],
+     "minus_shipped": {
+      "value": -0.1575,
+      "ci": [
+       -0.2352,
+       -0.0899
+      ]
+     }
+    }
+   },
+   "b": {
+    "pdpl_accuracy": {
+     "value": 0.6644,
+     "count": [
+      291,
+      438
+     ],
+     "ci": [
+      0.5696,
+      0.7462
+     ],
+     "minus_shipped": {
+      "value": 0.0228,
+      "ci": [
+       -0.0024,
+       0.051
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9032,
+     "count": [
+      28,
+      31
+     ],
+     "ci": [
+      0.5714,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0323,
+      "ci": [
+       0.0,
+       0.1429
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9625,
+     "count": [
+      77,
+      80
+     ],
+     "ci": [
+      0.8788,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0375,
+      "ci": [
+       0.0,
+       0.0979
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3911,
+     "count": [
+      140,
+      358
+     ],
+     "ci": [
+      0.3028,
+      0.4906
+     ],
+     "minus_shipped": {
+      "value": -0.0223,
+      "ci": [
+       -0.0528,
+       0.0057
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      3,
+      438
+     ],
+     "ci": [
+      0.0,
+      0.0213
+     ],
+     "minus_shipped": {
+      "value": -0.0068,
+      "ci": [
+       -0.0179,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.5822,
+     "count": [
+      255,
+      438
+     ],
+     "ci": [
+      0.4923,
+      0.6652
+     ],
+     "minus_shipped": {
+      "value": 0.0685,
+      "ci": [
+       0.0208,
+       0.1275
+      ]
+     }
+    }
+   },
+   "c": {
+    "pdpl_accuracy": {
+     "value": 0.6644,
+     "count": [
+      291,
+      438
+     ],
+     "ci": [
+      0.5696,
+      0.7462
+     ],
+     "minus_shipped": {
+      "value": 0.0228,
+      "ci": [
+       -0.0024,
+       0.051
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9032,
+     "count": [
+      28,
+      31
+     ],
+     "ci": [
+      0.5714,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0323,
+      "ci": [
+       0.0,
+       0.1429
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9625,
+     "count": [
+      77,
+      80
+     ],
+     "ci": [
+      0.8788,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0375,
+      "ci": [
+       0.0,
+       0.0979
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3911,
+     "count": [
+      140,
+      358
+     ],
+     "ci": [
+      0.3028,
+      0.4906
+     ],
+     "minus_shipped": {
+      "value": -0.0223,
+      "ci": [
+       -0.0528,
+       0.0057
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      3,
+      438
+     ],
+     "ci": [
+      0.0,
+      0.0213
+     ],
+     "minus_shipped": {
+      "value": -0.0068,
+      "ci": [
+       -0.0179,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.5822,
+     "count": [
+      255,
+      438
+     ],
+     "ci": [
+      0.4923,
+      0.6652
+     ],
+     "minus_shipped": {
+      "value": 0.0685,
+      "ci": [
+       0.0208,
+       0.1275
+      ]
+     }
+    }
+   },
+   "shipped": {
+    "pdpl_accuracy": {
+     "value": 0.6416,
+     "count": [
+      281,
+      438
+     ],
+     "ci": [
+      0.5452,
+      0.7278
+     ]
+    },
+    "sensitive_recall": {
+     "value": 0.871,
+     "count": [
+      27,
+      31
+     ],
+     "ci": [
+      0.4286,
+      1.0
+     ]
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.925,
+     "count": [
+      74,
+      80
+     ],
+     "ci": [
+      0.7826,
+      1.0
+     ]
+    },
+    "over_flag_rate": {
+     "value": 0.4134,
+     "count": [
+      148,
+      358
+     ],
+     "ci": [
+      0.3208,
+      0.5173
+     ]
+    },
+    "under_flag_rate": {
+     "value": 0.0137,
+     "count": [
+      6,
+      438
+     ],
+     "ci": [
+      0.0,
+      0.0384
+     ]
+    },
+    "type_accuracy": {
+     "value": 0.5137,
+     "count": [
+      225,
+      438
+     ],
+     "ci": [
+      0.4229,
+      0.6022
+     ]
+    }
+   },
+   "shipped_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.4087,
+     "count": [
+      179,
+      438
+     ],
+     "ci": [
+      0.3089,
+      0.5021
+     ],
+     "minus_shipped": {
+      "value": -0.2329,
+      "ci": [
+       -0.3136,
+       -0.1611
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.871,
+     "count": [
+      27,
+      31
+     ],
+     "ci": [
+      0.4286,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      80,
+      80
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.075,
+      "ci": [
+       0.0,
+       0.2174
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.7039,
+     "count": [
+      252,
+      358
+     ],
+     "ci": [
+      0.6178,
+      0.7842
+     ],
+     "minus_shipped": {
+      "value": 0.2905,
+      "ci": [
+       0.2094,
+       0.379
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0091,
+     "count": [
+      4,
+      438
+     ],
+     "ci": [
+      0.0,
+      0.0284
+     ],
+     "minus_shipped": {
+      "value": -0.0046,
+      "ci": [
+       -0.0112,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.3402,
+     "count": [
+      149,
+      438
+     ],
+     "ci": [
+      0.2556,
+      0.4241
+     ],
+     "minus_shipped": {
+      "value": -0.1735,
+      "ci": [
+       -0.2439,
+       -0.1141
+      ]
+     }
+    }
+   },
+   "rules": {
+    "pdpl_accuracy": {
+     "value": 0.3744,
+     "count": [
+      164,
+      438
+     ],
+     "ci": [
+      0.2857,
+      0.4612
+     ],
+     "minus_shipped": {
+      "value": -0.2671,
+      "ci": [
+       -0.3599,
+       -0.1837
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.3226,
+     "count": [
+      10,
+      31
+     ],
+     "ci": [
+      0.0,
+      0.5833
+     ],
+     "minus_shipped": {
+      "value": -0.5484,
+      "ci": [
+       -1.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9625,
+     "count": [
+      77,
+      80
+     ],
+     "ci": [
+      0.8775,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0375,
+      "ci": [
+       -0.0981,
+       0.19
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.6899,
+     "count": [
+      247,
+      358
+     ],
+     "ci": [
+      0.6027,
+      0.7699
+     ],
+     "minus_shipped": {
+      "value": 0.2765,
+      "ci": [
+       0.1878,
+       0.3703
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0548,
+     "count": [
+      24,
+      438
+     ],
+     "ci": [
+      0.0101,
+      0.115
+     ],
+     "minus_shipped": {
+      "value": 0.0411,
+      "ci": [
+       0.0,
+       0.1025
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.2648,
+     "count": [
+      116,
+      438
+     ],
+     "ci": [
+      0.2024,
+      0.3271
+     ],
+     "minus_shipped": {
+      "value": -0.2489,
+      "ci": [
+       -0.3341,
+       -0.1744
+      ]
+     }
+    }
+   },
+   "frontier_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.4201,
+     "count": [
+      184,
+      438
+     ],
+     "ci": [
+      0.3214,
+      0.5127
+     ],
+     "minus_shipped": {
+      "value": -0.2215,
+      "ci": [
+       -0.3045,
+       -0.1459
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9032,
+     "count": [
+      28,
+      31
+     ],
+     "ci": [
+      0.5714,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0323,
+      "ci": [
+       0.0,
+       0.1429
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 1.0,
+     "count": [
+      80,
+      80
+     ],
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.075,
+      "ci": [
+       0.0,
+       0.2174
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.6899,
+     "count": [
+      247,
+      358
+     ],
+     "ci": [
+      0.6027,
+      0.7699
+     ],
+     "minus_shipped": {
+      "value": 0.2765,
+      "ci": [
+       0.1878,
+       0.3703
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      3,
+      438
+     ],
+     "ci": [
+      0.0,
+      0.0213
+     ],
+     "minus_shipped": {
+      "value": -0.0068,
+      "ci": [
+       -0.0179,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.3584,
+     "count": [
+      157,
+      438
+     ],
+     "ci": [
+      0.271,
+      0.4464
+     ],
+     "minus_shipped": {
+      "value": -0.1553,
+      "ci": [
+       -0.2346,
+       -0.0843
+      ]
+     }
+    }
+   },
+   "frontier_lowering": {
+    "pdpl_accuracy": {
+     "value": 0.6598,
+     "count": [
+      289,
+      438
+     ],
+     "ci": [
+      0.5646,
+      0.739
+     ],
+     "minus_shipped": {
+      "value": 0.0183,
+      "ci": [
+       -0.0069,
+       0.0436
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9032,
+     "count": [
+      28,
+      31
+     ],
+     "ci": [
+      0.5714,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0323,
+      "ci": [
+       0.0,
+       0.1429
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9625,
+     "count": [
+      77,
+      80
+     ],
+     "ci": [
+      0.8788,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0375,
+      "ci": [
+       0.0,
+       0.0979
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3966,
+     "count": [
+      142,
+      358
+     ],
+     "ci": [
+      0.3087,
+      0.4968
+     ],
+     "minus_shipped": {
+      "value": -0.0168,
+      "ci": [
+       -0.0476,
+       0.0142
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0068,
+     "count": [
+      3,
+      438
+     ],
+     "ci": [
+      0.0,
+      0.0213
+     ],
+     "minus_shipped": {
+      "value": -0.0068,
+      "ci": [
+       -0.0179,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.5708,
+     "count": [
+      250,
+      438
+     ],
+     "ci": [
+      0.4819,
+      0.654
+     ],
+     "minus_shipped": {
+      "value": 0.0571,
+      "ci": [
+       0.0043,
+       0.1206
+      ]
+     }
+    }
+   }
+  },
+  "pooled_411": {
+   "columns": 411,
+   "a": {
+    "pdpl_accuracy": {
+     "value": 0.7762,
+     "count": [
+      319,
+      411
+     ],
+     "ci": [
+      0.7235,
+      0.8277
+     ],
+     "minus_shipped": {
+      "value": -0.0462,
+      "ci": [
+       -0.0935,
+       -0.0066
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9516,
+     "count": [
+      59,
+      62
+     ],
+     "ci": [
+      0.8947,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0161,
+      "ci": [
+       0.0,
+       0.05
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9747,
+     "count": [
+      231,
+      237
+     ],
+     "ci": [
+      0.9522,
+      0.9921
+     ],
+     "minus_shipped": {
+      "value": 0.0338,
+      "ci": [
+       0.0082,
+       0.0644
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.4023,
+     "count": [
+      70,
+      174
+     ],
+     "ci": [
+      0.32,
+      0.4871
+     ],
+     "minus_shipped": {
+      "value": 0.1552,
+      "ci": [
+       0.0663,
+       0.2513
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0146,
+     "count": [
+      6,
+      411
+     ],
+     "ci": [
+      0.0047,
+      0.0262
+     ],
+     "minus_shipped": {
+      "value": -0.0195,
+      "ci": [
+       -0.0358,
+       -0.0049
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.7202,
+     "count": [
+      296,
+      411
+     ],
+     "ci": [
+      0.6583,
+      0.7828
+     ],
+     "minus_shipped": {
+      "value": 0.0268,
+      "ci": [
+       -0.0181,
+       0.0725
+      ]
+     }
+    }
+   },
+   "b": {
+    "pdpl_accuracy": {
+     "value": 0.8491,
+     "count": [
+      349,
+      411
+     ],
+     "ci": [
+      0.7995,
+      0.8951
+     ],
+     "minus_shipped": {
+      "value": 0.0268,
+      "ci": [
+       0.0022,
+       0.0528
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9516,
+     "count": [
+      59,
+      62
+     ],
+     "ci": [
+      0.8947,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0161,
+      "ci": [
+       0.0,
+       0.05
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9747,
+     "count": [
+      231,
+      237
+     ],
+     "ci": [
+      0.9522,
+      0.9921
+     ],
+     "minus_shipped": {
+      "value": 0.0338,
+      "ci": [
+       0.0082,
+       0.0644
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.2299,
+     "count": [
+      40,
+      174
+     ],
+     "ci": [
+      0.1626,
+      0.3107
+     ],
+     "minus_shipped": {
+      "value": -0.0172,
+      "ci": [
+       -0.0676,
+       0.0321
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0146,
+     "count": [
+      6,
+      411
+     ],
+     "ci": [
+      0.0047,
+      0.0262
+     ],
+     "minus_shipped": {
+      "value": -0.0195,
+      "ci": [
+       -0.0358,
+       -0.0049
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.7713,
+     "count": [
+      317,
+      411
+     ],
+     "ci": [
+      0.7194,
+      0.8233
+     ],
+     "minus_shipped": {
+      "value": 0.0779,
+      "ci": [
+       0.0271,
+       0.1336
+      ]
+     }
+    }
+   },
+   "c": {
+    "pdpl_accuracy": {
+     "value": 0.8491,
+     "count": [
+      349,
+      411
+     ],
+     "ci": [
+      0.7995,
+      0.8951
+     ],
+     "minus_shipped": {
+      "value": 0.0268,
+      "ci": [
+       0.0022,
+       0.0528
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9516,
+     "count": [
+      59,
+      62
+     ],
+     "ci": [
+      0.8947,
+      1.0
+     ],
+     "minus_shipped": {
+      "value": 0.0161,
+      "ci": [
+       0.0,
+       0.05
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9747,
+     "count": [
+      231,
+      237
+     ],
+     "ci": [
+      0.9522,
+      0.9921
+     ],
+     "minus_shipped": {
+      "value": 0.0338,
+      "ci": [
+       0.0082,
+       0.0644
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.2299,
+     "count": [
+      40,
+      174
+     ],
+     "ci": [
+      0.1626,
+      0.3107
+     ],
+     "minus_shipped": {
+      "value": -0.0172,
+      "ci": [
+       -0.0676,
+       0.0321
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0146,
+     "count": [
+      6,
+      411
+     ],
+     "ci": [
+      0.0047,
+      0.0262
+     ],
+     "minus_shipped": {
+      "value": -0.0195,
+      "ci": [
+       -0.0358,
+       -0.0049
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.7713,
+     "count": [
+      317,
+      411
+     ],
+     "ci": [
+      0.7194,
+      0.8233
+     ],
+     "minus_shipped": {
+      "value": 0.0779,
+      "ci": [
+       0.0271,
+       0.1336
+      ]
+     }
+    }
+   },
+   "shipped": {
+    "pdpl_accuracy": {
+     "value": 0.8224,
+     "count": [
+      338,
+      411
+     ],
+     "ci": [
+      0.772,
+      0.8678
+     ]
+    },
+    "sensitive_recall": {
+     "value": 0.9355,
+     "count": [
+      58,
+      62
+     ],
+     "ci": [
+      0.875,
+      0.9848
+     ]
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9409,
+     "count": [
+      223,
+      237
+     ],
+     "ci": [
+      0.9032,
+      0.9728
+     ]
+    },
+    "over_flag_rate": {
+     "value": 0.2471,
+     "count": [
+      43,
+      174
+     ],
+     "ci": [
+      0.1847,
+      0.3214
+     ]
+    },
+    "under_flag_rate": {
+     "value": 0.0341,
+     "count": [
+      14,
+      411
+     ],
+     "ci": [
+      0.0165,
+      0.0534
+     ]
+    },
+    "type_accuracy": {
+     "value": 0.6934,
+     "count": [
+      285,
+      411
+     ],
+     "ci": [
+      0.6277,
+      0.7619
+     ]
+    }
+   },
+   "shipped_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.7664,
+     "count": [
+      315,
+      411
+     ],
+     "ci": [
+      0.7143,
+      0.8194
+     ],
+     "minus_shipped": {
+      "value": -0.056,
+      "ci": [
+       -0.096,
+       -0.0212
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9355,
+     "count": [
+      58,
+      62
+     ],
+     "ci": [
+      0.875,
+      0.9848
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.962,
+     "count": [
+      228,
+      237
+     ],
+     "ci": [
+      0.9286,
+      0.9878
+     ],
+     "minus_shipped": {
+      "value": 0.0211,
+      "ci": [
+       0.0039,
+       0.0433
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.408,
+     "count": [
+      71,
+      174
+     ],
+     "ci": [
+      0.3333,
+      0.483
+     ],
+     "minus_shipped": {
+      "value": 0.1609,
+      "ci": [
+       0.0854,
+       0.2434
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0219,
+     "count": [
+      9,
+      411
+     ],
+     "ci": [
+      0.0072,
+      0.04
+     ],
+     "minus_shipped": {
+      "value": -0.0122,
+      "ci": [
+       -0.0243,
+       -0.0024
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6594,
+     "count": [
+      271,
+      411
+     ],
+     "ci": [
+      0.5959,
+      0.7256
+     ],
+     "minus_shipped": {
+      "value": -0.0341,
+      "ci": [
+       -0.0576,
+       -0.0138
+      ]
+     }
+    }
+   },
+   "rules": {
+    "pdpl_accuracy": {
+     "value": 0.764,
+     "count": [
+      314,
+      411
+     ],
+     "ci": [
+      0.7107,
+      0.8215
+     ],
+     "minus_shipped": {
+      "value": -0.0584,
+      "ci": [
+       -0.1046,
+       -0.0157
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.871,
+     "count": [
+      54,
+      62
+     ],
+     "ci": [
+      0.7736,
+      0.9553
+     ],
+     "minus_shipped": {
+      "value": -0.0645,
+      "ci": [
+       -0.1305,
+       -0.0137
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9072,
+     "count": [
+      215,
+      237
+     ],
+     "ci": [
+      0.8553,
+      0.9471
+     ],
+     "minus_shipped": {
+      "value": -0.0338,
+      "ci": [
+       -0.0685,
+       0.0
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3333,
+     "count": [
+      58,
+      174
+     ],
+     "ci": [
+      0.25,
+      0.4142
+     ],
+     "minus_shipped": {
+      "value": 0.0862,
+      "ci": [
+       -0.0123,
+       0.19
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0584,
+     "count": [
+      24,
+      411
+     ],
+     "ci": [
+      0.0333,
+      0.0882
+     ],
+     "minus_shipped": {
+      "value": 0.0243,
+      "ci": [
+       0.0026,
+       0.0466
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6667,
+     "count": [
+      274,
+      411
+     ],
+     "ci": [
+      0.6102,
+      0.7321
+     ],
+     "minus_shipped": {
+      "value": -0.0268,
+      "ci": [
+       -0.066,
+       0.0116
+      ]
+     }
+    }
+   },
+   "frontier_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.7689,
+     "count": [
+      316,
+      411
+     ],
+     "ci": [
+      0.714,
+      0.8209
+     ],
+     "minus_shipped": {
+      "value": -0.0535,
+      "ci": [
+       -0.101,
+       -0.0115
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9355,
+     "count": [
+      58,
+      62
+     ],
+     "ci": [
+      0.875,
+      0.9848
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9705,
+     "count": [
+      230,
+      237
+     ],
+     "ci": [
+      0.9478,
+      0.9897
+     ],
+     "minus_shipped": {
+      "value": 0.0295,
+      "ci": [
+       0.0043,
+       0.0588
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.408,
+     "count": [
+      71,
+      174
+     ],
+     "ci": [
+      0.3313,
+      0.4824
+     ],
+     "minus_shipped": {
+      "value": 0.1609,
+      "ci": [
+       0.0688,
+       0.2568
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.017,
+     "count": [
+      7,
+      411
+     ],
+     "ci": [
+      0.0063,
+      0.0294
+     ],
+     "minus_shipped": {
+      "value": -0.017,
+      "ci": [
+       -0.0328,
+       -0.0025
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.7007,
+     "count": [
+      288,
+      411
+     ],
+     "ci": [
+      0.6414,
+      0.7602
+     ],
+     "minus_shipped": {
+      "value": 0.0073,
+      "ci": [
+       -0.0412,
+       0.0594
+      ]
+     }
+    }
+   },
+   "frontier_lowering": {
+    "pdpl_accuracy": {
+     "value": 0.837,
+     "count": [
+      344,
+      411
+     ],
+     "ci": [
+      0.7877,
+      0.8844
+     ],
+     "minus_shipped": {
+      "value": 0.0146,
+      "ci": [
+       -0.0127,
+       0.0441
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9355,
+     "count": [
+      58,
+      62
+     ],
+     "ci": [
+      0.875,
+      0.9848
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.962,
+     "count": [
+      228,
+      237
+     ],
+     "ci": [
+      0.9333,
+      0.9856
+     ],
+     "minus_shipped": {
+      "value": 0.0211,
+      "ci": [
+       0.0,
+       0.0481
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.2356,
+     "count": [
+      41,
+      174
+     ],
+     "ci": [
+      0.1676,
+      0.3077
+     ],
+     "minus_shipped": {
+      "value": -0.0115,
+      "ci": [
+       -0.0667,
+       0.0387
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0219,
+     "count": [
+      9,
+      411
+     ],
+     "ci": [
+      0.0087,
+      0.0373
+     ],
+     "minus_shipped": {
+      "value": -0.0122,
+      "ci": [
+       -0.0264,
+       0.0
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.7543,
+     "count": [
+      310,
+      411
+     ],
+     "ci": [
+      0.7033,
+      0.8041
+     ],
+     "minus_shipped": {
+      "value": 0.0608,
+      "ci": [
+       0.0021,
+       0.1269
+      ]
+     }
+    }
+   }
+  },
+  "pooled_849": {
+   "columns": 849,
+   "a": {
+    "pdpl_accuracy": {
+     "value": 0.5925,
+     "count": [
+      503,
+      849
+     ],
+     "ci": [
+      0.5384,
+      0.6425
+     ],
+     "minus_shipped": {
+      "value": -0.1366,
+      "ci": [
+       -0.1842,
+       -0.0948
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9355,
+     "count": [
+      87,
+      93
+     ],
+     "ci": [
+      0.8529,
+      0.9912
+     ],
+     "minus_shipped": {
+      "value": 0.0215,
+      "ci": [
+       0.0,
+       0.0531
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9811,
+     "count": [
+      311,
+      317
+     ],
+     "ci": [
+      0.9644,
+      0.994
+     ],
+     "minus_shipped": {
+      "value": 0.0442,
+      "ci": [
+       0.0136,
+       0.0855
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.5959,
+     "count": [
+      317,
+      532
+     ],
+     "ci": [
+      0.5339,
+      0.6538
+     ],
+     "minus_shipped": {
+      "value": 0.2368,
+      "ci": [
+       0.1753,
+       0.3038
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0106,
+     "count": [
+      9,
+      849
+     ],
+     "ci": [
+      0.0035,
+      0.0204
+     ],
+     "minus_shipped": {
+      "value": -0.013,
+      "ci": [
+       -0.0225,
+       -0.0047
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.5324,
+     "count": [
+      452,
+      849
+     ],
+     "ci": [
+      0.4785,
+      0.583
+     ],
+     "minus_shipped": {
+      "value": -0.0683,
+      "ci": [
+       -0.1131,
+       -0.0293
+      ]
+     }
+    }
+   },
+   "b": {
+    "pdpl_accuracy": {
+     "value": 0.7538,
+     "count": [
+      640,
+      849
+     ],
+     "ci": [
+      0.7025,
+      0.802
+     ],
+     "minus_shipped": {
+      "value": 0.0247,
+      "ci": [
+       0.0075,
+       0.0438
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9355,
+     "count": [
+      87,
+      93
+     ],
+     "ci": [
+      0.8529,
+      0.9912
+     ],
+     "minus_shipped": {
+      "value": 0.0215,
+      "ci": [
+       0.0,
+       0.0531
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9716,
+     "count": [
+      308,
+      317
+     ],
+     "ci": [
+      0.9456,
+      0.9911
+     ],
+     "minus_shipped": {
+      "value": 0.0347,
+      "ci": [
+       0.0124,
+       0.0615
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3383,
+     "count": [
+      180,
+      532
+     ],
+     "ci": [
+      0.2749,
+      0.4086
+     ],
+     "minus_shipped": {
+      "value": -0.0207,
+      "ci": [
+       -0.0478,
+       0.0039
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0106,
+     "count": [
+      9,
+      849
+     ],
+     "ci": [
+      0.0035,
+      0.0204
+     ],
+     "minus_shipped": {
+      "value": -0.013,
+      "ci": [
+       -0.0225,
+       -0.0047
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6737,
+     "count": [
+      572,
+      849
+     ],
+     "ci": [
+      0.6201,
+      0.7264
+     ],
+     "minus_shipped": {
+      "value": 0.073,
+      "ci": [
+       0.0388,
+       0.1125
+      ]
+     }
+    }
+   },
+   "c": {
+    "pdpl_accuracy": {
+     "value": 0.7538,
+     "count": [
+      640,
+      849
+     ],
+     "ci": [
+      0.7025,
+      0.802
+     ],
+     "minus_shipped": {
+      "value": 0.0247,
+      "ci": [
+       0.0075,
+       0.0438
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9355,
+     "count": [
+      87,
+      93
+     ],
+     "ci": [
+      0.8529,
+      0.9912
+     ],
+     "minus_shipped": {
+      "value": 0.0215,
+      "ci": [
+       0.0,
+       0.0531
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9716,
+     "count": [
+      308,
+      317
+     ],
+     "ci": [
+      0.9456,
+      0.9911
+     ],
+     "minus_shipped": {
+      "value": 0.0347,
+      "ci": [
+       0.0124,
+       0.0615
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.3383,
+     "count": [
+      180,
+      532
+     ],
+     "ci": [
+      0.2749,
+      0.4086
+     ],
+     "minus_shipped": {
+      "value": -0.0207,
+      "ci": [
+       -0.0478,
+       0.0039
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0106,
+     "count": [
+      9,
+      849
+     ],
+     "ci": [
+      0.0035,
+      0.0204
+     ],
+     "minus_shipped": {
+      "value": -0.013,
+      "ci": [
+       -0.0225,
+       -0.0047
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6737,
+     "count": [
+      572,
+      849
+     ],
+     "ci": [
+      0.6201,
+      0.7264
+     ],
+     "minus_shipped": {
+      "value": 0.073,
+      "ci": [
+       0.0388,
+       0.1125
+      ]
+     }
+    }
+   },
+   "shipped": {
+    "pdpl_accuracy": {
+     "value": 0.7291,
+     "count": [
+      619,
+      849
+     ],
+     "ci": [
+      0.6775,
+      0.7777
+     ]
+    },
+    "sensitive_recall": {
+     "value": 0.914,
+     "count": [
+      85,
+      93
+     ],
+     "ci": [
+      0.8119,
+      0.9859
+     ]
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9369,
+     "count": [
+      297,
+      317
+     ],
+     "ci": [
+      0.8934,
+      0.9703
+     ]
+    },
+    "over_flag_rate": {
+     "value": 0.359,
+     "count": [
+      191,
+      532
+     ],
+     "ci": [
+      0.2942,
+      0.428
+     ]
+    },
+    "under_flag_rate": {
+     "value": 0.0236,
+     "count": [
+      20,
+      849
+     ],
+     "ci": [
+      0.0114,
+      0.0395
+     ]
+    },
+    "type_accuracy": {
+     "value": 0.6007,
+     "count": [
+      510,
+      849
+     ],
+     "ci": [
+      0.5428,
+      0.6564
+     ]
+    }
+   },
+   "shipped_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.5819,
+     "count": [
+      494,
+      849
+     ],
+     "ci": [
+      0.5279,
+      0.6334
+     ],
+     "minus_shipped": {
+      "value": -0.1472,
+      "ci": [
+       -0.1926,
+       -0.1084
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.914,
+     "count": [
+      85,
+      93
+     ],
+     "ci": [
+      0.8119,
+      0.9859
+     ],
+     "minus_shipped": {
+      "value": 0.0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9716,
+     "count": [
+      308,
+      317
+     ],
+     "ci": [
+      0.9468,
+      0.9904
+     ],
+     "minus_shipped": {
+      "value": 0.0347,
+      "ci": [
+       0.0086,
+       0.0747
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.6071,
+     "count": [
+      323,
+      532
+     ],
+     "ci": [
+      0.5466,
+      0.663
+     ],
+     "minus_shipped": {
+      "value": 0.2481,
+      "ci": [
+       0.1894,
+       0.3115
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0153,
+     "count": [
+      13,
+      849
+     ],
+     "ci": [
+      0.005,
+      0.0286
+     ],
+     "minus_shipped": {
+      "value": -0.0082,
+      "ci": [
+       -0.0152,
+       -0.0024
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.4947,
+     "count": [
+      420,
+      849
+     ],
+     "ci": [
+      0.4402,
+      0.5459
+     ],
+     "minus_shipped": {
+      "value": -0.106,
+      "ci": [
+       -0.1453,
+       -0.0753
+      ]
+     }
+    }
+   },
+   "rules": {
+    "pdpl_accuracy": {
+     "value": 0.563,
+     "count": [
+      478,
+      849
+     ],
+     "ci": [
+      0.5128,
+      0.6115
+     ],
+     "minus_shipped": {
+      "value": -0.1661,
+      "ci": [
+       -0.2181,
+       -0.1205
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.6882,
+     "count": [
+      64,
+      93
+     ],
+     "ci": [
+      0.5214,
+      0.8701
+     ],
+     "minus_shipped": {
+      "value": -0.2258,
+      "ci": [
+       -0.4086,
+       -0.0422
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9211,
+     "count": [
+      292,
+      317
+     ],
+     "ci": [
+      0.8795,
+      0.9544
+     ],
+     "minus_shipped": {
+      "value": -0.0158,
+      "ci": [
+       -0.0565,
+       0.028
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.5733,
+     "count": [
+      305,
+      532
+     ],
+     "ci": [
+      0.5111,
+      0.6317
+     ],
+     "minus_shipped": {
+      "value": 0.2143,
+      "ci": [
+       0.152,
+       0.2817
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0565,
+     "count": [
+      48,
+      849
+     ],
+     "ci": [
+      0.0301,
+      0.0926
+     ],
+     "minus_shipped": {
+      "value": 0.033,
+      "ci": [
+       0.008,
+       0.0689
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.4594,
+     "count": [
+      390,
+      849
+     ],
+     "ci": [
+      0.4159,
+      0.5019
+     ],
+     "minus_shipped": {
+      "value": -0.1413,
+      "ci": [
+       -0.189,
+       -0.098
+      ]
+     }
+    }
+   },
+   "frontier_raise_only": {
+    "pdpl_accuracy": {
+     "value": 0.5889,
+     "count": [
+      500,
+      849
+     ],
+     "ci": [
+      0.536,
+      0.6398
+     ],
+     "minus_shipped": {
+      "value": -0.1402,
+      "ci": [
+       -0.1887,
+       -0.098
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9247,
+     "count": [
+      86,
+      93
+     ],
+     "ci": [
+      0.8429,
+      0.9859
+     ],
+     "minus_shipped": {
+      "value": 0.0108,
+      "ci": [
+       0.0,
+       0.0339
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9779,
+     "count": [
+      310,
+      317
+     ],
+     "ci": [
+      0.96,
+      0.9924
+     ],
+     "minus_shipped": {
+      "value": 0.041,
+      "ci": [
+       0.0114,
+       0.0826
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.5977,
+     "count": [
+      318,
+      532
+     ],
+     "ci": [
+      0.5363,
+      0.6515
+     ],
+     "minus_shipped": {
+      "value": 0.2387,
+      "ci": [
+       0.1762,
+       0.306
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0118,
+     "count": [
+      10,
+      849
+     ],
+     "ci": [
+      0.0037,
+      0.0218
+     ],
+     "minus_shipped": {
+      "value": -0.0118,
+      "ci": [
+       -0.0213,
+       -0.0037
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.5241,
+     "count": [
+      445,
+      849
+     ],
+     "ci": [
+      0.4696,
+      0.5757
+     ],
+     "minus_shipped": {
+      "value": -0.0766,
+      "ci": [
+       -0.1227,
+       -0.0345
+      ]
+     }
+    }
+   },
+   "frontier_lowering": {
+    "pdpl_accuracy": {
+     "value": 0.7456,
+     "count": [
+      633,
+      849
+     ],
+     "ci": [
+      0.6961,
+      0.7931
+     ],
+     "minus_shipped": {
+      "value": 0.0165,
+      "ci": [
+       -0.0012,
+       0.0358
+      ]
+     }
+    },
+    "sensitive_recall": {
+     "value": 0.9247,
+     "count": [
+      86,
+      93
+     ],
+     "ci": [
+      0.8429,
+      0.9859
+     ],
+     "minus_shipped": {
+      "value": 0.0108,
+      "ci": [
+       0.0,
+       0.0339
+      ]
+     }
+    },
+    "personal_or_sensitive_recall": {
+     "value": 0.9621,
+     "count": [
+      305,
+      317
+     ],
+     "ci": [
+      0.9341,
+      0.9853
+     ],
+     "minus_shipped": {
+      "value": 0.0252,
+      "ci": [
+       0.0059,
+       0.0503
+      ]
+     }
+    },
+    "over_flag_rate": {
+     "value": 0.344,
+     "count": [
+      183,
+      532
+     ],
+     "ci": [
+      0.2804,
+      0.4124
+     ],
+     "minus_shipped": {
+      "value": -0.015,
+      "ci": [
+       -0.0414,
+       0.01
+      ]
+     }
+    },
+    "under_flag_rate": {
+     "value": 0.0141,
+     "count": [
+      12,
+      849
+     ],
+     "ci": [
+      0.0052,
+      0.0247
+     ],
+     "minus_shipped": {
+      "value": -0.0094,
+      "ci": [
+       -0.0182,
+       -0.0023
+      ]
+     }
+    },
+    "type_accuracy": {
+     "value": 0.6596,
+     "count": [
+      560,
+      849
+     ],
+     "ci": [
+      0.6068,
+      0.7099
+     ],
+     "minus_shipped": {
+      "value": 0.0589,
+      "ci": [
+       0.0202,
+       0.1019
+      ]
+     }
+    }
+   }
+  }
+ }
+}

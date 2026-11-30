@@ -271,15 +271,18 @@ class RecordingLabeler:
         raise AiInvalidOutputError("frontier_export_only")
 
 
-def collect_discovery(sets: Sequence[str], dev_sets: Sequence[str] = ()) -> list[Request]:
+def collect_discovery(
+    sets: Sequence[str], dev_sets: Sequence[str] = (), *, alone_only: bool = False
+) -> list[Request]:
     """The requests of `run` (selective) and `diagnose` (every scored column) on `sets`, and of
-    `fit` (selective only) on `dev_sets`."""
+    `fit` (selective only) on `dev_sets`. `alone_only`: the `diagnose` requests only."""
     recorder = RecordingLabeler()
     approach = Approach(f"rules+llm:{FRONTIER_MODEL}")
     for name in [*sets, *dev_sets]:
         ds = load(name)
-        recorder.use = f"{name}:selective"
-        decide(approach, ds, recorder)  # type: ignore[arg-type] - duck-typed labeler
+        if not alone_only:
+            recorder.use = f"{name}:selective"
+            decide(approach, ds, recorder)  # type: ignore[arg-type] - duck-typed labeler
         if name in sets:
             recorder.use = f"{name}:alone"
             diag.model_alone(ds, recorder)  # type: ignore[arg-type]
@@ -294,21 +297,31 @@ def check_against(requests: Sequence[Request], cache_dir: Path) -> dict[str, int
 
 
 def export_discovery(
-    sets: Sequence[str], dev_sets: Sequence[str], *, per_file: int, task: str = TASK
+    sets: Sequence[str],
+    dev_sets: Sequence[str],
+    *,
+    per_file: int,
+    task: str = TASK,
+    model: str = FRONTIER_MODEL,
+    alone_only: bool = False,
 ) -> dict[str, Any]:
     """Write the prompt pack. A later round (new sets) uses its own `task` name, so the
-    answered pack and its manifest stay untouched."""
+    answered pack and its manifest stay untouched. `model`: the cache name the answers will be
+    imported under (another reference model gets its own, e.g. `claude-fable-reference`)."""
     verify_gold_checksums()
-    requests = collect_discovery(sets, dev_sets)
-    if task != TASK:  # a later round asks only what no earlier round answered
-        done = LLM_CACHE / slug(FRONTIER_MODEL)
+    requests = collect_discovery(sets, dev_sets, alone_only=alone_only)
+    if task != TASK:  # a later round asks only what no earlier round of this model answered
+        done = LLM_CACHE / slug(model)
         requests = [r for r in requests if not (done / f"{r.key}.json").is_file()]
+    extra = {"sets": list(sets), "dev_sets": list(dev_sets), "prompt_version": PROMPT_VERSION}
+    if model != FRONTIER_MODEL or alone_only:
+        extra |= {"model": model, "alone_only": alone_only}
     return write_pack(
         task,
         requests,
         per_file=per_file,
         prefix="d" if task == TASK else f"{task}-",
-        extra={"sets": list(sets), "dev_sets": list(dev_sets), "prompt_version": PROMPT_VERSION},
+        extra=extra,
     )
 
 
@@ -331,9 +344,11 @@ def check_answer(text: str | None, column_names: Sequence[str]) -> tuple[str | N
     return None, len(labels)
 
 
-def cache_entry(text: str | None, error: str | None, rid: str) -> dict[str, Any]:
+def cache_entry(
+    text: str | None, error: str | None, rid: str, model: str = FRONTIER_MODEL
+) -> dict[str, Any]:
     return {
-        "model": FRONTIER_MODEL,
+        "model": model,
         "prompt_version": PROMPT_VERSION,
         "response": text,
         "error": error,
@@ -346,16 +361,20 @@ def cache_entry(text: str | None, error: str | None, rid: str) -> dict[str, Any]
     }
 
 
-def _store(key: str, entry: dict[str, Any]) -> None:
-    path = LLM_CACHE / slug(FRONTIER_MODEL) / f"{key}.json"
+def _store(key: str, entry: dict[str, Any], model: str = FRONTIER_MODEL) -> None:
+    path = LLM_CACHE / slug(model) / f"{key}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(entry, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def import_discovery(task: str = TASK) -> dict[str, Any]:
+def import_discovery(task: str = TASK, model: str = FRONTIER_MODEL) -> dict[str, Any]:
+    """Store the answers under `model` (default `frontier-reference`); another model's archive
+    lines carry its name, so `restore` puts them back in that model's cache."""
     manifest = load_manifest(task)
+    tag = {"model": model} if model != FRONTIER_MODEL else {}
     archive: list[dict[str, Any]] = []
     report: dict[str, Any] = {
+        **tag,
         "requests": 0,
         "valid": 0,
         "malformed": 0,
@@ -369,8 +388,8 @@ def import_discovery(task: str = TASK) -> dict[str, Any]:
     for rid, info in sorted(manifest["requests"].items()):
         text = read_answer(task, rid)
         error, answered = check_answer(text, info["columns"])
-        _store(info["key"], cache_entry(text, error, rid))
-        archive.append({"id": rid, "key": info["key"], "response": text, "error": error})
+        _store(info["key"], cache_entry(text, error, rid, model), model)
+        archive.append({"id": rid, "key": info["key"], "response": text, "error": error, **tag})
         report["requests"] += 1
         report["columns_requested"] += len(info["columns"])
         report["columns_answered"] += answered
@@ -393,12 +412,15 @@ def import_discovery(task: str = TASK) -> dict[str, Any]:
 
 
 def restore_discovery() -> int:
-    """Rebuild the (gitignored) harness cache from the committed archives."""
+    """Rebuild the (gitignored) harness cache from the committed archives, each answer under
+    the model that gave it (`frontier-reference` unless the line names another)."""
     n = 0
     for path in sorted(ARCHIVE_DIR.glob(f"{TASK}*.jsonl")):
         for line in path.read_text(encoding="utf-8").splitlines():
             item = json.loads(line)
-            _store(item["key"], cache_entry(item["response"], item["error"], item["id"]))
+            model = item.get("model", FRONTIER_MODEL)
+            entry = cache_entry(item["response"], item["error"], item["id"], model)
+            _store(item["key"], entry, model)
             n += 1
     return n
 
