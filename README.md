@@ -27,8 +27,9 @@
 
 <p align="center">
   <a href="#at-a-glance">At a glance</a> ·
-  <a href="#how-it-works">How it works</a> ·
   <a href="#results-and-analysis">Results</a> ·
+  <a href="#screens">Screens</a> ·
+  <a href="#how-it-works">How it works</a> ·
   <a href="#fine-tuning-and-data">Fine-tuning</a> ·
   <a href="#evaluation-methodology">Methodology</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -68,6 +69,96 @@ Rules decide first, fine-tuned local models add a second opinion, a referee writ
 | **8 GB** | one GPU runs the whole platform, the AI included |
 
 Every figure is measured on data the system never saw while it was built: test sets held out by company and source, frozen with SHA-256 checksums before use and run once. Intervals are 95%. The one estimate in this README is labelled as an estimate. What each number counts, and on which test set, is defined in [What each number measures](#what-each-number-measures).
+
+## Results and analysis
+
+Discovery is measured on **849 held-out columns** from four frozen test sets: public schemas, two synthetic companies the models never saw (a clinic and a fintech) and real public tables. Labels are the PDPL category of each column (non-personal, personal, sensitive) and its exact data type.
+
+### One development round, before and after
+
+<p align="center">
+  <img src="docs/images/charts/before-after-en.png" alt="Discovery accuracy before and after one development round on each held-out test set and on all 849 held-out columns" width="860"><br>
+  <sub><b>Measured.</b> PDPL category accuracy on each frozen test set and on all 849 held-out columns, before and after one development round, with the paired difference and its 95% interval.</sub>
+</p>
+
+**What it shows.** Accuracy rose from **53.8% to 72.9% (+19.1 points)** over all held-out columns. Before: the rules and the fine-tuned model, with the model only allowed to raise. After: improved rules, the same model and the safe-lowering rule. **Why it matters.** The largest gain, **+32.0 points**, is on real public tables: mostly aggregate statistics in Arabic and English, whose names the earlier rules over-read as personal. It is the set closest to what a company actually holds. **The trade-off.** Under-flags rose from **13 to 20 of 849** (1.5% → 2.4%): each new one is a personal column labelled non-personal by the safe-lowering rule, and it stays in the review queue. Sensitive columns found did not change (85 of 93). **How it was measured.** Every change was chosen on development data only; the frozen test sets were then run once, and the difference is paired column by column with the same bootstrap resamples on both sides.
+
+### Sensitive data: the costliest miss
+
+<p align="center">
+  <img src="docs/images/charts/frontier-safety-en.png" alt="Sensitive columns found among the 849 held-out columns, by setup: rules alone, fine-tuned 4B alone, a frontier model alone, rules with a frontier model, and Athar as shipped" width="860"><br>
+  <sub><b>Measured.</b> Sensitive columns found among the 93 in the 849 held-out columns. The frontier cloud model is a reference given the same prompts, not part of the product; Athar as shipped is fully local.</sub>
+</p>
+
+**What it shows.** Athar as shipped finds **85 of the 93 sensitive columns (91.4%)**, more than a frontier cloud model alone (82) and well above the rules alone (64). The gap to the frontier model is 3 columns and the 95% intervals overlap, so the safe reading is: at least as many, with the data kept on site. **Why it matters.** Health, religion, ethnicity or a criminal record carry the heaviest duties under the PDPL, so a missed sensitive column is the most expensive error a discovery tool can make. A small local model inside a safe-side design matches or beats a much larger model working alone. **How it was measured.** Every setup answered the same 849 columns; sensitive recall is the share of gold-sensitive columns labelled sensitive, shown with its 95% interval.
+
+### Where the remaining errors go
+
+<p align="center">
+  <img src="docs/images/charts/confusion-en.png" alt="Confusion matrix of the shipped configuration over 849 held-out columns: gold category against Athar's label" width="760"><br>
+  <sub><b>Measured.</b> Gold category against Athar's label for all 849 held-out columns, shipped configuration.</sub>
+</p>
+
+**What it shows.** **91.3% of the remaining errors are on the safe side**: a column labelled more protectively than needed, which a reviewer clears. Only **20 of 849** columns were labelled below their category. **Why it matters.** Errors do not cost the same. An over-protective label costs a reviewer a moment; an under-protective one leaves data unguarded. The referee is designed to trade the second kind for the first, and this matrix shows that it does. **How it was measured.** The shipped configuration, run once on the frozen test sets.
+
+### A stronger model makes Athar stronger
+
+<p align="center">
+  <img src="docs/images/charts/stronger-model-inside-en.png" alt="Athar with our fine-tuned 4B against Athar with a frontier model inside: personal data found, sensitive columns found, exact data type and PDPL accuracy on 849 held-out columns" width="860"><br>
+  <sub><b>Measured inside Athar.</b> The same rules, referee and safe-lowering rule on 849 held-out columns, with our fine-tuned 4B (shipped) or a frontier model as the classifier; paired differences with 95% intervals.</sub>
+</p>
+
+**What it shows.** With a frontier model (Claude Fable) in the classifier's place, measured inside the system, personal data found rises from **93.7% to 97.2% (+3.5 [+1.2, +6.2])**, personal columns missed fall from **20 to 9**, the exact data type rises from **60.1% to 67.4% (+7.3 [+3.9, +11.2])**, PDPL accuracy from **72.9% to 75.4% (+2.5 [+0.8, +4.4])**, and sensitive columns found from **85 to 87 of 93**. **Why it matters.** The design does most of the work, and a stronger model adds to it rather than replacing it. Accuracy moves a modest **+2.5 points** (an earlier frontier reference, Claude Opus 5.5, added +1.7, within noise), because the rules and the referee already decide most labels; the larger gain is in what gets missed, which falls by more than half. The rules and the referee keep their guarantees, so as stronger models fit on-premises hardware, Athar improves without a redesign. **How it was measured.** Paired bootstrap over whole tables within each test set; the decision rules for this comparison were written down before any of it was computed. The run used only the held-out evaluation sets (synthetic and public data); the shipped product calls no cloud service.
+
+### Fine-tuning on one 8 GB GPU, and an estimate beyond it
+
+<p align="center">
+  <img src="docs/images/charts/scaling-en.png" alt="Accuracy against model size: fine-tuning lifts ALLaM-7B by 24.1 points and Qwen3-4B by 11.9; larger models do not fit in 8 GB; a frontier model with no training and a fine-tuned estimate on the right" width="860"><br>
+  <sub><b>Measured:</b> model-alone accuracy on 411 held-out columns, off the shelf and fine-tuned, and a frontier model with no training (90.0%). <b>Estimated:</b> the fine-tuned frontier point (95.1%), our measured error reduction applied to its errors. It is not a measurement.</sub>
+</p>
+
+**What it shows.** Fine-tuning on one RTX 3070 lifts ALLaM-7B from **60.6% to 84.7% (+24.1)** and Qwen3-4B from **71.3% to 83.2% (+11.9)**, removing **61.1%** and **41.5%** of their errors. Larger models do not fit in 8 GB (shaded). A frontier model reaches **90.0%** on its own with no training. **The estimate.** Applying our measured error reduction to that model's errors gives an **estimated 95.1% [91.1, 97.8]**. This is an estimate, not a measurement: it assumes the reduction transfers to a stronger model, and gains often shrink as the base improves. **Why it matters.** On hardware a company already owns, fine-tuning closes most of the distance between an off-the-shelf local model and a frontier one. **How it was measured.** Model alone (no rules, no referee) on the 411 held-out columns of the public-schema and synthetic-company test sets, each fine-tuned model against its own untrained control in the same quantization.
+
+### Learned, not memorised
+
+<p align="center">
+  <img src="docs/images/charts/learned-not-memorised-en.png" alt="Model accuracy on column names seen in training versus names never seen, untrained and fine-tuned Qwen3-4B" width="860"><br>
+  <sub><b>Measured.</b> PDPL accuracy of the model alone on the 849 held-out columns, split by whether the column's name appeared in training, untrained against fine-tuned Qwen3-4B.</sub>
+</p>
+
+**What it shows.** **0 of the 849 test columns appear in training** (same database, table and column; 7 share only a table and column name with a different training database), and on column names never seen in training fine-tuning still adds **+7.9 points [+4.0, +12.5]**. **13 of 17** cryptic names such as `col_04` are read correctly from their values. **Why it matters.** A model that memorised would gain mostly on names it had already seen. This one gains where it has nothing to recall: it learned the task, not the answers. **How it was measured.** A memorisation audit ([`ml/eval/memorization_audit.py`](ml/eval/memorization_audit.py)) checks every test column against the training columns and against every name the training prompts showed, augmented renames included, then compares accuracy on seen and unseen names with a bootstrap that resamples whole tables.
+
+### The assistant and Risk
+
+- **Assistant.** On **84** fresh questions (round 4), held out and frozen with a checksum before their one run, our fine-tuned Qwen3-4B answered **71.4%** correctly, with **322 of 322** citations valid, **0** data values shown and **4 of 4** legal questions handed to the privacy officer, at a median of **2.65 s** per answer on one RTX 3070 (Qwen3-8B on the same questions: **3.13 s**).
+- **Risk.** Fact extraction v2 roughly doubles field F1 on real activity descriptions (**0.327 → 0.632**); it is opt-in. Explanations are built only from the engine's result and cite only the rules that actually fired.
+
+## Screens
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/home-en-light.png" alt="Home page in English: privacy posture, the assistant and the two modules"><br><sub>Home: privacy posture, the assistant and both modules</sub></td>
+    <td width="50%"><img src="docs/images/discovery-column-cryptic-en-light.png" alt="The column col_04 identified as a Saudi national ID from its check digits"><br><sub>A cryptic column identified from its values</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/discovery-source-connection-ar-light.png" alt="How Athar reads this database: the six-stage read-only path, in Arabic"><br><sub>How Athar reads a database (Arabic interface)</sub></td>
+    <td><img src="docs/images/risk-flow-transfers-en-light.png" alt="Data-flow map of an activity, from the people concerned to retention, with a transfer outside the Kingdom"><br><sub>Data-flow map of a processing activity</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/risk-before-after-safeguards-en-light.png" alt="Before/after chart: residual risk falls as each evidenced safeguard is added"><br><sub>Before / after: what each safeguard changed</sub></td>
+    <td><img src="docs/images/assistant-fallback-en-light.png" alt="Assistant answer listing what is missing before approval, with its sources"><br><sub>An assistant answer with its sources</sub></td>
+  </tr>
+</table>
+
+More screenshots, in both languages and both themes, are in [`docs/images/`](docs/images/).
+
+## What Athar produces
+
+Sample outputs for the fictional demo company, in [`docs/samples/`](docs/samples/):
+
+- **The data catalog**, exported per column with its type, PDPL category, NDMO level, domain, certainty and review status: [CSV](docs/samples/catalog-export-excerpt.csv), [JSON](docs/samples/catalog-export-excerpt.json), and the printable catalog report with the asset's owner and access limits ([English](docs/samples/catalog-report-rawabi-en.pdf), [Arabic](docs/samples/catalog-report-rawabi-ar.pdf)).
+- **The data map** as a [vector drawing](docs/samples/data-map-rawabi.svg), and an activity's [data-flow map](docs/samples/data-flow-loyalty-analytics.png).
+- **The risk assessment report**: facts with their basis, risks with likelihood × severity, safeguards with owners and dates, before/after, assumptions and the approval trail ([English](docs/samples/dpia-report-app-personalisation-en.pdf), [Arabic](docs/samples/dpia-report-app-personalisation-ar.pdf)).
 
 ## How it works
 
@@ -182,80 +273,9 @@ The same principle holds in Risk: an unknown fact counts as present, so missing 
 - **Safeguards.** Each safeguard has an owner, a due date and a status, and lowers risk only with evidence, by at most one level, never below the floor. The before/after view shows what each one changed.
 - **Review trail.** Every assessment is versioned; the privacy officer approves or returns it, and an approval goes stale when the activity changes or one of its columns turns more sensitive.
 
-### What Athar produces
-
-Sample outputs for the fictional demo company, in [`docs/samples/`](docs/samples/):
-
-- **The data catalog**, exported per column with its type, PDPL category, NDMO level, domain, certainty and review status: [CSV](docs/samples/catalog-export-excerpt.csv), [JSON](docs/samples/catalog-export-excerpt.json), and the printable catalog report with the asset's owner and access limits ([English](docs/samples/catalog-report-rawabi-en.pdf), [Arabic](docs/samples/catalog-report-rawabi-ar.pdf)).
-- **The data map** as a [vector drawing](docs/samples/data-map-rawabi.svg), and an activity's [data-flow map](docs/samples/data-flow-loyalty-analytics.png).
-- **The risk assessment report**: facts with their basis, risks with likelihood × severity, safeguards with owners and dates, before/after, assumptions and the approval trail ([English](docs/samples/dpia-report-app-personalisation-en.pdf), [Arabic](docs/samples/dpia-report-app-personalisation-ar.pdf)).
-
 ### Module view
 
 ![Athar's architecture: company databases and files feed Discovery and Risk through a read-only, masked profile; Discovery and Risk share contracts and events; the assistant and notes sit on top; the platform core and the local AI runtime (Ollama on one 8 GB GPU) sit underneath](docs/images/system-design-en.png)
-
-## Results and analysis
-
-Discovery is measured on **849 held-out columns** from four frozen test sets: public schemas, two synthetic companies the models never saw (a clinic and a fintech) and real public tables. Labels are the PDPL category of each column (non-personal, personal, sensitive) and its exact data type.
-
-### One development round, before and after
-
-<p align="center">
-  <img src="docs/images/charts/before-after-en.png" alt="Discovery accuracy before and after one development round on each held-out test set and on all 849 held-out columns" width="860"><br>
-  <sub><b>Measured.</b> PDPL category accuracy on each frozen test set and on all 849 held-out columns, before and after one development round, with the paired difference and its 95% interval.</sub>
-</p>
-
-**What it shows.** Accuracy rose from **53.8% to 72.9% (+19.1 points)** over all held-out columns. Before: the rules and the fine-tuned model, with the model only allowed to raise. After: improved rules, the same model and the safe-lowering rule. **Why it matters.** The largest gain, **+32.0 points**, is on real public tables: mostly aggregate statistics in Arabic and English, whose names the earlier rules over-read as personal. It is the set closest to what a company actually holds. **The trade-off.** Under-flags rose from **13 to 20 of 849** (1.5% → 2.4%): each new one is a personal column labelled non-personal by the safe-lowering rule, and it stays in the review queue. Sensitive columns found did not change (85 of 93). **How it was measured.** Every change was chosen on development data only; the frozen test sets were then run once, and the difference is paired column by column with the same bootstrap resamples on both sides.
-
-### Sensitive data: the costliest miss
-
-<p align="center">
-  <img src="docs/images/charts/frontier-safety-en.png" alt="Sensitive columns found among the 849 held-out columns, by setup: rules alone, fine-tuned 4B alone, a frontier model alone, rules with a frontier model, and Athar as shipped" width="860"><br>
-  <sub><b>Measured.</b> Sensitive columns found among the 93 in the 849 held-out columns. The frontier cloud model is a reference given the same prompts, not part of the product; Athar as shipped is fully local.</sub>
-</p>
-
-**What it shows.** Athar as shipped finds **85 of the 93 sensitive columns (91.4%)**, more than a frontier cloud model alone (82) and well above the rules alone (64). The gap to the frontier model is 3 columns and the 95% intervals overlap, so the safe reading is: at least as many, with the data kept on site. **Why it matters.** Health, religion, ethnicity or a criminal record carry the heaviest duties under the PDPL, so a missed sensitive column is the most expensive error a discovery tool can make. A small local model inside a safe-side design matches or beats a much larger model working alone. **How it was measured.** Every setup answered the same 849 columns; sensitive recall is the share of gold-sensitive columns labelled sensitive, shown with its 95% interval.
-
-### Where the remaining errors go
-
-<p align="center">
-  <img src="docs/images/charts/confusion-en.png" alt="Confusion matrix of the shipped configuration over 849 held-out columns: gold category against Athar's label" width="760"><br>
-  <sub><b>Measured.</b> Gold category against Athar's label for all 849 held-out columns, shipped configuration.</sub>
-</p>
-
-**What it shows.** **91.3% of the remaining errors are on the safe side**: a column labelled more protectively than needed, which a reviewer clears. Only **20 of 849** columns were labelled below their category. **Why it matters.** Errors do not cost the same. An over-protective label costs a reviewer a moment; an under-protective one leaves data unguarded. The referee is designed to trade the second kind for the first, and this matrix shows that it does. **How it was measured.** The shipped configuration, run once on the frozen test sets.
-
-### A stronger model makes Athar stronger
-
-<p align="center">
-  <img src="docs/images/charts/stronger-model-inside-en.png" alt="Athar with our fine-tuned 4B against Athar with a frontier model inside: personal data found, sensitive columns found, exact data type and PDPL accuracy on 849 held-out columns" width="860"><br>
-  <sub><b>Measured inside Athar.</b> The same rules, referee and safe-lowering rule on 849 held-out columns, with our fine-tuned 4B (shipped) or a frontier model as the classifier; paired differences with 95% intervals.</sub>
-</p>
-
-**What it shows.** With a frontier model (Claude Fable) in the classifier's place, measured inside the system, personal data found rises from **93.7% to 97.2% (+3.5 [+1.2, +6.2])**, personal columns missed fall from **20 to 9**, the exact data type rises from **60.1% to 67.4% (+7.3 [+3.9, +11.2])**, PDPL accuracy from **72.9% to 75.4% (+2.5 [+0.8, +4.4])**, and sensitive columns found from **85 to 87 of 93**. **Why it matters.** The design does most of the work, and a stronger model adds to it rather than replacing it. Accuracy moves a modest **+2.5 points** (an earlier frontier reference, Claude Opus 5.5, added +1.7, within noise), because the rules and the referee already decide most labels; the larger gain is in what gets missed, which falls by more than half. The rules and the referee keep their guarantees, so as stronger models fit on-premises hardware, Athar improves without a redesign. **How it was measured.** Paired bootstrap over whole tables within each test set; the decision rules for this comparison were written down before any of it was computed. The run used only the held-out evaluation sets (synthetic and public data); the shipped product calls no cloud service.
-
-### Fine-tuning on one 8 GB GPU, and an estimate beyond it
-
-<p align="center">
-  <img src="docs/images/charts/scaling-en.png" alt="Accuracy against model size: fine-tuning lifts ALLaM-7B by 24.1 points and Qwen3-4B by 11.9; larger models do not fit in 8 GB; a frontier model with no training and a fine-tuned estimate on the right" width="860"><br>
-  <sub><b>Measured:</b> model-alone accuracy on 411 held-out columns, off the shelf and fine-tuned, and a frontier model with no training (90.0%). <b>Estimated:</b> the fine-tuned frontier point (95.1%), our measured error reduction applied to its errors. It is not a measurement.</sub>
-</p>
-
-**What it shows.** Fine-tuning on one RTX 3070 lifts ALLaM-7B from **60.6% to 84.7% (+24.1)** and Qwen3-4B from **71.3% to 83.2% (+11.9)**, removing **61.1%** and **41.5%** of their errors. Larger models do not fit in 8 GB (shaded). A frontier model reaches **90.0%** on its own with no training. **The estimate.** Applying our measured error reduction to that model's errors gives an **estimated 95.1% [91.1, 97.8]**. This is an estimate, not a measurement: it assumes the reduction transfers to a stronger model, and gains often shrink as the base improves. **Why it matters.** On hardware a company already owns, fine-tuning closes most of the distance between an off-the-shelf local model and a frontier one. **How it was measured.** Model alone (no rules, no referee) on the 411 held-out columns of the public-schema and synthetic-company test sets, each fine-tuned model against its own untrained control in the same quantization.
-
-### Learned, not memorised
-
-<p align="center">
-  <img src="docs/images/charts/learned-not-memorised-en.png" alt="Model accuracy on column names seen in training versus names never seen, untrained and fine-tuned Qwen3-4B" width="860"><br>
-  <sub><b>Measured.</b> PDPL accuracy of the model alone on the 849 held-out columns, split by whether the column's name appeared in training, untrained against fine-tuned Qwen3-4B.</sub>
-</p>
-
-**What it shows.** **0 of the 849 test columns appear in training** (same database, table and column; 7 share only a table and column name with a different training database), and on column names never seen in training fine-tuning still adds **+7.9 points [+4.0, +12.5]**. **13 of 17** cryptic names such as `col_04` are read correctly from their values. **Why it matters.** A model that memorised would gain mostly on names it had already seen. This one gains where it has nothing to recall: it learned the task, not the answers. **How it was measured.** A memorisation audit ([`ml/eval/memorization_audit.py`](ml/eval/memorization_audit.py)) checks every test column against the training columns and against every name the training prompts showed, augmented renames included, then compares accuracy on seen and unseen names with a bootstrap that resamples whole tables.
-
-### The assistant and Risk
-
-- **Assistant.** On **84** fresh questions (round 4), held out and frozen with a checksum before their one run, our fine-tuned Qwen3-4B answered **71.4%** correctly, with **322 of 322** citations valid, **0** data values shown and **4 of 4** legal questions handed to the privacy officer, at a median of **2.65 s** per answer on one RTX 3070 (Qwen3-8B on the same questions: **3.13 s**).
-- **Risk.** Fact extraction v2 roughly doubles field F1 on real activity descriptions (**0.327 → 0.632**); it is opt-in. Explanations are built only from the engine's result and cite only the rules that actually fired.
 
 ## Fine-tuning and data
 
@@ -306,25 +326,6 @@ Discovery is measured on **849 held-out columns** from four frozen test sets: pu
 **Reading them together.** 72.9% is the whole system on all 849 columns, real public tables included; 83.2% (Qwen3-4B) and 84.7% (ALLaM-7B) are a model alone on the 411 columns without real tables. They measure different things on different sets. On the same 411 columns the full system scores **82.2%** against **83.2%** for its model alone. On all 849, real public tables included, the model alone scores **85.2%** against the system's **72.9%**: where the model is unsure, the referee keeps the rules' more protective label. That is a deliberate trade of accuracy for safety: the system finds **85** of the 93 sensitive columns, the model alone **72**.
 
 The full report, with every protocol and result, is available from the team on request.
-
-## Screens
-
-<table>
-  <tr>
-    <td width="50%"><img src="docs/images/home-en-light.png" alt="Home page in English: privacy posture, the assistant and the two modules"><br><sub>Home: privacy posture, the assistant and both modules</sub></td>
-    <td width="50%"><img src="docs/images/discovery-column-cryptic-en-light.png" alt="The column col_04 identified as a Saudi national ID from its check digits"><br><sub>A cryptic column identified from its values</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/discovery-source-connection-ar-light.png" alt="How Athar reads this database: the six-stage read-only path, in Arabic"><br><sub>How Athar reads a database (Arabic interface)</sub></td>
-    <td><img src="docs/images/risk-flow-transfers-en-light.png" alt="Data-flow map of an activity, from the people concerned to retention, with a transfer outside the Kingdom"><br><sub>Data-flow map of a processing activity</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/images/risk-before-after-safeguards-en-light.png" alt="Before/after chart: residual risk falls as each evidenced safeguard is added"><br><sub>Before / after: what each safeguard changed</sub></td>
-    <td><img src="docs/images/assistant-fallback-en-light.png" alt="Assistant answer listing what is missing before approval, with its sources"><br><sub>An assistant answer with its sources</sub></td>
-  </tr>
-</table>
-
-More screenshots, in both languages and both themes, are in [`docs/images/`](docs/images/).
 
 ## Models
 
@@ -551,6 +552,15 @@ The challenge material is confidential and is not reproduced in this repository.
 
 كل رقم مقيس على بيانات لم يرها النظام أثناء بنائه: مجموعات اختبار معزولة بحسب الشركة والمصدر، ومجمّدة ببصمات SHA-256 قبل استخدامها، وشُغّلت مرة واحدة، والفترات بثقة 95%. والتقدير الوحيد في هذا الملف موسوم بأنه تقدير.
 
+### النتائج والتحليل
+
+- **جولة تطوير واحدة:** ارتفعت دقة الفئة من 53.8% إلى 72.9% (<span dir="ltr">+19.1</span> نقطة) على 849 عمودًا معزولًا، وكان أكبر تحسن (<span dir="ltr">+32.0</span> نقطة) على الجداول العامة الحقيقية، وهي الأقرب إلى ما تحتفظ به الشركات فعلًا. اختيرت كل التغييرات على بيانات التطوير، ثم شُغّلت مجموعات الاختبار المجمّدة مرة واحدة.
+- **البيانات الحساسة:** تكتشف أثر محليًا 85 من 93 عمودًا حساسًا، أكثر من نموذج سحابي متقدم يعمل وحده (82). فالعمود الحساس الفائت هو أغلى خطأ وفق النظام.
+- **اتجاه الأخطاء:** 91.3% من الأخطاء المتبقية في الجانب الآمن، أي حماية زائدة يزيلها المراجع، ولم يُصنَّف دون فئته إلا 20 عمودًا من 849.
+- **النموذج الأقوى يقوّي أثر:** قسنا داخل النظام نموذجًا متقدمًا مكان مصنِّفنا، بالقواعد والحَكَم وقاعدة الخفض نفسها: ارتفع اكتشاف البيانات الشخصية من 93.7% إلى 97.2% (<span dir="ltr">+3.5 [+1.2, +6.2]</span>)، وانخفضت الأعمدة الفائتة من 20 إلى 9، وارتفعت دقة نوع البيانات من 60.1% إلى 67.4% (<span dir="ltr">+7.3 [+3.9, +11.2]</span>)، ودقة الفئة من 72.9% إلى 75.4% (<span dir="ltr">+2.5 [+0.8, +4.4]</span>)، والأعمدة الحساسة المكتشفة من 85 إلى 87 من 93. فالتصميم يقوم بمعظم العمل والنموذج الأقوى يضيف إليه: ترتفع الدقة ارتفاعًا محدودًا لأن القواعد والحَكَم تحسم معظم التصنيفات، والمكسب الأكبر في الأعمدة الفائتة التي انخفضت إلى أقل من النصف. واستُخدمت في هذا القياس مجموعات التقييم المعزولة وحدها (بيانات مصطنعة وعامة)، والمنتج نفسه لا يتصل بأي خدمة سحابية.
+- **التدريب على بطاقة 8 غيغابايت:** رفع التدريب ALLaM-7B من 60.6% إلى 84.7% وQwen3-4B من 71.3% إلى 83.2%، فأزال 61.1% و41.5% من أخطائهما. ويبلغ نموذج متقدم وحده دون تدريب 90.0% (مقيس). **وتقديرنا**، لا قياسنا، أنه لو دُرّب بطريقتنا لبلغ 95.1% <span dir="ltr">[91.1, 97.8]</span>، بتطبيق نسبة خفض الأخطاء التي قسناها على أخطائه.
+- **تعلّم لا حفظ:** لا يرد أي عمود اختبار في التدريب (0 من 849)، ويضيف التدريب <span dir="ltr">+7.9</span> نقطة <span dir="ltr">[+4.0, +12.5]</span> على أسماء لم يرها النموذج قط، ويقرأ 13 من 17 اسمًا مبهمًا قراءة صحيحة من قيمها.
+
 ### كيف تعمل
 
 مخططا البنية ومسار قرار الحَكَم، والرسوم البيانية ولقطات الشاشة، في القسم الإنجليزي أعلاه.
@@ -565,15 +575,6 @@ The challenge material is confidential and is not reproduced in this repository.
 4. **القرار للإنسان.** يراجع المختص العناصر غير المحسومة أولًا، مع درجة يقين معايَرة وأسبابها، ويُحفظ تصحيحه ويُطبَّق في كل فحص لاحق.
 
 والمبدأ نفسه في المخاطر: المعلومة المجهولة تُحتسب قائمة، فلا تخفّض المعلومات الناقصة الخطر أبدًا.
-
-### النتائج والتحليل
-
-- **جولة تطوير واحدة:** ارتفعت دقة الفئة من 53.8% إلى 72.9% (<span dir="ltr">+19.1</span> نقطة) على 849 عمودًا معزولًا، وكان أكبر تحسن (<span dir="ltr">+32.0</span> نقطة) على الجداول العامة الحقيقية، وهي الأقرب إلى ما تحتفظ به الشركات فعلًا. اختيرت كل التغييرات على بيانات التطوير، ثم شُغّلت مجموعات الاختبار المجمّدة مرة واحدة.
-- **البيانات الحساسة:** تكتشف أثر محليًا 85 من 93 عمودًا حساسًا، أكثر من نموذج سحابي متقدم يعمل وحده (82). فالعمود الحساس الفائت هو أغلى خطأ وفق النظام.
-- **اتجاه الأخطاء:** 91.3% من الأخطاء المتبقية في الجانب الآمن، أي حماية زائدة يزيلها المراجع، ولم يُصنَّف دون فئته إلا 20 عمودًا من 849.
-- **النموذج الأقوى يقوّي أثر:** قسنا داخل النظام نموذجًا متقدمًا مكان مصنِّفنا، بالقواعد والحَكَم وقاعدة الخفض نفسها: ارتفع اكتشاف البيانات الشخصية من 93.7% إلى 97.2% (<span dir="ltr">+3.5 [+1.2, +6.2]</span>)، وانخفضت الأعمدة الفائتة من 20 إلى 9، وارتفعت دقة نوع البيانات من 60.1% إلى 67.4% (<span dir="ltr">+7.3 [+3.9, +11.2]</span>)، ودقة الفئة من 72.9% إلى 75.4% (<span dir="ltr">+2.5 [+0.8, +4.4]</span>)، والأعمدة الحساسة المكتشفة من 85 إلى 87 من 93. فالتصميم يقوم بمعظم العمل والنموذج الأقوى يضيف إليه: ترتفع الدقة ارتفاعًا محدودًا لأن القواعد والحَكَم تحسم معظم التصنيفات، والمكسب الأكبر في الأعمدة الفائتة التي انخفضت إلى أقل من النصف. واستُخدمت في هذا القياس مجموعات التقييم المعزولة وحدها (بيانات مصطنعة وعامة)، والمنتج نفسه لا يتصل بأي خدمة سحابية.
-- **التدريب على بطاقة 8 غيغابايت:** رفع التدريب ALLaM-7B من 60.6% إلى 84.7% وQwen3-4B من 71.3% إلى 83.2%، فأزال 61.1% و41.5% من أخطائهما. ويبلغ نموذج متقدم وحده دون تدريب 90.0% (مقيس). **وتقديرنا**، لا قياسنا، أنه لو دُرّب بطريقتنا لبلغ 95.1% <span dir="ltr">[91.1, 97.8]</span>، بتطبيق نسبة خفض الأخطاء التي قسناها على أخطائه.
-- **تعلّم لا حفظ:** لا يرد أي عمود اختبار في التدريب (0 من 849)، ويضيف التدريب <span dir="ltr">+7.9</span> نقطة <span dir="ltr">[+4.0, +12.5]</span> على أسماء لم يرها النموذج قط، ويقرأ 13 من 17 اسمًا مبهمًا قراءة صحيحة من قيمها.
 
 ### التدريب والبيانات
 
