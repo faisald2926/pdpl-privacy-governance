@@ -19,11 +19,14 @@ official file, or is labelled a platform proposal.
 | `tools/verify.py` | The verifier (see below). |
 | `tools/risk_engine.py` | Reference engine: the semantics the Risk module must reproduce, tested against `data/scenarios/risk/`. |
 | `tools/categories.py` | Raises a declared data category to its taxonomy defaults (`data/taxonomy/classification-taxonomy.json`). |
-| `tools/jsonlogic.py`, `tools/textnorm.py` | Three-valued JSON-Logic evaluator; source loading, text normalisation, article locator. |
+| `tools/jsonlogic.py`, `tools/textnorm.py` | Three-valued JSON-Logic evaluator; source loading, text normalisation, article locator (English and Arabic numbering). |
+| `tools/boe_extract.py` | Builds the in-force Arabic PDPL from the Bureau of Experts page (applies the amendment notes shown under each article). |
+| `tools/pdf_ar_extract.py` | Reads an Arabic PDF whose text layer is in drawing order (the SDAIA Implementing Regulation): `python data/legal/tools/pdf_ar_extract.py ir-ar` writes the extract and prints the outline and SHA-256. |
 | `tests/` | pytest suite (verifier and its negative cases, engine vs. scenarios, safe-side properties). |
 
-The Risk module keeps byte-identical copies of `risk-rules.yaml`, `risk-facts.schema.json` and the
-taxonomy in `backend/app/modules/risk/data/`; a backend test fails when they drift.
+The Risk module keeps byte-identical copies of `risk-rules.yaml`, `risk-facts.schema.json`,
+`sources.json` (citation links) and the taxonomy in `backend/app/modules/risk/data/`; a backend test
+fails when they drift.
 
 ## Conditions (JSON-Logic subset, three-valued)
 
@@ -53,7 +56,7 @@ uv run --project data/legal pytest data/legal
 `verify.py` exits non-zero on any failure. It checks:
 
 * **schemas** - the manifest, the rules and every risk scenario validate against `schemas/`; scenario facts validate against the facts schema.
-* **sources** - the SHA-256 of every local official PDF matches `sources.json`; an official text published as a web page (`format: html`, such as the Arabic PDPL on the Bureau of Experts portal) is kept as a local plain-text extract and its normalised SHA-256 is checked the same way.
+* **sources** - the SHA-256 of every local official PDF matches `sources.json`; an official text published as a web page (`format: html`, such as the Arabic PDPL on the Bureau of Experts portal) is kept as a local plain-text extract and its normalised SHA-256 is checked the same way. A PDF whose text layer is stored in drawing order (`text_layer: visual_rtl`, the Arabic Implementing Regulation) is read through `tools/pdf_ar_extract.py`; if that reader meets anything it does not recognise, the check fails rather than skipping.
 * **articles** - every rule citation and related article exists (article, paragraph and sub-paragraph) in the cited source, found in the text extracted from the hashed PDF (PyMuPDF) or from the local text extract when PyMuPDF is unavailable; `page_range` separates instruments bundled in one PDF (the IR file also contains the 2023 Transfer Regulation). A rule may cite only an in-force source, never a draft, proposed, superseded or not-downloaded one. When the authoritative Arabic text is in force, a rule must cite it rather than the English translation, and every reference must resolve with the same numbering in both.
 * **fields** - conditions use allowed operators and existing fields.
 * **integrity** - unique rule ids, valid dates, risk-facts flags equal to the taxonomy flags.
@@ -77,8 +80,8 @@ The PDFs (repo root) and text extracts (`private/research/`) are gitignored. In 
 
 ## Coverage statement
 
-Cited (in force, verified against the official English files): the PDPL (amended) and its Implementing
-Regulation (Sept 2023), in particular the impact-assessment cases of IR Art. 25, the legal bases, sensitive,
+Cited (in force, verified against the official Arabic texts and, with the same numbering, the official
+English translations): the PDPL (amended) and its Implementing Regulation (Sept 2023), in particular the impact-assessment cases of IR Art. 25, the legal bases, sensitive,
 health, credit and minors' data, processors, disclosure, transfers (PDPL Art. 29), retention, security and
 direct marketing as risk factors; the NDMO Data Classification Policy only for the "highest level of
 protection" principle.
@@ -88,8 +91,14 @@ Not covered / limits:
 * **The PDPL is cited from its official Arabic text** (Bureau of Experts, amended by M/148; the
   extract is built by `tools/boe_extract.py`, which applies the amendment notes shown under each
   article and stops on any form it does not recognise). The English translation stays as a reference.
-* **Arabic official texts of the IR and the Transfer Regulation not yet added**: SDAIA publishes them
-  only as PDFs; until they are downloaded, the IR is cited from its English official translation.
+* **The Implementing Regulation is cited from its official Arabic text** (SDAIA PDF
+  `ImplementingRegulationPersonalDataProtectionLawAr.pdf`, pages 2-21, downloaded by hand because
+  SDAIA refuses automated downloads). Its text layer is stored in drawing order, with presentation
+  forms, filler glyphs and two mis-mapped paragraph digits (Art. 27); `tools/pdf_ar_extract.py`
+  rebuilds the reading order from glyph positions and stops on anything else. The PDF states no
+  resolution number or issue date. The English translation differs in layout only in Art. 18 (it
+  numbers both paragraphs "1-"), which no rule cites.
+* **Arabic official text of the Transfer Regulation not yet added** (PDF only, not downloaded).
 * **Transfer Regulation v2.0 (Sept 2024), SCCs, transfer risk-assessment guideline: pending download.**
   The 2023 transfer text bundled in the IR PDF is marked `superseded` and not cited.
 * SDAIA guidelines on breach procedure, records of processing, privacy policy, minimisation and destruction

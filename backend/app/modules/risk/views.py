@@ -81,7 +81,7 @@ from app.modules.risk.taxonomy import taxonomy
 
 HIGH_LEVELS = ("high", "very_high")
 # The article that requires the written impact assessment (shown above the DPIA screening).
-DPIA_REQUIREMENT = CitationRef(source_id="ir-en", article="IR Art. 25(1)")
+DPIA_REQUIREMENT = CitationRef(source_id="ir-ar", article="IR Art. 25(1)")
 
 
 def _workflow(value: str) -> WorkflowState:

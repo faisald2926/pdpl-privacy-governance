@@ -32,7 +32,8 @@
         "authoritative": {"type": "boolean"},
         "translation_of": {"type": ["string", "null"]},
         "format": {"enum": ["pdf", "html"], "description": "Form of the official text. Absent = PDF (local_file). 'html': an official web page; the text is kept as a local extract (text_extract) and sha256 is textnorm.sha256_text of that extract."},
-        "retrieved": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the official web page was read."},
+        "retrieved": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the official text was read (web page) or obtained (file)."},
+        "text_layer": {"enum": ["logical", "visual_rtl"], "description": "Order of the PDF's text layer. Absent = logical (PyMuPDF get_text). 'visual_rtl': stored in drawing order, read with tools/pdf_ar_extract.py."},
         "local_file": {"type": ["string", "null"]},
         "sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
         "page_range": {

@@ -1,9 +1,9 @@
 """Labels and links for the legal citations of the Risk rules.
 
-Every legal citation links to the authoritative text: the official Arabic text, whose page is
-recorded in the official-source manifest (`data/sources.json`, a copy of
-`data/legal/sources.json`). A citation that still names an English translation (the Implementing
-Regulation, until its Arabic text is registered) links to the Arabic original it translates.
+Every legal citation links to the authoritative text: the official Arabic text, whose page or
+file is recorded in the official-source manifest (`data/sources.json`, a copy of
+`data/legal/sources.json`): the Bureau of Experts page of the PDPL, SDAIA's PDF of the Implementing
+Regulation. A citation that names an English translation links to the Arabic original it translates.
 
 Labels follow the UI language. English keeps the article label as written in the rules
 ("PDPL Art. 31"); Arabic names the instrument and writes the article the Arabic way

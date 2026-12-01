@@ -108,8 +108,13 @@ class Library:
         self.by_prefix: dict[str, list[dict[str, Any]]] = {**families["superseded"], **families["in_force"]}
 
     def text(self, source_id: str) -> tuple[str | None, str]:
+        """(text, origin). origin 'unreadable: ...' when the official file is present but its text
+        cannot be read reliably (e.g. pdf_ar_extract.ExtractError) - never skipped, always a failure."""
         if source_id not in self._texts:
-            self._texts[source_id] = textnorm.load_source_text(self.sources[source_id], self.repo)
+            try:
+                self._texts[source_id] = textnorm.load_source_text(self.sources[source_id], self.repo)
+            except ValueError as exc:
+                self._texts[source_id] = (None, f"unreadable: {exc}")
         return self._texts[source_id]
 
     def all_risk_rules(self) -> list[dict[str, Any]]:
@@ -154,8 +159,10 @@ def resolve_reference(lib: Library, ref: str, source_id: str | None, report: Rep
         found: dict[str, str | None] = {}
         articles: dict[str, str | None] = {}
         for src in family:
-            text, _ = lib.text(src["id"])
+            text, origin = lib.text(src["id"])
             if text is None:
+                if origin.startswith("unreadable"):
+                    return {}, f"{ref!r}: source text for {src['id']} {origin}"
                 if allow_missing:
                     report.skip(f"{ref}: source text for {src['id']} not present")
                     continue
@@ -184,8 +191,10 @@ def resolve_reference(lib: Library, ref: str, source_id: str | None, report: Rep
             return {}, f"{ref!r}: cannot determine source"
         if source_id and src["id"] != source_id:
             return {}, f"{ref!r}: section belongs to {src['id']}, but the item cites {source_id}"
-        text, _ = lib.text(src["id"])
+        text, origin = lib.text(src["id"])
         if text is None:
+            if origin.startswith("unreadable"):
+                return {}, f"{ref!r}: source text for {src['id']} {origin}"
             if allow_missing:
                 report.skip(f"{ref}: source text for {src['id']} not present")
                 return {}, None

@@ -1,7 +1,7 @@
 {
   "manifest_version": "1.1.0",
   "last_verified": "2026-12-01",
-  "notes": "Official sources the Risk rules (risk-rules.yaml) cite or are checked against. PDFs stay local (gitignored, repo root); only their SHA-256 is committed so a change to an official file is detected automatically. The Arabic texts are authoritative and the rules cite them whenever they are in force; the English files are official translations, kept as references. An official text published as a web page (`format: html`) is kept as a local plain-text extract under private/ (gitignored) and its `sha256` is that of the normalised extract (textnorm.sha256_text); `retrieved` is the date the page was read. `page_range` (1-based, inclusive) limits a source to part of a PDF when one PDF bundles several instruments. `text_extract` is an optional local plain-text extract (identical to PyMuPDF page.get_text() output) used when PyMuPDF is unavailable.",
+  "notes": "Official sources the Risk rules (risk-rules.yaml) cite or are checked against. PDFs stay local (gitignored, repo root); only their SHA-256 is committed so a change to an official file is detected automatically. The Arabic texts are authoritative and the rules cite them whenever they are in force; the English files are official translations, kept as references. An official text published as a web page (`format: html`) is kept as a local plain-text extract under private/ (gitignored) and its `sha256` is that of the normalised extract (textnorm.sha256_text); `retrieved` is the date the page was read (or the file obtained). A PDF whose text layer is stored in drawing order (`text_layer: visual_rtl`) is read with tools/pdf_ar_extract.py. `page_range` (1-based, inclusive) limits a source to part of a PDF when one PDF bundles several instruments. `text_extract` is an optional local plain-text extract (identical to PyMuPDF page.get_text() output) used when PyMuPDF is unavailable.",
   "sources": [
     {
       "id": "pdpl-en",
@@ -71,7 +71,7 @@
       "article_heading_regex": "^Article (\\d+):",
       "official_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulation.pdf",
       "status": "in_force",
-      "notes": "Pages 4-31 of the PDF. The same PDF also bundles the 2023 Transfer Regulation (pages 33-39, source 'tr-2023-en'). In force from the Law's entry into force (IR Art. 38). Draft amendments published for consultation in Oct 2026 are tracked separately as 'ir-draft-2026-10' and are NOT applied."
+      "notes": "Reference translation of ir-ar (the rules cite the Arabic text; every IR reference must resolve here too, with the same numbering). Pages 4-31 of the PDF. The same PDF also bundles the 2023 Transfer Regulation (pages 33-39, source 'tr-2023-en'). In force from the Law's entry into force (IR Art. 38). Draft amendments published for consultation in Oct 2026 are tracked separately as 'ir-draft-2026-10' and are NOT applied."
     },
     {
       "id": "ir-ar",
@@ -80,17 +80,23 @@
         "ar": "اللائحة التنفيذية لنظام حماية البيانات الشخصية، النص العربي الرسمي"
       },
       "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
-      "version": "September 2023",
+      "version": "SDAIA Arabic edition (PDF titled 'نظام حماية البيانات الشخصية ولوائحه التنظيمية ٢', file created 2025-07-17); 38 articles, same article and paragraph structure as the September 2023 English translation",
       "date": "2023-09-07",
       "kind": "regulation",
       "language": "ar",
       "authoritative": true,
       "translation_of": null,
-      "local_file": null,
-      "sha256": null,
-      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/Regulations/",
-      "status": "pending_download",
-      "notes": "Authoritative text, not downloaded yet. Resolution number and Hijri date to be confirmed from the Arabic original."
+      "local_file": "ImplementingRegulationPersonalDataProtectionLawAr.pdf",
+      "sha256": "4b4b24e3bcb744a04a39a65d890454fc63ea282be85501af125d5f36134919df",
+      "page_range": [2, 21],
+      "text_layer": "visual_rtl",
+      "text_extract": "private/research/ir-ar.txt",
+      "citation_prefix": "IR",
+      "article_heading_regex": "^المادة ([^:\\n]+):",
+      "official_url": "https://sdaia.gov.sa/ar/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLawAr.pdf",
+      "retrieved": "2026-12-01",
+      "status": "in_force",
+      "notes": "Authoritative text: the rules cite it (verify.py also resolves every IR reference in ir-en, same numbering). Downloaded by hand from SDAIA's 'Laws and regulations' page (SDAIA refuses automated downloads). The 22-page PDF holds only the Implementing Regulation: page 1 cover, pages 2-21 Articles 1-38, page 22 back cover. It states no resolution number or issue date: `date` is the Regulation's date as for the English translation (Sept 2023), and the PDF file itself was created 2025-07-17. Its text layer is in drawing (right-to-left visual) order with presentation forms, filler glyphs and two mis-mapped paragraph digits (Art. 27 paragraphs 1 and 2 are stored as '!' and '\"'): read through data/legal/tools/pdf_ar_extract.py (`text_layer: visual_rtl`), which stops on anything it does not recognise. Paragraph numbering differs from the English translation only in Art. 18 (the English numbers both paragraphs '1-'; the Arabic has 1 and 2)."
     },
     {
       "id": "tr-2023-en",

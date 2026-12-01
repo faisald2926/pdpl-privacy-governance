@@ -2,9 +2,9 @@
 #
 # Editable by the privacy specialist. Every rule has an id, a citation (source_id + article, verified by
 # data/legal/tools/verify.py) or `platform_proposed`, and a bilingual explanation. A citation names the
-# authoritative (Arabic) text whenever it is in force (pdpl-ar); the article label keeps the English
-# form ("PDPL Art. 31(3)") and must resolve with the same numbering in the Arabic text and in the
-# English translation. IR citations stay on ir-en until the Arabic Regulation (ir-ar) is available.
+# authoritative (Arabic) text whenever it is in force (pdpl-ar, ir-ar); the article label keeps the
+# English form ("PDPL Art. 31(3)", "IR Art. 25(2)(a)") and must resolve with the same numbering in the
+# Arabic text and in the English translation.
 # Weights, levels and thresholds are PLATFORM PROPOSALS (the Law and the Regulation give no scoring
 # method); only the triggers and the factors themselves are grounded in the cited articles.
 #
@@ -79,50 +79,50 @@ levels:
 
 required_facts:
   # IR Art. 25(2)(a)-(d) and PDPL Art. 31 name these items; the list itself is a platform proposal.
-  - {path: purpose, citation: {source_id: ir-en, article: "IR Art. 25(2)(a)"}, en: "Purpose", ar: "الغرض"}
-  - {path: legal_basis, citation: {source_id: ir-en, article: "IR Art. 25(2)(a)"}, undetermined_is_missing: true, en: "Legal basis", ar: "الأساس النظامي"}
-  - {path: data_categories, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data categories", ar: "فئات البيانات"}
-  - {path: collection_sources, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data sources", ar: "مصادر البيانات"}
-  - {path: recipients, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, en: "Recipients (empty list = none)", ar: "الجهات المستلمة (القائمة الفارغة = لا يوجد)"}
+  - {path: purpose, citation: {source_id: ir-ar, article: "IR Art. 25(2)(a)"}, en: "Purpose", ar: "الغرض"}
+  - {path: legal_basis, citation: {source_id: ir-ar, article: "IR Art. 25(2)(a)"}, undetermined_is_missing: true, en: "Legal basis", ar: "الأساس النظامي"}
+  - {path: data_categories, citation: {source_id: ir-ar, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data categories", ar: "فئات البيانات"}
+  - {path: collection_sources, citation: {source_id: ir-ar, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data sources", ar: "مصادر البيانات"}
+  - {path: recipients, citation: {source_id: ir-ar, article: "IR Art. 25(2)(b)"}, en: "Recipients (empty list = none)", ar: "الجهات المستلمة (القائمة الفارغة = لا يوجد)"}
   - {path: data_subject_categories, citation: {source_id: pdpl-ar, article: "PDPL Art. 31(3)"}, empty_is_missing: true, en: "Categories of data subjects", ar: "فئات أصحاب البيانات"}
-  - {path: data_subjects_count, citation: {source_id: ir-en, article: "IR Art. 25(2)(c)"}, en: "Number of individuals", ar: "عدد الأفراد"}
+  - {path: data_subjects_count, citation: {source_id: ir-ar, article: "IR Art. 25(2)(c)"}, en: "Number of individuals", ar: "عدد الأفراد"}
   - {path: transfers_outside_ksa, citation: {source_id: pdpl-ar, article: "PDPL Art. 31(5)"}, en: "Transfer outside the Kingdom", ar: "النقل خارج المملكة"}
   - {path: retention_period, citation: {source_id: pdpl-ar, article: "PDPL Art. 31(6)"}, en: "Retention period", ar: "مدة الاحتفاظ"}
-  - {path: automated_decisions, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "Automated decisions", ar: "القرارات الآلية"}
-  - {path: continuous_monitoring, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "Continuous monitoring", ar: "المراقبة المستمرة"}
-  - {path: new_technology, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "New technology", ar: "التقنية الجديدة"}
-  - {path: links_datasets_from_different_sources, citation: {source_id: ir-en, article: "IR Art. 25(1)(b)"}, en: "Linking datasets from different sources", ar: "ربط مجموعات بيانات من مصادر مختلفة"}
-  - {path: serious_harm_likely, citation: {source_id: ir-en, article: "IR Art. 25(1)(d)"}, en: "Likely serious harm to privacy", ar: "احتمال ضرر جسيم بالخصوصية"}
+  - {path: automated_decisions, citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}, en: "Automated decisions", ar: "القرارات الآلية"}
+  - {path: continuous_monitoring, citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}, en: "Continuous monitoring", ar: "المراقبة المستمرة"}
+  - {path: new_technology, citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}, en: "New technology", ar: "التقنية الجديدة"}
+  - {path: links_datasets_from_different_sources, citation: {source_id: ir-ar, article: "IR Art. 25(1)(b)"}, en: "Linking datasets from different sources", ar: "ربط مجموعات بيانات من مصادر مختلفة"}
+  - {path: serious_harm_likely, citation: {source_id: ir-ar, article: "IR Art. 25(1)(d)"}, en: "Likely serious harm to privacy", ar: "احتمال ضرر جسيم بالخصوصية"}
   - {path: access_scope, citation: platform_proposed, en: "Internal access scope", ar: "نطاق الوصول الداخلي"}
 
 dpia_triggers:
   # Any trigger TRUE (or UNKNOWN, per RISK-P-001) => written DPIA required (PDPL Art. 22, IR Art. 25(1)).
   - id: DPIA-T01
-    citation: {source_id: ir-en, article: "IR Art. 25(1)(a)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(1)(a)"}
     condition: {var: derived.sensitive_data}
     explanation: {en: "Processing of sensitive data.", ar: "معالجة بيانات حساسة."}
   - id: DPIA-T02
-    citation: {source_id: ir-en, article: "IR Art. 25(1)(b)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(1)(b)"}
     condition: {var: links_datasets_from_different_sources}
     explanation: {en: "Collecting, comparing or linking two or more datasets from different sources.", ar: "جمع أو مقارنة أو ربط مجموعتي بيانات أو أكثر من مصادر مختلفة."}
   - id: DPIA-T03
-    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}
     condition: {and: [{var: derived.minors_involved}, {var: derived.large_volume}]}
     explanation: {en: "Large-scale processing of data of people who lack full legal capacity.", ar: "معالجة واسعة لبيانات أشخاص ليست لديهم أهلية كاملة."}
   - id: DPIA-T04
-    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}
     condition: {var: continuous_monitoring}
     explanation: {en: "Processing that by its nature requires continuous monitoring of people.", ar: "معالجة تتطلب بطبيعتها مراقبة مستمرة للأفراد."}
   - id: DPIA-T05
-    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}
     condition: {var: new_technology}
     explanation: {en: "Processing personal data using new technologies.", ar: "معالجة البيانات الشخصية باستخدام تقنيات جديدة."}
   - id: DPIA-T06
-    citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}
     condition: {in: [{var: automated_decisions}, [assistive, solely_automated]]}
     explanation: {en: "Making decisions based on automated processing.", ar: "اتخاذ قرارات بناءً على المعالجة الآلية."}
   - id: DPIA-T07
-    citation: {source_id: ir-en, article: "IR Art. 25(1)(d)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(1)(d)"}
     phase: after_inherent
     condition: {or: [{var: serious_harm_likely}, {"==": [{var: computed.inherent_level}, very_high]}]}
     explanation:
@@ -160,7 +160,7 @@ severity:
       level: 3
       explanation: {en: "Credit data (PDPL Art. 1(15); explicit consent in Art. 24).", ar: "بيانات ائتمانية (المادة 1(15)؛ وموافقة صريحة في المادة 24)."}
     - id: SEV-06
-      citation: {source_id: ir-en, article: "IR Art. 13(1)"}
+      citation: {source_id: ir-ar, article: "IR Art. 13(1)"}
       condition: {var: derived.minors_involved}
       level: 3
       explanation: {en: "Data of minors or people lacking legal capacity (guardian rules, IR Art. 13).", ar: "بيانات قاصرين أو عديمي الأهلية (أحكام الولي، المادة 13 من اللائحة)."}
@@ -181,12 +181,12 @@ severity:
       explanation: {en: "Precise location: reveals movements and habits (platform factor).", ar: "موقع دقيق: يكشف التنقلات والعادات (عامل من المنصة)."}
   aggravating:
     - id: SEV-A1
-      citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+      citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}
       condition: {var: derived.large_volume}
       add: 1
       explanation: {en: "Large-scale processing: more people affected (threshold is a platform parameter).", ar: "معالجة واسعة النطاق: عدد أكبر من المتأثرين (الحد معيار من المنصة)."}
     - id: SEV-A2
-      citation: {source_id: ir-en, article: "IR Art. 11(2)(c)"}
+      citation: {source_id: ir-ar, article: "IR Art. 11(2)(c)"}
       condition: {"==": [{var: automated_decisions}, solely_automated]}
       add: 1
       explanation: {en: "Decisions made solely by automated processing affect people without human review.", ar: "قرارات آلية بالكامل تؤثر على الأفراد دون مراجعة بشرية."}
@@ -215,22 +215,22 @@ likelihood:
       points: 1
       explanation: {en: "No defined retention period, or data kept indefinitely.", ar: "لا توجد مدة احتفاظ محددة، أو تُحفظ البيانات إلى أجل غير محدد."}
     - id: LIK-05
-      citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+      citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}
       condition: {var: continuous_monitoring}
       points: 2
       explanation: {en: "Continuous monitoring of individuals.", ar: "مراقبة مستمرة للأفراد."}
     - id: LIK-06
-      citation: {source_id: ir-en, article: "IR Art. 25(1)(b)"}
+      citation: {source_id: ir-ar, article: "IR Art. 25(1)(b)"}
       condition: {var: links_datasets_from_different_sources}
       points: 1
       explanation: {en: "Datasets from different sources are linked.", ar: "تُربط مجموعات بيانات من مصادر مختلفة."}
     - id: LIK-07
-      citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}
+      citation: {source_id: ir-ar, article: "IR Art. 25(1)(c)"}
       condition: {var: new_technology}
       points: 1
       explanation: {en: "New technology with less-known failure modes.", ar: "تقنية جديدة بأنماط إخفاق أقل معرفة."}
     - id: LIK-08
-      citation: {source_id: ir-en, article: "IR Art. 4(3)"}
+      citation: {source_id: ir-ar, article: "IR Art. 4(3)"}
       condition: {var: derived.indirect_collection}
       points: 1
       explanation: {en: "Data obtained from someone other than the data subject (people may not know).", ar: "بيانات حُصل عليها من غير صاحبها (قد لا يعلم بها الأفراد)."}
@@ -271,7 +271,7 @@ mitigations:
     ar: "صلاحيات حسب الدور والحاجة مع السجلات والمراجعة الدورية"
     explanation: {en: "Fewer people with access means fewer chances of misuse.", ar: "قلة المخولين بالوصول تعني فرصاً أقل لإساءة الاستخدام."}
   - id: MIT-PSEUDONYMISATION
-    citation: {source_id: ir-en, article: "IR Art. 1(7)"}
+    citation: {source_id: ir-ar, article: "IR Art. 1(7)"}
     related_articles: ["IR Art. 30(3)"]
     applies_if: true
     reduces: severity_levels
@@ -288,7 +288,7 @@ mitigations:
     ar: "حذف آلي يطبق جدول الاحتفاظ (بما في ذلك النسخ الاحتياطية)"
     explanation: {en: "Less stored data over time means less data exposed.", ar: "تقليل البيانات المخزنة مع الوقت يعني بيانات أقل عرضة للكشف."}
   - id: MIT-PROCESSOR-CONTRACT
-    citation: {source_id: ir-en, article: "IR Art. 17(1)"}
+    citation: {source_id: ir-ar, article: "IR Art. 17(1)"}
     applies_if: {var: derived.has_processors}
     reduces: likelihood_points
     amount: 1
@@ -313,7 +313,7 @@ mitigations:
     ar: "مراجعة بشرية للقرارات الآلية مع إمكانية الاعتراض"
     explanation: {en: "A person can catch and correct wrong automated outcomes.", ar: "يمكن للشخص اكتشاف النتائج الآلية الخاطئة وتصحيحها."}
   - id: MIT-CONSENT-OPTOUT
-    citation: {source_id: ir-en, article: "IR Art. 29(1)"}
+    citation: {source_id: ir-ar, article: "IR Art. 29(1)"}
     applies_if: {var: derived.marketing_or_profiling}
     reduces: likelihood_points
     amount: 1
@@ -321,7 +321,7 @@ mitigations:
     ar: "موافقة لكل غرض ووسيلة إيقاف سهلة للتسويق أو التنميط"
     explanation: {en: "People control the marketing use of their data.", ar: "يتحكم الأفراد في استخدام بياناتهم للتسويق."}
   - id: MIT-BREACH-READINESS
-    citation: {source_id: ir-en, article: "IR Art. 24(1)"}
+    citation: {source_id: ir-ar, article: "IR Art. 24(1)"}
     applies_if: true
     reduces: likelihood_points
     amount: 1
@@ -358,14 +358,14 @@ reassessment_triggers:
   - id: REASSESS-01
     event: discovery.element.classification_changed
     when: {var: sensitivity_raised}
-    citation: {source_id: ir-en, article: "IR Art. 25(4)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(4)"}
     action: reassess_and_reprioritise
     explanation:
       en: "A field used by the activity became more sensitive: re-assess now; if the level rises, the review priority rises and earlier approval becomes stale."
       ar: "أصبح حقل يستخدمه النشاط أكثر حساسية: يُعاد التقييم فوراً، وإذا ارتفع المستوى ترتفع أولوية المراجعة ويسقط الاعتماد السابق."
   - id: REASSESS-02
     event: risk.activity.changed
-    citation: {source_id: ir-en, article: "IR Art. 25(4)"}
+    citation: {source_id: ir-ar, article: "IR Art. 25(4)"}
     action: reassess
     explanation: {en: "The processing activity changed (purpose, legal basis, recipient, transfer or data): re-assess.", ar: "تغيّر نشاط المعالجة (الغرض أو الأساس النظامي أو المستلم أو النقل أو البيانات): يُعاد التقييم."}
   - id: REASSESS-03

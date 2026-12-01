@@ -64,11 +64,15 @@ def sha256_text(text: str) -> str:
     return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
 
 
-def _pages_from_pdf(path: Path) -> list[str] | None:
+def _pages_from_pdf(path: Path, text_layer: str | None = None) -> list[str] | None:
     try:
         import fitz  # PyMuPDF
     except ImportError:
         return None
+    if text_layer == "visual_rtl":  # text stored in drawing order: rebuild reading order from glyph positions
+        import pdf_ar_extract
+
+        return pdf_ar_extract.pages(path)
     with fitz.open(path) as doc:
         return [page.get_text() for page in doc]
 
@@ -85,14 +89,16 @@ def _pages_from_extract(path: Path) -> list[str]:
 
 
 def load_source_text(source: dict, repo_root: Path) -> tuple[str | None, str]:
-    """Return (text, origin) for a source, honouring `page_range`. origin is 'pdf', 'extract' or 'missing'."""
+    """Return (text, origin) for a source, honouring `page_range`. origin is 'pdf', 'extract' or 'missing'.
+    A PDF with `text_layer: visual_rtl` is read with pdf_ar_extract (which raises ExtractError on
+    anything it does not recognise)."""
     pages: list[str] | None = None
     origin = "missing"
     local = source.get("local_file")
     if local:
         pdf = repo_root / local
         if pdf.is_file():
-            pages = _pages_from_pdf(pdf)
+            pages = _pages_from_pdf(pdf, source.get("text_layer"))
             if pages is not None:
                 origin = "pdf"
     if pages is None and source.get("text_extract"):

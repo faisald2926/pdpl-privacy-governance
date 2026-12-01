@@ -51,11 +51,19 @@ def test_reference_resolves_in_the_arabic_text_and_the_english_translation(fresh
     assert report.notes and "PDPL Art. 31" in report.notes[0]
 
 
-def test_pdpl_citations_name_the_authoritative_arabic_text(lib):
+@pytest.mark.parametrize(("prefix", "source_id"), [("PDPL ", "pdpl-ar"), ("IR ", "ir-ar")])
+def test_citations_name_the_authoritative_arabic_text(lib, prefix, source_id):
     cited = [item["citation"] for _, item in verify._cited_items(lib) if isinstance(item.get("citation"), dict)]
-    pdpl = [c for c in cited if c["article"].startswith("PDPL ")]
-    assert pdpl
-    assert {c["source_id"] for c in pdpl} == {"pdpl-ar"}
+    of_prefix = [c for c in cited if c["article"].startswith(prefix)]
+    assert of_prefix
+    assert {c["source_id"] for c in of_prefix} == {source_id}
+
+
+def test_an_official_text_that_cannot_be_read_fails_even_when_missing_files_are_allowed(fresh):
+    fresh._texts["ir-ar"] = (None, "unreadable: page 3: unrecognised characters ['U+FFFD']")
+    located, problem = verify.resolve_reference(fresh, "IR Art. 25(1)(a)", "ir-ar", Report(), True)
+    assert not located
+    assert "unreadable" in problem
 
 
 def test_citing_the_translation_while_the_arabic_text_is_in_force_is_detected(fresh):
