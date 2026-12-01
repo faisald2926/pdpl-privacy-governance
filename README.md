@@ -356,9 +356,10 @@ sh scripts/setup.sh     # Linux / macOS / Git Bash
 docker compose exec api python -m app.cli seed-demo   # the fictional demo company, Rawabi Retail
 ```
 
-Then open **http://localhost:8080**. Later starts need only `docker compose up -d`.
+Then open **http://localhost:8080** and follow **[TESTING.md](TESTING.md)**: the six challenge test cases and a short tour, each with where to click and what you should see. Later starts need only `docker compose up -d`.
 
 - The setup script generates random secrets into `.env` (which git ignores) and prints the admin and demo passwords **once**; there are no default passwords. Demo users: `admin`, `privacy_officer`, `data_steward`, `product_manager`, `auditor`.
+- **Signing in to test it.** Every installation gets its own passwords, so none are published here. Sign in as `privacy_officer` (it sees Discovery, Risk and the assistant) with `DEMO_PASSWORD`, or as `admin` with `ADMIN_PASSWORD`. To show them again later: `Select-String -Path .env -Pattern '^(ADMIN_USERNAME|ADMIN_PASSWORD|DEMO_PASSWORD)='` on Windows, or `grep -E '^(ADMIN_USERNAME|ADMIN_PASSWORD|DEMO_PASSWORD)=' .env` on Linux and macOS.
 - **Local AI:** `ollama pull qwen3:8b` serves the assistant and text tasks. The fine-tuned models are built on your machine with [`ml/finetune/`](ml/finetune/) and added with `ollama create`; their weights are not redistributed. A containerised Ollama with GPU is available with `docker compose --profile ollama up -d`.
 
 ## Repository layout
@@ -645,9 +646,10 @@ docker compose exec api python -m app.cli seed-demo   # the fictional demo compa
 
 </div>
 
-ثم افتح **http://localhost:8080**. ويكفي في المرات التالية الأمر `docker compose up -d`.
+ثم افتح **http://localhost:8080** واتبع **[TESTING.md](TESTING.md)**: حالات الاختبار الست وجولة قصيرة، لكلٍّ منها أين تنقر وماذا يجب أن ترى. ويكفي في المرات التالية الأمر `docker compose up -d`.
 
 - يولّد سكربت الإعداد أسرارًا عشوائية في الملف `.env` (الذي يتجاهله git) ويعرض كلمتي مرور المسؤول والمستخدمين التجريبيين **مرة واحدة**، ولا توجد كلمات مرور افتراضية. المستخدمون التجريبيون: `admin` و`privacy_officer` و`data_steward` و`product_manager` و`auditor`.
+- **الدخول للتجربة:** لكل تثبيت كلمات مرور خاصة به، لذا لا تُنشر هنا. ادخل باسم `privacy_officer` (يرى الاكتشاف والمخاطر والمساعد) بكلمة المرور `DEMO_PASSWORD`، أو باسم `admin` بكلمة المرور `ADMIN_PASSWORD`. ولعرضها لاحقًا استخدم الأمرين المذكورين في القسم الإنجليزي (Windows أو Linux وmacOS).
 - **الذكاء الاصطناعي المحلي:** يخدم `ollama pull qwen3:8b` المساعدَ والمهام النصية. وتُبنى النماذج المدرَّبة على جهازك بأدوات [`ml/finetune/`](ml/finetune/) وتُضاف بالأمر `ollama create`، ولا يُعاد نشر أوزانها.
 
 ### الخصوصية والأمان في التصميم

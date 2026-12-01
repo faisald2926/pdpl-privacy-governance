@@ -36,6 +36,8 @@ fernet_key() {
 
 if [ -f "$ENV_FILE" ]; then
   echo ".env already exists; keeping it (delete it to regenerate secrets)."
+  echo "Your sign-in passwords are in .env. To show them:"
+  echo "  grep -E '^(ADMIN_USERNAME|ADMIN_PASSWORD|DEMO_PASSWORD)=' .env"
 else
   [ -f "$EXAMPLE" ] || { echo "missing $EXAMPLE" >&2; exit 1; }
   POSTGRES_PASSWORD="$(rand_alnum 32)"
@@ -76,4 +78,10 @@ if [ "$START" -eq 1 ]; then
   cd "$ROOT"
   docker compose up -d --build
   echo "Athar is starting: http://localhost:8080 (API: http://localhost:8000/api/health)"
+  echo ""
+  echo "Next:"
+  echo "  1. Load the fictional demo company (once the API is healthy, about a minute):"
+  echo "       docker compose exec api python -m app.cli seed-demo"
+  echo "  2. Open http://localhost:8080 and sign in as privacy_officer (DEMO_PASSWORD) or admin (ADMIN_PASSWORD)."
+  echo "  3. Follow TESTING.md: the six test cases and a short tour."
 fi

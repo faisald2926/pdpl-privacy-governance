@@ -45,6 +45,8 @@ function New-FernetKey {
 
 if (Test-Path $EnvFile) {
     Write-Host '.env already exists; keeping it (delete it to regenerate secrets).'
+    Write-Host 'Your sign-in passwords are in .env. To show them:'
+    Write-Host '  Select-String -Path .env -Pattern ''^(ADMIN_USERNAME|ADMIN_PASSWORD|DEMO_PASSWORD)='''
 }
 else {
     if (-not (Test-Path $Example)) { throw "missing $Example" }
@@ -85,4 +87,10 @@ if (-not $NoStart) {
     }
     finally { Pop-Location }
     Write-Host 'Athar is starting: http://localhost:8080 (API: http://localhost:8000/api/health)'
+    Write-Host ''
+    Write-Host 'Next:'
+    Write-Host '  1. Load the fictional demo company (once the API is healthy, about a minute):'
+    Write-Host '       docker compose exec api python -m app.cli seed-demo'
+    Write-Host '  2. Open http://localhost:8080 and sign in as privacy_officer (DEMO_PASSWORD) or admin (ADMIN_PASSWORD).'
+    Write-Host '  3. Follow TESTING.md: the six test cases and a short tour.'
 }
