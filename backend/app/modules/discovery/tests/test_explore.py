@@ -473,3 +473,24 @@ def test_connection_view_facts_without_secrets(
     make_user("pm", "product_manager")
     login(admin_client, "pm")
     assert admin_client.get(f"{M}/sources/{cat.source.id}/connection").status_code == 403
+
+
+def test_elements_respect_source_visibility(session: Session, registry: ModuleRegistry) -> None:
+    """Risk's element picker and element lookup hide a source restricted to other roles."""
+    small_catalog(session, "Open retail")
+    small_catalog(session, "HR system", visible_to_roles=["privacy_officer"])
+    catalog = registry.capability(CATALOG_QUERY, session)
+    assert isinstance(catalog, CatalogQuery)
+    hidden = frozenset({"product_manager"})
+    both = {"Open retail", "HR system"}
+
+    every = catalog.elements()
+    assert {e.system for e in every} == both
+    assert {e.system for e in catalog.elements(viewer_roles=hidden)} == {"Open retail"}
+    assert {e.system for e in catalog.elements(viewer_roles=frozenset({"privacy_officer"}))} == both
+    assert {e.system for e in catalog.elements(viewer_roles=frozenset({"admin"}))} == both
+
+    hr_element = next(e for e in every if e.system == "HR system")
+    assert catalog.element(hr_element.id) is not None
+    assert catalog.element(hr_element.id, viewer_roles=hidden) is None
+    assert catalog.element(hr_element.id, viewer_roles=frozenset({"privacy_officer"})) is not None

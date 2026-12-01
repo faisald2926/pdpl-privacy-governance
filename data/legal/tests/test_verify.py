@@ -32,6 +32,44 @@ def test_missing_article_is_detected(fresh):
     assert _failed_groups(verify.check_articles, fresh, False) == 1
 
 
+AR_PDPL = "المادة الحادية والثلاثون\nمقدمة:\n1- أولى\n2- ثانية:\nأ- بند\nب- بند\nالمادة الثانية والثلاثون\nنص.\n"
+EN_PDPL = "Article 31\nIntro:\n1- one\n2- two:\nA. item\nB. item\n3- three\nArticle 32\nText.\n"
+
+
+def test_reference_resolves_in_the_arabic_text_and_the_english_translation(fresh):
+    fresh._texts.update({"pdpl-ar": (AR_PDPL, "extract"), "pdpl-en": (EN_PDPL, "extract")})
+    report = Report()
+    located, problem = verify.resolve_reference(fresh, "PDPL Art. 31(2)(b)", "pdpl-ar", report, False)
+    assert problem is None
+    assert set(located) == {"pdpl-ar", "pdpl-en"}
+    assert located["pdpl-ar"].startswith("ب- بند")
+    # the English has a paragraph (3) the Arabic does not: reported, never silently accepted
+    located, problem = verify.resolve_reference(fresh, "PDPL Art. 31(3)", "pdpl-ar", report, False)
+    assert not located
+    assert "numbering differs" in problem and "not in pdpl-ar" in problem
+    # a whole-article reference resolves; the different paragraph layout is printed as a note
+    assert report.notes and "PDPL Art. 31" in report.notes[0]
+
+
+def test_pdpl_citations_name_the_authoritative_arabic_text(lib):
+    cited = [item["citation"] for _, item in verify._cited_items(lib) if isinstance(item.get("citation"), dict)]
+    pdpl = [c for c in cited if c["article"].startswith("PDPL ")]
+    assert pdpl
+    assert {c["source_id"] for c in pdpl} == {"pdpl-ar"}
+
+
+def test_citing_the_translation_while_the_arabic_text_is_in_force_is_detected(fresh):
+    fresh.risk_rules["severity"]["floors"][0]["citation"] = {"source_id": "pdpl-en", "article": "PDPL Art. 1(11)"}
+    assert _failed_groups(verify.check_articles, fresh, True) == 1
+
+
+def test_web_page_extract_hash_mismatch_is_detected(fresh):
+    if not sources_present(fresh):
+        pytest.skip("official texts not present locally")
+    fresh.sources["pdpl-ar"]["sha256"] = "0" * 64
+    assert _failed_groups(verify.check_sources, fresh, False) == 1
+
+
 def test_rule_citing_a_draft_is_detected(fresh):
     fresh.risk_rules["dpia_triggers"][0]["citation"] = {"source_id": "ir-draft-2026-10", "article": "IR Art. 25(1)(a)"}
     assert _failed_groups(verify.check_articles, fresh, True) == 1

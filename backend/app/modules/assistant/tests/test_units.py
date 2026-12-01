@@ -516,3 +516,16 @@ def test_invalid_arguments_name_the_allowed_ones() -> None:
         "ref": "nowhere",
         "available": ["Rawabi Retail"],
     }
+
+
+def test_default_model_is_the_fine_tuned_one_with_a_fallback() -> None:
+    from app.modules.assistant.runtime import DEFAULT_MODEL, FALLBACK_MODEL, pick_model
+
+    assert DEFAULT_MODEL == "mizan-assistant-ft:4b-q4km"
+    assert FALLBACK_MODEL == "qwen3:8b"
+    assert pick_model("iKhalid/ALLaM:7b", {"qwen3:8b"}) == "iKhalid/ALLaM:7b"  # explicit choice
+    assert pick_model(None, None) == DEFAULT_MODEL  # Ollama unknown: keep the default
+    assert pick_model(None, {DEFAULT_MODEL, FALLBACK_MODEL}) == DEFAULT_MODEL
+    assert pick_model(None, {"qwen3:8b"}) == FALLBACK_MODEL  # fine-tuned weights not built here
+    assert pick_model(None, {"qwen3:8b:latest"}) == FALLBACK_MODEL
+    assert pick_model(None, set()) == DEFAULT_MODEL  # neither installed: report the default

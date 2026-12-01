@@ -1,7 +1,7 @@
 {
-  "manifest_version": "1.0.0",
-  "last_verified": "2026-11-23",
-  "notes": "Official sources the Risk rules (risk-rules.yaml) cite or are checked against. PDFs stay local (gitignored, repo root); only their SHA-256 is committed so a change to an official file is detected automatically. The Arabic texts are authoritative; the English files are official translations. `page_range` (1-based, inclusive) limits a source to part of a PDF when one PDF bundles several instruments. `text_extract` is an optional local plain-text extract (identical to PyMuPDF page.get_text() output) used when PyMuPDF is unavailable.",
+  "manifest_version": "1.1.0",
+  "last_verified": "2026-12-01",
+  "notes": "Official sources the Risk rules (risk-rules.yaml) cite or are checked against. PDFs stay local (gitignored, repo root); only their SHA-256 is committed so a change to an official file is detected automatically. The Arabic texts are authoritative and the rules cite them whenever they are in force; the English files are official translations, kept as references. An official text published as a web page (`format: html`) is kept as a local plain-text extract under private/ (gitignored) and its `sha256` is that of the normalised extract (textnorm.sha256_text); `retrieved` is the date the page was read. `page_range` (1-based, inclusive) limits a source to part of a PDF when one PDF bundles several instruments. `text_extract` is an optional local plain-text extract (identical to PyMuPDF page.get_text() output) used when PyMuPDF is unavailable.",
   "sources": [
     {
       "id": "pdpl-en",
@@ -24,7 +24,7 @@
       "article_heading_regex": "^Article (\\d+)\\s*$",
       "official_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/Personal%20Data%20English%20V2-23April2023-%20Reviewed-.pdf",
       "status": "in_force",
-      "notes": "In force 14 Sep 2023 (Art. 43: 720 days after Gazette publication); grace period ended 14 Sep 2024 (per SDAIA Guide, Dec 2023). Article 32 shows 'Repealed' in this amended text. Date is the translation file date, not the decree date."
+      "notes": "Reference translation of pdpl-ar (the rules cite the Arabic text; every PDPL reference must resolve here too, with the same numbering). In force 14 Sep 2023 (Art. 43: 720 days after Gazette publication); grace period ended 14 Sep 2024 (per SDAIA Guide, Dec 2023). Article 32 shows 'Repealed' in this amended text. Date is the translation file date, not the decree date."
     },
     {
       "id": "pdpl-ar",
@@ -39,11 +39,16 @@
       "language": "ar",
       "authoritative": true,
       "translation_of": null,
+      "format": "html",
       "local_file": null,
-      "sha256": null,
-      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/Regulations/",
-      "status": "pending_download",
-      "notes": "Authoritative text. Not downloaded yet; until it is, the rules cite the English official translation. Gregorian date of M/148 (5/9/1444H) from secondary sources; confirm on download. Exact document URL to be recorded on download (BOE laws portal or SDAIA DGP knowledge centre)."
+      "sha256": "dcf3bf30142a5b96c00d7da983b5788f277b447bf70d7a1f00dee56f48ff23ba",
+      "text_extract": "private/research/pdpl-ar.txt",
+      "citation_prefix": "PDPL",
+      "article_heading_regex": "^المادة (.+?)\\s*$",
+      "official_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b7cfae89-828e-4994-b167-adaa00e37188/1",
+      "retrieved": "2026-12-01",
+      "status": "in_force",
+      "notes": "Authoritative text: the rules cite it (verify.py also resolves every PDPL reference in pdpl-en, same numbering). Official page of the Bureau of Experts at the Council of Ministers. The page shows each article as issued by M/19 and lists under it the M/148 amendment (5/9/1444H; 24 articles amended, Art. 32 repealed, no other decree); the local extract applies those notes (data/legal/tools/boe_extract.py, which stops on any amendment form it does not recognise), so it is the amended text. sha256 = textnorm.sha256_text of the extract. Paragraph layout differs from the English translation only in Art. 25 (the English numbers the closing sentence as paragraph 3, the Arabic leaves it unnumbered). Gregorian date converted from 5/9/1444H. SDAIA also publishes the Arabic law as a PDF (PersonalDataProtectionLawAr.pdf), not downloaded."
     },
     {
       "id": "ir-en",

@@ -218,7 +218,11 @@ class DiscoveryCatalog:
         )
 
     def elements(
-        self, *, system: str | None = None, personal_only: bool = False
+        self,
+        *,
+        system: str | None = None,
+        personal_only: bool = False,
+        viewer_roles: frozenset[str] | None = None,
     ) -> list[DataElementRef]:
         stmt = (
             select(CatalogColumn, CatalogTable, Source.name)
@@ -236,9 +240,13 @@ class DiscoveryCatalog:
             stmt = stmt.where(Source.name == system)
         if personal_only:
             stmt = stmt.where(CatalogColumn.pdpl_category != "non_personal")
+        if viewer_roles is not None:
+            stmt = stmt.where(Source.id.in_(list(self._sources(viewer_roles))))
         return [_ref(c, t, n) for c, t, n in self._session.execute(stmt).all()]
 
-    def element(self, element_id: str) -> DataElementRef | None:
+    def element(
+        self, element_id: str, *, viewer_roles: frozenset[str] | None = None
+    ) -> DataElementRef | None:
         key = _uuid(element_id)
         if key is None:
             return None
@@ -248,7 +256,11 @@ class DiscoveryCatalog:
             .join(Source, Source.id == CatalogColumn.source_id)
             .where(CatalogColumn.id == key)
         ).first()
-        return _ref(*row) if row else None
+        if row is None:
+            return None
+        if viewer_roles is not None and row[0].source_id not in self._sources(viewer_roles):
+            return None
+        return _ref(*row)
 
     # ------------------------------------------------------------ CatalogExploreQuery
     def _sources(self, viewer_roles: frozenset[str] | None) -> dict[uuid.UUID, Source]:

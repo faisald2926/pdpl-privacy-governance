@@ -299,7 +299,7 @@ def test_status_is_degraded_never_broken_when_ai_is_off(officer: TestClient) -> 
     assert assistant["reason"]["key"] == "assistant.status.ai_disabled"
     meta = officer.get(f"{BASE}/meta").json()
     assert meta["engine"] == "fallback"
-    assert meta["model"] == "qwen3:8b"
+    assert meta["model"] == runtime.DEFAULT_MODEL == "mizan-assistant-ft:4b-q4km"
     tasks = {t["key"] for t in officer.get("/api/ai/tasks").json()}
     assert "assistant.chat" in tasks
 

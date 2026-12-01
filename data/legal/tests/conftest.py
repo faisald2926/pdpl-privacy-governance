@@ -24,7 +24,8 @@ def load(path: Path) -> dict:
 
 
 def sources_present(lib: Library) -> bool:
-    return all(lib.text(sid)[0] is not None for sid, s in lib.sources.items() if s.get("local_file"))
+    return all(lib.text(sid)[0] is not None for sid, s in lib.sources.items()
+               if s.get("local_file") or s.get("format") == "html")
 
 
 @pytest.fixture(scope="session")

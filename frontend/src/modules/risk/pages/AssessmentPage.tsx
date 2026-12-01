@@ -340,7 +340,9 @@ export default function AssessmentPage() {
               <Card>
                 <CardHeader
                   title={t('screening.title')}
-                  description={t('screening.description', { article: detail.screening.requirement_citation })}
+                  description={t('screening.description', {
+                    article: detail.screening.requirement_ref?.label ? f.l10n(detail.screening.requirement_ref.label) : detail.screening.requirement_citation,
+                  })}
                   actions={
                     detail.screening.required ? (
                       <Badge tone="warning" icon={<TriangleAlert aria-hidden />}>

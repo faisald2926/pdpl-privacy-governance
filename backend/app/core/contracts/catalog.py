@@ -46,13 +46,21 @@ class CatalogSummary(BaseModel):
 
 @runtime_checkable
 class CatalogQuery(Protocol):
+    # `viewer_roles`: the roles of the person a call is made for; a source whose
+    # `visible_to_roles` shares none of them is left out. `None` = no filtering (system callers).
     def summary(self) -> CatalogSummary: ...
 
     def elements(
-        self, *, system: str | None = None, personal_only: bool = False
+        self,
+        *,
+        system: str | None = None,
+        personal_only: bool = False,
+        viewer_roles: frozenset[str] | None = None,
     ) -> list[DataElementRef]: ...
 
-    def element(self, element_id: str) -> DataElementRef | None: ...
+    def element(
+        self, element_id: str, *, viewer_roles: frozenset[str] | None = None
+    ) -> DataElementRef | None: ...
 
 
 # --- Explore extension (additive). Provided by the same object as `catalog.query`; consumers

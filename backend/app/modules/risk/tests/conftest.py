@@ -122,11 +122,17 @@ class FakeCatalog:
         )
 
     def elements(
-        self, *, system: str | None = None, personal_only: bool = False
+        self,
+        *,
+        system: str | None = None,
+        personal_only: bool = False,
+        viewer_roles: frozenset[str] | None = None,
     ) -> list[DataElementRef]:
         return [e for e in CATALOG.values() if system in (None, e.system)]
 
-    def element(self, element_id: str) -> DataElementRef | None:
+    def element(
+        self, element_id: str, *, viewer_roles: frozenset[str] | None = None
+    ) -> DataElementRef | None:
         return CATALOG.get(element_id)
 
 

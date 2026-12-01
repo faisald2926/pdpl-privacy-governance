@@ -11,6 +11,7 @@ import pytest
 import yaml
 
 from app.modules.risk import facts as facts_module
+from app.modules.risk.citations import SOURCES_PATH
 from app.modules.risk.rules import (
     FACTS_SCHEMA_PATH,
     RULES_PATH,
@@ -28,6 +29,7 @@ CANONICAL = {
     RULES_PATH: REPO_ROOT / "data" / "legal" / "risk-rules.yaml",
     FACTS_SCHEMA_PATH: REPO_ROOT / "data" / "legal" / "risk-facts.schema.json",
     TAXONOMY_PATH: REPO_ROOT / "data" / "taxonomy" / "classification-taxonomy.json",
+    SOURCES_PATH: REPO_ROOT / "data" / "legal" / "sources.json",
 }
 
 

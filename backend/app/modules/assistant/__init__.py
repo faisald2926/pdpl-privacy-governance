@@ -1,6 +1,7 @@
 """AI assistant: grounded, cited answers about the catalog and the risk register.
 
-Ask in Arabic or English; a local model (`assistant.chat`, default qwen3:8b, thinking off)
+Ask in Arabic or English; a local model (`assistant.chat`; default the fine-tuned
+`mizan-assistant-ft:4b-q4km`, falling back to qwen3:8b when it is not installed; thinking off)
 looks the facts up with tools over the `catalog.query` and `risk.query` explore extensions,
 with the asking user's permissions, and every answer carries citations with deep links. When AI
 is off, unavailable or too slow, a deterministic bilingual router answers the common questions

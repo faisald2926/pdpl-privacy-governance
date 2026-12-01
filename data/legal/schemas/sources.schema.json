@@ -31,6 +31,8 @@
         "language": {"enum": ["ar", "en"]},
         "authoritative": {"type": "boolean"},
         "translation_of": {"type": ["string", "null"]},
+        "format": {"enum": ["pdf", "html"], "description": "Form of the official text. Absent = PDF (local_file). 'html': an official web page; the text is kept as a local extract (text_extract) and sha256 is textnorm.sha256_text of that extract."},
+        "retrieved": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Date the official web page was read."},
         "local_file": {"type": ["string", "null"]},
         "sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
         "page_range": {
@@ -52,6 +54,13 @@
         {
           "if": {"properties": {"local_file": {"type": "string"}}, "required": ["local_file"]},
           "then": {"properties": {"sha256": {"type": "string"}}, "required": ["citation_prefix"]}
+        },
+        {
+          "if": {"properties": {"format": {"const": "html"}}, "required": ["format"]},
+          "then": {
+            "properties": {"local_file": {"const": null}, "sha256": {"type": "string"}, "text_extract": {"type": "string"}},
+            "required": ["retrieved", "text_extract", "citation_prefix", "article_heading_regex"]
+          }
         },
         {
           "if": {"properties": {"kind": {"const": "draft"}}},

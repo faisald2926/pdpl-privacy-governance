@@ -553,7 +553,9 @@
   },
   "citation": {
     "platform": "Platform proposal",
-    "platform_hint": "Proposed by the platform; not imposed by law. The specialist may change it."
+    "platform_hint": "Proposed by the platform; not imposed by law. The specialist may change it.",
+    "official_hint": "Opens the official source. The Arabic text is authoritative; the English is a translation.",
+    "new_tab": "(opens in a new tab)"
   },
   "explain": {
     "engine": {

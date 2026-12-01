@@ -39,7 +39,7 @@ from app.modules.risk.models import (
     WorkflowEvent,
 )
 from app.modules.risk.permissions import APPROVE, EDIT
-from app.modules.risk.rules import PRIORITY_ORDER, RiskRules, active_rules
+from app.modules.risk.rules import PRIORITY_ORDER, CitationRef, RiskRules, active_rules
 from app.modules.risk.schemas import (
     ActivityDetail,
     ActivityRef,
@@ -80,6 +80,8 @@ from app.modules.risk.service import (
 from app.modules.risk.taxonomy import taxonomy
 
 HIGH_LEVELS = ("high", "very_high")
+# The article that requires the written impact assessment (shown above the DPIA screening).
+DPIA_REQUIREMENT = CitationRef(source_id="ir-en", article="IR Art. 25(1)")
 
 
 def _workflow(value: str) -> WorkflowState:
@@ -603,7 +605,8 @@ def assessment_detail(
                 )
                 for f in triggers
             ],
-            requirement_citation="IR Art. 25(1)",
+            requirement_citation=DPIA_REQUIREMENT.article,
+            requirement_ref=DPIA_REQUIREMENT,
         ),
         factors=[f for f in factors if f.kind != "dpia_trigger"],
         risks=build_risks(result, factors, rules, [m.rule_id for m in mitigations if m.rule_id]),

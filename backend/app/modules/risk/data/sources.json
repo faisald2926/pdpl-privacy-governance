@@ -1,0 +1,321 @@
+{
+  "manifest_version": "1.1.0",
+  "last_verified": "2026-12-01",
+  "notes": "Official sources the Risk rules (risk-rules.yaml) cite or are checked against. PDFs stay local (gitignored, repo root); only their SHA-256 is committed so a change to an official file is detected automatically. The Arabic texts are authoritative and the rules cite them whenever they are in force; the English files are official translations, kept as references. An official text published as a web page (`format: html`) is kept as a local plain-text extract under private/ (gitignored) and its `sha256` is that of the normalised extract (textnorm.sha256_text); `retrieved` is the date the page was read. `page_range` (1-based, inclusive) limits a source to part of a PDF when one PDF bundles several instruments. `text_extract` is an optional local plain-text extract (identical to PyMuPDF page.get_text() output) used when PyMuPDF is unavailable.",
+  "sources": [
+    {
+      "id": "pdpl-en",
+      "title": {
+        "en": "Personal Data Protection Law (amended), English translation",
+        "ar": "نظام حماية البيانات الشخصية (بعد التعديل)، الترجمة الإنجليزية"
+      },
+      "issuer": "Issued by Royal Decree No. (M/19) dated 9/2/1443H, amended by Royal Decree No. (M/148) dated 5/9/1444H; English translation published by SDAIA",
+      "version": "Amended text (M/148); English file 'V2 23 April 2023 - Reviewed'",
+      "date": "2023-04-23",
+      "kind": "law",
+      "language": "en",
+      "authoritative": false,
+      "translation_of": "pdpl-ar",
+      "local_file": "Personal Data English V2-23April2023- Reviewed-.pdf",
+      "sha256": "f832f3024543ddf3efdbabbae14d6b302d07fcde8e3e9bb2ef7abbeb84b0790c",
+      "page_range": [1, 16],
+      "text_extract": "private/research/pdpl-en.txt",
+      "citation_prefix": "PDPL",
+      "article_heading_regex": "^Article (\\d+)\\s*$",
+      "official_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/Personal%20Data%20English%20V2-23April2023-%20Reviewed-.pdf",
+      "status": "in_force",
+      "notes": "Reference translation of pdpl-ar (the rules cite the Arabic text; every PDPL reference must resolve here too, with the same numbering). In force 14 Sep 2023 (Art. 43: 720 days after Gazette publication); grace period ended 14 Sep 2024 (per SDAIA Guide, Dec 2023). Article 32 shows 'Repealed' in this amended text. Date is the translation file date, not the decree date."
+    },
+    {
+      "id": "pdpl-ar",
+      "title": {
+        "en": "Personal Data Protection Law (amended), official Arabic text",
+        "ar": "نظام حماية البيانات الشخصية (بعد التعديل)، النص العربي الرسمي"
+      },
+      "issuer": "Royal Decree No. (M/19) dated 9/2/1443H, amended by Royal Decree No. (M/148) dated 5/9/1444H",
+      "version": "Amended text (M/148)",
+      "date": "2023-03-27",
+      "kind": "law",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "format": "html",
+      "local_file": null,
+      "sha256": "dcf3bf30142a5b96c00d7da983b5788f277b447bf70d7a1f00dee56f48ff23ba",
+      "text_extract": "private/research/pdpl-ar.txt",
+      "citation_prefix": "PDPL",
+      "article_heading_regex": "^المادة (.+?)\\s*$",
+      "official_url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/b7cfae89-828e-4994-b167-adaa00e37188/1",
+      "retrieved": "2026-12-01",
+      "status": "in_force",
+      "notes": "Authoritative text: the rules cite it (verify.py also resolves every PDPL reference in pdpl-en, same numbering). Official page of the Bureau of Experts at the Council of Ministers. The page shows each article as issued by M/19 and lists under it the M/148 amendment (5/9/1444H; 24 articles amended, Art. 32 repealed, no other decree); the local extract applies those notes (data/legal/tools/boe_extract.py, which stops on any amendment form it does not recognise), so it is the amended text. sha256 = textnorm.sha256_text of the extract. Paragraph layout differs from the English translation only in Art. 25 (the English numbers the closing sentence as paragraph 3, the Arabic leaves it unnumbered). Gregorian date converted from 5/9/1444H. SDAIA also publishes the Arabic law as a PDF (PersonalDataProtectionLawAr.pdf), not downloaded."
+    },
+    {
+      "id": "ir-en",
+      "title": {
+        "en": "Implementing Regulation of the Personal Data Protection Law, English translation",
+        "ar": "اللائحة التنفيذية لنظام حماية البيانات الشخصية، الترجمة الإنجليزية"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "September 2023 (PDF title '20230906 PDPL Implementing Regulation (E-FINAL)')",
+      "date": "2023-09-07",
+      "kind": "regulation",
+      "language": "en",
+      "authoritative": false,
+      "translation_of": "ir-ar",
+      "local_file": "ImplementingRegulation.pdf",
+      "sha256": "74bc1e0e3075d5789c6dcf82bdedad7eee241111a4c5e8241a5eeb0b2853e606",
+      "page_range": [4, 31],
+      "text_extract": "private/research/implementing-regulation.txt",
+      "citation_prefix": "IR",
+      "article_heading_regex": "^Article (\\d+):",
+      "official_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulation.pdf",
+      "status": "in_force",
+      "notes": "Pages 4-31 of the PDF. The same PDF also bundles the 2023 Transfer Regulation (pages 33-39, source 'tr-2023-en'). In force from the Law's entry into force (IR Art. 38). Draft amendments published for consultation in Oct 2026 are tracked separately as 'ir-draft-2026-10' and are NOT applied."
+    },
+    {
+      "id": "ir-ar",
+      "title": {
+        "en": "Implementing Regulation of the PDPL, official Arabic text",
+        "ar": "اللائحة التنفيذية لنظام حماية البيانات الشخصية، النص العربي الرسمي"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "September 2023",
+      "date": "2023-09-07",
+      "kind": "regulation",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/Regulations/",
+      "status": "pending_download",
+      "notes": "Authoritative text, not downloaded yet. Resolution number and Hijri date to be confirmed from the Arabic original."
+    },
+    {
+      "id": "tr-2023-en",
+      "title": {
+        "en": "Regulation on Personal Data Transfer outside the Kingdom (2023 text), English translation",
+        "ar": "لائحة نقل البيانات الشخصية خارج المملكة (نص 2023)، الترجمة الإنجليزية"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "First version, September 2023",
+      "date": "2023-09-07",
+      "kind": "regulation",
+      "language": "en",
+      "authoritative": false,
+      "translation_of": null,
+      "local_file": "ImplementingRegulation.pdf",
+      "sha256": "74bc1e0e3075d5789c6dcf82bdedad7eee241111a4c5e8241a5eeb0b2853e606",
+      "page_range": [33, 39],
+      "text_extract": "private/research/implementing-regulation.txt",
+      "citation_prefix": "TR-2023",
+      "article_heading_regex": "^Article (\\d+):",
+      "official_url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulation.pdf",
+      "status": "superseded",
+      "notes": "Bundled in pages 33-39 of ImplementingRegulation.pdf. Superseded by the amended Transfer Regulation published 1 Sep 2024 (secondary sources: Saudi Gazette, Baker McKenzie, Mayer Brown, Oct 2024). Kept for reference only; rules must not cite it."
+    },
+    {
+      "id": "tr-v2-ar",
+      "title": {
+        "en": "Regulation on Personal Data Transfer outside the Kingdom, amended (v2.0), official Arabic text",
+        "ar": "لائحة نقل البيانات الشخصية خارج المملكة (بعد التعديل)، النص العربي الرسمي"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "2.0 (amended)",
+      "date": "2024-09-01",
+      "kind": "regulation",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/Regulations/",
+      "status": "pending_download",
+      "notes": "Current transfer regulation per secondary sources (published 1 Sep 2024 with Standard Contractual Clauses). Not downloaded; the rules therefore cite only PDPL Art. 29 for transfers and refers every cross-border case to the specialist."
+    },
+    {
+      "id": "tr-v2-en",
+      "title": {
+        "en": "Regulation on Personal Data Transfer outside the Kingdom, amended (v2.0), English translation",
+        "ar": "لائحة نقل البيانات الشخصية خارج المملكة (بعد التعديل)، الترجمة الإنجليزية"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "2.0 (amended)",
+      "date": "2024-09-01",
+      "kind": "regulation",
+      "language": "en",
+      "authoritative": false,
+      "translation_of": "tr-v2-ar",
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/Regulations/",
+      "status": "pending_download",
+      "notes": "English translation of the amended Transfer Regulation; not downloaded."
+    },
+    {
+      "id": "sdaia-scc-2024",
+      "title": {
+        "en": "Standard Contractual Clauses for Personal Data Transfer",
+        "ar": "البنود التعاقدية القياسية لنقل البيانات الشخصية"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "2024",
+      "date": "2024-09-01",
+      "kind": "guideline",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/",
+      "status": "pending_download",
+      "notes": "Published with the amended Transfer Regulation (secondary sources). Date approximate."
+    },
+    {
+      "id": "sdaia-dpo-rules-2024",
+      "title": {
+        "en": "Rules for Appointing a Personal Data Protection Officer",
+        "ar": "قواعد تعيين مسؤول حماية البيانات الشخصية"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "2024",
+      "date": "2024-08-27",
+      "kind": "regulation",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/",
+      "status": "pending_download",
+      "notes": "Issued under IR Art. 32(4). Date from secondary sources (single source). The 2026 draft proposes folding these rules into the Implementing Regulation."
+    },
+    {
+      "id": "sdaia-register-rules-2024",
+      "title": {
+        "en": "Rules Governing the National Register of Controllers",
+        "ar": "قواعد التسجيل في السجل الوطني لجهات التحكم"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "2024",
+      "date": "2024-01-01",
+      "kind": "regulation",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/",
+      "status": "pending_download",
+      "notes": "Issued under IR Art. 34. Month and day not found (date field is a placeholder for 2024; confirm on download)."
+    },
+    {
+      "id": "sdaia-breach-guide-2024",
+      "title": {
+        "en": "Personal Data Breach Incidents Procedural Guide",
+        "ar": "الدليل الإجرائي لحوادث تسرب البيانات الشخصية"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "2024",
+      "date": "2024-10-01",
+      "kind": "guideline",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/",
+      "status": "pending_download",
+      "notes": "Month from secondary sources; day is a placeholder."
+    },
+    {
+      "id": "sdaia-guide-controllers-en",
+      "title": {
+        "en": "Guide to the Saudi Personal Data Protection Law for Controllers and Processors",
+        "ar": "دليل نظام حماية البيانات الشخصية لجهات التحكم وجهات المعالجة"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA)",
+      "version": "1.0, December 2023",
+      "date": "2023-12-26",
+      "kind": "guideline",
+      "language": "en",
+      "authoritative": false,
+      "translation_of": null,
+      "local_file": "ENG-Guide+to+the+saudi+PDP+law+for+controllersprocessors.pdf",
+      "sha256": "f83ad7b7cd1a4080d97d2e1845a495b8cab0598a9e80b7fb1dbcd5a9e23e4f17",
+      "page_range": [1, 28],
+      "text_extract": "private/research/sdaia-guide-controllers-en.txt",
+      "citation_prefix": "Guide",
+      "article_heading_regex": null,
+      "official_url": "https://dgp.sdaia.gov.sa/wps/portal/pdp/",
+      "status": "in_force",
+      "notes": "Non-binding: the Guide states it does not contain binding rules. Anything citing it is guidance, not law. Exact download URL not recorded (file name as downloaded). 'in_force' here means current and published."
+    },
+    {
+      "id": "ndmo-dmpdp-standards-en",
+      "title": {
+        "en": "Data Management and Personal Data Protection Standards",
+        "ar": "ضوابط ومواصفات إدارة البيانات الوطنية وحوكمتها وحماية البيانات الشخصية"
+      },
+      "issuer": "National Data Management Office (NDMO)",
+      "version": "1.5",
+      "date": "2021-01-01",
+      "kind": "standard",
+      "language": "en",
+      "authoritative": false,
+      "translation_of": null,
+      "local_file": "PoliciesEn001 (1).pdf",
+      "sha256": "0593a94578ac36a2bbcee355bbd81b1514c730d13a251d93b6dd77e4171bc28c",
+      "page_range": [1, 173],
+      "text_extract": "private/research/PoliciesEn001.txt",
+      "citation_prefix": "NDMO-Std",
+      "article_heading_regex": null,
+      "official_url": "https://sdaia.gov.sa/ndmo/",
+      "status": "in_force",
+      "notes": "Version 1.5, January 2021 (day is a placeholder). Applies to public entities and parties handling government data; predates PDPL entry into force. Not cited by the rules (registered for traceability and for Discovery/Risk context). Currency not re-verified; exact download URL not recorded."
+    },
+    {
+      "id": "ndmo-data-classification-policy-ar",
+      "title": {
+        "en": "Data Classification Policy (NDMO), Arabic",
+        "ar": "سياسة تصنيف البيانات (مكتب إدارة البيانات الوطنية)"
+      },
+      "issuer": "National Data Management Office (NDMO)",
+      "version": "Section 4.1 of the national data governance policies (excerpt as downloaded)",
+      "date": "2021-01-01",
+      "kind": "standard",
+      "language": "ar",
+      "authoritative": true,
+      "translation_of": null,
+      "local_file": "سياسة تصنيف البيانات.pdf",
+      "sha256": "b5eb043f6c6b45182807b226ae82bbd2620e1a5570cdaf9bb668f9c35af63202",
+      "page_range": null,
+      "text_extract": "private/research/data-classification-policy-ar.txt",
+      "citation_prefix": "NDMO-DCP",
+      "article_heading_regex": null,
+      "official_url": "https://sdaia.gov.sa/ndmo/",
+      "status": "in_force",
+      "notes": "Applies to public entities. Used only for the 'highest level of protection' principle in risk-rules.yaml. The PDF's text layer has broken Arabic ligatures, so Arabic quotes are not extracted from it. Date is a placeholder; confirm the issue date."
+    },
+    {
+      "id": "ir-draft-2026-10",
+      "title": {
+        "en": "Draft amendments to the Implementing Regulation of the PDPL (public consultation, October 2026)",
+        "ar": "مسودة تعديلات اللائحة التنفيذية لنظام حماية البيانات الشخصية (استطلاع عام، أكتوبر 2026)"
+      },
+      "issuer": "Saudi Data and Artificial Intelligence Authority (SDAIA), via the Istitlaa public consultation platform",
+      "version": "Consultation draft; comments 6 Oct 2026 to 5 Nov 2026",
+      "date": "2026-10-06",
+      "kind": "draft",
+      "language": "ar",
+      "authoritative": false,
+      "translation_of": null,
+      "local_file": null,
+      "sha256": null,
+      "official_url": "https://istitlaa.ncc.gov.sa/",
+      "status": "proposed",
+      "notes": "NOT LAW. Content known only from secondary sources (Clyde & Co, 8 Oct 2026; Reed Smith; Al Tamimi, 9 Oct 2026; Gowling WLG; Akin; Digital Policy Alert). No adopted text found as of 2026-11-23. If adopted, reported to enter into force 60 days after Gazette publication. Registered for awareness only: never cited by the rules and never applied to risk scores."
+    }
+  ]
+}

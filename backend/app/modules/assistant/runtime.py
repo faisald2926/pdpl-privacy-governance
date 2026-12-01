@@ -18,7 +18,12 @@ from app.core.settings_store import get_value, load_platform_settings, set_value
 from app.modules.assistant.agent import Limits
 from app.modules.assistant.llm import ChatModel, chat_model_for
 
-DEFAULT_MODEL = "qwen3:8b"
+# Round 4 (docs/evaluation-assistant.md): on the same 84 fresh questions the fine-tuned 4B answered
+# 71.4% correctly against 61.9% for qwen3:8b, and faster (median 2.65 s against 3.13 s). Its weights
+# are built locally (ml/finetune), not pulled, so when it is not installed and no model was chosen
+# explicitly, the assistant uses FALLBACK_MODEL.
+DEFAULT_MODEL = "mizan-assistant-ft:4b-q4km"
+FALLBACK_MODEL = "qwen3:8b"
 SETTINGS_KEY = "assistant.settings"
 HEALTH_TTL_S = 30.0
 
@@ -96,9 +101,53 @@ def set_model_factory(factory: ModelFactory | None) -> None:
     _factory = factory or _ollama
 
 
+def _has(model: str, names: set[str]) -> bool:
+    return model in names or f"{model}:latest" in names
+
+
+_tags_lock = threading.Lock()
+_tags: dict[str, tuple[float, set[str] | None]] = {}
+
+
+def _installed(base_url: str) -> set[str] | None:
+    """Names of the models Ollama has installed (None if unreachable). Cached for 30 s."""
+    now = time.monotonic()
+    with _tags_lock:
+        cached = _tags.get(base_url)
+        if cached and now - cached[0] < HEALTH_TTL_S:
+            return cached[1]
+    names: set[str] | None
+    try:
+        with httpx.Client(base_url=base_url, timeout=2.0) as client:
+            response = client.get("/api/tags")
+            response.raise_for_status()
+            names = {str(m.get("name", "")) for m in response.json().get("models", [])}
+    except (httpx.HTTPError, ValueError):
+        names = None
+    with _tags_lock:
+        _tags[base_url] = (now, names)
+    return names
+
+
+def pick_model(chosen: str | None, installed: set[str] | None) -> str:
+    """The model chosen in the AI settings; else the default, or the fallback when the default
+    is not installed but the fallback is (`installed` None = unknown: keep the default)."""
+    if chosen:
+        return chosen
+    fallback = (
+        installed is not None
+        and not _has(DEFAULT_MODEL, installed)
+        and _has(FALLBACK_MODEL, installed)
+    )
+    return FALLBACK_MODEL if fallback else DEFAULT_MODEL
+
+
 def model_name(session: Session, settings: Settings) -> str:
     ai = load_platform_settings(session, settings).ai
-    return ai.models.get(CHAT_TASK.key, CHAT_TASK.default_model)
+    chosen = ai.models.get(CHAT_TASK.key)
+    if chosen or ai.provider != "ollama":
+        return pick_model(chosen, None)
+    return pick_model(None, _installed(ai.base_url))
 
 
 def chat_model(session: Session, settings: Settings) -> tuple[ChatModel | None, str | None]:
@@ -132,7 +181,7 @@ def ai_problem(session: Session, settings: Settings) -> str | None:
             response = client.get("/api/tags")
             response.raise_for_status()
             names = {str(m.get("name", "")) for m in response.json().get("models", [])}
-        problem = None if model in names or f"{model}:latest" in names else "ai_model_not_found"
+        problem = None if _has(model, names) else "ai_model_not_found"
     except (httpx.HTTPError, ValueError):
         problem = "ai_unreachable"
     with _health_lock:

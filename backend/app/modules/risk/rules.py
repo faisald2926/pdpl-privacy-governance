@@ -17,10 +17,17 @@ from pathlib import Path
 from typing import Any, Literal
 
 import yaml
-from pydantic import BaseModel, ConfigDict, Field, ValidationError
+from pydantic import (
+    BaseModel,
+    ConfigDict,
+    Field,
+    ValidationError,
+    computed_field,
+    model_validator,
+)
 
 from app.core.i18n import LocalizedText
-from app.modules.risk import jsonlogic
+from app.modules.risk import citations, jsonlogic
 
 RULES_DIR = Path(__file__).resolve().parent / "data"
 RULES_PATH = RULES_DIR / "risk-rules.yaml"
@@ -47,9 +54,34 @@ class _Strict(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
 
+DERIVED_CITATION_KEYS = frozenset({"label", "url"})
+
+
 class CitationRef(_Strict):
+    """A legal citation of the rules. `label` and `url` are derived, never written in the rules:
+    the citation in both UI languages and the link to the authoritative (Arabic) official text
+    (see `citations`). They are added to the API output; `source_id` and `article` are unchanged."""
+
     source_id: str = Field(min_length=1)
     article: str = Field(min_length=1)
+
+    @model_validator(mode="before")
+    @classmethod
+    def _drop_derived(cls, data: Any) -> Any:
+        """A serialized citation (with its derived label and url) validates back to itself."""
+        if isinstance(data, dict) and DERIVED_CITATION_KEYS & data.keys():
+            return {k: v for k, v in data.items() if k not in DERIVED_CITATION_KEYS}
+        return data
+
+    @computed_field  # type: ignore[prop-decorator]
+    @property
+    def label(self) -> LocalizedText:
+        return citations.citation_label(self.source_id, self.article)
+
+    @computed_field  # type: ignore[prop-decorator]
+    @property
+    def url(self) -> str | None:
+        return citations.official_url(self.source_id)
 
 
 Citation = Literal["platform_proposed"] | CitationRef

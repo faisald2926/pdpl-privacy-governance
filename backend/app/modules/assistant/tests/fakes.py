@@ -255,11 +255,17 @@ class FakeCatalog:
         return CatalogSummary(systems=2, elements=14, personal=10, sensitive=1, pending_review=1)
 
     def elements(
-        self, *, system: str | None = None, personal_only: bool = False
+        self,
+        *,
+        system: str | None = None,
+        personal_only: bool = False,
+        viewer_roles: frozenset[str] | None = None,
     ) -> list[DataElementRef]:
         return []
 
-    def element(self, element_id: str) -> DataElementRef | None:
+    def element(
+        self, element_id: str, *, viewer_roles: frozenset[str] | None = None
+    ) -> DataElementRef | None:
         return None
 
     # explore extension
@@ -448,11 +454,17 @@ class BaseOnlyCatalog:
         return CatalogSummary(systems=0, elements=0, personal=0, sensitive=0, pending_review=0)
 
     def elements(
-        self, *, system: str | None = None, personal_only: bool = False
+        self,
+        *,
+        system: str | None = None,
+        personal_only: bool = False,
+        viewer_roles: frozenset[str] | None = None,
     ) -> list[DataElementRef]:
         return []
 
-    def element(self, element_id: str) -> DataElementRef | None:
+    def element(
+        self, element_id: str, *, viewer_roles: frozenset[str] | None = None
+    ) -> DataElementRef | None:
         return None
 
 

@@ -13,7 +13,14 @@ export type Priority = 'P1' | 'P2' | 'P3' | 'P4';
 export type WorkflowState = 'draft' | 'submitted' | 'approved' | 'returned';
 export type ContractStatus = 'draft' | 'incomplete' | 'in_review' | 'approved' | 'stale';
 export type MitigationState = 'planned' | 'in_progress' | 'implemented';
-export type CitationRef = { source_id: string; article: string };
+export type CitationRef = {
+  source_id: string;
+  article: string;
+  /** The citation in each UI language ("PDPL Art. 31" / "نظام حماية البيانات الشخصية، المادة 31"). */
+  label?: L10n;
+  /** Official page of the authoritative (Arabic) text. */
+  url?: string | null;
+};
 export type Citation = 'platform_proposed' | CitationRef;
 
 export interface Recipient {
@@ -344,6 +351,7 @@ export interface AssessmentDetail {
   screening: {
     required: boolean;
     requirement_citation: string;
+    requirement_ref?: CitationRef;
     triggers: { id: string; present: boolean; assumed: boolean; basis: Basis; citation: Citation; explanation: L10n; phase: string | null }[];
   };
   factors: Factor[];

@@ -8,9 +8,15 @@
 Checks (any failure -> exit code 1):
   schemas        sources.json, risk-rules.yaml and every risk scenario validate against
                  data/legal/schemas/*.schema.json; scenario facts validate against risk-facts.schema.json
-  sources        manifest integrity; SHA-256 of every local official PDF matches the manifest
+  sources        manifest integrity; SHA-256 of every local official PDF, and of the normalised text
+                 extract of every official web page (`format: html`), matches the manifest
   articles       every risk-rule citation and related article exists (article, paragraph and
-                 sub-paragraph) in an in-force source; no rule cites a draft, proposed or superseded text
+                 sub-paragraph) in an in-force source; no rule cites a draft, proposed or superseded text;
+                 a rule cites the authoritative (Arabic) text whenever it is in force, and a reference
+                 must resolve in the authoritative text AND in its in-force translations (the English
+                 article number is used as is: a reference that resolves in only one of them is a
+                 numbering difference and fails). Paragraph layouts that differ inside a cited article
+                 without affecting the reference are printed as NOTE.
   fields         every JSON-Logic condition uses allowed operators and only fields defined in
                  risk-facts.schema.json
   integrity      rule ids unique, dates valid, the risk-facts flags equal the taxonomy flags
@@ -58,6 +64,7 @@ class Report:
     def __init__(self) -> None:
         self.failed = 0
         self.skipped: list[str] = []
+        self.notes: list[str] = []
 
     def result(self, name: str, problems: list[str], detail: str = "") -> None:
         if problems:
@@ -72,6 +79,10 @@ class Report:
 
     def skip(self, message: str) -> None:
         self.skipped.append(message)
+
+    def note(self, message: str) -> None:
+        if message not in self.notes:
+            self.notes.append(message)
 
 
 class Library:
@@ -88,8 +99,13 @@ class Library:
         self.schemas = {p.name: load_json(p) for p in sorted((legal / "schemas").glob("*.schema.json"))}
         self.scenarios = [(p, load_json(p)) for p in sorted((repo / "data" / "scenarios" / "risk").glob("*.json"))]
         self._texts: dict[str, tuple[str | None, str]] = {}
-        self.by_prefix = {s["citation_prefix"]: s for s in self.sources.values()
-                          if s.get("citation_prefix") and s.get("status") in ("in_force", "superseded")}
+        # citation prefix -> the texts a reference with that prefix must resolve in: the in-force
+        # sources (authoritative text first, then its translations), or the superseded ones if none.
+        families: dict[str, dict[str, list[dict[str, Any]]]] = {"in_force": {}, "superseded": {}}
+        for s in sorted(self.sources.values(), key=lambda s: not s["authoritative"]):
+            if s.get("citation_prefix") and s["status"] in families:
+                families[s["status"]].setdefault(s["citation_prefix"], []).append(s)
+        self.by_prefix: dict[str, list[dict[str, Any]]] = {**families["superseded"], **families["in_force"]}
 
     def text(self, source_id: str) -> tuple[str | None, str]:
         if source_id not in self._texts:
@@ -121,43 +137,63 @@ def validate_with(schema: dict[str, Any], instance: Any, label: str) -> list[str
 
 
 def resolve_reference(lib: Library, ref: str, source_id: str | None, report: Report,
-                      allow_missing: bool) -> tuple[str | None, str | None]:
-    """Return (located text, problem). Text is None with problem None when skipped."""
+                      allow_missing: bool) -> tuple[dict[str, str], str | None]:
+    """Return ({source id: located text}, problem). Empty with problem None when skipped.
+
+    An article reference ("PDPL Art. 31(3)") must resolve in every text of its prefix: the
+    authoritative Arabic text and its English translation, when both are in force."""
     m = textnorm.ARTICLE_REF.match(ref)
     if m:
-        src = lib.by_prefix.get(m["prefix"])
-        if src is None:
-            return None, f"{ref!r}: no loaded source for prefix {m['prefix']}"
-        if source_id and src["id"] != source_id:
-            return None, f"{ref!r}: prefix belongs to {src['id']}, but the item cites {source_id}"
-        text, _ = lib.text(src["id"])
-        if text is None:
-            if allow_missing:
-                report.skip(f"{ref}: source text for {src['id']} not present")
-                return None, None
-            return None, f"{ref!r}: source text for {src['id']} not present (PDF or extract)"
-        block = textnorm.locate(text, src["article_heading_regex"], int(m["num"]), textnorm.parse_subs(m["subs"]))
-        if block is None:
-            return None, f"{ref!r}: article/paragraph not found in {src['id']}"
-        return block, None
+        family = lib.by_prefix.get(m["prefix"], [])
+        if not family:
+            return {}, f"{ref!r}: no loaded source for prefix {m['prefix']}"
+        ids = [s["id"] for s in family]
+        if source_id and source_id not in ids:
+            return {}, f"{ref!r}: prefix belongs to {'/'.join(ids)}, but the item cites {source_id}"
+        number, subs = int(m["num"]), textnorm.parse_subs(m["subs"])
+        found: dict[str, str | None] = {}
+        articles: dict[str, str | None] = {}
+        for src in family:
+            text, _ = lib.text(src["id"])
+            if text is None:
+                if allow_missing:
+                    report.skip(f"{ref}: source text for {src['id']} not present")
+                    continue
+                return {}, f"{ref!r}: source text for {src['id']} not present (PDF or extract)"
+            arabic = src["language"] == "ar"
+            found[src["id"]] = textnorm.locate(text, src["article_heading_regex"], number, subs, arabic)
+            articles[src["id"]] = textnorm.locate(text, src["article_heading_regex"], number, [], arabic)
+        located = {sid: block for sid, block in found.items() if block is not None}
+        if found and not located:
+            return {}, f"{ref!r}: article/paragraph not found in {'/'.join(found)}"
+        if len(located) < len(found):
+            missing = [sid for sid in found if sid not in located]
+            return {}, (f"{ref!r}: numbering differs between the texts - found in {', '.join(located)}, "
+                        f"not in {', '.join(missing)}")
+        outlines = {sid: textnorm.paragraph_numbers(block) for sid, block in articles.items() if block}
+        if len({tuple(o) for o in outlines.values()}) > 1:
+            shown = "; ".join(f"{sid} {o[-1] if o else 0} numbered paragraph(s)" for sid, o in outlines.items())
+            report.note(f"{m['prefix']} Art. {number}: paragraph numbering differs ({shown}); "
+                        f"the references to it still resolve in every text")
+        return located, None
     m = textnorm.SECTION_REF.match(ref) or textnorm.PARAGRAPH_SIGN_REF.match(ref)
     if m:
         prefix = m.groupdict().get("prefix")
-        src = lib.by_prefix.get(prefix) if prefix else lib.sources.get(source_id or "")
+        src = (lib.by_prefix.get(prefix) or [None])[0] if prefix else lib.sources.get(source_id or "")
         if src is None:
-            return None, f"{ref!r}: cannot determine source"
+            return {}, f"{ref!r}: cannot determine source"
         if source_id and src["id"] != source_id:
-            return None, f"{ref!r}: section belongs to {src['id']}, but the item cites {source_id}"
+            return {}, f"{ref!r}: section belongs to {src['id']}, but the item cites {source_id}"
         text, _ = lib.text(src["id"])
         if text is None:
             if allow_missing:
                 report.skip(f"{ref}: source text for {src['id']} not present")
-                return None, None
-            return None, f"{ref!r}: source text for {src['id']} not present"
+                return {}, None
+            return {}, f"{ref!r}: source text for {src['id']} not present"
         if textnorm.normalize(m["section"]) not in textnorm.normalize(text):
-            return None, f"{ref!r}: section heading not found in {src['id']}"
-        return text, None
-    return None, f"{ref!r}: unrecognised reference format"
+            return {}, f"{ref!r}: section heading not found in {src['id']}"
+        return {src["id"]: text}, None
+    return {}, f"{ref!r}: unrecognised reference format"
 
 
 # --------------------------------------------------------------------------- checks
@@ -185,10 +221,23 @@ def check_sources(lib: Library, report: Report, allow_missing: bool) -> None:
     ids = [s["id"] for s in lib.sources_doc["sources"]]
     dupes = [i for i, c in Counter(ids).items() if c > 1]
     problems += [f"duplicate source id {d}" for d in dupes]
-    hashed = 0
+    hashed = web_hashed = 0
     for s in lib.sources.values():
         if s["translation_of"] and s["translation_of"] not in lib.sources:
             problems.append(f"{s['id']}: translation_of {s['translation_of']} is not a source")
+        if s.get("format") == "html" and s["sha256"]:
+            extract = lib.repo / s["text_extract"]
+            if not extract.is_file():
+                if allow_missing:
+                    report.skip(f"sha256 {s['id']}: {s['text_extract']} not present")
+                else:
+                    problems.append(f"{s['id']}: text extract of the official page not found: {s['text_extract']}")
+                continue
+            actual = textnorm.sha256_text(extract.read_text(encoding="utf-8"))
+            if actual != s["sha256"]:
+                problems.append(f"{s['id']}: SHA-256 mismatch for {s['text_extract']} (manifest {s['sha256'][:12]}..., extract {actual[:12]}...) - the official text or its extract changed: re-verify the citations and get specialist approval")
+            else:
+                web_hashed += 1
         if s["local_file"]:
             pdf = lib.repo / s["local_file"]
             if not pdf.is_file():
@@ -202,20 +251,34 @@ def check_sources(lib: Library, report: Report, allow_missing: bool) -> None:
                 problems.append(f"{s['id']}: SHA-256 mismatch for {s['local_file']} (manifest {s['sha256'][:12]}..., file {actual[:12]}...) - the official file changed: re-verify the citations and get specialist approval")
             else:
                 hashed += 1
-    report.result("sources", problems, f"{len(ids)} sources, {hashed} PDF hashes match")
+    report.result("sources", problems, f"{len(ids)} sources, {hashed} PDF hashes and {web_hashed} official web-page "
+                                       f"extract hash(es) match")
+
+
+def _cited_items(lib: Library) -> list[tuple[str, dict[str, Any]]]:
+    """(label, item) for every rules item that carries a citation and related articles."""
+    rr = lib.risk_rules
+    items = [(p["id"], p) for p in rr["principles"]]
+    items += [(f"required_facts.{f['path']}", f) for f in rr["required_facts"]]
+    items += [(i["id"], i) for i in lib.all_risk_rules() + rr["mitigations"] + rr["reassessment_triggers"]]
+    items.append(("matrix", rr["matrix"]))
+    items += [(f"parameters.{name}", p) for name, p in rr["parameters"].items()]
+    return items
 
 
 def check_articles(lib: Library, report: Report, allow_missing: bool) -> None:
     problems: list[str] = []
     n = 0
+    resolved: Counter[tuple[str, str]] = Counter()  # (source id, "citations" | "related") -> count
 
-    def ref(ref_text: str, source_id: str | None, label: str) -> None:
+    def ref(ref_text: str, source_id: str | None, label: str, kind: str) -> None:
         nonlocal n
-        _, problem = resolve_reference(lib, ref_text, source_id, report, allow_missing)
+        located, problem = resolve_reference(lib, ref_text, source_id, report, allow_missing)
         if problem:
             problems.append(f"{label}: {problem}")
-        else:
+        elif located:
             n += 1
+            resolved.update((sid, kind) for sid in located)
 
     def cite(item: dict[str, Any], label: str) -> None:
         c = item.get("citation")
@@ -227,21 +290,23 @@ def check_articles(lib: Library, report: Report, allow_missing: bool) -> None:
             if src["kind"] == "draft" or src["status"] != "in_force":
                 problems.append(f"{label}: cites {c['source_id']} (kind {src['kind']}, status {src['status']})")
                 return
-            ref(c["article"], c["source_id"], label)
+            original = lib.sources.get(src["translation_of"] or "")
+            if not src["authoritative"] and original and original["status"] == "in_force":
+                problems.append(f"{label}: cites the translation {src['id']} although the authoritative text "
+                                f"{original['id']} is in force: cite {original['id']}")
+                return
+            ref(c["article"], c["source_id"], label, "citations")
         for rel in item.get("related_articles", []):
-            ref(rel, None, f"{label} related")
+            ref(rel, None, f"{label} related", "related")
 
-    rr = lib.risk_rules
-    for p in rr["principles"]:
-        cite(p, p["id"])
-    for f in rr["required_facts"]:
-        cite(f, f"required_facts.{f['path']}")
-    for item in lib.all_risk_rules() + rr["mitigations"] + rr["reassessment_triggers"]:
-        cite(item, item["id"])
-    cite(rr["matrix"], "matrix")
-    for name, p in rr["parameters"].items():
-        cite(p, f"parameters.{name}")
-    report.result("articles", problems, f"{n} article references resolved in in-force sources")
+    for label, item in _cited_items(lib):
+        cite(item, label)
+    arabic = sorted({sid for sid, _ in resolved if lib.sources[sid]["language"] == "ar"
+                     and lib.sources[sid]["authoritative"]})
+    in_arabic = ", ".join(f"{sid} {resolved[(sid, 'citations')]} citation(s) + {resolved[(sid, 'related')]} related"
+                          for sid in arabic)
+    report.result("articles", problems, f"{n} article references resolved in in-force sources"
+                                        + (f"; in the authoritative Arabic text: {in_arabic}" if arabic else ""))
 
 
 def check_fields(lib: Library, report: Report) -> None:
@@ -325,6 +390,9 @@ def print_counts(lib: Library) -> None:
           f"{len(rr['severity']['aggravating'])} aggravating, {len(rr['likelihood']['factors'])} likelihood factors, "
           f"{len(rr['mitigations'])} mitigations, {len(rr['principles'])} principles, "
           f"{len(rr['reassessment_triggers'])} re-assessment triggers")
+    cited = Counter(item["citation"]["source_id"] for _, item in _cited_items(lib)
+                    if isinstance(item.get("citation"), dict))
+    print("  rule citations by source: " + ", ".join(f"{k} {v}" for k, v in sorted(cited.items())))
     print(f"  risk scenarios: {len(lib.scenarios)}")
     print(f"  rules last verified: {rr['last_verified']}")
 
@@ -342,6 +410,8 @@ def run(allow_missing: bool = False, repo: Path = REPO, show_counts: bool = True
         print(f"SKIP  {len(report.skipped)} check(s) skipped because official files are not present locally")
         for s in sorted(set(report.skipped))[:10]:
             print(f"      - {s}")
+    for note in report.notes:
+        print(f"NOTE  {note}")
     if show_counts:
         print_counts(lib)
     print("\nRESULT: " + ("FAILED" if report.failed else "ALL CHECKS PASSED")

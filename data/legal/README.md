@@ -5,7 +5,7 @@ that score a processing activity, the facts they read, and the official sources 
 **Traceability beats volume**: every rule points to an exact article that code checks against the
 official file, or is labelled a platform proposal.
 
-> Rules last verified: **2026-11-23** (`last_verified` in `risk-rules.yaml` and `sources.json`). Content
+> Rules last verified: **2026-12-01** (`last_verified` in `risk-rules.yaml` and `sources.json`). Content
 > approval by the privacy specialist: **pending** (`approval.status` in `risk-rules.yaml`).
 
 ## Layout
@@ -53,8 +53,8 @@ uv run --project data/legal pytest data/legal
 `verify.py` exits non-zero on any failure. It checks:
 
 * **schemas** - the manifest, the rules and every risk scenario validate against `schemas/`; scenario facts validate against the facts schema.
-* **sources** - the SHA-256 of every local official PDF matches `sources.json`.
-* **articles** - every rule citation and related article exists (article, paragraph and sub-paragraph) in the cited source, found in the text extracted from the hashed PDF (PyMuPDF) or from the local text extract when PyMuPDF is unavailable; `page_range` separates instruments bundled in one PDF (the IR file also contains the 2023 Transfer Regulation). A rule may cite only an in-force source, never a draft, proposed, superseded or not-downloaded one.
+* **sources** - the SHA-256 of every local official PDF matches `sources.json`; an official text published as a web page (`format: html`, such as the Arabic PDPL on the Bureau of Experts portal) is kept as a local plain-text extract and its normalised SHA-256 is checked the same way.
+* **articles** - every rule citation and related article exists (article, paragraph and sub-paragraph) in the cited source, found in the text extracted from the hashed PDF (PyMuPDF) or from the local text extract when PyMuPDF is unavailable; `page_range` separates instruments bundled in one PDF (the IR file also contains the 2023 Transfer Regulation). A rule may cite only an in-force source, never a draft, proposed, superseded or not-downloaded one. When the authoritative Arabic text is in force, a rule must cite it rather than the English translation, and every reference must resolve with the same numbering in both.
 * **fields** - conditions use allowed operators and existing fields.
 * **integrity** - unique rule ids, valid dates, risk-facts flags equal to the taxonomy flags.
 * **scenarios** - at least 30 risk cases, ids, cross-references to triggers, mitigations and required facts, and coverage of the Risk acceptance scenarios (`acceptance_case` R1-R3).
@@ -85,8 +85,11 @@ protection" principle.
 
 Not covered / limits:
 
-* **Arabic official texts not downloaded** (PDPL, IR, Transfer Regulation): the English official
-  translations are cited.
+* **The PDPL is cited from its official Arabic text** (Bureau of Experts, amended by M/148; the
+  extract is built by `tools/boe_extract.py`, which applies the amendment notes shown under each
+  article and stops on any form it does not recognise). The English translation stays as a reference.
+* **Arabic official texts of the IR and the Transfer Regulation not yet added**: SDAIA publishes them
+  only as PDFs; until they are downloaded, the IR is cited from its English official translation.
 * **Transfer Regulation v2.0 (Sept 2024), SCCs, transfer risk-assessment guideline: pending download.**
   The 2023 transfer text bundled in the IR PDF is marked `superseded` and not cited.
 * SDAIA guidelines on breach procedure, records of processing, privacy policy, minimisation and destruction

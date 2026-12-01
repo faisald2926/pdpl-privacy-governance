@@ -214,7 +214,12 @@ def create_activity(
         catalog = catalog_of(registry, session)
         if catalog is None:
             raise ApiError(409, "risk_catalog_unavailable")
-        refs = [r for r in (catalog.element(i) for i in body.catalog_element_ids) if r is not None]
+        roles = frozenset(user.roles)
+        refs = [
+            r
+            for r in (catalog.element(i, viewer_roles=roles) for i in body.catalog_element_ids)
+            if r is not None
+        ]
     activity, _assessment = service.create_activity(
         session,
         key=_unique_key(session, body.key, name.en),
@@ -307,7 +312,7 @@ def add_elements(
             raise ApiError(409, "risk_catalog_unavailable")
         refs = []
         for element_id in body.catalog_element_ids:
-            ref = catalog.element(element_id)
+            ref = catalog.element(element_id, viewer_roles=frozenset(user.roles))
             if ref is None:
                 raise ApiError(404, "not_found", {"entity": "catalog_element"})
             refs.append(ref)
@@ -433,7 +438,7 @@ def lineage(
 
 @router.get("/catalog/elements")
 def catalog_elements(
-    _: ReaderDep,
+    user: ReaderDep,
     session: SessionDep,
     registry: RegistryDep,
     q: Annotated[str | None, Query(max_length=100)] = None,
@@ -444,7 +449,9 @@ def catalog_elements(
     catalog = catalog_of(registry, session)
     if catalog is None:
         return CatalogElementsOut(available=False, items=[])
-    items = catalog.elements(system=system or None, personal_only=personal_only)
+    items = catalog.elements(
+        system=system or None, personal_only=personal_only, viewer_roles=frozenset(user.roles)
+    )
     needle = (q or "").strip().lower()
     if needle:
         items = [

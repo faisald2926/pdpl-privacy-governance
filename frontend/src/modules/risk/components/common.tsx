@@ -7,6 +7,7 @@ import {
   CircleCheck,
   CircleDashed,
   Clock,
+  ExternalLink,
   FilePen,
   Lightbulb,
   Minus,
@@ -117,9 +118,13 @@ export function BasisTag({ basis }: { basis: Basis | null | undefined }) {
   return <BasisBadge value={basis} size="sm" />;
 }
 
-/** A legal reference, or the label for the platform's own (non-legal) proposals. */
+/**
+ * A legal reference, or the label for the platform's own (non-legal) proposals. A reference is
+ * labelled in the UI language and links to the official page of the authoritative Arabic text.
+ */
 export function CitationChip({ citation, className }: { citation: Citation | null | undefined; className?: string }) {
   const { t } = useTranslation('risk');
+  const f = useFormat();
   if (!citation) return null;
   if (citation === 'platform_proposed') {
     return (
@@ -131,11 +136,30 @@ export function CitationChip({ citation, className }: { citation: Citation | nul
       </Tooltip>
     );
   }
+  const label = citation.label ? f.l10n(citation.label) : citation.article;
+  const chip = cn('inline-flex items-center gap-1 text-xs text-fg-muted', className);
+  if (!citation.url) {
+    return (
+      <span className={chip}>
+        <BookOpen aria-hidden className="size-3.5 shrink-0" />
+        <bdi>{label}</bdi>
+      </span>
+    );
+  }
   return (
-    <span className={cn('inline-flex items-center gap-1 text-xs text-fg-muted', className)} dir="ltr">
-      <BookOpen aria-hidden className="size-3.5" />
-      {citation.article}
-    </span>
+    <Tooltip content={t('citation.official_hint')}>
+      <a
+        href={citation.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={cn(chip, 'rounded-sm underline-offset-4 hover:text-fg hover:underline')}
+      >
+        <BookOpen aria-hidden className="size-3.5 shrink-0" />
+        <bdi>{label}</bdi>
+        <ExternalLink aria-hidden className="flip-rtl size-3 shrink-0" />
+        <span className="sr-only">{t('citation.new_tab')}</span>
+      </a>
+    </Tooltip>
   );
 }
 

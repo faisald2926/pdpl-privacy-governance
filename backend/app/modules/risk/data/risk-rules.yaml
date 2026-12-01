@@ -1,16 +1,19 @@
 # Mizan Privacy - deterministic rules for the Risk module (privacy risk assessment / DPIA).
 #
 # Editable by the privacy specialist. Every rule has an id, a citation (source_id + article, verified by
-# data/legal/tools/verify.py) or `platform_proposed`, and a bilingual explanation. Weights, levels and
-# thresholds are PLATFORM PROPOSALS (the Law and the Regulation give no scoring method); only the
-# triggers and the factors themselves are grounded in the cited articles.
+# data/legal/tools/verify.py) or `platform_proposed`, and a bilingual explanation. A citation names the
+# authoritative (Arabic) text whenever it is in force (pdpl-ar); the article label keeps the English
+# form ("PDPL Art. 31(3)") and must resolve with the same numbering in the Arabic text and in the
+# English translation. IR citations stay on ir-en until the Arabic Regulation (ir-ar) is available.
+# Weights, levels and thresholds are PLATFORM PROPOSALS (the Law and the Regulation give no scoring
+# method); only the triggers and the factors themselves are grounded in the cited articles.
 #
 # Conditions use the JSON-Logic subset documented in data/legal/README.md, evaluated with three-valued
 # logic over data/legal/risk-facts.schema.json: a fact that is absent or null is UNKNOWN.
 # Reference implementation: data/legal/tools/risk_engine.py (tested against data/scenarios/risk/).
 
 version: "1.0.0"
-last_verified: "2026-11-23"
+last_verified: "2026-12-01"
 approval:
   status: pending_specialist_approval
   note: "Citations are verified automatically; weights and thresholds need specialist sign-off."
@@ -81,10 +84,10 @@ required_facts:
   - {path: data_categories, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data categories", ar: "فئات البيانات"}
   - {path: collection_sources, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, empty_is_missing: true, en: "Data sources", ar: "مصادر البيانات"}
   - {path: recipients, citation: {source_id: ir-en, article: "IR Art. 25(2)(b)"}, en: "Recipients (empty list = none)", ar: "الجهات المستلمة (القائمة الفارغة = لا يوجد)"}
-  - {path: data_subject_categories, citation: {source_id: pdpl-en, article: "PDPL Art. 31(3)"}, empty_is_missing: true, en: "Categories of data subjects", ar: "فئات أصحاب البيانات"}
+  - {path: data_subject_categories, citation: {source_id: pdpl-ar, article: "PDPL Art. 31(3)"}, empty_is_missing: true, en: "Categories of data subjects", ar: "فئات أصحاب البيانات"}
   - {path: data_subjects_count, citation: {source_id: ir-en, article: "IR Art. 25(2)(c)"}, en: "Number of individuals", ar: "عدد الأفراد"}
-  - {path: transfers_outside_ksa, citation: {source_id: pdpl-en, article: "PDPL Art. 31(5)"}, en: "Transfer outside the Kingdom", ar: "النقل خارج المملكة"}
-  - {path: retention_period, citation: {source_id: pdpl-en, article: "PDPL Art. 31(6)"}, en: "Retention period", ar: "مدة الاحتفاظ"}
+  - {path: transfers_outside_ksa, citation: {source_id: pdpl-ar, article: "PDPL Art. 31(5)"}, en: "Transfer outside the Kingdom", ar: "النقل خارج المملكة"}
+  - {path: retention_period, citation: {source_id: pdpl-ar, article: "PDPL Art. 31(6)"}, en: "Retention period", ar: "مدة الاحتفاظ"}
   - {path: automated_decisions, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "Automated decisions", ar: "القرارات الآلية"}
   - {path: continuous_monitoring, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "Continuous monitoring", ar: "المراقبة المستمرة"}
   - {path: new_technology, citation: {source_id: ir-en, article: "IR Art. 25(1)(c)"}, en: "New technology", ar: "التقنية الجديدة"}
@@ -132,27 +135,27 @@ severity:
   floors:
     # Severity = highest floor among present factors (RISK-P-004), then + aggravating factors, capped at 4.
     - id: SEV-01
-      citation: {source_id: pdpl-en, article: "PDPL Art. 1(11)"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 1(11)"}
       condition: {var: derived.sensitive_data}
       level: 3
       explanation: {en: "Sensitive data as defined in PDPL Art. 1(11).", ar: "بيانات حساسة كما تعرّفها المادة 1(11)."}
     - id: SEV-02
-      citation: {source_id: pdpl-en, article: "PDPL Art. 1(11)"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 1(11)"}
       condition: {or: [{in: [biometric, {var: derived.data_flags}]}, {in: [genetic, {var: derived.data_flags}]}]}
       level: 4
       explanation: {en: "Biometric or genetic data: harm cannot be undone (identifiers cannot be changed).", ar: "بيانات حيوية أو وراثية: لا يمكن تدارك الضرر (المعرّفات لا تتغير)."}
     - id: SEV-03
-      citation: {source_id: pdpl-en, article: "PDPL Art. 1(11)"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 1(11)"}
       condition: {or: [{in: [criminal, {var: derived.data_flags}]}, {in: [parent_unknown, {var: derived.data_flags}]}]}
       level: 4
       explanation: {en: "Security/criminal data or data showing that parents are unknown: severe social harm.", ar: "بيانات أمنية أو جنائية أو بيانات تدل على مجهولية الأبوين: ضرر اجتماعي بالغ."}
     - id: SEV-04
-      citation: {source_id: pdpl-en, article: "PDPL Art. 1(13)"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 1(13)"}
       condition: {in: [health, {var: derived.data_flags}]}
       level: 3
       explanation: {en: "Health data (PDPL Art. 1(13); extra controls in Art. 23).", ar: "بيانات صحية (المادة 1(13)؛ وضوابط إضافية في المادة 23)."}
     - id: SEV-05
-      citation: {source_id: pdpl-en, article: "PDPL Art. 1(15)"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 1(15)"}
       condition: {in: [credit, {var: derived.data_flags}]}
       level: 3
       explanation: {en: "Credit data (PDPL Art. 1(15); explicit consent in Art. 24).", ar: "بيانات ائتمانية (المادة 1(15)؛ وموافقة صريحة في المادة 24)."}
@@ -162,7 +165,7 @@ severity:
       level: 3
       explanation: {en: "Data of minors or people lacking legal capacity (guardian rules, IR Art. 13).", ar: "بيانات قاصرين أو عديمي الأهلية (أحكام الولي، المادة 13 من اللائحة)."}
     - id: SEV-07
-      citation: {source_id: pdpl-en, article: "PDPL Art. 28"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 28"}
       condition: {in: [official_id, {var: derived.data_flags}]}
       level: 2
       explanation: {en: "Official identity numbers or documents (PDPL Art. 28): identity-fraud risk.", ar: "أرقام أو وثائق هوية رسمية (المادة 28): خطر انتحال الهوية."}
@@ -192,22 +195,22 @@ likelihood:
   # Points of present factors are summed and mapped to a level with `scale`.
   factors:
     - id: LIK-01
-      citation: {source_id: pdpl-en, article: "PDPL Art. 15"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 15"}
       condition: {var: derived.has_disclosure_recipients}
       points: 1
       explanation: {en: "Data is disclosed to other controllers or entities.", ar: "يُفصح عن البيانات لجهات تحكم أو جهات أخرى."}
     - id: LIK-02
-      citation: {source_id: pdpl-en, article: "PDPL Art. 8"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 8"}
       condition: {var: derived.has_processors}
       points: 1
       explanation: {en: "Processors handle the data on the controller's behalf.", ar: "تتعامل جهات معالجة مع البيانات لحساب جهة التحكم."}
     - id: LIK-03
-      citation: {source_id: pdpl-en, article: "PDPL Art. 29"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 29"}
       condition: {var: derived.cross_border}
       points: 2
       explanation: {en: "Data is transferred or accessed outside the Kingdom.", ar: "تُنقل البيانات أو يُوصل إليها من خارج المملكة."}
     - id: LIK-04
-      citation: {source_id: pdpl-en, article: "PDPL Art. 18(1)"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 18(1)"}
       condition: {var: derived.retention_missing_or_indefinite}
       points: 1
       explanation: {en: "No defined retention period, or data kept indefinitely.", ar: "لا توجد مدة احتفاظ محددة، أو تُحفظ البيانات إلى أجل غير محدد."}
@@ -232,7 +235,7 @@ likelihood:
       points: 1
       explanation: {en: "Data obtained from someone other than the data subject (people may not know).", ar: "بيانات حُصل عليها من غير صاحبها (قد لا يعلم بها الأفراد)."}
     - id: LIK-09
-      citation: {source_id: pdpl-en, article: "PDPL Art. 25"}
+      citation: {source_id: pdpl-ar, article: "PDPL Art. 25"}
       condition: {var: derived.marketing_or_profiling}
       points: 1
       explanation: {en: "Marketing or profiling use of the data.", ar: "استخدام البيانات للتسويق أو التنميط."}
@@ -252,7 +255,7 @@ likelihood:
 mitigations:
   # Applied only when evidenced (RISK-P-003) and when `applies_if` is not FALSE.
   - id: MIT-ENCRYPTION
-    citation: {source_id: pdpl-en, article: "PDPL Art. 19"}
+    citation: {source_id: pdpl-ar, article: "PDPL Art. 19"}
     applies_if: true
     reduces: likelihood_points
     amount: 1
@@ -260,7 +263,7 @@ mitigations:
     ar: "التشفير أثناء الحفظ والنقل"
     explanation: {en: "Encryption lowers the chance that a breach exposes readable data.", ar: "يقلل التشفير احتمال كشف بيانات مقروءة عند التسرب."}
   - id: MIT-ACCESS-CONTROL
-    citation: {source_id: pdpl-en, article: "PDPL Art. 23(1)"}
+    citation: {source_id: pdpl-ar, article: "PDPL Art. 23(1)"}
     applies_if: true
     reduces: likelihood_points
     amount: 1
@@ -277,7 +280,7 @@ mitigations:
     ar: "ترميز المعرّفات المباشرة مع حفظ المفاتيح منفصلة"
     explanation: {en: "Exposed data is harder to tie to a person, so harm is smaller (data remains personal data).", ar: "يصعب ربط البيانات المكشوفة بشخص، فيقل الضرر (وتبقى بيانات شخصية)."}
   - id: MIT-RETENTION-AUTOMATION
-    citation: {source_id: pdpl-en, article: "PDPL Art. 18(1)"}
+    citation: {source_id: pdpl-ar, article: "PDPL Art. 18(1)"}
     applies_if: {"==": [{var: derived.retention_missing_or_indefinite}, false]}
     reduces: likelihood_points
     amount: 1
@@ -293,7 +296,7 @@ mitigations:
     ar: "اتفاق مع جهة المعالجة يتضمن بنود المادة 17 مع تحقق دوري من الالتزام"
     explanation: {en: "Contractual and audited controls at processors.", ar: "ضوابط تعاقدية ومُدقّقة لدى جهات المعالجة."}
   - id: MIT-TRANSFER-SAFEGUARDS
-    citation: {source_id: pdpl-en, article: "PDPL Art. 29(2)"}
+    citation: {source_id: pdpl-ar, article: "PDPL Art. 29(2)"}
     applies_if: {var: derived.cross_border}
     reduces: likelihood_points
     amount: 1

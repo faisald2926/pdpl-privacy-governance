@@ -13,7 +13,7 @@ from app.core.contracts.risk import AssessmentStatus
 from app.core.i18n import LocalizedText
 from app.modules.risk.explain import AssumptionView, FactorView, LevelSnapshot, RiskView
 from app.modules.risk.facts import DataCategoryIn, FactsIn
-from app.modules.risk.rules import Citation
+from app.modules.risk.rules import Citation, CitationRef
 
 WorkflowState = Literal["draft", "submitted", "approved", "returned"]
 MitigationState = Literal["planned", "in_progress", "implemented"]
@@ -276,7 +276,8 @@ class ScreeningTrigger(BaseModel):
 class Screening(BaseModel):
     required: bool
     triggers: list[ScreeningTrigger]
-    requirement_citation: str
+    requirement_citation: str  # the article as written in the rules, e.g. "IR Art. 25(1)"
+    requirement_ref: CitationRef  # the same citation with its label in each language and its link
 
 
 class MitigationOut(BaseModel):
